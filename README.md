@@ -244,7 +244,7 @@ To view the stanza, run (cd stanza; npx togostanza serve) and open http://localh
 ## Run via Docker Container
 
 ```
-% docker run --rm -it -u $(id -u):$(id -g) -v <path to config file dir>:/config dbcls/rdf-config:latest rdf-config --config /config/<config dir name> [options]
+% docker run --rm -u $(id -u):$(id -g) -v <path to config file dir>:/config ghcr.io/dbcls/rdf-config:latest rdf-config --config /config/<config dir name> [options]
 ```
 
 ## Authors

@@ -16,9 +16,9 @@ Gem::Specification.new do |spec|
 
   # Specify which files should be added to the gem when it is released.
   # The `git ls-files -z` loads the files in the RubyGem that have been added into git.
-  spec.files = Dir.chdir(File.expand_path(__dir__)) do
-    `git ls-files -z`.split("\x0").reject { |f| f.match(%r{\A(?:test|spec|features|assets|work)/}) }
-  end
+  spec.files         = Dir.glob("{bin,config,doc,lib,rust}/**/*") +
+                       Dir.glob("*.{md,txt}") +
+                       %w[Gemfile Gemfile.duckdb Gemfile.sqlite3 Gemfile.docker LICENSE rdf-config.gemspec]
   spec.bindir        = "bin"
   spec.executables   = spec.files.grep(%r{\Abin/}) { |f| File.basename(f) }
   spec.require_paths = ["lib"]

@@ -1,0 +1,42 @@
+name: Cleanup GHCR
+
+on:
+  schedule:
+    - cron: '15 2 * * 0'
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: ghcr-maintenance-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Set package name
+        env:
+          REPO_NAME: ${{ github.event.repository.name }}
+        run: |
+          echo "PACKAGE_NAME=${REPO_NAME,,}" >> "$GITHUB_ENV"
+
+      - name: Cleanup temporary images
+        uses: dataaxiom/ghcr-cleanup-action@v1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          package: ${{ env.PACKAGE_NAME }}
+
+          delete-tags: '^build-[0-9]+-[0-9]+-(amd64|arm64)$'
+          exclude-tags: '^(latest|snapshot-[a-f0-9]{7}|v[0-9].*)$'
+          use-regex: true
+
+          older-than: 7 days
+          delete-untagged: false
+
+          dry-run: false
+          validate: true
