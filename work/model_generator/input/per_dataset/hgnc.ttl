@@ -1,0 +1,537 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:00891aa30fd31772f37f4e5266636744 a sbm:ClassRelation ;
+    void:triples 42684 ;
+    sbm:objectClass <http://identifiers.org/refseq> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:013acbcf3da4a3e7f448f0153e4aedaf a sbm:ClassRelation ;
+    void:triples 45040 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:080f0167c16c2efa5b8fc4f79c676f25 a sbm:ClassRelation ;
+    void:triples 42356 ;
+    sbm:objectClass <http://identifiers.org/ensembl> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:0d335b7a3f51c2920e5e532c34161b17 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/SO_0000704> ;
+    void:entities 45040 .
+
+:0fc0454a179cc5601038f174d2ecb3b6 a void:Dataset ;
+    void:class <http://identifiers.org/iuphar.receptor> ;
+    void:entities 3601 .
+
+:130785c128c8f019c838a0ccc67fe8e6 a void:Dataset ;
+    void:property skos:altLabel ;
+    void:triples 56479 ;
+    sbm:classRelation :7ef4b913d2fb917a805e1544675bdd46,
+        :e3557799db023ac8b61775e63f5d2bab .
+
+:1518356f0bcffa326e7d37435b9ade6a a void:Dataset ;
+    void:class <http://med2rdf.org/ontology/med2rdf#Gene> ;
+    void:entities 45040 .
+
+:1800d621e3bc473efec02bb3e1d347df a sbm:ClassRelation ;
+    void:triples 21137 ;
+    sbm:objectClass <http://identifiers.org/insdc> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:1dc71984dfc4ddd5b4e50da9c00fb0ed a sbm:ClassRelation ;
+    void:triples 45040 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:1e81d3fbec76881a2d81a8eca799d887 a sbm:ClassRelation ;
+    void:triples 4418 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/orphanet> .
+
+:1fef58bf837958dcb4a5935a6a94d343 a sbm:ClassRelation ;
+    void:triples 35503 ;
+    sbm:objectClass <http://identifiers.org/ccds> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:20beff158ca656c73bca0b9aa77d3803 a sbm:ClassRelation ;
+    void:triples 45040 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:22ee80b6dfee9c32cfd5e7a812648f43 a void:Dataset ;
+    void:class <http://identifiers.org/ccds> ;
+    void:entities 35503 .
+
+:233e9a16dddb2cb0c791b17ecdde64c7 a sbm:ClassRelation ;
+    void:triples 1325 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/lrg> .
+
+:24ea5712a8bf3dac1055915344e2916e a sbm:ClassRelation ;
+    void:triples 35503 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/ccds> .
+
+:31f8e0d04d396a53adf8903abdc48109 a sbm:ClassRelation ;
+    void:triples 19813 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/mgi> .
+
+:320b50ce7ff87d0d6fd657c1a716a1fd a void:Dataset ;
+    void:class <http://identifiers.org/refseq> ;
+    void:entities 41906 .
+
+:3ab2d749bf1cebb18fe8b5a0dbb29a4d a void:Dataset ;
+    void:class <http://identifiers.org/uniprot> ;
+    void:entities 20251 .
+
+:3fc2d9e4bab430435bd48f04eb7a4b76 a sbm:ClassRelation ;
+    void:triples 45040 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:430e5dad03591170bda6b147bce71449 a sbm:ClassRelation ;
+    void:triples 1912 ;
+    sbm:objectClass <http://identifiers.org/mirbase> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:48d464c3105200acc80b463774ad5780 a sbm:ClassRelation ;
+    void:triples 3601 ;
+    sbm:objectClass <http://identifiers.org/iuphar.receptor> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:4ad0c094dccdb6ffb6dc2499566281e5 a void:Dataset ;
+    void:class <http://identifiers.org/pubmed> ;
+    void:entities 23648 .
+
+:4cdbebd7b5b08b6c91f053d2a65775a5 a sbm:ClassRelation ;
+    void:triples 20377 ;
+    sbm:objectClass <http://identifiers.org/uniprot> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:4ecfb82d56855faeb9f7724748311c23 a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 301795 ;
+    sbm:classRelation :00891aa30fd31772f37f4e5266636744,
+        :080f0167c16c2efa5b8fc4f79c676f25,
+        :1800d621e3bc473efec02bb3e1d347df,
+        :1fef58bf837958dcb4a5935a6a94d343,
+        :430e5dad03591170bda6b147bce71449,
+        :48d464c3105200acc80b463774ad5780,
+        :4cdbebd7b5b08b6c91f053d2a65775a5,
+        :5290a6bec79c9009f2e4ec37bcd54694,
+        :54fac197908548cf91e7d39db14f9eea,
+        :56b10959d8e197b0da49e0f72d42366e,
+        :60b9e115bf307b0a013f6a0e2d9b484b,
+        :678db2650c8d05884a3aae6be4897682,
+        :6978faabe0fc2d0aac4775bd495be27c,
+        :6ea79812f7a859d1a9d3c69672a6bca5,
+        :71530b95aab6facfee1facb8d4d894bf,
+        :9144d58fb2fc619bdaf68e245b6e3ded,
+        :993d972bc9577116f5e0d61e9d84c278,
+        :9a18c7d5c5bb87fbb385787a4f0cf121,
+        :9a1bbfb06cee69bb6b832bcf535925f5,
+        :9d71617683e96174b5c21724bb231ebe,
+        :9ed038d55a4c450d867f34c21c5cc9e0,
+        :a4b440ea93a42646deac32fc5840b36d,
+        :aa01ab4ecd8f66297ef0566e944f156a,
+        :acd5254a7be8276d2283188c135a71cc,
+        :ad7b92b8c4a3bcd016c24284613cf6d0,
+        :af720bcebe19bbd4691c7cbdc0fd9bf0,
+        :c4fa46b09082731aa9e1c54b2e27f59c,
+        :d052d9d89cfbff90b8c6dbbb1aaca5aa,
+        :f3688518364b1e7ed93c5b0c8328389f,
+        :f8eab130c21ff15c4a3e0442bc726ada .
+
+:5290a6bec79c9009f2e4ec37bcd54694 a sbm:ClassRelation ;
+    void:triples 24073 ;
+    sbm:objectClass <http://identifiers.org/mgi> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:54fac197908548cf91e7d39db14f9eea a sbm:ClassRelation ;
+    void:triples 21137 ;
+    sbm:objectClass <http://identifiers.org/ena.embl> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:56b10959d8e197b0da49e0f72d42366e a sbm:ClassRelation ;
+    void:triples 18959 ;
+    sbm:objectClass <http://identifiers.org/rgd> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:57fcb395d0304089d4d32a19de6aa37b a sbm:ClassRelation ;
+    void:triples 20681 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/insdc> .
+
+:5c48a5de394476e64ebc45b6b810c85c a sbm:ClassRelation ;
+    void:triples 45021 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:5d6292eadbad80bc567ba00a77ccf70f a sbm:ClassRelation ;
+    void:triples 45021 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:60b9e115bf307b0a013f6a0e2d9b484b a sbm:ClassRelation ;
+    void:triples 1325 ;
+    sbm:objectClass <http://identifiers.org/lrg> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:63c4eabcff19104ebb5175a573d09bd7 a sbm:ClassRelation ;
+    void:triples 45040 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:678db2650c8d05884a3aae6be4897682 a sbm:ClassRelation ;
+    void:triples 44413 ;
+    sbm:objectClass <http://identifiers.org/ncbigene> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:6978faabe0fc2d0aac4775bd495be27c a sbm:ClassRelation ;
+    void:triples 42684 ;
+    sbm:objectClass <http://identifiers.org/refseq> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:6a38193a66d3ac63fc5e3c21749510a0 a sbm:ClassRelation ;
+    void:triples 45040 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:6ea79812f7a859d1a9d3c69672a6bca5 a sbm:ClassRelation ;
+    void:triples 20377 ;
+    sbm:objectClass <http://identifiers.org/uniprot> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:71530b95aab6facfee1facb8d4d894bf a sbm:ClassRelation ;
+    void:triples 24073 ;
+    sbm:objectClass <http://identifiers.org/mgi> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:79b9f086d969e16757da2ab242146f9c a void:Dataset ;
+    void:class <http://identifiers.org/lrg> ;
+    void:entities 1325 .
+
+:7af9d4e0a6d2884b6cdff80d0c5c2b8f a sbm:ClassRelation ;
+    void:triples 41906 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/refseq> .
+
+:7bb57bbd55fbfc81cc9ac00195a39976 a void:Dataset ;
+    void:class <http://identifiers.org/mgi> ;
+    void:entities 19813 .
+
+:7bfb6a7776d520896e0dc05a0702dacc a sbm:ClassRelation ;
+    void:triples 35936 ;
+    sbm:objectClass <http://identifiers.org/pubmed> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:7ef4b913d2fb917a805e1544675bdd46 a sbm:ClassRelation ;
+    void:triples 56479 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:800911014675a24285a5a868cf840021 a sbm:ClassRelation ;
+    void:triples 3601 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/iuphar.receptor> .
+
+:9144d58fb2fc619bdaf68e245b6e3ded a sbm:ClassRelation ;
+    void:triples 4418 ;
+    sbm:objectClass <http://identifiers.org/orphanet> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:98685a4259a6dc0431ad9a97ae28ce49 a sbm:ClassRelation ;
+    void:triples 1912 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/mirbase> .
+
+:993d972bc9577116f5e0d61e9d84c278 a sbm:ClassRelation ;
+    void:triples 2311 ;
+    sbm:objectClass <http://identifiers.org/ec-code> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:9a18c7d5c5bb87fbb385787a4f0cf121 a sbm:ClassRelation ;
+    void:triples 3601 ;
+    sbm:objectClass <http://identifiers.org/iuphar.receptor> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:9a1bbfb06cee69bb6b832bcf535925f5 a sbm:ClassRelation ;
+    void:triples 17589 ;
+    sbm:objectClass <http://identifiers.org/mim> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:9d71617683e96174b5c21724bb231ebe a sbm:ClassRelation ;
+    void:triples 17589 ;
+    sbm:objectClass <http://identifiers.org/mim> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:9ed038d55a4c450d867f34c21c5cc9e0 a sbm:ClassRelation ;
+    void:triples 2311 ;
+    sbm:objectClass <http://identifiers.org/ec-code> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:a4165c910504dc92d1dffb40502185f3 a void:Dataset ;
+    void:class <http://identifiers.org/mirbase> ;
+    void:entities 1912 .
+
+:a4b440ea93a42646deac32fc5840b36d a sbm:ClassRelation ;
+    void:triples 18959 ;
+    sbm:objectClass <http://identifiers.org/rgd> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:a4efc3362f2638635d895d06f9161d95 a sbm:ClassRelation ;
+    void:triples 1188 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/ec-code> .
+
+:a5c85c73cd2d218409bfaa7241893286 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 363281 ;
+    sbm:classRelation :1e81d3fbec76881a2d81a8eca799d887,
+        :233e9a16dddb2cb0c791b17ecdde64c7,
+        :24ea5712a8bf3dac1055915344e2916e,
+        :31f8e0d04d396a53adf8903abdc48109,
+        :57fcb395d0304089d4d32a19de6aa37b,
+        :7af9d4e0a6d2884b6cdff80d0c5c2b8f,
+        :800911014675a24285a5a868cf840021,
+        :98685a4259a6dc0431ad9a97ae28ce49,
+        :a4efc3362f2638635d895d06f9161d95,
+        :a5e646f7e264b0fc403481ac4046f326,
+        :b10df19f3f2dee805cd161abb81d8026,
+        :b165d286eaa12ada8d9882ba40ca1ca5,
+        :ca4326c94d57686e2c335f29b0221c9d,
+        :d7a933ea96aa2995864d3a3db1e4df7e,
+        :e3b0837a9cf3a34b1a2c96aba3320cc1,
+        :e5b8d3331b993bbd467dda4e38cb1b32,
+        :e7cdf3faac88a1860d1d5d4e601b8271,
+        :eae877aa77f52cc9784395cf6f762c65 .
+
+:a5e646f7e264b0fc403481ac4046f326 a sbm:ClassRelation ;
+    void:triples 42353 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/ensembl> .
+
+:aa01ab4ecd8f66297ef0566e944f156a a sbm:ClassRelation ;
+    void:triples 21137 ;
+    sbm:objectClass <http://identifiers.org/insdc> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:acd5254a7be8276d2283188c135a71cc a sbm:ClassRelation ;
+    void:triples 4418 ;
+    sbm:objectClass <http://identifiers.org/orphanet> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:ad7b92b8c4a3bcd016c24284613cf6d0 a sbm:ClassRelation ;
+    void:triples 44413 ;
+    sbm:objectClass <http://identifiers.org/ncbigene> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:af720bcebe19bbd4691c7cbdc0fd9bf0 a sbm:ClassRelation ;
+    void:triples 21137 ;
+    sbm:objectClass <http://identifiers.org/ena.embl> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:b10df19f3f2dee805cd161abb81d8026 a sbm:ClassRelation ;
+    void:triples 17589 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/mim> .
+
+:b165d286eaa12ada8d9882ba40ca1ca5 a sbm:ClassRelation ;
+    void:triples 45040 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:b40bfd81c50917ce99a362b5f6f0525a a void:Dataset ;
+    void:class <http://identifiers.org/ensembl> ;
+    void:entities 42353 .
+
+:b4357b3efef76a5c5af078d6094890d7 a void:Dataset ;
+    void:class <http://identifiers.org/orphanet> ;
+    void:entities 4418 .
+
+:b4a59e040664dc7b90dd5b74d2f5164b a void:Dataset ;
+    void:property skos:historyNote ;
+    void:triples 45040 ;
+    sbm:classRelation :013acbcf3da4a3e7f448f0153e4aedaf,
+        :1dc71984dfc4ddd5b4e50da9c00fb0ed .
+
+:b721a342e0e1ab84e1fa6d0afc2e320d a void:Dataset ;
+    void:class <http://identifiers.org/insdc> ;
+    void:entities 20681 .
+
+:c4fa46b09082731aa9e1c54b2e27f59c a sbm:ClassRelation ;
+    void:triples 35503 ;
+    sbm:objectClass <http://identifiers.org/ccds> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:c84d2b41ab34290153eb9c057116a780 a void:Dataset ;
+    void:class <http://identifiers.org/ncbigene> ;
+    void:entities 44413 .
+
+:c9ec285c63af5559fc3703e5d4c5ee98 a void:Dataset ;
+    void:property dcterms:references ;
+    void:triples 35936 ;
+    sbm:classRelation :7bfb6a7776d520896e0dc05a0702dacc,
+        :ff20bf3fefcdcbd14b0d0fcc3a4c8b71 .
+
+:ca4326c94d57686e2c335f29b0221c9d a sbm:ClassRelation ;
+    void:triples 20251 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/uniprot> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d052d9d89cfbff90b8c6dbbb1aaca5aa a sbm:ClassRelation ;
+    void:triples 42356 ;
+    sbm:objectClass <http://identifiers.org/ensembl> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:d7a933ea96aa2995864d3a3db1e4df7e a sbm:ClassRelation ;
+    void:triples 18959 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/rgd> .
+
+:d8fb11734321b726a8d6fa8f5051f6d8 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 45040 ;
+    sbm:classRelation :20beff158ca656c73bca0b9aa77d3803,
+        :6a38193a66d3ac63fc5e3c21749510a0 .
+
+:de58e37aa83165b5902f98d258953d72 a void:Dataset ;
+    void:class <http://identifiers.org/rgd> ;
+    void:entities 18959 .
+
+:df088a467644fafaf0191dd3a112ccb5 a void:Dataset ;
+    void:class <http://identifiers.org/ec-code> ;
+    void:entities 1188 .
+
+:e3557799db023ac8b61775e63f5d2bab a sbm:ClassRelation ;
+    void:triples 56479 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:e3b0837a9cf3a34b1a2c96aba3320cc1 a sbm:ClassRelation ;
+    void:triples 45040 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:e5b8d3331b993bbd467dda4e38cb1b32 a sbm:ClassRelation ;
+    void:triples 20681 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/ena.embl> .
+
+:e7cdf3faac88a1860d1d5d4e601b8271 a sbm:ClassRelation ;
+    void:triples 23648 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/pubmed> .
+
+:eaa28314056e953ac47ab0bc13baaa44 a void:Dataset ;
+    void:property <http://purl.obolibrary.org/obo/so_part_of> ;
+    void:triples 45021 ;
+    sbm:classRelation :5c48a5de394476e64ebc45b6b810c85c,
+        :5d6292eadbad80bc567ba00a77ccf70f .
+
+:eacf7aeef26631d4665200350352d3be a void:Dataset ;
+    void:class <http://identifiers.org/ena.embl> ;
+    void:entities 20681 .
+
+:eae877aa77f52cc9784395cf6f762c65 a sbm:ClassRelation ;
+    void:triples 44413 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/ncbigene> .
+
+:f3688518364b1e7ed93c5b0c8328389f a sbm:ClassRelation ;
+    void:triples 1325 ;
+    sbm:objectClass <http://identifiers.org/lrg> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/med2rdf#Gene> .
+
+:f678f47567e20c5fb5ca8abd7b170c83 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 45040 ;
+    sbm:classRelation :3fc2d9e4bab430435bd48f04eb7a4b76,
+        :63c4eabcff19104ebb5175a573d09bd7 .
+
+:f8eab130c21ff15c4a3e0442bc726ada a sbm:ClassRelation ;
+    void:triples 1912 ;
+    sbm:objectClass <http://identifiers.org/mirbase> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:ff20bf3fefcdcbd14b0d0fcc3a4c8b71 a sbm:ClassRelation ;
+    void:triples 35936 ;
+    sbm:objectClass <http://identifiers.org/pubmed> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000704> .
+
+:ffab93290f2f58f0b8531a2a7fdd3c9a a void:Dataset ;
+    void:class <http://identifiers.org/mim> ;
+    void:entities 17589 .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :60da18e74627d4db72ca48b063655d4a .
+
+:sparql-default-graph a sd:Graph .
+
+:60da18e74627d4db72ca48b063655d4a a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :0d335b7a3f51c2920e5e532c34161b17,
+        :0fc0454a179cc5601038f174d2ecb3b6,
+        :1518356f0bcffa326e7d37435b9ade6a,
+        :22ee80b6dfee9c32cfd5e7a812648f43,
+        :320b50ce7ff87d0d6fd657c1a716a1fd,
+        :3ab2d749bf1cebb18fe8b5a0dbb29a4d,
+        :4ad0c094dccdb6ffb6dc2499566281e5,
+        :79b9f086d969e16757da2ab242146f9c,
+        :7bb57bbd55fbfc81cc9ac00195a39976,
+        :a4165c910504dc92d1dffb40502185f3,
+        :b40bfd81c50917ce99a362b5f6f0525a,
+        :b4357b3efef76a5c5af078d6094890d7,
+        :b721a342e0e1ab84e1fa6d0afc2e320d,
+        :c84d2b41ab34290153eb9c057116a780,
+        :de58e37aa83165b5902f98d258953d72,
+        :df088a467644fafaf0191dd3a112ccb5,
+        :eacf7aeef26631d4665200350352d3be,
+        :ffab93290f2f58f0b8531a2a7fdd3c9a ;
+    void:classes 18 ;
+    void:distinctObjects 794313 ;
+    void:distinctSubjects 363281 ;
+    void:properties 8 ;
+    void:propertyPartition :130785c128c8f019c838a0ccc67fe8e6,
+        :4ecfb82d56855faeb9f7724748311c23,
+        :a5c85c73cd2d218409bfaa7241893286,
+        :b4a59e040664dc7b90dd5b74d2f5164b,
+        :c9ec285c63af5559fc3703e5d4c5ee98,
+        :d8fb11734321b726a8d6fa8f5051f6d8,
+        :eaa28314056e953ac47ab0bc13baaa44,
+        :f678f47567e20c5fb5ca8abd7b170c83 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 1345953 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :60da18e74627d4db72ca48b063655d4a ;
+    sd:name <http://rdfportal.org/dataset/hgnc> .
+

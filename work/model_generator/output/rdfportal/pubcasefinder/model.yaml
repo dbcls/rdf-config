@@ -1,0 +1,50 @@
+- Annotation:
+  - a: ns1:Annotation
+  - ns1:hasTarget:
+    - annotation_ns1_has_target:
+      - Disease
+      - C7057
+- C16612:
+  - a: ns3:C16612
+  - ns4:SIO_000205:
+    - c16612_ns4_sio_000205: C43568
+  - rdfs:seeAlso:
+    - c16612_rdfs_see_also:
+      - C7057
+      - Disease
+  - dcterms:identifier:
+    - c16612_dcterms_identifier: string # xsd:string
+- SIO000983:
+  - a: ns4:SIO_000983
+  - ns4:SIO_000628:
+    - sio000983_ns4_sio_000628:
+      - Gene
+      - C16612
+      - C7057
+      - Disease
+- Gene:
+  - a: ns2:Gene
+  - ns4:SIO_000205:
+    - gene_ns4_sio_000205: C43568
+  - rdfs:seeAlso:
+    - gene_rdfs_see_also:
+      - Disease
+      - C7057
+  - dcterms:identifier:
+    - gene_dcterms_identifier: string # xsd:string
+- C7057:
+  - a: ns3:C7057
+  - dcterms:identifier:
+    - c7057_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - c7057_rdfs_label: string # xsd:string
+- C43568:
+  - a: ns3:C43568
+  - rdfs:label:
+    - c43568_rdfs_label: string # xsd:string
+- Disease:
+  - a: ns2:Disease
+  - dcterms:identifier:
+    - disease_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - disease_rdfs_label: string # xsd:string

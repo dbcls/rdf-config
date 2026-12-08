@@ -1,0 +1,112 @@
+- Chemical:
+  - a: ns1:Chemical
+  - ns1:material-type:
+    - chemical_ns1_material_type: string # xsd:string
+  - dcterms:identifier:
+    - chemical_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - chemical_rdfs_label: string # xsd:string
+  - ns3:CHEMINF_000200:
+    - chemical_ns3_cheminf_000200:
+      - CHEMINF000399
+      - CHEMINF000396
+      - CHEMINF000042
+      - CHEMINF000216
+      - CHEMINF000114
+      - CHEMINF000007
+  - ns1:InChI:
+    - chemical_ns1_in_ch_i: string # xsd:string
+  - ns1:InChIKey:
+    - chemical_ns1_in_ch_i_key: string # xsd:string
+  - ns1:regulation-number:
+    - chemical_ns1_regulation_number: string # xsd:string
+  - ns1:nikkaji-number:
+    - chemical_ns1_nikkaji_number: string # xsd:string
+  - ns1:nikkaji-ID-registry:
+    - chemical_ns1_nikkaji_id_registry: string # xsd:string
+  - ns1:common-name:
+    - chemical_ns1_common_name: string # xsd:string
+  - ns1:systematic-name:
+    - chemical_ns1_systematic_name: string # xsd:string
+  - ns1:chem-formula:
+    - chemical_ns1_chem_formula:
+      - string # xsd:string
+      - rdfs:Literal
+  - ns1:molar-weight:
+    - chemical_ns1_molar_weight: 123.45  # xsd:float
+  - skos:altLabel:
+    - chemical_skos_alt_label: string # xsd:string
+  - ns1:use_for:
+    - chemical_ns1_use_for: string # xsd:string
+- Dataset:
+  - a: void:Dataset
+  - owl:versionInfo:
+    - dataset_owl_version_info: string # xsd:string
+  - ns2:version:
+    - dataset_ns2_version: string # xsd:string
+  - dcterms:title:
+    - dataset_dcterms_title: string # xsd:string
+  - dcterms:description:
+    - dataset_dcterms_description: string # xsd:string
+- CHEMINF000396:
+  - a: ns3:CHEMINF_000396
+  - a: owl:Class
+  - rdfs:label:
+    - cheminf000396_rdfs_label: string # xsd:string
+  - ns3:SIO_000300:
+    - cheminf000396_ns3_sio_000300: string # xsd:string
+- CHEMINF000399:
+  - a: ns3:CHEMINF_000399
+  - a: owl:Class
+  - ns3:SIO_000300:
+    - cheminf000399_ns3_sio_000300: string # xsd:string
+  - rdfs:label:
+    - cheminf000399_rdfs_label: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - rdfs:label:
+    - datatype_property_rdfs_label: string # xsd:string
+- Class:
+  - a: owl:Class
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - class_dcterms_identifier: string # xsd:string
+- CHEMINF000216:
+  - a: ns3:CHEMINF_000216
+  - ns3:SIO_000221:
+    - cheminf000216_ns3_sio_000221: Class
+  - a: owl:Class
+  - ns3:SIO_000300:
+    - cheminf000216_ns3_sio_000300: 123.45  # xsd:float
+  - rdfs:label:
+    - cheminf000216_rdfs_label: string # xsd:string
+- CHEMINF000042:
+  - a: ns3:CHEMINF_000042
+  - a: owl:Class
+  - ns3:SIO_000300:
+    - cheminf000042_ns3_sio_000300: string # xsd:string
+  - rdfs:label:
+    - cheminf000042_rdfs_label: string # xsd:string
+- FunctionalProperty:
+  - a: owl:FunctionalProperty
+  - rdfs:label:
+    - functional_property_rdfs_label: string # xsd:string
+- CHEMINF000114:
+  - a: ns3:CHEMINF_000114
+  - a: owl:Class
+  - ns3:SIO_000300:
+    - cheminf000114_ns3_sio_000300: string # xsd:string
+  - rdfs:label:
+    - cheminf000114_rdfs_label: string # xsd:string
+- CHEMINF000007:
+  - a: ns3:CHEMINF_000007
+  - a: owl:Class
+  - rdfs:label:
+    - cheminf000007_rdfs_label: string # xsd:string
+  - ns3:SIO_000300:
+    - cheminf000007_ns3_sio_000300: string # xsd:string

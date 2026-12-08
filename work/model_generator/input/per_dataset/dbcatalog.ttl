@@ -1,0 +1,544 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:015bf316c540a6fd3d2c47f730d70cdf a void:Dataset ;
+    void:property dcat:record ;
+    void:triples 3434 ;
+    sbm:classRelation :baf1b7331b19174379ac50b926fb303a .
+
+:03c7ade4a6ac10b4c595f6623fad8b60 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:0559c89332d226b75152b745f2546e46 a void:Dataset ;
+    void:property dcterms:publisher ;
+    void:triples 1953 ;
+    sbm:classRelation :413336350ba50d3a5ced00944a959362,
+        :55828bac8d4a8ea62d098ea6ff09598b .
+
+:07ecb92db6165146c06d2a5cbdfbc0ce a sbm:ClassRelation ;
+    void:triples 2246 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:0907ab3604992ba08fe0b96291e69d41 a void:Dataset ;
+    void:property <http://bioportal.bioontology.org/ontologies/PAVversion> ;
+    void:triples 1 ;
+    sbm:classRelation :1db5a126c70dc045ea948fddb3027e78 .
+
+:0b0d797fd9c5e926f60a782cafbd93e0 a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/1.2/basic/publicationName> ;
+    void:triples 2246 ;
+    sbm:classRelation :f23b542c97b30aa2dcd8d7937b8f5d2f .
+
+:0b17a5e993d1eb5fb786b8bcf2f475f6 a void:Dataset ;
+    void:property skos:definition ;
+    void:triples 62 ;
+    sbm:classRelation :ed2c77e1cd6fed01edb8145f2986def5 .
+
+:0c203167e9e1fc6380f1c95ad233a123 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass dcat:CatalogRecord .
+
+:1077817bf5f6c50242c5c587288b8ac7 a sbm:ClassRelation ;
+    void:triples 709 ;
+    sbm:objectClass dcat:Distribution ;
+    sbm:subjectClass dcat:Dataset .
+
+:162aa12b8cfd88738e6e27ae3bdf5328 a sbm:ClassRelation ;
+    void:triples 1916 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcat:Dataset .
+
+:190bf55c552e2e7816f9f0a60760517b a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectClass dcat:Dataset ;
+    sbm:subjectClass dcat:CatalogRecord .
+
+:1db5a126c70dc045ea948fddb3027e78 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:1e881f379bf4167b625ee6eadd1e7a9d a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:200c68fd281dd1d961e223a4f774970f a void:Dataset ;
+    void:property dc:created ;
+    void:triples 1 ;
+    sbm:classRelation :b2d499290a4b95758dc94b21224f8e58 .
+
+:2318f021b4f989c5505e24837121efb2 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 2 ;
+    sbm:classRelation :fd56dfcd2b1a6f498ab946b0575fd264 .
+
+:3a965be4485007cdbf34d9cc8f07617d a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 4100 ;
+    sbm:classRelation :162aa12b8cfd88738e6e27ae3bdf5328 .
+
+:3df156433aa793e42a2608d5e7968c1a a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass skos:ConceptScheme .
+
+:40eede823546ac86bb3d6cb46a49258d a void:Dataset ;
+    void:property dcterms:references ;
+    void:triples 1743 ;
+    sbm:classRelation :dc92a8e5c51cb473976f7d86edf65b78 .
+
+:413336350ba50d3a5ced00944a959362 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass foaf:Organization ;
+    sbm:subjectClass dcat:Catalog .
+
+:440a09d72868daf00f93ed5aaf08e6dc a void:Dataset ;
+    void:property dc:creator ;
+    void:triples 1 ;
+    sbm:classRelation :bb20b2498939b1fadb5e75984a8d5b65 .
+
+:451fd4fa59354645417ca23ea5653ab6 a void:Dataset ;
+    void:property dcat:dataset ;
+    void:triples 1916 ;
+    sbm:classRelation :926d3d476d613a9e244e2fff81826cac .
+
+:4767b5db080e98d55449075e98977918 a void:Dataset ;
+    void:property dcterms:date ;
+    void:triples 2246 ;
+    sbm:classRelation :ac37477566720451c0b3465911467645 .
+
+:4c577c0be1e6c7802a89e7bc9c2bdfef a void:Dataset ;
+    void:property <http://schema.org/addressCountry> ;
+    void:triples 3512 ;
+    sbm:classRelation :73f03e61a669d0fe0e1326225724bf58 .
+
+:4c8f8776a409dca67e5e768dacb061de a void:Dataset ;
+    void:property foaf:status ;
+    void:triples 3434 ;
+    sbm:classRelation :b1d0fe9039b3465f64aa1d8b56eff3ca .
+
+:537d4e3b80dfce8508bc839386d9d8be a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 3501 ;
+    sbm:classRelation :8cab00420f5d14a4f90b2c3f52213c08,
+        :a169b226f12e2214db615d263627598b,
+        :ce9ef02fb0f6b24e642c5761e00bc595 .
+
+:553fffef8999584944fb74d73a5f1502 a void:Dataset ;
+    void:property dc:title ;
+    void:triples 2 ;
+    sbm:classRelation :5d15fb71a57c53f267104a411a847a15 .
+
+:55828bac8d4a8ea62d098ea6ff09598b a sbm:ClassRelation ;
+    void:triples 1952 ;
+    sbm:objectClass foaf:Organization ;
+    sbm:subjectClass dcat:Dataset .
+
+:5abd47134fddcfc9f1a11c9078fe575e a void:Dataset ;
+    void:class foaf:Organization ;
+    void:entities 1959 .
+
+:5b9403515fb7fadcac4d454ccdc9b2dc a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:ConceptScheme .
+
+:5d15fb71a57c53f267104a411a847a15 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:5e5d12d960e964312ce244ed10aa6c53 a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :3df156433aa793e42a2608d5e7968c1a .
+
+:5f23c5a0bc1387327ad0c1167941e7ee a void:Dataset ;
+    void:property skos:comment ;
+    void:triples 30 ;
+    sbm:classRelation :8755e1a6b2927efd108cc83aa7950cbf .
+
+:5fe5d5993ccbac228898394c9728134d a sbm:ClassRelation ;
+    void:triples 2246 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:6159877677d3f78ea57e6292c36bf1a5 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 32 ;
+    sbm:classRelation :94fee5694d2d4e28d1b01c73d6958d70 .
+
+:683e2532c0dcbd66f965995b42e8dd44 a void:Dataset ;
+    void:property dcat:distribution ;
+    void:triples 709 ;
+    sbm:classRelation :1077817bf5f6c50242c5c587288b8ac7 .
+
+:689ea75ba84fa58777a66cc114c8cc93 a void:Dataset ;
+    void:property skos:prefLabel ;
+    void:triples 64 ;
+    sbm:classRelation :89fdebf37c4ee942b8415b7d1f7076c1 .
+
+:6a8ae960006ea584eb7f363f5b68cea2 a void:Dataset ;
+    void:property foaf:primaryTopic ;
+    void:triples 3434 ;
+    sbm:classRelation :190bf55c552e2e7816f9f0a60760517b .
+
+:6c7742758cf02192bcc50ec35e114f0f a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 64 ;
+    sbm:classRelation :ba78f32c1d7c15a2bcbb952da2df94d9 .
+
+:7371979c05b12ff5cdcd6f49a285bc14 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcat:CatalogRecord .
+
+:73f03e61a669d0fe0e1326225724bf58 a sbm:ClassRelation ;
+    void:triples 3512 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass foaf:Organization .
+
+:7e97b07f9230edd2b022ad3a0c95096e a void:Dataset ;
+    void:property dcat:themeTaxonomy ;
+    void:triples 2 ;
+    sbm:classRelation :dc7e59180699f7effbab02db2cb4a2e0 .
+
+:84f98cb31b86cff35fc01012dbbc4b6d a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 2 ;
+    sbm:classRelation :1e881f379bf4167b625ee6eadd1e7a9d .
+
+:8755e1a6b2927efd108cc83aa7950cbf a sbm:ClassRelation ;
+    void:triples 30 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:89fdebf37c4ee942b8415b7d1f7076c1 a sbm:ClassRelation ;
+    void:triples 64 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:8bfce5eef62ab637b046e922112adbc1 a void:Dataset ;
+    void:property dcterms:contributor ;
+    void:triples 10 ;
+    sbm:classRelation :e41a3155fa76e539ae8cd25686e56032 .
+
+:8cab00420f5d14a4f90b2c3f52213c08 a sbm:ClassRelation ;
+    void:triples 3498 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass foaf:Organization .
+
+:8cc613e1dad2ff332de896007ddf3340 a void:Dataset ;
+    void:property dc:title ;
+    void:triples 2 ;
+    sbm:classRelation :e4a5cd8cc61b4c7ef45b5596548d6326 .
+
+:8f2cea9bf50767d11b9c6c6ee2fa3e9a a void:Dataset ;
+    void:class <http://purl.org/ontology/bibo/Article> ;
+    void:entities 2246 .
+
+:8fff83c7fb783d5698d217402c6b9772 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcat:Catalog .
+
+:926d3d476d613a9e244e2fff81826cac a sbm:ClassRelation ;
+    void:triples 1916 ;
+    sbm:objectClass dcat:Dataset ;
+    sbm:subjectClass dcat:Catalog .
+
+:94fee5694d2d4e28d1b01c73d6958d70 a sbm:ClassRelation ;
+    void:triples 32 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:9bc951c00066f3db35aa6c735bab25dc a void:Dataset ;
+    void:property dcterms:modified ;
+    void:triples 3434 ;
+    sbm:classRelation :0c203167e9e1fc6380f1c95ad233a123 .
+
+:a169b226f12e2214db615d263627598b a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcat:Catalog .
+
+:a6629895220be4c60dcd477fcb1db17b a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:ac37477566720451c0b3465911467645 a sbm:ClassRelation ;
+    void:triples 2246 ;
+    sbm:objectDatatype xsd:gYear ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:b010f8eaaa22378e070a043daaaeb3b8 a void:Dataset ;
+    void:property dcterms:source ;
+    void:triples 3434 ;
+    sbm:classRelation :b9ab2d67e5da9866e0938389a7e3a36a .
+
+:b1d0fe9039b3465f64aa1d8b56eff3ca a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcat:Dataset .
+
+:b2d499290a4b95758dc94b21224f8e58 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass owl:Ontology .
+
+:b2dc36cb4462ec13d55b0e7a7c596ad1 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass dcat:CatalogRecord .
+
+:b9ab2d67e5da9866e0938389a7e3a36a a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcat:CatalogRecord .
+
+:ba78f32c1d7c15a2bcbb952da2df94d9 a sbm:ClassRelation ;
+    void:triples 64 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:baf1b7331b19174379ac50b926fb303a a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectClass dcat:CatalogRecord ;
+    sbm:subjectClass dcat:Catalog .
+
+:bb20b2498939b1fadb5e75984a8d5b65 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:c34104de16022f18a6426f4ad4d7e52b a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 3861 ;
+    sbm:classRelation :dde281f33de363cac07281d7d06740a6 .
+
+:c98ecdfa78a3ddfea3512a1cd4afa8ab a void:Dataset ;
+    void:class dcat:Catalog ;
+    void:entities 1 .
+
+:cd72cece9a11c9dcf85001b3c5fdcae2 a void:Dataset ;
+    void:class dcat:CatalogRecord ;
+    void:entities 3434 .
+
+:cd83549c09d1ce08f9e58167fcc2a500 a void:Dataset ;
+    void:property skos:descriotion ;
+    void:triples 2 ;
+    sbm:classRelation :03c7ade4a6ac10b4c595f6623fad8b60 .
+
+:ce9ef02fb0f6b24e642c5761e00bc595 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:ConceptScheme .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d2b8ab07c50ed4e98212c0cb8a944bb1 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcat:Dataset .
+
+:d46083d4140be64968c0b4b4e07d80a8 a void:Dataset ;
+    void:property dcterms:alternative ;
+    void:triples 1661 ;
+    sbm:classRelation :fd3947d39fafb79be6cf6c4c506e622e .
+
+:d646aedf4b8311a990a6f5927c566890 a sbm:ClassRelation ;
+    void:triples 15938 ;
+    sbm:objectClass dcat:Dataset ;
+    sbm:subjectClass dcat:Dataset .
+
+:d711e803b5c2077a6a71fc2fff54bcab a void:Dataset ;
+    void:property dcterms:issued ;
+    void:triples 3434 ;
+    sbm:classRelation :b2dc36cb4462ec13d55b0e7a7c596ad1 .
+
+:dc7e59180699f7effbab02db2cb4a2e0 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass skos:ConceptScheme ;
+    sbm:subjectClass dcat:Catalog .
+
+:dc92a8e5c51cb473976f7d86edf65b78 a sbm:ClassRelation ;
+    void:triples 1522 ;
+    sbm:objectClass <http://purl.org/ontology/bibo/Article> ;
+    sbm:subjectClass dcat:Dataset .
+
+:dde281f33de363cac07281d7d06740a6 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcat:Dataset .
+
+:e41a3155fa76e539ae8cd25686e56032 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:e4229d4c5f944ec8f025b71d36d1a6a4 a void:Dataset ;
+    void:class skos:ConceptScheme ;
+    void:entities 2 .
+
+:e4a5cd8cc61b4c7ef45b5596548d6326 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:ConceptScheme .
+
+:e6fc3bd25214ebfc031bc5b8f2a16c6f a void:Dataset ;
+    void:property dcterms:creator ;
+    void:triples 5680 ;
+    sbm:classRelation :5fe5d5993ccbac228898394c9728134d,
+        :7371979c05b12ff5cdcd6f49a285bc14 .
+
+:e935db983270cc70a76de823abd51753 a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 23240 ;
+    sbm:classRelation :d646aedf4b8311a990a6f5927c566890 .
+
+:ea08ff95b29bcbfacbeffb5d44607f93 a void:Dataset ;
+    void:class skos:Concept ;
+    void:entities 32 .
+
+:ed2c77e1cd6fed01edb8145f2986def5 a sbm:ClassRelation ;
+    void:triples 62 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:f1bd637f4a7f542575172f84e7c37f0d a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 5682 ;
+    sbm:classRelation :07ecb92db6165146c06d2a5cbdfbc0ce,
+        :8fff83c7fb783d5698d217402c6b9772,
+        :d2b8ab07c50ed4e98212c0cb8a944bb1 .
+
+:f2332edb428bedc6742c372101731df6 a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :5b9403515fb7fadcac4d454ccdc9b2dc .
+
+:f23b542c97b30aa2dcd8d7937b8f5d2f a sbm:ClassRelation ;
+    void:triples 2246 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:fa91fd41792916d40274793efccdcfc6 a void:Dataset ;
+    void:class dcat:Dataset ;
+    void:entities 1916 .
+
+:fd3947d39fafb79be6cf6c4c506e622e a sbm:ClassRelation ;
+    void:triples 1661 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcat:Dataset .
+
+:fd56dfcd2b1a6f498ab946b0575fd264 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :a5df6357508be2708a73ca1bcf6c8d36,
+        :db198fd86eaefb67a58fc1a06746bd98 .
+
+:sparql-default-graph a sd:Graph .
+
+:a5df6357508be2708a73ca1bcf6c8d36 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :a6629895220be4c60dcd477fcb1db17b,
+        :ea08ff95b29bcbfacbeffb5d44607f93 ;
+    void:classes 2 ;
+    void:distinctObjects 209 ;
+    void:distinctSubjects 33 ;
+    void:properties 13 ;
+    void:propertyPartition :0907ab3604992ba08fe0b96291e69d41,
+        :0b17a5e993d1eb5fb786b8bcf2f475f6,
+        :200c68fd281dd1d961e223a4f774970f,
+        :2318f021b4f989c5505e24837121efb2,
+        :440a09d72868daf00f93ed5aaf08e6dc,
+        :553fffef8999584944fb74d73a5f1502,
+        :5f23c5a0bc1387327ad0c1167941e7ee,
+        :6159877677d3f78ea57e6292c36bf1a5,
+        :689ea75ba84fa58777a66cc114c8cc93,
+        :6c7742758cf02192bcc50ec35e114f0f,
+        :84f98cb31b86cff35fc01012dbbc4b6d,
+        :8bfce5eef62ab637b046e922112adbc1,
+        :cd83549c09d1ce08f9e58167fcc2a500 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 307 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :a5df6357508be2708a73ca1bcf6c8d36 ;
+    sd:name <http://rdfportal.org/dataset/dbcatalog/tag> .
+
+:db198fd86eaefb67a58fc1a06746bd98 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :5abd47134fddcfc9f1a11c9078fe575e,
+        :8f2cea9bf50767d11b9c6c6ee2fa3e9a,
+        :c98ecdfa78a3ddfea3512a1cd4afa8ab,
+        :cd72cece9a11c9dcf85001b3c5fdcae2,
+        :e4229d4c5f944ec8f025b71d36d1a6a4,
+        :fa91fd41792916d40274793efccdcfc6 ;
+    void:classes 6 ;
+    void:distinctObjects 37858 ;
+    void:distinctSubjects 14698 ;
+    void:properties 24 ;
+    void:propertyPartition :015bf316c540a6fd3d2c47f730d70cdf,
+        :0559c89332d226b75152b745f2546e46,
+        :0b0d797fd9c5e926f60a782cafbd93e0,
+        :3a965be4485007cdbf34d9cc8f07617d,
+        :40eede823546ac86bb3d6cb46a49258d,
+        :451fd4fa59354645417ca23ea5653ab6,
+        :4767b5db080e98d55449075e98977918,
+        :4c577c0be1e6c7802a89e7bc9c2bdfef,
+        :4c8f8776a409dca67e5e768dacb061de,
+        :537d4e3b80dfce8508bc839386d9d8be,
+        :5e5d12d960e964312ce244ed10aa6c53,
+        :683e2532c0dcbd66f965995b42e8dd44,
+        :6a8ae960006ea584eb7f363f5b68cea2,
+        :7e97b07f9230edd2b022ad3a0c95096e,
+        :8cc613e1dad2ff332de896007ddf3340,
+        :9bc951c00066f3db35aa6c735bab25dc,
+        :b010f8eaaa22378e070a043daaaeb3b8,
+        :c34104de16022f18a6426f4ad4d7e52b,
+        :d46083d4140be64968c0b4b4e07d80a8,
+        :d711e803b5c2077a6a71fc2fff54bcab,
+        :e6fc3bd25214ebfc031bc5b8f2a16c6f,
+        :e935db983270cc70a76de823abd51753,
+        :f1bd637f4a7f542575172f84e7c37f0d,
+        :f2332edb428bedc6742c372101731df6 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 117219 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :db198fd86eaefb67a58fc1a06746bd98 ;
+    sd:name <http://rdfportal.org/dataset/dbcatalog/main> .
+

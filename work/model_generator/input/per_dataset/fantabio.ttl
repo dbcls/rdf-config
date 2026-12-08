@@ -1,0 +1,733 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0144d0f53dd894386d75bef2318f26d6 a sbm:ClassRelation ;
+    void:triples 209502 ;
+    sbm:objectClass <http://fanta.bio/ontology/ScreenCcre> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:02c24adc3b0a2d40b6f529f443d0c49f a void:Dataset ;
+    void:property skos:altLabel ;
+    void:triples 529318 ;
+    sbm:classRelation :627129afbecaedd172f235dbbcec1d18,
+        :736402cb91e596b29f1c27631424dfa5,
+        :d9e7289a1a7d55b70c36dfb4e932bc5f,
+        :ec38a2a7d7dcccdbf38e5d4b309d64f2 .
+
+:0644e821bba1e3eee10b31ac6261291e a sbm:ClassRelation ;
+    void:triples 94328 ;
+    sbm:objectClass <http://fanta.bio/ontology/ReferenceTSS> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:0713e058f4d931e89ecd4db8131e227f a void:Dataset ;
+    void:property dcterms:alternative ;
+    void:triples 232476 ;
+    sbm:classRelation :8d3f49a5a4375d8d7b97fc0d266f504d .
+
+:0b3c78cff0189e2f79278baa272c13b2 a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :febd3d57b6c99d193f6ffbf1d8f23555 .
+
+:0e013cc5c39002c016d26e24bd926bc5 a sbm:ClassRelation ;
+    void:triples 821722 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:12c9caa33d10091b69fd857c7c9e76a6 a sbm:ClassRelation ;
+    void:triples 71432908 ;
+    sbm:objectClass <http://semanticscience.org/resource/SIO_000994> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ChipAtlasAntigen> .
+
+:148a7749ca08b6abacbfc88491e4e522 a sbm:ClassRelation ;
+    void:triples 545246 ;
+    sbm:objectClass <http://identifiers.org/ensembl> ;
+    sbm:subjectClass <http://fanta.bio/ontology/NearestTSS> .
+
+:1696882c7153756b7557ef40cd924a06 a sbm:ClassRelation ;
+    void:triples 71432908 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000994> .
+
+:1b55340abc4bb665d96fd2dd11e31c36 a sbm:ClassRelation ;
+    void:triples 782077 ;
+    sbm:objectClass <http://fanta.bio/ontology/ScreenCcre> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:1b944d0927ba2609a2f90584cd9ac41f a sbm:ClassRelation ;
+    void:triples 821722 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:1c1ccf342de6cdecf2149912ebf89d01 a sbm:ClassRelation ;
+    void:triples 821722 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:1d59aa0c8d7c4af86c1634661723ff55 a sbm:ClassRelation ;
+    void:triples 424618 ;
+    sbm:objectClass <http://fanta.bio/ontology/NearestTSS> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:1ff6d0b98959fa2d777cd45c29e57657 a sbm:ClassRelation ;
+    void:triples 338806 ;
+    sbm:objectClass <http://identifiers.org/refseq> ;
+    sbm:subjectClass <http://fanta.bio/ontology/TSS> .
+
+:22124df7b107878f587df92c4c1a6062 a sbm:ClassRelation ;
+    void:triples 89312 ;
+    sbm:objectClass <http://fanta.bio/ontology/Fantom5Enhancer> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:253c44e7e2e9c5a7dfd97e3e5e790b6c a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#begin> ;
+    void:triples 821722 ;
+    sbm:classRelation :1c1ccf342de6cdecf2149912ebf89d01 .
+
+:25658a0457015ac41ba8d947809deec0 a sbm:ClassRelation ;
+    void:triples 3082098 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://fanta.bio/ontology/TSSDistance> .
+
+:25a3aab3edbbd4ed053402e363e9fb30 a void:Dataset ;
+    void:class <http://fanta.bio/ontology/Directionality> ;
+    void:entities 821722 .
+
+:2629c059b921e880a89ab06d06e0f45a a sbm:ClassRelation ;
+    void:triples 125299 ;
+    sbm:objectClass <http://fanta.bio/ontology/Fantom5CagePeak> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:278cc7670c0e4073219d1db3c222afbb a sbm:ClassRelation ;
+    void:triples 11679770 ;
+    sbm:objectClass <http://fanta.bio/ontology/ChipAtlasAntigen> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:27d5e3f8a791cf1592a8d7a6751066cf a sbm:ClassRelation ;
+    void:triples 1428576 ;
+    sbm:objectClass <http://identifiers.org/insdc> ;
+    sbm:subjectClass <http://fanta.bio/ontology/TSS> .
+
+:2960075bad4ae982f341d6e81f328bc1 a sbm:ClassRelation ;
+    void:triples 139432 ;
+    sbm:objectClass <http://identifiers.org/hgnc> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:2b9f7b0c95fa78849b67e4d37347d009 a sbm:ClassRelation ;
+    void:triples 88195 ;
+    sbm:objectClass <http://identifiers.org/mgi> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:2f6a3d7c4e5e4f877f14de7b210b979c a void:Dataset ;
+    void:class <http://fanta.bio/ontology/NearestTSS> ;
+    void:entities 1165286 .
+
+:3178b096c10ddbecf989f11210abf356 a void:Dataset ;
+    void:property <http://fanta.bio/ontology/hasOverlappedAnnotation> ;
+    void:triples 13121201 ;
+    sbm:classRelation :0144d0f53dd894386d75bef2318f26d6,
+        :1b55340abc4bb665d96fd2dd11e31c36,
+        :22124df7b107878f587df92c4c1a6062,
+        :2629c059b921e880a89ab06d06e0f45a,
+        :278cc7670c0e4073219d1db3c222afbb,
+        :4fe7f48f2374105cc37472db470ded45,
+        :51e27d76c9eaf30c3b2a3d7263e416e7,
+        :682a3ab4aa8207deb940dc59d38c2319,
+        :75f32c7bb77fda1582f5df775696d201,
+        :91fb650aa15ee61c0e3d174529e584fd,
+        :cfe152c2cf509c63e69e2e163bafd3d5,
+        :ed5177a4c12d7ed42de2714c57737594 .
+
+:33e716fb34411531cf995af856a092ef a sbm:ClassRelation ;
+    void:triples 119875 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:36d1417b1e345b725ddd0e6ea1a0bbfb a sbm:ClassRelation ;
+    void:triples 139432 ;
+    sbm:objectClass <http://identifiers.org/hgnc> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:3e97ffcfbec8c4bdb96ed40966a5c154 a sbm:ClassRelation ;
+    void:triples 11679770 ;
+    sbm:objectClass <http://fanta.bio/ontology/MaxQscore> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ChipAtlasAntigen> .
+
+:409cde5513fdb759c86640dc6ade83d0 a sbm:ClassRelation ;
+    void:triples 701847 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:413a2ad81302245741f9511d1b8723cb a void:Dataset ;
+    void:property <http://fanta.bio/ontology/hasTSS> ;
+    void:triples 3082107 ;
+    sbm:classRelation :1d59aa0c8d7c4af86c1634661723ff55,
+        :76e08246fe0ae962e5b610ef3a1e4da5,
+        :c6b97d7fe40e51ce699618688aeba79a,
+        :d1ba2edc5464614e5448e7d2575c4dc1,
+        :db2f6a0ba29326c21739c32236ff1bd8,
+        :f6142eabaf17bbd3d71a6dcbd3d64a0e .
+
+:4207cc5cd3dbed618a907c50e90f697f a void:Dataset ;
+    void:class <http://fanta.bio/ontology/ELA> ;
+    void:entities 701847 .
+
+:42581330db633e5fb88e83fac41a218d a sbm:ClassRelation ;
+    void:triples 51894 ;
+    sbm:objectClass <http://fanta.bio/ontology/ReferenceTSS> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:446fff3df36cb2b40b3f126bda54e481 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 73842283 ;
+    sbm:classRelation :1696882c7153756b7557ef40cd924a06,
+        :4ca0c0ba7ed38771c16657099a9fb8db,
+        :76e726394cbca2d9906eb13b62ec2a1e,
+        :999d629f9936a55255fdd87c133aca09,
+        :b690454e8fefb169a620d9e781f59579,
+        :bf2d0bd6e742aa718ae42cbaa61b4209,
+        :cb40f31639e66898ce9d685e191bbd7c,
+        :f4dda9dc6705195c6924eefa2bc65b75 .
+
+:47160c614e4a39153a3a7f90b0cf652b a sbm:ClassRelation ;
+    void:triples 486651 ;
+    sbm:objectClass <http://identifiers.org/insdc> ;
+    sbm:subjectClass <http://fanta.bio/ontology/NearestTSS> .
+
+:49eb8aca3439808d919543997aa95761 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000750> .
+
+:4c216b55942f91f298673f3a21b405d7 a void:Dataset ;
+    void:class <http://fanta.bio/ontology/CisRegulatoryElement> ;
+    void:entities 821722 .
+
+:4ca0c0ba7ed38771c16657099a9fb8db a sbm:ClassRelation ;
+    void:triples 89312 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/Fantom5Enhancer> .
+
+:4e89b61514786283bef99d6172a9a353 a void:Dataset ;
+    void:class <http://semanticscience.org/resource/SIO_000750> ;
+    void:entities 1 .
+
+:4e8e7a9592ac907b9ad94ac95c9e6296 a sbm:ClassRelation ;
+    void:triples 133389 ;
+    sbm:objectClass <http://identifiers.org/refseq> ;
+    sbm:subjectClass <http://fanta.bio/ontology/NearestTSS> .
+
+:4eb82a2d3174a683d766283917be3629 a void:Dataset ;
+    void:class <http://fanta.bio/ontology/ReferenceTSS> ;
+    void:entities 146222 .
+
+:4fe7f48f2374105cc37472db470ded45 a sbm:ClassRelation ;
+    void:triples 6490441 ;
+    sbm:objectClass <http://fanta.bio/ontology/ChipAtlasAntigen> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:51e27d76c9eaf30c3b2a3d7263e416e7 a sbm:ClassRelation ;
+    void:triples 14494 ;
+    sbm:objectClass <http://fanta.bio/ontology/Fantom5Enhancer> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:5ea66e7826204afd9ec0839927c3860c a sbm:ClassRelation ;
+    void:triples 232418 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:627129afbecaedd172f235dbbcec1d18 a sbm:ClassRelation ;
+    void:triples 33610 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:64d98b9ce2e801c37054a83d770c6bb5 a sbm:ClassRelation ;
+    void:triples 3082098 ;
+    sbm:objectClass <http://fanta.bio/ontology/TSSDistance> ;
+    sbm:subjectClass <http://fanta.bio/ontology/TSS> .
+
+:682a3ab4aa8207deb940dc59d38c2319 a sbm:ClassRelation ;
+    void:triples 991579 ;
+    sbm:objectClass <http://fanta.bio/ontology/ScreenCcre> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:688c2cabb6750577e60e3c55547b1846 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 14086030 ;
+    sbm:classRelation :33e716fb34411531cf995af856a092ef,
+        :5ea66e7826204afd9ec0839927c3860c,
+        :86134b973a247376340688fa4fc9c8b5,
+        :970d79d41f21718fca92ac213ed00b8b,
+        :a2519a167d9495717ebb02056e018ec6,
+        :bc0c6c5c81fdc5e1990a52862dd06324,
+        :bc11bf0e6f8da46c753c8755660e1573,
+        :caa4a57b4ff5c11436f148147a70514c .
+
+:6e19ced3997883d838bde5cd87785b25 a void:Dataset ;
+    void:class <http://fanta.bio/ontology/TSSDistance> ;
+    void:entities 3082098 .
+
+:736402cb91e596b29f1c27631424dfa5 a sbm:ClassRelation ;
+    void:triples 58786 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:75f32c7bb77fda1582f5df775696d201 a sbm:ClassRelation ;
+    void:triples 360540 ;
+    sbm:objectClass <http://fanta.bio/ontology/Fantom5CagePeak> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:76e08246fe0ae962e5b610ef3a1e4da5 a sbm:ClassRelation ;
+    void:triples 740668 ;
+    sbm:objectClass <http://fanta.bio/ontology/NearestTSS> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:76e726394cbca2d9906eb13b62ec2a1e a sbm:ClassRelation ;
+    void:triples 119875 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:7832054b74f853c2085c14318b7d64fd a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/SO_0000123> ;
+    void:entities 221786 .
+
+:7a8c0f1fed4c09468e5b8520f6c25e01 a sbm:ClassRelation ;
+    void:triples 119875 ;
+    sbm:objectClass <http://fanta.bio/ontology/Directionality> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:7b5812fac199f48654f72b9ed72be2d9 a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#Region> ;
+    void:entities 821722 .
+
+:7bb18bac9bec5a70955b3b4268e57452 a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    void:entities 1643444 .
+
+:7f3d83a1266ddee321fea53e7048d269 a void:Dataset ;
+    void:property <http://fanta.bio/ontology/hasTSSGeneSource> ;
+    void:triples 232418 ;
+    sbm:classRelation :36d1417b1e345b725ddd0e6ea1a0bbfb,
+        :9e8d15c587f6168171e34c26ab83afbd,
+        :d83d65f6e23535349e5470ed58323714 .
+
+:84b7db6465a4ace0dac4e0cf41aed816 a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1 ;
+    sbm:classRelation :49eb8aca3439808d919543997aa95761 .
+
+:86134b973a247376340688fa4fc9c8b5 a sbm:ClassRelation ;
+    void:triples 360540 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/Fantom5CagePeak> .
+
+:882389361480e8fa15efb1fadaa500d9 a void:Dataset ;
+    void:class <http://fanta.bio/ontology/TSS> ;
+    void:entities 3082107 .
+
+:8d3f49a5a4375d8d7b97fc0d266f504d a sbm:ClassRelation ;
+    void:triples 232476 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:90efb14558209dbc69b965c4765cdf50 a sbm:ClassRelation ;
+    void:triples 221786 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/SO_0000123> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:91fb650aa15ee61c0e3d174529e584fd a sbm:ClassRelation ;
+    void:triples 5189329 ;
+    sbm:objectClass <http://fanta.bio/ontology/ChipAtlasAntigen> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:91fd0769c3f2b0779e6d25030b02416a a sbm:ClassRelation ;
+    void:triples 71432908 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://fanta.bio/ontology/Qscore> .
+
+:9305ed99f81baad612e1af7617ffb18f a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000216> ;
+    void:triples 87016498 ;
+    sbm:classRelation :3e97ffcfbec8c4bdb96ed40966a5c154,
+        :64d98b9ce2e801c37054a83d770c6bb5,
+        :7a8c0f1fed4c09468e5b8520f6c25e01,
+        :94481500f71c560b43bc1c5279d95ed8,
+        :9e2ea0490fb2eca28f8c5160df768cb1,
+        :9f8c0ec950a50de6727d1606606bd13e,
+        :f9f55b2112cf31dec6b4111d948a304d .
+
+:94481500f71c560b43bc1c5279d95ed8 a sbm:ClassRelation ;
+    void:triples 821722 ;
+    sbm:objectClass <http://fanta.bio/ontology/Directionality> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:9449754feb8511c146e52ec41e82c3d3 a sbm:ClassRelation ;
+    void:triples 11679770 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://fanta.bio/ontology/MaxQscore> .
+
+:970d79d41f21718fca92ac213ed00b8b a sbm:ClassRelation ;
+    void:triples 991579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/ScreenCcre> .
+
+:999d629f9936a55255fdd87c133aca09 a sbm:ClassRelation ;
+    void:triples 701847 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:9e2ea0490fb2eca28f8c5160df768cb1 a sbm:ClassRelation ;
+    void:triples 71432908 ;
+    sbm:objectClass <http://fanta.bio/ontology/Qscore> ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000994> .
+
+:9e8d15c587f6168171e34c26ab83afbd a sbm:ClassRelation ;
+    void:triples 88195 ;
+    sbm:objectClass <http://identifiers.org/mgi> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:9ee50cd718ba3d8e52c80e9035ca94eb a void:Dataset ;
+    void:class <http://semanticscience.org/resource/SIO_000994> ;
+    void:entities 71432908 .
+
+:9f8c0ec950a50de6727d1606606bd13e a sbm:ClassRelation ;
+    void:triples 1165286 ;
+    sbm:objectClass <http://fanta.bio/ontology/TSSDistance> ;
+    sbm:subjectClass <http://fanta.bio/ontology/NearestTSS> .
+
+:a0faf5441acdb92dd57a881bce36afc3 a sbm:ClassRelation ;
+    void:triples 821722 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://fanta.bio/ontology/Directionality> .
+
+:a164b6ecfceb24f70754ed34e6998c56 a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000300> ;
+    void:triples 87016498 ;
+    sbm:classRelation :25658a0457015ac41ba8d947809deec0,
+        :91fd0769c3f2b0779e6d25030b02416a,
+        :9449754feb8511c146e52ec41e82c3d3,
+        :a0faf5441acdb92dd57a881bce36afc3 .
+
+:a2519a167d9495717ebb02056e018ec6 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000750> .
+
+:a3e9d49c82fdecbe4bc2c664d1b94e05 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000750> .
+
+:aab08aeeb54e30c65d89cc16a201af4e a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000395> ;
+    void:triples 221786 ;
+    sbm:classRelation :90efb14558209dbc69b965c4765cdf50,
+        :d14d7b4aaf0a56f9cefb68a89c87aae4,
+        :e85d20e580f7743a2dc4439f4ee23259 .
+
+:ab17732b299313a2b1c22c5aed80cefa a void:Dataset ;
+    void:property <http://fanta.bio/ontology/hasRefTSS> ;
+    void:triples 146222 ;
+    sbm:classRelation :0644e821bba1e3eee10b31ac6261291e,
+        :42581330db633e5fb88e83fac41a218d,
+        :ad5be5da5d77fb50d26f305a861a7c27 .
+
+:ad5be5da5d77fb50d26f305a861a7c27 a sbm:ClassRelation ;
+    void:triples 146222 ;
+    sbm:objectClass <http://fanta.bio/ontology/ReferenceTSS> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:b3fca10abfab11bfba601e4aed25b604 a void:Dataset ;
+    void:class <http://fanta.bio/ontology/PLA> ;
+    void:entities 119875 .
+
+:b690454e8fefb169a620d9e781f59579 a sbm:ClassRelation ;
+    void:triples 821722 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:baf462a72ee3293be481689c2523d7d2 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1 ;
+    sbm:classRelation :f01ab58aeb127d47ab8b33a441e0f31d .
+
+:bc0c6c5c81fdc5e1990a52862dd06324 a sbm:ClassRelation ;
+    void:triples 11679770 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/ChipAtlasAntigen> .
+
+:bc11bf0e6f8da46c753c8755660e1573 a sbm:ClassRelation ;
+    void:triples 701847 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:bd362081566f282f7ff8b2ab0bd96035 a void:Dataset ;
+    void:class <http://fanta.bio/ontology/MaxQscore> ;
+    void:entities 11679770 .
+
+:bf2d0bd6e742aa718ae42cbaa61b4209 a sbm:ClassRelation ;
+    void:triples 360540 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/Fantom5CagePeak> .
+
+:c3074b21a4cfe9dacd6bb846aedf564a a void:Dataset ;
+    void:class <http://fanta.bio/ontology/Fantom5Enhancer> ;
+    void:entities 89312 .
+
+:c4c0e20c223b33c1483890f3b6d45bc6 a void:Dataset ;
+    void:class <http://fanta.bio/ontology/Fantom5CagePeak> ;
+    void:entities 360540 .
+
+:c5fef944a0c424de5e7fc4174b94d4d3 a sbm:ClassRelation ;
+    void:triples 119875 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:c6b97d7fe40e51ce699618688aeba79a a sbm:ClassRelation ;
+    void:triples 1630038 ;
+    sbm:objectClass <http://fanta.bio/ontology/TSS> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:c78057c1fdf2bd87fc7aebc1111f6584 a sbm:ClassRelation ;
+    void:triples 1314725 ;
+    sbm:objectClass <http://identifiers.org/ensembl> ;
+    sbm:subjectClass <http://fanta.bio/ontology/TSS> .
+
+:caa4a57b4ff5c11436f148147a70514c a sbm:ClassRelation ;
+    void:triples 821722 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:cb40f31639e66898ce9d685e191bbd7c a sbm:ClassRelation ;
+    void:triples 146222 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/ReferenceTSS> .
+
+:cfe152c2cf509c63e69e2e163bafd3d5 a sbm:ClassRelation ;
+    void:triples 74818 ;
+    sbm:objectClass <http://fanta.bio/ontology/Fantom5Enhancer> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d14d7b4aaf0a56f9cefb68a89c87aae4 a sbm:ClassRelation ;
+    void:triples 142737 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/SO_0000123> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:d1ba2edc5464614e5448e7d2575c4dc1 a sbm:ClassRelation ;
+    void:triples 1452069 ;
+    sbm:objectClass <http://fanta.bio/ontology/TSS> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:d3b6c1bf2eea45cc6b86915e736f7c32 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#end> ;
+    void:triples 821722 ;
+    sbm:classRelation :0e013cc5c39002c016d26e24bd926bc5 .
+
+:d3ef3d74c2ac22f6fada64c71504c8ac a void:Dataset ;
+    void:class <http://fanta.bio/ontology/Qscore> ;
+    void:entities 71432908 .
+
+:d47c591aed72de9c6b44e0b55b87976d a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#position> ;
+    void:triples 1643444 ;
+    sbm:classRelation :f325f7e0781c3461afeb1aafb5fb1c43 .
+
+:d83d65f6e23535349e5470ed58323714 a sbm:ClassRelation ;
+    void:triples 4791 ;
+    sbm:objectClass <http://identifiers.org/ncbigene> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:d9e7289a1a7d55b70c36dfb4e932bc5f a sbm:ClassRelation ;
+    void:triples 92396 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:db2f6a0ba29326c21739c32236ff1bd8 a sbm:ClassRelation ;
+    void:triples 1165286 ;
+    sbm:objectClass <http://fanta.bio/ontology/NearestTSS> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:ddc1c2078aec996671b40d4743ad8d80 a sbm:ClassRelation ;
+    void:triples 216482 ;
+    sbm:objectClass <http://identifiers.org/ncbigene> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:de9058de347056c91faec32d97a0a05a a sbm:ClassRelation ;
+    void:triples 196371 ;
+    sbm:objectClass <http://identifiers.org/uniprot> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:e43b13bcb5bfad3344cb40c9c78841ed a void:Dataset ;
+    void:class <http://fanta.bio/ontology/ScreenCcre> ;
+    void:entities 991579 .
+
+:e6739c2e3e5c070b554335b39d3354f1 a void:Dataset ;
+    void:class <http://fanta.bio/ontology/ChipAtlasAntigen> ;
+    void:entities 11679770 .
+
+:e85d20e580f7743a2dc4439f4ee23259 a sbm:ClassRelation ;
+    void:triples 79049 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/SO_0000123> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:e9ab2c2e8d4f84d9f0773ad1efeab8bd a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :a3e9d49c82fdecbe4bc2c664d1b94e05 .
+
+:e9e15e3b13a4eafde2cb249d5fc4afa1 a sbm:ClassRelation ;
+    void:triples 11394301 ;
+    sbm:objectClass <http://identifiers.org/ncbigene> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ChipAtlasAntigen> .
+
+:ea9074893a089f25819bbd559a5bb63c a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#location> ;
+    void:triples 821722 ;
+    sbm:classRelation :1b944d0927ba2609a2f90584cd9ac41f,
+        :409cde5513fdb759c86640dc6ade83d0,
+        :c5fef944a0c424de5e7fc4174b94d4d3 .
+
+:ec38a2a7d7dcccdbf38e5d4b309d64f2 a sbm:ClassRelation ;
+    void:triples 436922 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/SO_0000123> .
+
+:ed5177a4c12d7ed42de2714c57737594 a sbm:ClassRelation ;
+    void:triples 235241 ;
+    sbm:objectClass <http://fanta.bio/ontology/Fantom5CagePeak> ;
+    sbm:subjectClass <http://fanta.bio/ontology/PLA> .
+
+:f01ab58aeb127d47ab8b33a441e0f31d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000750> .
+
+:f0d3bc4af891087ce668a749a046ca3d a void:Dataset ;
+    void:property <http://fanta.bio/ontology/hasExperiment> ;
+    void:triples 71432908 ;
+    sbm:classRelation :12c9caa33d10091b69fd857c7c9e76a6 .
+
+:f325f7e0781c3461afeb1aafb5fb1c43 a sbm:ClassRelation ;
+    void:triples 1643444 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:f4dda9dc6705195c6924eefa2bc65b75 a sbm:ClassRelation ;
+    void:triples 991579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://fanta.bio/ontology/ScreenCcre> .
+
+:f6142eabaf17bbd3d71a6dcbd3d64a0e a sbm:ClassRelation ;
+    void:triples 3082107 ;
+    sbm:objectClass <http://fanta.bio/ontology/TSS> ;
+    sbm:subjectClass <http://fanta.bio/ontology/CisRegulatoryElement> .
+
+:f9f55b2112cf31dec6b4111d948a304d a sbm:ClassRelation ;
+    void:triples 701847 ;
+    sbm:objectClass <http://fanta.bio/ontology/Directionality> ;
+    sbm:subjectClass <http://fanta.bio/ontology/ELA> .
+
+:fcbe850de4262614a855b03ce5264c8e a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 86696018 ;
+    sbm:classRelation :148a7749ca08b6abacbfc88491e4e522,
+        :1ff6d0b98959fa2d777cd45c29e57657,
+        :27d5e3f8a791cf1592a8d7a6751066cf,
+        :2960075bad4ae982f341d6e81f328bc1,
+        :2b9f7b0c95fa78849b67e4d37347d009,
+        :47160c614e4a39153a3a7f90b0cf652b,
+        :4e8e7a9592ac907b9ad94ac95c9e6296,
+        :c78057c1fdf2bd87fc7aebc1111f6584,
+        :ddc1c2078aec996671b40d4743ad8d80,
+        :de9058de347056c91faec32d97a0a05a,
+        :e9e15e3b13a4eafde2cb249d5fc4afa1 .
+
+:febd3d57b6c99d193f6ffbf1d8f23555 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000750> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :164a38bfffe1ea8c01e74ef99e223f2f .
+
+:sparql-default-graph a sd:Graph .
+
+:164a38bfffe1ea8c01e74ef99e223f2f a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :25a3aab3edbbd4ed053402e363e9fb30,
+        :2f6a3d7c4e5e4f877f14de7b210b979c,
+        :4207cc5cd3dbed618a907c50e90f697f,
+        :4c216b55942f91f298673f3a21b405d7,
+        :4e89b61514786283bef99d6172a9a353,
+        :4eb82a2d3174a683d766283917be3629,
+        :6e19ced3997883d838bde5cd87785b25,
+        :7832054b74f853c2085c14318b7d64fd,
+        :7b5812fac199f48654f72b9ed72be2d9,
+        :7bb18bac9bec5a70955b3b4268e57452,
+        :882389361480e8fa15efb1fadaa500d9,
+        :9ee50cd718ba3d8e52c80e9035ca94eb,
+        :b3fca10abfab11bfba601e4aed25b604,
+        :bd362081566f282f7ff8b2ab0bd96035,
+        :c3074b21a4cfe9dacd6bb846aedf564a,
+        :c4c0e20c223b33c1483890f3b6d45bc6,
+        :d3ef3d74c2ac22f6fada64c71504c8ac,
+        :e43b13bcb5bfad3344cb40c9c78841ed,
+        :e6739c2e3e5c070b554335b39d3354f1 ;
+    void:classes 19 ;
+    void:distinctObjects 184580098 ;
+    void:distinctSubjects 179827083 ;
+    void:properties 21 ;
+    void:propertyPartition :02c24adc3b0a2d40b6f529f443d0c49f,
+        :0713e058f4d931e89ecd4db8131e227f,
+        :0b3c78cff0189e2f79278baa272c13b2,
+        :253c44e7e2e9c5a7dfd97e3e5e790b6c,
+        :3178b096c10ddbecf989f11210abf356,
+        :413a2ad81302245741f9511d1b8723cb,
+        :446fff3df36cb2b40b3f126bda54e481,
+        :688c2cabb6750577e60e3c55547b1846,
+        :7f3d83a1266ddee321fea53e7048d269,
+        :84b7db6465a4ace0dac4e0cf41aed816,
+        :9305ed99f81baad612e1af7617ffb18f,
+        :a164b6ecfceb24f70754ed34e6998c56,
+        :aab08aeeb54e30c65d89cc16a201af4e,
+        :ab17732b299313a2b1c22c5aed80cefa,
+        :baf462a72ee3293be481689c2523d7d2,
+        :d3b6c1bf2eea45cc6b86915e736f7c32,
+        :d47c591aed72de9c6b44e0b55b87976d,
+        :e9ab2c2e8d4f84d9f0773ad1efeab8bd,
+        :ea9074893a089f25819bbd559a5bb63c,
+        :f0d3bc4af891087ce668a749a046ca3d,
+        :fcbe850de4262614a855b03ce5264c8e ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 630117311 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :164a38bfffe1ea8c01e74ef99e223f2f ;
+    sd:name <http://rdfportal.org/dataset/fantabio> .
+

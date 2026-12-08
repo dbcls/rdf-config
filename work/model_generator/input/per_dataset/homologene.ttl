@@ -1,0 +1,123 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:045c7f96b75d80d30388ca10b05d8197 a sbm:ClassRelation ;
+    void:triples 275237 ;
+    sbm:objectClass <http://purl.org/net/orth#Gene> ;
+    sbm:subjectClass <http://purl.org/net/orth#OrthologsCluster> .
+
+:13963c1bde7b64db07c06d7fefff877f a sbm:ClassRelation ;
+    void:triples 275237 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/net/orth#Gene> .
+
+:235de1f1e09820e1a3082879f6581e57 a void:Dataset ;
+    void:class <http://purl.org/net/orth#OrthologyDataset> ;
+    void:entities 1 .
+
+:48f5b1c74091692e28cea31e1e4883b6 a sbm:ClassRelation ;
+    void:triples 44233 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.org/net/orth#OrthologsCluster> .
+
+:4f42ee27d629a5027fc62676d26ebb3b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/net/orth#OrthologyDataset> .
+
+:6241b7cebfd04f1c1fb150e32239ad0f a void:Dataset ;
+    void:class <http://purl.org/net/orth#Gene> ;
+    void:entities 275237 .
+
+:8cce0faeda4844ba326a76c9a0e170e6 a sbm:ClassRelation ;
+    void:triples 44233 ;
+    sbm:objectClass <http://purl.org/net/orth#OrthologyDataset> ;
+    sbm:subjectClass <http://purl.org/net/orth#OrthologsCluster> .
+
+:aac39b385452d5d380c128670d48433b a sbm:ClassRelation ;
+    void:triples 44233 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/net/orth#OrthologsCluster> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:eb56d8e0b6af0df468089475137a8249 a void:Dataset ;
+    void:class <http://purl.org/net/orth#OrthologsCluster> ;
+    void:entities 44233 .
+
+:ecb25365a1d8e737de2ab2117be78229 a void:Dataset ;
+    void:property <http://purl.org/net/orth#hasHomologousMember> ;
+    void:triples 275237 ;
+    sbm:classRelation :045c7f96b75d80d30388ca10b05d8197 .
+
+:ee5b7ee45742dff7e50b5ce0f38c988b a void:Dataset ;
+    void:property <http://purl.org/net/orth#inDataset> ;
+    void:triples 44233 ;
+    sbm:classRelation :8cce0faeda4844ba326a76c9a0e170e6 .
+
+:f8075f3290a61281960dc97502ab3fbf a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 319470 ;
+    sbm:classRelation :13963c1bde7b64db07c06d7fefff877f,
+        :aac39b385452d5d380c128670d48433b .
+
+:f80c7dff5a67e2de6f8da66cbdca502d a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 44233 ;
+    sbm:classRelation :48f5b1c74091692e28cea31e1e4883b6 .
+
+:f84c5adf53fe9db219a4bbe07f0d023a a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :4f42ee27d629a5027fc62676d26ebb3b .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :6edd2111cfbacda054e687cef90a407a .
+
+:sparql-default-graph a sd:Graph .
+
+:6edd2111cfbacda054e687cef90a407a a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :235de1f1e09820e1a3082879f6581e57,
+        :6241b7cebfd04f1c1fb150e32239ad0f,
+        :eb56d8e0b6af0df468089475137a8249 ;
+    void:classes 3 ;
+    void:distinctObjects 773372 ;
+    void:distinctSubjects 319471 ;
+    void:properties 5 ;
+    void:propertyPartition :ecb25365a1d8e737de2ab2117be78229,
+        :ee5b7ee45742dff7e50b5ce0f38c988b,
+        :f8075f3290a61281960dc97502ab3fbf,
+        :f80c7dff5a67e2de6f8da66cbdca502d,
+        :f84c5adf53fe9db219a4bbe07f0d023a ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 1553120 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :6edd2111cfbacda054e687cef90a407a ;
+    sd:name <http://rdfportal.org/dataset/homologene> .
+

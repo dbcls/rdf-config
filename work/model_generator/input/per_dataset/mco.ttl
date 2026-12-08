@@ -1,0 +1,683 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0187940c708efcb1974fd19ae71e27ec a void:Dataset ;
+    void:class <http://identifiers.org/mco/X> ;
+    void:entities 2 .
+
+:044530ad51e6628085ac16c6f62ccc63 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/16> .
+
+:0b17b62ea495039bc5887a8a174b4599 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/15> .
+
+:0c3caea6733df8182fe8901c4c4dd8b9 a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 1 .
+
+:0cfbd50baea6dd6e20aba17b557f7efa a void:Dataset ;
+    void:property <http://identifiers.org/mco/length> ;
+    void:triples 44 ;
+    sbm:classRelation :2847d8896d492c7ec40b1e2ea6adc16f,
+        :286744129274996cdb2f80bdfe3eff29,
+        :2adc5e7a0a7f1668fd25851bf2ce9096,
+        :473f189eb314e2a6bace72a7cca54bc3,
+        :4d2e3118b56cf33671ab0a06d98e7d61,
+        :57cbdcfe41124f66a3ddc4ea5a91f271,
+        :647ec74c202246a33d7cfbc9e7b06bd3,
+        :65767fdf08e61ea3b97123c15f265834,
+        :7a2e2c7468f0908461489154d90ba702,
+        :814686dbbc75cf949b1227018eb46f5f,
+        :825b49bf8c6387a4d47421af2c156649,
+        :83e1ac00253c1392c1fa23c77b5c4961,
+        :9abb7a288d317ac4d1b97f808c66ae82,
+        :a21bd2e60e411a8a2c13ced9aa9973e2,
+        :a2cea6f95c6a32c9447f7f929deb9111,
+        :a8c676c38fd8e932b26927624d21b474,
+        :a9b45da8629ef143bef508f3e7577471,
+        :c4eaeb6c520e55f4112c6ed2a341495a,
+        :d0ffff1406e4e8969adc15ad5b749b72,
+        :e0d9afbb262846feaec22a03d0c3c07f,
+        :e7cad37f0f19f3c23f90ee43912be50b,
+        :fc60306124b50940992b04f238458aad .
+
+:0d20fe4f38f7ac22f6ec1372e66f8060 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:10bd3639ea75f2e3a97292623caf4ac8 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/MT> .
+
+:1114ea868ea0c6b3ffe59177423b9dc2 a void:Dataset ;
+    void:class <http://identifiers.org/mco/5> ;
+    void:entities 2 .
+
+:16fad38f5d89631271ae115b332abb8a a void:Dataset ;
+    void:class <http://identifiers.org/mco/4> ;
+    void:entities 2 .
+
+:185a503c1d1a6b5e04a43188f657ca0c a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass owl:Ontology .
+
+:1f6f26aa655c189a13fb66d1394eb964 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/4> .
+
+:27fbe71526cdcdfd5d8f17469c54b0ea a sbm:ClassRelation ;
+    void:triples 24 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:2847d8896d492c7ec40b1e2ea6adc16f a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/1> .
+
+:286744129274996cdb2f80bdfe3eff29 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/10> .
+
+:292ef5f6d109d635e8df3115dbf332ef a void:Dataset ;
+    void:property <http://identifiers.org/mco/build> ;
+    void:triples 44 ;
+    sbm:classRelation :044530ad51e6628085ac16c6f62ccc63,
+        :368321d19b646e14be802cfd3a0a7889,
+        :3dd282a7bf98d9c840686fb679992c03,
+        :40db29cc5a5e4ac1296109f8f9cc3a98,
+        :48d859cd47bd96258c31f105a22e6075,
+        :5b901952857ba2d9ac3b62607521e518,
+        :6559a9aedc3ef997a65fb49f366dda22,
+        :7f9727f9a990005b3cb9ddeca272966c,
+        :835b0d01c5b1bdcd148e568b5ed2d8fe,
+        :8b4802e563dec9fe4e65d0f507cb007f,
+        :a7ba61d1945ef8d0a73927c8a7c4f5eb,
+        :adce503378dcc5f041e46273818b7621,
+        :c31cdec7e04bdde7acc1f3da60cc1276,
+        :c961469c1b89a79439146a71b1063338,
+        :ced9c3eefa5737ee2d325157d9ddb6c7,
+        :d0af9a0ccc4aa4659719fd3e1370e45a,
+        :e2449c81e6e1e3cfa5bd571729490863,
+        :e54f53d30bff3f1e28bb7cacd7bbfa10,
+        :eb790a509e060fdd864db43ac4672bd5,
+        :f22e452eae357e2880f3873d69d86940,
+        :f2c4e7a312958617f01cc5aaaf780f1c,
+        :fbd9629475c0d33168cb15d696af38cf .
+
+:2adc5e7a0a7f1668fd25851bf2ce9096 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/Y> .
+
+:2ceca41ad7e380c41c66685a283ace56 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/13> .
+
+:301ebda8a7cb9da0821d42f6d02842a3 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:328c34db2dae55e8d8e308b5cd4dcdd0 a void:Dataset ;
+    void:property skos:definition ;
+    void:triples 4 ;
+    sbm:classRelation :301ebda8a7cb9da0821d42f6d02842a3 .
+
+:34925daecc8ed1305231fc3de87d2865 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/9> .
+
+:3610b9149eca59c82948a93b72e8dd70 a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 6 ;
+    sbm:classRelation :cbc30f023cdfa0d90d6e369ebe537811 .
+
+:368321d19b646e14be802cfd3a0a7889 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/4> .
+
+:3726c7db44489e0bd95eecf79ca22f60 a void:Dataset ;
+    void:class <http://identifiers.org/mco/6> ;
+    void:entities 2 .
+
+:380206d041f5113c870e11e9e2bddf49 a void:Dataset ;
+    void:class <http://identifiers.org/mco/8> ;
+    void:entities 2 .
+
+:383db36d83dee5e6aceb0b033d9e7d61 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/12> .
+
+:3dd282a7bf98d9c840686fb679992c03 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/19> .
+
+:3f6ec47b35cc236446b14965b2d9f757 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/5> .
+
+:40db29cc5a5e4ac1296109f8f9cc3a98 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/X> .
+
+:412c1e473622aa7dec30f0a301963c12 a sbm:ClassRelation ;
+    void:triples 26 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:4224095db9176327472d4d6854c32d9a a void:Dataset ;
+    void:class <http://identifiers.org/mco/19> ;
+    void:entities 2 .
+
+:473f189eb314e2a6bace72a7cca54bc3 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/17> .
+
+:48d859cd47bd96258c31f105a22e6075 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/MT> .
+
+:4d2e3118b56cf33671ab0a06d98e7d61 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/14> .
+
+:526b05e8624e842c52f15d3c36780bd6 a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 77 ;
+    sbm:classRelation :0b17b62ea495039bc5887a8a174b4599,
+        :10bd3639ea75f2e3a97292623caf4ac8,
+        :1f6f26aa655c189a13fb66d1394eb964,
+        :2ceca41ad7e380c41c66685a283ace56,
+        :34925daecc8ed1305231fc3de87d2865,
+        :383db36d83dee5e6aceb0b033d9e7d61,
+        :3f6ec47b35cc236446b14965b2d9f757,
+        :5623a9876968e0da265fd26aeb1a225d,
+        :5e1283eb5e45e62fcec4cf143a5af6c4,
+        :62ff9876d1d3d9ec1b327c1374af40ab,
+        :648c328fb437dae547b260fe3ccb6fce,
+        :8477c80a64092dfb8dc829ad57e81246,
+        :9e3f208ed701dc3d2fa318e9cacdffaa,
+        :a69ab4f89dae93578429d7bf5678f47f,
+        :ac4ca4ddab2c602fd55f80f5b8311dc3,
+        :b4ede6071671496cf733deb44cee3a63,
+        :c01ddc8d8be12bacf1d21107e770d6e1,
+        :c82831151f697bbf6c5cba17ec15b3e0,
+        :cb19d6af159a2ae12ec12103d022e069,
+        :e343b138499c8523ee3f5297c273287d,
+        :f07853f1d95ee072f7aba542e9f388ce,
+        :f7e21049c31c64cf4644028907724819 .
+
+:52c5e63483506232de8df568a9ec495e a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:5369889b0af17e2362d0e3d01dd63980 a void:Dataset ;
+    void:class <http://identifiers.org/mco/15> ;
+    void:entities 2 .
+
+:54b2f3e7d77b04699254b3354cdd964f a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 24 ;
+    sbm:classRelation :27fbe71526cdcdfd5d8f17469c54b0ea .
+
+:5623a9876968e0da265fd26aeb1a225d a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/2> .
+
+:57cbdcfe41124f66a3ddc4ea5a91f271 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/MT> .
+
+:5b901952857ba2d9ac3b62607521e518 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/9> .
+
+:5c795cc36af9238ae50260bf7ee9f4af a void:Dataset ;
+    void:class <http://identifiers.org/mco/2> ;
+    void:entities 2 .
+
+:5e1283eb5e45e62fcec4cf143a5af6c4 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/17> .
+
+:62ff9876d1d3d9ec1b327c1374af40ab a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/7> .
+
+:647ec74c202246a33d7cfbc9e7b06bd3 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/3> .
+
+:648c328fb437dae547b260fe3ccb6fce a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/Y> .
+
+:6559a9aedc3ef997a65fb49f366dda22 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/15> .
+
+:65767fdf08e61ea3b97123c15f265834 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/7> .
+
+:6683e63d8ca6bfa98a5ab4691a7a3a9c a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:6a0663a738b2bdb670d96dfe602e5453 a void:Dataset ;
+    void:class <http://identifiers.org/mco/7> ;
+    void:entities 2 .
+
+:70f8bdd83e3d1740e4a084dd19e038e8 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:73d61e52001ec0894f89640c3e87cf05 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 6 ;
+    sbm:classRelation :70f8bdd83e3d1740e4a084dd19e038e8,
+        :91e6105116c69dbbc3262a3449a8c7a7 .
+
+:7a2e2c7468f0908461489154d90ba702 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/X> .
+
+:7f9727f9a990005b3cb9ddeca272966c a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/6> .
+
+:814686dbbc75cf949b1227018eb46f5f a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/5> .
+
+:825b49bf8c6387a4d47421af2c156649 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/19> .
+
+:835b0d01c5b1bdcd148e568b5ed2d8fe a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/7> .
+
+:83e1ac00253c1392c1fa23c77b5c4961 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/18> .
+
+:8477c80a64092dfb8dc829ad57e81246 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/16> .
+
+:8b4802e563dec9fe4e65d0f507cb007f a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/1> .
+
+:8dc447cd720da2db27b9c0fcc55c857c a void:Dataset ;
+    void:class <http://identifiers.org/mco/10> ;
+    void:entities 2 .
+
+:91e6105116c69dbbc3262a3449a8c7a7 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:9520d5493c8f12b96550510c72fee635 a void:Dataset ;
+    void:class <http://identifiers.org/mco/Y> ;
+    void:entities 2 .
+
+:9abb7a288d317ac4d1b97f808c66ae82 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/2> .
+
+:9e3f208ed701dc3d2fa318e9cacdffaa a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/18> .
+
+:a21bd2e60e411a8a2c13ced9aa9973e2 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/12> .
+
+:a2cea6f95c6a32c9447f7f929deb9111 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/8> .
+
+:a69ab4f89dae93578429d7bf5678f47f a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/X> .
+
+:a7ba61d1945ef8d0a73927c8a7c4f5eb a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/14> .
+
+:a8c676c38fd8e932b26927624d21b474 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/11> .
+
+:a9b45da8629ef143bef508f3e7577471 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/13> .
+
+:ac0a3da23c3c76dde0a176d4f8cf7b87 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 26 .
+
+:ac4ca4ddab2c602fd55f80f5b8311dc3 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/11> .
+
+:adce503378dcc5f041e46273818b7621 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/11> .
+
+:b0f1b47f6dafa04cd63e1bc34535ddbd a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:b299fbe46aca94610f32c7ff41181c23 a void:Dataset ;
+    void:property skos:altLabel ;
+    void:triples 2 ;
+    sbm:classRelation :52c5e63483506232de8df568a9ec495e .
+
+:b3276e336e65462f84a6c27842c5b2ca a void:Dataset ;
+    void:class <http://identifiers.org/mco/17> ;
+    void:entities 2 .
+
+:b4ede6071671496cf733deb44cee3a63 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/6> .
+
+:b98b047d22f222279639c5dbf92565e6 a void:Dataset ;
+    void:class <http://identifiers.org/mco/18> ;
+    void:entities 2 .
+
+:bb40651efb63e68cc097da61bfa6c8d3 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 32 ;
+    sbm:classRelation :412c1e473622aa7dec30f0a301963c12,
+        :6683e63d8ca6bfa98a5ab4691a7a3a9c,
+        :b0f1b47f6dafa04cd63e1bc34535ddbd .
+
+:c01ddc8d8be12bacf1d21107e770d6e1 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/14> .
+
+:c19cdf289bba598ba344070c9656b47b a void:Dataset ;
+    void:class <http://identifiers.org/mco/3> ;
+    void:entities 2 .
+
+:c31cdec7e04bdde7acc1f3da60cc1276 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/8> .
+
+:c351b10fb981ef6f37d73c5f5ad7e614 a void:Dataset ;
+    void:class <http://identifiers.org/mco/12> ;
+    void:entities 2 .
+
+:c4eaeb6c520e55f4112c6ed2a341495a a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/4> .
+
+:c82831151f697bbf6c5cba17ec15b3e0 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/19> .
+
+:c961469c1b89a79439146a71b1063338 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/12> .
+
+:ca6441f244d5041a9cafb23e680a52e8 a void:Dataset ;
+    void:class <http://identifiers.org/mco/1> ;
+    void:entities 2 .
+
+:cb19d6af159a2ae12ec12103d022e069 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/3> .
+
+:cbc30f023cdfa0d90d6e369ebe537811 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:ced9c3eefa5737ee2d325157d9ddb6c7 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/3> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d0af9a0ccc4aa4659719fd3e1370e45a a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/18> .
+
+:d0ffff1406e4e8969adc15ad5b749b72 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/9> .
+
+:d9f37d5ec570c3352b9212ad5622175b a void:Dataset ;
+    void:class <http://identifiers.org/mco/16> ;
+    void:entities 2 .
+
+:de2356ff8ade235a556d943cfd6d9f1d a void:Dataset ;
+    void:class <http://identifiers.org/mco/14> ;
+    void:entities 2 .
+
+:e0d9afbb262846feaec22a03d0c3c07f a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/6> .
+
+:e2449c81e6e1e3cfa5bd571729490863 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/Y> .
+
+:e343b138499c8523ee3f5297c273287d a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/10> .
+
+:e54f53d30bff3f1e28bb7cacd7bbfa10 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/10> .
+
+:e7cad37f0f19f3c23f90ee43912be50b a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/15> .
+
+:eb790a509e060fdd864db43ac4672bd5 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/17> .
+
+:eec83d1da12fe37aefaec186d6338c6a a void:Dataset ;
+    void:class <http://identifiers.org/mco/9> ;
+    void:entities 2 .
+
+:f07853f1d95ee072f7aba542e9f388ce a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/1> .
+
+:f10c203b6f71220c48b21a6d9429e13a a void:Dataset ;
+    void:class <http://identifiers.org/mco/11> ;
+    void:entities 2 .
+
+:f22e452eae357e2880f3873d69d86940 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/2> .
+
+:f2c4e7a312958617f01cc5aaaf780f1c a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/5> .
+
+:f396ec8de2d259158f1175712f3be629 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 5 .
+
+:f5a80fa84dec176a4055094bae9092cd a void:Dataset ;
+    void:class <http://identifiers.org/mco/MT> ;
+    void:entities 2 .
+
+:f68336d3daa77a2efc8dc36b7ccfcc74 a void:Dataset ;
+    void:class <http://identifiers.org/mco/13> ;
+    void:entities 2 .
+
+:f7e21049c31c64cf4644028907724819 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/8> .
+
+:f82a6e7cd9f2e0e28a00d0fb3be9dccf a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :185a503c1d1a6b5e04a43188f657ca0c .
+
+:fbd9629475c0d33168cb15d696af38cf a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://identifiers.org/mco/13> .
+
+:fc60306124b50940992b04f238458aad a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://identifiers.org/mco/16> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :ef4b947c950fae8370db5c124263d28d .
+
+:sparql-default-graph a sd:Graph .
+
+:ef4b947c950fae8370db5c124263d28d a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :0187940c708efcb1974fd19ae71e27ec,
+        :0c3caea6733df8182fe8901c4c4dd8b9,
+        :0d20fe4f38f7ac22f6ec1372e66f8060,
+        :1114ea868ea0c6b3ffe59177423b9dc2,
+        :16fad38f5d89631271ae115b332abb8a,
+        :3726c7db44489e0bd95eecf79ca22f60,
+        :380206d041f5113c870e11e9e2bddf49,
+        :4224095db9176327472d4d6854c32d9a,
+        :5369889b0af17e2362d0e3d01dd63980,
+        :5c795cc36af9238ae50260bf7ee9f4af,
+        :6a0663a738b2bdb670d96dfe602e5453,
+        :8dc447cd720da2db27b9c0fcc55c857c,
+        :9520d5493c8f12b96550510c72fee635,
+        :ac0a3da23c3c76dde0a176d4f8cf7b87,
+        :b3276e336e65462f84a6c27842c5b2ca,
+        :b98b047d22f222279639c5dbf92565e6,
+        :c19cdf289bba598ba344070c9656b47b,
+        :c351b10fb981ef6f37d73c5f5ad7e614,
+        :ca6441f244d5041a9cafb23e680a52e8,
+        :d9f37d5ec570c3352b9212ad5622175b,
+        :de2356ff8ade235a556d943cfd6d9f1d,
+        :eec83d1da12fe37aefaec186d6338c6a,
+        :f10c203b6f71220c48b21a6d9429e13a,
+        :f396ec8de2d259158f1175712f3be629,
+        :f5a80fa84dec176a4055094bae9092cd,
+        :f68336d3daa77a2efc8dc36b7ccfcc74 ;
+    void:classes 26 ;
+    void:distinctObjects 256 ;
+    void:distinctSubjects 77 ;
+    void:properties 10 ;
+    void:propertyPartition :0cfbd50baea6dd6e20aba17b557f7efa,
+        :292ef5f6d109d635e8df3115dbf332ef,
+        :328c34db2dae55e8d8e308b5cd4dcdd0,
+        :3610b9149eca59c82948a93b72e8dd70,
+        :526b05e8624e842c52f15d3c36780bd6,
+        :54b2f3e7d77b04699254b3354cdd964f,
+        :73d61e52001ec0894f89640c3e87cf05,
+        :b299fbe46aca94610f32c7ff41181c23,
+        :bb40651efb63e68cc097da61bfa6c8d3,
+        :f82a6e7cd9f2e0e28a00d0fb3be9dccf ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 466 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :ef4b947c950fae8370db5c124263d28d ;
+    sd:name <http://rdfportal.org/dataset/mco> .
+

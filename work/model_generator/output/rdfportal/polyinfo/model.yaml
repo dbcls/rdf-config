@@ -1,0 +1,106 @@
+- CHEBI33839:
+  - a: obo:CHEBI_33839
+  - ns1:SIO_000008:
+    - chebi33839_ns1_sio_000008:
+      - ConstitutionalUnit
+      - StructureBasedName
+      - JapaneseName
+      - OtherName
+      - MonomerBasedName
+      - Abbreviation
+  - rdfs:label:
+    - chebi33839_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - chebi33839_dcterms_identifier: string # xsd:string
+- Homopolymer:
+  - a: ns2:Homopolymer
+  - ns1:SIO_000008:
+    - homopolymer_ns1_sio_000008:
+      - Abbreviation
+      - StructureBasedName
+      - ConstitutionalUnit
+      - OtherName
+      - MonomerBasedName
+      - JapaneseName
+  - dcterms:identifier:
+    - homopolymer_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - homopolymer_rdfs_label: string # xsd:string
+- BioDegradation:
+  - a: ns3:BioDegradation
+  - obo:RO_0000057:
+    - bio_degradation_obo_ro_0000057:
+      - Homopolymer
+      - CHEBI33839
+  - dcterms:referecens:
+    - bio_degradation_dcterms_referecens: Article
+  - rdfs:label:
+    - bio_degradation_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - bio_degradation_dcterms_identifier: string # xsd:string
+- ConstitutionalUnit:
+  - a: ns2:ConstitutionalUnit
+  - obo:BFO_0000051:
+    - constitutional_unit_obo_bfo_0000051:
+      - MolecularFormula
+      - Smiles
+      - MolecularWeight
+      - RationalFormula
+  - rdfs:label:
+    - constitutional_unit_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - constitutional_unit_dcterms_identifier: string # xsd:string
+- Article:
+  - a: ns4:Article
+  - ns5:volume:
+    - article_ns5_volume: string # xsd:string
+  - dcterms:title:
+    - article_dcterms_title: string # xsd:string
+  - ns5:pageRange:
+    - article_ns5_page_range: string # xsd:string
+  - ns5:doi:
+    - article_ns5_doi: string # xsd:string
+  - ns5:publicationName:
+    - article_ns5_publication_name: string # xsd:string
+  - dcterms:identifier:
+    - article_dcterms_identifier: string # xsd:string
+  - ns5:publicationDate:
+    - article_ns5_publication_date: string # xsd:string
+  - dcterms:creator:
+    - article_dcterms_creator: string # xsd:string
+- MonomerBasedName:
+  - a: ns2:MonomerBasedName
+  - ns1:SIO_000300:
+    - monomer_based_name_ns1_sio_000300: string # xsd:string
+- MolecularFormula:
+  - a: ns2:MolecularFormula
+  - ns1:SIO_000300:
+    - molecular_formula_ns1_sio_000300: string # xsd:string
+- RationalFormula:
+  - a: ns2:RationalFormula
+  - ns1:SIO_000300:
+    - rational_formula_ns1_sio_000300: string # xsd:string
+- StructureBasedName:
+  - a: ns2:StructureBasedName
+  - ns1:SIO_000300:
+    - structure_based_name_ns1_sio_000300: string # xsd:string
+- Smiles:
+  - a: ns2:Smiles
+  - ns1:SIO_000300:
+    - smiles_ns1_sio_000300: string # xsd:string
+- JapaneseName:
+  - a: ns2:JapaneseName
+  - ns1:SIO_000300:
+    - japanese_name_ns1_sio_000300: string # xsd:string
+- Abbreviation:
+  - a: ns2:Abbreviation
+  - ns1:SIO_000300:
+    - abbreviation_ns1_sio_000300: string # xsd:string
+- OtherName:
+  - a: ns2:OtherName
+  - ns1:SIO_000300:
+    - other_name_ns1_sio_000300: string # xsd:string
+- MolecularWeight:
+  - a: ns2:MolecularWeight
+  - ns1:SIO_000300:
+    - molecular_weight_ns1_sio_000300: 123.45  # xsd:double

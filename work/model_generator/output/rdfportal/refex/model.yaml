@@ -1,0 +1,114 @@
+- Restriction _:nodeID://b1665502567:
+  - a: owl:Restriction
+  - owl:onProperty:
+    - restriction_owl_on_property:
+      - ObjectProperty
+      - DatatypeProperty
+  - owl:allValuesFrom:
+    - restriction_owl_all_values_from: Class
+  - owl:cardinality:
+    - restriction_owl_cardinality: 1  # xsd:nonNegativeInteger
+- AnatomicalClassification40 <http://purl.jp/bio/01/refexo#v18_40>:
+  - a: ns1:AnatomicalClassification40
+  - a: owl:Class
+  - skos:prefLabel:
+    - anatomical_classification40_skos_pref_label: Bone # xsd:string
+  - skos:definition:
+    - anatomical_classification40_skos_definition: "A sample used for transcriptome experiments" # xsd:string
+  - rdfs:label:
+    - anatomical_classification40_rdfs_label: "Transcripts per million" # xsd:string
+  - dcterms:identifier:
+    - anatomical_classification40_dcterms_identifier: v18_40 # xsd:string
+- ObjectProperty <http://purl.jp/bio/01/refexo#age>:
+  - a: owl:ObjectProperty
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - rdfs:label:
+    - object_property_rdfs_label: age # xsd:string
+  - skos:prefLabel:
+    - object_property_skos_pref_label: age # xsd:string
+- DatatypeProperty <http://purl.jp/bio/01/refexo#expValue>:
+  - a: owl:DatatypeProperty
+  - rdfs:domain:
+    - datatype_property_rdfs_domain: Class
+  - rdfs:label:
+    - datatype_property_rdfs_label: "gene expression value" # xsd:string
+  - skos:prefLabel:
+    - datatype_property_skos_pref_label: "gene expression value" # xsd:string
+  - rdfs:comment:
+    - datatype_property_rdfs_comment: "Alphabetical Uniq Order by celllines, primary cells, adult tissues and fetal tissues" # xsd:string
+- Class <http://purl.jp/bio/01/refexo#AnatomicalClassification10>:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of:
+      - Class
+      - Restriction
+  - skos:prefLabel:
+    - class_skos_pref_label: "Transcripts per million" # xsd:string
+  - skos:definition:
+    - class_skos_definition: "A sample used for transcriptome experiments" # xsd:string
+  - rdfs:label:
+    - class_rdfs_label: "Transcripts per million" # xsd:string
+  - dcterms:description:
+    - class_dcterms_description: "The body parts classification for mammals (10 classes version) defined in the RefEx database" # xsd:string
+  - dcterms:references:
+    - class_dcterms_references: "<https://www.ncbi.nlm.nih.gov/pubmed/20022975>" # xsd:string
+- AnatomicalClassification10 <http://purl.jp/bio/01/refexo#v01_10>:
+  - a: ns1:AnatomicalClassification10
+  - a: owl:Class
+  - dcterms:identifier:
+    - anatomical_classification10_dcterms_identifier: v01_10 # xsd:string
+  - rdfs:label:
+    - anatomical_classification10_rdfs_label: "Transcripts per million" # xsd:string
+  - skos:definition:
+    - anatomical_classification10_skos_definition: "A sample used for transcriptome experiments" # xsd:string
+  - skos:prefLabel:
+    - anatomical_classification10_skos_pref_label: "Transcripts per million" # xsd:string
+- Ontology <http://purl.jp/bio/01/refexo>:
+  - a: owl:Ontology
+  - owl:versionInfo:
+    - ontology_owl_version_info: "0.05" # xsd:string
+  - dcterms:date:
+    - ontology_dcterms_date: 2018-09-19 # xsd:date
+  - rdfs:label:
+    - ontology_rdfs_label: "RefEx RDF ontology" # xsd:string
+  - dcterms:description:
+    - ontology_dcterms_description: "RefEx RDF ontology" # xsd:string
+  - dc:creator:
+    - ontology_dc_creator: "Shuichi Kawashima" # xsd:string
+- RefExEntry <http://purl.jp/bio/01/refex/RFX0017790287>:
+  - a: ns1:RefExEntry
+  - ns1:refexSample:
+    - ref_ex_entry_ns1_refex_sample:
+      - RefExSample
+      - SIO001050
+  - ns1:expValue:
+    - ref_ex_entry_ns1_exp_value: 0
+  - dcterms:identifier:
+    - ref_ex_entry_dcterms_identifier: RFX0017790287 # xsd:string
+- RefExSample <http://refex.dbcls.jp/sample/RES00000566>:
+  - a: ns1:RefExSample
+  - ns1:originalDescription:
+    - ref_ex_sample_ns1_original_description: "tpm.CD4+CD25-CD44- naive conventional T cells, pool1 (C57BL_6J).CNhs13217.11813-124E4" # xsd:string
+  - dcterms:identifier:
+    - ref_ex_sample_dcterms_identifier: RES00000566 # xsd:string
+  - ns1:age:
+    - ref_ex_sample_ns1_age: 60
+  - ns1:refexSampleCategory:
+    - ref_ex_sample_ns1_refex_sample_category: "primary cells" # xsd:string
+  - ns1:developmentalStage:
+    - ref_ex_sample_ns1_developmental_stage: unknown # xsd:string
+  - ns1:refexRefinedDescription:
+    - ref_ex_sample_ns1_refex_refined_description: "CD4+CD25-CD44- naive conventional T cells (C57BL_6J)" # xsd:string
+  - ns1:refexAlphabeticalUniqOrder:
+    - ref_ex_sample_ns1_refex_alphabetical_uniq_order: "239" # xsd:string
+  - rdfs:comments:
+    - ref_ex_sample_rdfs_comments: "accumbens, amygdala, caudate, cerebral cortex, frontal cortex, frontal lobe, globus pallidum external, globus pallidus, hippocampus, hypothalamus, occipital lobe, parietal lobe, prefrontal cortex, putamen, subthalamic nucleus, temporal lobe, thalamus, thalamus lateral nuclei, thalamus subthalamic nucleus, ventral tegmental area, vestibular nuclei superior, cerebellar hemisphere, cerebellar vermis, cerebellum, midbrain, pons, substantia nigra, substantia nigra pars compacta, substantia nigra reticulata, corpus callosum, dorsal root ganglia, spinal cord" # xsd:string
+- SIO001050 <http://refex.dbcls.jp/sample/RES00000849>:
+  - a: ns2:SIO_001050
+  - dcterms:identifier:
+    - sio001050_dcterms_identifier: RES00000849 # xsd:string
+  - rdfs:comments:
+    - sio001050_rdfs_comments: "accumbens, amygdala, caudate, cerebral cortex, frontal cortex, frontal lobe, globus pallidum external, globus pallidus, hippocampus, hypothalamus, occipital lobe, parietal lobe, prefrontal cortex, putamen, subthalamic nucleus, temporal lobe, thalamus, thalamus lateral nuclei, thalamus subthalamic nucleus, ventral tegmental area, vestibular nuclei superior, cerebellar hemisphere, cerebellar vermis, cerebellum, midbrain, pons, substantia nigra, substantia nigra pars compacta, substantia nigra reticulata, corpus callosum, dorsal root ganglia, spinal cord" # xsd:string

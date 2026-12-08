@@ -1,0 +1,234 @@
+- Medium:
+  - a: ns1:Medium
+  - ns1:includesSolution:
+    - medium_ns1_includes_solution: Solution
+  - ns1:hasMainSolution:
+    - medium_ns1_has_main_solution: Solution
+  - ns1:isComplex:
+    - medium_ns1_is_complex: true # xsd:boolean
+  - dcterms:description:
+    - medium_dcterms_description: string # xsd:string
+  - rdfs:label:
+    - medium_rdfs_label: string # xsd:string
+  - ns1:hasFinalPH:
+    - medium_ns1_has_final_ph: string # xsd:string
+  - ns1:belongsToGroup:
+    - medium_ns1_belongs_to_group: string # xsd:string
+  - ns1:hasMinPH:
+    - medium_ns1_has_min_ph: 123.45  # xsd:float
+  - ns1:fromSource:
+    - medium_ns1_from_source: string # xsd:string
+  - ns1:hasMaxPH:
+    - medium_ns1_has_max_ph: 123.45  # xsd:float
+- ModificationDetail:
+  - a: ns1:ModificationDetail
+  - ns1:relatedIngredient:
+    - modification_detail_ns1_related_ingredient: Ingredient
+  - ns1:relatedSolution:
+    - modification_detail_ns1_related_solution: Solution
+  - ns1:partOfModification:
+    - modification_detail_ns1_part_of_modification: Modification
+  - ns1:modifiedAmount:
+    - modification_detail_ns1_modified_amount: 123.45  # xsd:float
+  - ns1:actionType:
+    - modification_detail_ns1_action_type: string # xsd:string
+  - ns1:modifiedAttribute:
+    - modification_detail_ns1_modified_attribute: string # xsd:string
+  - ns1:actionDetails:
+    - modification_detail_ns1_action_details: string # xsd:string
+  - ns1:modifiedUnit:
+    - modification_detail_ns1_modified_unit: string # xsd:string
+- GrowthCondition:
+  - a: ns1:GrowthCondition
+  - ns1:modifiedBy:
+    - growth_condition_ns1_modified_by: Modification
+  - ns1:relatedToStrain:
+    - growth_condition_ns1_related_to_strain: Strain
+  - ns1:partOfMedium:
+    - growth_condition_ns1_part_of_medium:
+      - Medium
+      - CultureMedium
+  - ns1:hasGrowthIndicator:
+    - growth_condition_ns1_has_growth_indicator: true # xsd:boolean
+  - ns1:hasGrowthRate:
+    - growth_condition_ns1_has_growth_rate: 123.45  # xsd:float
+  - ns1:incubationPeriod:
+    - growth_condition_ns1_incubation_period: string # xsd:string
+  - ns1:hasGrowthQuality:
+    - growth_condition_ns1_has_growth_quality: string # xsd:string
+  - ns1:hasOxygenRequirement:
+    - growth_condition_ns1_has_oxygen_requirement: string # xsd:string
+  - ns1:growthPH:
+    - growth_condition_ns1_growth_ph: 123.45  # xsd:float
+  - ns1:growthTemperature:
+    - growth_condition_ns1_growth_temperature: 12345  # xsd:int
+- OperationalStep:
+  - a: ns1:OperationalStep
+  - ns1:relatedToSolution:
+    - operational_step_ns1_related_to_solution: Solution
+  - ns1:partOfMedium:
+    - operational_step_ns1_part_of_medium:
+      - CultureMedium
+      - Medium
+  - ns1:description:
+    - operational_step_ns1_description: string # xsd:string
+  - ns1:positionInRecipe:
+    - operational_step_ns1_position_in_recipe: 12345  # xsd:int
+  - dcterms:identifier:
+    - operational_step_dcterms_identifier: 12345  # xsd:int
+  - ns1:stepOrder:
+    - operational_step_ns1_step_order: 12345  # xsd:int
+- Solution:
+  - a: ns1:Solution
+  - ns1:firstDefinedInMedium:
+    - solution_ns1_first_defined_in_medium:
+      - CultureMedium
+      - Medium
+  - ns1:hasVolume:
+    - solution_ns1_has_volume: 12345  # xsd:int
+  - ns1:isStockSolution:
+    - solution_ns1_is_stock_solution:
+      - true # xsd:boolean
+      - string # xsd:string
+  - rdfs:label:
+    - solution_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - solution_dcterms_identifier: 12345  # xsd:int
+- Modification:
+  - a: ns1:Modification
+  - ns1:appliesToSolution:
+    - modification_ns1_applies_to_solution: Solution
+  - ns1:appliesToMedium:
+    - modification_ns1_applies_to_medium:
+      - Medium
+      - CultureMedium
+  - ns1:description:
+    - modification_ns1_description: string # xsd:string
+- GasComponent:
+  - a: ns1:GasComponent
+  - ns1:partOfMedium:
+    - gas_component_ns1_part_of_medium:
+      - CultureMedium
+      - Medium
+  - ns1:gasPercentage:
+    - gas_component_ns1_gas_percentage: 123.45  # xsd:float
+  - ns1:gasType:
+    - gas_component_ns1_gas_type: string # xsd:string
+- SolutionRecipe:
+  - a: ns1:SolutionRecipe
+  - ns1:includesIngredient:
+    - solution_recipe_ns1_includes_ingredient: Ingredient
+  - ns1:partOfSolution:
+    - solution_recipe_ns1_part_of_solution: Solution
+  - ns1:positionInRecipe:
+    - solution_recipe_ns1_position_in_recipe: 12345  # xsd:int
+  - ns1:isIngredientOptional:
+    - solution_recipe_ns1_is_ingredient_optional: true # xsd:boolean
+  - ns1:gramsPerLiter:
+    - solution_recipe_ns1_grams_per_liter: 123.45  # xsd:float
+  - ns1:ingredientAttribute:
+    - solution_recipe_ns1_ingredient_attribute: string # xsd:string
+  - ns1:mmolPerLiter:
+    - solution_recipe_ns1_mmol_per_liter: 123.45  # xsd:float
+  - dcterms:identifier:
+    - solution_recipe_dcterms_identifier: 12345  # xsd:int
+  - ns1:ingredientUnit:
+    - solution_recipe_ns1_ingredient_unit: string # xsd:string
+  - ns1:underCondition:
+    - solution_recipe_ns1_under_condition: string # xsd:string
+  - ns1:ingredientAmount:
+    - solution_recipe_ns1_ingredient_amount: 123.45  # xsd:float
+- Equipment:
+  - a: ns1:Equipment
+  - ns1:usedInSolution:
+    - equipment_ns1_used_in_solution: Solution
+  - dcterms:identifier:
+    - equipment_dcterms_identifier: 12345  # xsd:int
+  - rdfs:label:
+    - equipment_rdfs_label: string # xsd:string
+- MediumComposition:
+  - a: ns1:MediumComposition
+  - ns1:partOfMedium:
+    - medium_composition_ns1_part_of_medium:
+      - Medium
+      - CultureMedium
+  - ns1:containsIngredient:
+    - medium_composition_ns1_contains_ingredient: Ingredient
+  - ns1:modifiedBy:
+    - medium_composition_ns1_modified_by: Modification
+  - ns1:mmolPerLiter:
+    - medium_composition_ns1_mmol_per_liter: 123.45  # xsd:float
+  - ns1:modificationDifference:
+    - medium_composition_ns1_modification_difference: true # xsd:boolean
+  - ns1:isOptionalIngredient:
+    - medium_composition_ns1_is_optional_ingredient: true # xsd:boolean
+  - ns1:gramsPerLiter:
+    - medium_composition_ns1_grams_per_liter: 123.45  # xsd:float
+- CultureMedium:
+  - a: ns1:CultureMedium
+  - ns1:includesSolution:
+    - culture_medium_ns1_includes_solution: Solution
+  - ns1:hasMainSolution:
+    - culture_medium_ns1_has_main_solution: Solution
+  - ns1:hasMaxPH:
+    - culture_medium_ns1_has_max_ph: 123.45  # xsd:float
+  - ns1:hasFinalPH:
+    - culture_medium_ns1_has_final_ph: string # xsd:string
+  - rdfs:label:
+    - culture_medium_rdfs_label: string # xsd:string
+  - ns1:isComplex:
+    - culture_medium_ns1_is_complex: true # xsd:boolean
+  - dcterms:description:
+    - culture_medium_dcterms_description: string # xsd:string
+  - ns1:hasMinPH:
+    - culture_medium_ns1_has_min_ph: 123.45  # xsd:float
+  - ns1:fromSource:
+    - culture_medium_ns1_from_source: string # xsd:string
+  - ns1:belongsToGroup:
+    - culture_medium_ns1_belongs_to_group: string # xsd:string
+- Ingredient:
+  - a: ns1:Ingredient
+  - ns1:hasPubChem:
+    - ingredient_ns1_has_pub_chem: 12345  # xsd:int
+  - ns1:hasCAS:
+    - ingredient_ns1_has_cas: string # xsd:string
+  - ns1:hasSVGImage:
+    - ingredient_ns1_has_svg_image: string # xsd:string
+  - ns1:belongsToGroup:
+    - ingredient_ns1_belongs_to_group: string # xsd:string
+  - dcterms:identifier:
+    - ingredient_dcterms_identifier: 12345  # xsd:int
+  - ns1:hasZVG:
+    - ingredient_ns1_has_zvg: 12345  # xsd:int
+  - ns1:hasChEBI:
+    - ingredient_ns1_has_ch_ebi: 12345  # xsd:int
+  - ns1:hasMetaCyc:
+    - ingredient_ns1_has_meta_cyc: string # xsd:string
+  - ns1:hasSynonym:
+    - ingredient_ns1_has_synonym: string # xsd:string
+  - ns1:hasMass:
+    - ingredient_ns1_has_mass: 123.45  # xsd:float
+  - ns1:hasKEGG:
+    - ingredient_ns1_has_kegg: string # xsd:string
+  - ns1:isComplexCarbonSource:
+    - ingredient_ns1_is_complex_carbon_source: true # xsd:boolean
+  - rdfs:label:
+    - ingredient_rdfs_label: string # xsd:string
+  - ns1:hasDensity:
+    - ingredient_ns1_has_density: 123.45  # xsd:float
+  - ns1:hasFormula:
+    - ingredient_ns1_has_formula: string # xsd:string
+- Strain:
+  - a: ns1:Strain
+  - ns1:hasSpecies:
+    - strain_ns1_has_species: string # xsd:string
+  - ns1:hasDSMNumber:
+    - strain_ns1_has_dsm_number: 12345  # xsd:int
+  - ns1:hasBacDiveID:
+    - strain_ns1_has_bac_dive_id: 12345  # xsd:int
+  - dcterms:identifier:
+    - strain_dcterms_identifier: 12345  # xsd:int
+  - ns1:hasSynonym:
+    - strain_ns1_has_synonym: string # xsd:string
+  - ns1:belongsTaxGroup:
+    - strain_ns1_belongs_tax_group: string # xsd:string

@@ -1,0 +1,1108 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:004da582eae83c13cd9a9aead47fe709 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#FormatFieldDefinition> .
+
+:028c298a37952cd47612d5413e2281b0 a sbm:ClassRelation ;
+    void:triples 663101 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:051967dc69c6967835ae74f13d9d9726 a void:Dataset ;
+    void:property <http://genome-variation.org/resource#pos> ;
+    void:triples 146097368 ;
+    sbm:classRelation :6670e12b2c9ae334c74db9aed73d6f63,
+        :7c7d6b213615f31f813c4368b0bdb812 .
+
+:0704a6d0d60ee0343f46df8030f553f9 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#distance> ;
+    void:triples 32965126 ;
+    sbm:classRelation :611b24da579470470be4b5a099bfdc1e .
+
+:09a6fe5063d4aa9808c34fd21b86844d a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 1353062274 ;
+    sbm:classRelation :407dbd8214e3a519a556df044df13e4f,
+        :56df997721399cd71b35c0c829c9b72e,
+        :5d0088c74ded4fcccfe6f1bf3ab2a668,
+        :9c7b711202f43006863f352138063f7a,
+        :b62c80e795ea6406c7d2a229d3e37018,
+        :fd70b13054f49e37ccd43bd567ff2b54 .
+
+:0bb918135834003abe16848193c2bfb8 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#strand> ;
+    void:triples 221250783 ;
+    sbm:classRelation :505aecd7c178ebfc874b456d1db84970 .
+
+:0d2622d940c407647850a4c5089bcb8b a sbm:ClassRelation ;
+    void:triples 278831395 ;
+    sbm:objectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:0e4d07fb1e98d77b28a6310ea678cf3a a sbm:ClassRelation ;
+    void:triples 7041705 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:0e51087f6b2a9132b79eed913ed32c93 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#hgnc_id> ;
+    void:triples 45741 ;
+    sbm:classRelation :ba528df74b67916b7f9838063ca990e6 .
+
+:1143d56ff71df1f7ecb93657bcd1c26e a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#annotation> ;
+    void:triples 157702887 ;
+    sbm:classRelation :27b38f1348ca03f19b96726298145fe5 .
+
+:11586cdead00549ac90a176e884375d1 a sbm:ClassRelation ;
+    void:triples 57385 ;
+    sbm:objectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> ;
+    sbm:subjectClass <http://genome-variation.org/resource#Variation> .
+
+:11c7c843e6369b0f8ebcc6bdadb7e239 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:124274a032d6063a30fb8f67b998a051 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#cds_position> ;
+    void:triples 1725132 ;
+    sbm:classRelation :497f0e8c458ccc5eb833d1ec8702204f .
+
+:12739f501b5c4114a8c53ee2d8db1e80 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 66 ;
+    sbm:classRelation :7c061480a7b4349738389d32b8a5fa93,
+        :80759b3d093e0a9406e19a45f3ab9849,
+        :84fb4984fb9468b2c02e0447aaefc2c9 .
+
+:128fef3ac5e6cbf310bc04333568b934 a sbm:ClassRelation ;
+    void:triples 293355 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoField> .
+
+:1464ee164270faa85f8f0521396311c2 a void:Dataset ;
+    void:class <http://genome-variation.org/resource/vep#ConsequenceAnnotation> ;
+    void:entities 278831395 .
+
+:177b2bf82e7693504f2098e31f6d6157 a void:Dataset ;
+    void:class <http://genome-variation.org/resource/vcf#InfoFieldDefinition> ;
+    void:entities 39 .
+
+:1a3201f4d7013642ec3da8c705534296 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#FormatFieldDefinition> .
+
+:1c64fa9faab79a60440a3e79c78a2a4c a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:1d806497dbaa26260dbd654ab0358c8b a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#raw_value> ;
+    void:triples 293355 ;
+    sbm:classRelation :128fef3ac5e6cbf310bc04333568b934 .
+
+:1dc3c03755c315109401c50d0799b73f a void:Dataset ;
+    void:class <http://purl.jp/bio/10/brso/BiologicalResource> ;
+    void:entities 62 .
+
+:1e1ee7965d0a155a7d1afcd71a5229f4 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#intron> ;
+    void:triples 158140424 ;
+    sbm:classRelation :76bd3f98c08d12eb439c0a019f32595a .
+
+:1e427a7d6e25e27bc33b4863d460fc70 a sbm:ClassRelation ;
+    void:triples 39 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoFieldDefinition> .
+
+:1f3488139e3dc9114ca18d63f2a7394e a sbm:ClassRelation ;
+    void:triples 409587546 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#GenotypeCall> .
+
+:1ff9f51919bec835125b08da547e1241 a sbm:ClassRelation ;
+    void:triples 286042 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoField> .
+
+:215e90df8adad6899d052bd8f0cc796c a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#flags> ;
+    void:triples 23223548 ;
+    sbm:classRelation :4c0dc3c8499138b3ca68e383a2b84274 .
+
+:21cde620549052289cb392f1dae15d38 a sbm:ClassRelation ;
+    void:triples 663141 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:24e50fbebd65a86a073fc490f25fe617 a sbm:ClassRelation ;
+    void:triples 157702887 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:25e9d10147dd4963442c90027814b243 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdf:Property .
+
+:275ecc59aecbf9ef53b9cb763c69127f a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#has_genotype_call> ;
+    void:triples 600367585 ;
+    sbm:classRelation :8ccf4fce5a989bd418c9426a46f87093,
+        :e2ce826348fc5450f682a361061ce4a1 .
+
+:2777c9e0ae72dd4c4d4d3dda534b0837 a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:27b38f1348ca03f19b96726298145fe5 a sbm:ClassRelation ;
+    void:triples 157702887 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:295430a041d94f823ffcc8e432a550fa a void:Dataset ;
+    void:class rdf:Property ;
+    void:entities 4 .
+
+:2a0637853142914aa955823f10d85371 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#sift> ;
+    void:triples 472404 ;
+    sbm:classRelation :4008ced881bceee05165c71faefcb925 .
+
+:2b1b800288c7741722a6378b16864ead a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 64 ;
+    sbm:classRelation :bbc891a1be964768d34050c819de269b .
+
+:2cbad5f64b34e1f314801af851e77e26 a sbm:ClassRelation ;
+    void:triples 1725132 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:2da087beb1e1da8db7a92d85c0011766 a void:Dataset ;
+    void:class <http://genome-variation.org/resource/vcf#GenotypeCall> ;
+    void:entities 600367585 .
+
+:300681a208358923fae16ccb2ba43b55 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#impact> ;
+    void:triples 157702888 ;
+    sbm:classRelation :ffb7d0eaf6fad10f6dcbfd358756a77e .
+
+:3117091675ae86c1aab6f5032b1f5593 a sbm:ClassRelation ;
+    void:triples 8 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:3244dfdac04c9606bec1bd2a8d6aaf71 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#position> ;
+    void:triples 169744691 ;
+    sbm:classRelation :8d61cac293568097a6309f5682bba686 .
+
+:333b8a35c1d545ce268d2e308a56452d a sbm:ClassRelation ;
+    void:triples 293355 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoField> .
+
+:3345af47fd06d6b2ffcd278d8e10018d a sbm:ClassRelation ;
+    void:triples 278831395 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:335b985d0220250f6abefe229cc43c90 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#genotype> ;
+    void:triples 600725802 ;
+    sbm:classRelation :b6bab1ef8790da20f323de9a29df40d6 .
+
+:35631e83fb49573d70966b6133ed0cff a sbm:ClassRelation ;
+    void:triples 330893879 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:3a352e17bbc6f35e4af901bffaadbd6a a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#number> ;
+    void:triples 55 ;
+    sbm:classRelation :004da582eae83c13cd9a9aead47fe709,
+        :50e491f68fdf8f18c479d45c5a8a21b1 .
+
+:3b0c368370cc10a2bc528697d1625959 a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:Class .
+
+:3b8978760601649e29d0cb0ce74cc08c a sbm:ClassRelation ;
+    void:triples 62 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:3baa000ae2dd7535ee08e899b0bab585 a sbm:ClassRelation ;
+    void:triples 220580633 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:3d3d329abcec145c2eaedb1a5952f0dd a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdf:Property .
+
+:3d45a8b20c3208a6fd0a333b0f448d9e a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#hgvsc> ;
+    void:triples 157702887 ;
+    sbm:classRelation :ab980faeaaeec8b7744daddbb5db4b27 .
+
+:3f2a5aa28e4b774d7f3ef8c24d4e40a1 a sbm:ClassRelation ;
+    void:triples 14287712 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://genome-variation.org/resource#Variation> .
+
+:4008ced881bceee05165c71faefcb925 a sbm:ClassRelation ;
+    void:triples 472404 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:407dbd8214e3a519a556df044df13e4f a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#FormatFieldDefinition> .
+
+:42da0141531de8b7193999b5f2f502b5 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#transcript_biotype> ;
+    void:triples 125867589 ;
+    sbm:classRelation :665c90ac71e4d09ae2ac6bd2a075f008 .
+
+:433ff213659a2ac0e7f75f27dd1a6806 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#type> ;
+    void:triples 55 ;
+    sbm:classRelation :747fde26d18093dd279a2f4b5d4b85cf,
+        :f4e5b4e0d4ccfda8f889893faa11a897 .
+
+:4703b8a034e71bb71c7feee3e31327a6 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:48ad6c9de3f9595f906ce7605f43f241 a sbm:ClassRelation ;
+    void:triples 663141 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:497f0e8c458ccc5eb833d1ec8702204f a sbm:ClassRelation ;
+    void:triples 1725132 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:4a4c1b98f850a720bed125fa6a675467 a sbm:ClassRelation ;
+    void:triples 157702887 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:4aec4fde24fc12676e2858edf1dffdb1 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#phase_id> ;
+    void:triples 22991932 ;
+    sbm:classRelation :a1e0039500ec49466c45e01edc5e481f .
+
+:4baac4d36ab0c4d02f3af23e69438cc1 a sbm:ClassRelation ;
+    void:triples 131856375 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:4c0dc3c8499138b3ca68e383a2b84274 a sbm:ClassRelation ;
+    void:triples 23223548 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:4d5d5c2965bc9e813d4343c4509b44a0 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#codons> ;
+    void:triples 1725132 ;
+    sbm:classRelation :e60a1d57fcfd8fc59a7d714ca6916156 .
+
+:4e155e52966b70a603099ba04afbe98d a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 4 ;
+    sbm:classRelation :11c7c843e6369b0f8ebcc6bdadb7e239 .
+
+:505aecd7c178ebfc874b456d1db84970 a sbm:ClassRelation ;
+    void:triples 221250783 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:508c459629ad4907f26f3383dd8b92ab a void:Dataset ;
+    void:property <http://genome-variation.org/resource#filter> ;
+    void:triples 143647428 ;
+    sbm:classRelation :73880dda260e9595b80314bcf0dddfa5,
+        :de47f3a6087d32b6641ecf3da8ed3ca8 .
+
+:50e491f68fdf8f18c479d45c5a8a21b1 a sbm:ClassRelation ;
+    void:triples 39 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoFieldDefinition> .
+
+:51ffff511babd6e9cfc3ff66979974a9 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#genotype_likelihoods> ;
+    void:triples 409587546 ;
+    sbm:classRelation :1f3488139e3dc9114ca18d63f2a7394e .
+
+:56df997721399cd71b35c0c829c9b72e a sbm:ClassRelation ;
+    void:triples 600367585 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#GenotypeCall> .
+
+:595f071e61e7305997614e93052abb02 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#exon> ;
+    void:triples 7041705 ;
+    sbm:classRelation :0e4d07fb1e98d77b28a6310ea678cf3a .
+
+:5af7e964fdcdce287be711f756964f67 a sbm:ClassRelation ;
+    void:triples 8 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:5d0088c74ded4fcccfe6f1bf3ab2a668 a sbm:ClassRelation ;
+    void:triples 39 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoFieldDefinition> .
+
+:5e17c152db95e57241f7c17b46dc2ab7 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#cdna_position> ;
+    void:triples 7041705 ;
+    sbm:classRelation :e910d58928290ebd7da3f8fb9f490367 .
+
+:6029f90fbcd6958f0764d7a522a92e54 a sbm:ClassRelation ;
+    void:triples 157702887 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:611b24da579470470be4b5a099bfdc1e a sbm:ClassRelation ;
+    void:triples 32965126 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:614e69acbc58769f262602d8fad1ddb2 a sbm:ClassRelation ;
+    void:triples 118042494 ;
+    sbm:objectClass <http://genome-variation.org/resource/snpeff#Annotation> ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:63eec29977f0d55b6525de4a08cbc268 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#feature_id> ;
+    void:triples 157702887 ;
+    sbm:classRelation :24e50fbebd65a86a073fc490f25fe617 .
+
+:665c90ac71e4d09ae2ac6bd2a075f008 a sbm:ClassRelation ;
+    void:triples 125867589 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:6670e12b2c9ae334c74db9aed73d6f63 a sbm:ClassRelation ;
+    void:triples 14265786 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://genome-variation.org/resource#Variation> .
+
+:6671456cbd2fae968e414d35c2a5a421 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 80940692 ;
+    sbm:classRelation :6950ae77f135c825ff5e3a6e093bebd1,
+        :908e6d0fafd9d05bb9bc0f6695ceccb2 .
+
+:6950ae77f135c825ff5e3a6e093bebd1 a sbm:ClassRelation ;
+    void:triples 67 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:69db62443a735fb90f54a062e18827c6 a sbm:ClassRelation ;
+    void:triples 330893879 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:6a538d9be1158a6e3e2cd218025b8dd1 a void:Dataset ;
+    void:property rdfs:isDefinedBy ;
+    void:triples 78 ;
+    sbm:classRelation :1c64fa9faab79a60440a3e79c78a2a4c,
+        :3b0c368370cc10a2bc528697d1625959,
+        :5af7e964fdcdce287be711f756964f67,
+        :ebbf2d329197e328e4d0608e209d8303 .
+
+:6ae51fbf02fa47996e9d28774b8cf10f a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#rank> ;
+    void:triples 94118152 ;
+    sbm:classRelation :c2abca75dfbad3937ef5f44bf08a4430 .
+
+:70ba2fb831ef833bbe73b56fd26db7fa a sbm:ClassRelation ;
+    void:triples 600367585 ;
+    sbm:objectClass <http://purl.jp/bio/10/brso/BiologicalResource> ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#GenotypeCall> .
+
+:73880dda260e9595b80314bcf0dddfa5 a sbm:ClassRelation ;
+    void:triples 129406435 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:747fde26d18093dd279a2f4b5d4b85cf a sbm:ClassRelation ;
+    void:triples 39 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoFieldDefinition> .
+
+:74913688e509fd311224bb518d29068a a sbm:ClassRelation ;
+    void:triples 131856375 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:754c0a18b30195f8a19e8d92fb27d130 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#variant_class> ;
+    void:triples 214154548 ;
+    sbm:classRelation :8364885d604575c19a95674ec016ca0e .
+
+:76bd3f98c08d12eb439c0a019f32595a a sbm:ClassRelation ;
+    void:triples 158140424 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:77041d437f4f9c1a90bf7667a1dbd5d9 a sbm:ClassRelation ;
+    void:triples 1725132 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:78893bda600955f13f938194d3431c6f a sbm:ClassRelation ;
+    void:triples 56068654 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:7c061480a7b4349738389d32b8a5fa93 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:7c7d6b213615f31f813c4368b0bdb812 a sbm:ClassRelation ;
+    void:triples 131856375 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:80759b3d093e0a9406e19a45f3ab9849 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass rdf:Property .
+
+:8155fae44dc4c92f11f80d9aed4fe932 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#has_info_field> ;
+    void:triples 293355 ;
+    sbm:classRelation :c398b55b85ddaeeb06014af0d16264d1,
+        :eee12d1c9ff5a008aa6127262993f685 .
+
+:81635a120c59bacba74c63878b33d0a5 a void:Dataset ;
+    void:class <http://genome-variation.org/resource/vcf#FormatFieldDefinition> ;
+    void:entities 16 .
+
+:8364885d604575c19a95674ec016ca0e a sbm:ClassRelation ;
+    void:triples 214154548 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:84874178b8cfc39c079f368a8e9d7cd5 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#feature_type> ;
+    void:triples 157702887 ;
+    sbm:classRelation :4a4c1b98f850a720bed125fa6a675467 .
+
+:84fb4984fb9468b2c02e0447aaefc2c9 a sbm:ClassRelation ;
+    void:triples 50 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:8ccf4fce5a989bd418c9426a46f87093 a sbm:ClassRelation ;
+    void:triples 55721837 ;
+    sbm:objectClass <http://genome-variation.org/resource/vcf#GenotypeCall> ;
+    sbm:subjectClass <http://genome-variation.org/resource#Variation> .
+
+:8d61cac293568097a6309f5682bba686 a sbm:ClassRelation ;
+    void:triples 169744691 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:908e6d0fafd9d05bb9bc0f6695ceccb2 a sbm:ClassRelation ;
+    void:triples 80940625 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:928f201bd23f8ad4e1653ae1bcf9f672 a void:Dataset ;
+    void:class <http://genome-variation.org/resource/snpeff#Annotation> ;
+    void:entities 157702888 .
+
+:949d19f75152e55cc1b4903737c25d85 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#distance> ;
+    void:triples 56068654 ;
+    sbm:classRelation :78893bda600955f13f938194d3431c6f .
+
+:978ee386591236e5fdc89341fa6a2eb9 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 488775033 ;
+    sbm:classRelation :2777c9e0ae72dd4c4d4d3dda534b0837,
+        :3117091675ae86c1aab6f5032b1f5593,
+        :35631e83fb49573d70966b6133ed0cff,
+        :3b8978760601649e29d0cb0ce74cc08c,
+        :3d3d329abcec145c2eaedb1a5952f0dd,
+        :4703b8a034e71bb71c7feee3e31327a6,
+        :e423fea777979d92d45504958bc44d9e,
+        :f33cce82866eec0df716df1809ba8169 .
+
+:979ee8e2c620a9b265e854c73aab3748 a sbm:ClassRelation ;
+    void:triples 155503698 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:97d98b0c83b3b186f8da297a981f54b8 a sbm:ClassRelation ;
+    void:triples 157841699 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:99baa89d5b1e4de18b954bc60f8dffde a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#allele> ;
+    void:triples 157702888 ;
+    sbm:classRelation :e490abac08ee2788a8a37a0c4d4b03a1 .
+
+:9a13674d24f72058d1f0c190b56ff6c1 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#normalized_consequence_label> ;
+    void:triples 157841699 ;
+    sbm:classRelation :97d98b0c83b3b186f8da297a981f54b8 .
+
+:9b11e26067cb2222518c45af44b62084 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#gene_name> ;
+    void:triples 157702887 ;
+    sbm:classRelation :cbc9338e541fb29c3db94c225b0c175b .
+
+:9bd1ee9b506853fafc6f102e2aefabce a sbm:ClassRelation ;
+    void:triples 7313 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoField> .
+
+:9c7b711202f43006863f352138063f7a a sbm:ClassRelation ;
+    void:triples 157702888 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:9d56be31df4283d3b3196ffd725469ac a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    void:entities 169744691 .
+
+:9da7b2b7821a0155526eb4326a8564df a void:Dataset ;
+    void:property rdf:value ;
+    void:triples 293355 ;
+    sbm:classRelation :1ff9f51919bec835125b08da547e1241,
+        :9bd1ee9b506853fafc6f102e2aefabce .
+
+:9f2a62dd779eecff5e9800e1854bd9db a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#symbol_source> ;
+    void:triples 220580633 ;
+    sbm:classRelation :3baa000ae2dd7535ee08e899b0bab585 .
+
+:a17346d0ef60a02b11b8a32a2294ffb9 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#allele> ;
+    void:triples 278831395 ;
+    sbm:classRelation :3345af47fd06d6b2ffcd278d8e10018d .
+
+:a1e0039500ec49466c45e01edc5e481f a sbm:ClassRelation ;
+    void:triples 22991932 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#GenotypeCall> .
+
+:a3ab9d4172afdaeb24ca78a4a1d0153a a sbm:ClassRelation ;
+    void:triples 19381762 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:a4ea61bdff44d289a5108fafda8a7844 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#sample_read_depth> ;
+    void:triples 409521720 ;
+    sbm:classRelation :fd736b828e30341fe9621a352e5e0c21 .
+
+:a6227ae7317db58ddecc9185d779b58a a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 42 ;
+    sbm:classRelation :25e9d10147dd4963442c90027814b243,
+        :d24449e75ab2eef0e38e4100adce6213,
+        :da8fb55c89309ef57ca1b108c593d814,
+        :f9172e55fb4fbe76c968a366eae66157 .
+
+:a7875fd85c1e1d71197103f1003bd6fc a sbm:ClassRelation ;
+    void:triples 230676133 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:a8db0ee5e3aaea49a3925e2bada6de43 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#feature_type> ;
+    void:triples 230676133 ;
+    sbm:classRelation :a7875fd85c1e1d71197103f1003bd6fc .
+
+:ab980faeaaeec8b7744daddbb5db4b27 a sbm:ClassRelation ;
+    void:triples 157702887 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:ac97d3773ebcd8ca108b38274ffa347a a sbm:ClassRelation ;
+    void:triples 22991932 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#GenotypeCall> .
+
+:acb3ee7a2f714989eca78339d07d5a2c a void:Dataset ;
+    void:property <http://genome-variation.org/resource#ref> ;
+    void:triples 146097368 ;
+    sbm:classRelation :74913688e509fd311224bb518d29068a,
+        :acc787fc5e4fc6a95145a5629c830bd1 .
+
+:acc787fc5e4fc6a95145a5629c830bd1 a sbm:ClassRelation ;
+    void:triples 14265786 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource#Variation> .
+
+:adfbf614c270faa8ae5088b90ca9c80f a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#amino_acids> ;
+    void:triples 1725132 ;
+    sbm:classRelation :77041d437f4f9c1a90bf7667a1dbd5d9 .
+
+:ae761441e0940c9b2c979492b9ee0ec0 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#ad_ref> ;
+    void:triples 400006150 ;
+    sbm:classRelation :bdcf6f88ad5fcbafcd0d4a983c3e2b90 .
+
+:af37b19ab529c86a2c5cf35d3713ce61 a sbm:ClassRelation ;
+    void:triples 14265786 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource#Variation> .
+
+:b031e09824cefaeff9d3121602600d81 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#impact> ;
+    void:triples 278831395 ;
+    sbm:classRelation :e72ea35e0262b6d77a1ea154f206b27b .
+
+:b588e0cc103d63b6d89e5ca0c7f0ca39 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#symbol> ;
+    void:triples 220580633 ;
+    sbm:classRelation :d24a202ff63dd069c7d602659ffc15cc .
+
+:b62c80e795ea6406c7d2a229d3e37018 a sbm:ClassRelation ;
+    void:triples 278831395 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:b6bab1ef8790da20f323de9a29df40d6 a sbm:ClassRelation ;
+    void:triples 600725802 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#GenotypeCall> .
+
+:b6ee51f28d804ecaf16dca09e2f91d00 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#ad_alt> ;
+    void:triples 409356871 ;
+    sbm:classRelation :bd124f723870ad01f082f5bda2f07ba9 .
+
+:b7e0ff74b56fd3ce12ce331f94af5a4d a sbm:ClassRelation ;
+    void:triples 39729505 ;
+    sbm:objectClass <http://genome-variation.org/resource/snpeff#Annotation> ;
+    sbm:subjectClass <http://genome-variation.org/resource#Variation> .
+
+:ba528df74b67916b7f9838063ca990e6 a sbm:ClassRelation ;
+    void:triples 45741 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:ba697095a7fe7ccc65a701bf971d5c25 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#location> ;
+    void:triples 169744691 ;
+    sbm:classRelation :3f2a5aa28e4b774d7f3ef8c24d4e40a1,
+        :979ee8e2c620a9b265e854c73aab3748 .
+
+:bbb41a05e11819af461e799bd21b120a a void:Dataset ;
+    void:property <http://med2rdf.org/ontology/med2rdf#sample> ;
+    void:triples 600367585 ;
+    sbm:classRelation :70ba2fb831ef833bbe73b56fd26db7fa .
+
+:bbc891a1be964768d34050c819de269b a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:bd124f723870ad01f082f5bda2f07ba9 a sbm:ClassRelation ;
+    void:triples 409356871 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#GenotypeCall> .
+
+:bdcf6f88ad5fcbafcd0d4a983c3e2b90 a sbm:ClassRelation ;
+    void:triples 400006150 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#GenotypeCall> .
+
+:bff81a33ba0834f2a0f0e3f1944e4105 a void:Dataset ;
+    void:class <http://genome-variation.org/resource/vcf#InfoField> ;
+    void:entities 293355 .
+
+:c1b8364d2114dab0d4ea7e8eab32ae71 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 6 .
+
+:c2abca75dfbad3937ef5f44bf08a4430 a sbm:ClassRelation ;
+    void:triples 94118152 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:c2ddf826e39b13ec4955c85167300469 a sbm:ClassRelation ;
+    void:triples 39 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoFieldDefinition> .
+
+:c31f978ec7fc2bf54a268f8ff2600082 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#hgvsp> ;
+    void:triples 663111 ;
+    sbm:classRelation :fe0fe9636d60efb6e78ce5202f2f51c8 .
+
+:c398b55b85ddaeeb06014af0d16264d1 a sbm:ClassRelation ;
+    void:triples 225356 ;
+    sbm:objectClass <http://genome-variation.org/resource/vcf#InfoField> ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:c61c6d78c9e5fc57f3da24ad95297b41 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 8 .
+
+:c746ebfc03254803259eb92c1bc11368 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#errors_warnings_info> ;
+    void:triples 19381762 ;
+    sbm:classRelation :a3ab9d4172afdaeb24ca78a4a1d0153a .
+
+:c80ef32a789f3eb68b92f2f0b05361dc a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#protein_position> ;
+    void:triples 1725132 ;
+    sbm:classRelation :2cbad5f64b34e1f314801af851e77e26 .
+
+:c90c739e20cce26ac09205c365c02a0a a sbm:ClassRelation ;
+    void:triples 230676133 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:ca71c67cf9079b6c65db6cd87a66bbb2 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#cds_position_length> ;
+    void:triples 663141 ;
+    sbm:classRelation :48ad6c9de3f9595f906ce7605f43f241 .
+
+:cbc9338e541fb29c3db94c225b0c175b a sbm:ClassRelation ;
+    void:triples 157702887 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d24449e75ab2eef0e38e4100adce6213 a sbm:ClassRelation ;
+    void:triples 7 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:d24a202ff63dd069c7d602659ffc15cc a sbm:ClassRelation ;
+    void:triples 220580633 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:d279e506c8cad73d528b0657df3434d5 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#has_annotation> ;
+    void:triples 157702888 ;
+    sbm:classRelation :614e69acbc58769f262602d8fad1ddb2,
+        :b7e0ff74b56fd3ce12ce331f94af5a4d .
+
+:d3d7a0971b63ae768b88e17a421c2cb0 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#phased_genotype> ;
+    void:triples 22991932 ;
+    sbm:classRelation :ac97d3773ebcd8ca108b38274ffa347a .
+
+:d59ac1090721039724e7093883bf3675 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#has_consequence> ;
+    void:triples 278831395 ;
+    sbm:classRelation :0d2622d940c407647850a4c5089bcb8b,
+        :11586cdead00549ac90a176e884375d1 .
+
+:d74a1e4887a5ca0e5bc807acc8eeeee9 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#FormatFieldDefinition> .
+
+:d844cb3b8f41c13ec0fb6f06e12e6474 a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 60 .
+
+:d8479566227b61530e950c944f6ebefa a void:Dataset ;
+    void:property <http://genome-variation.org/resource#alt> ;
+    void:triples 146097368 ;
+    sbm:classRelation :4baac4d36ab0c4d02f3af23e69438cc1,
+        :af37b19ab529c86a2c5cf35d3713ce61 .
+
+:da8fb55c89309ef57ca1b108c593d814 a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:dbb032a6bc0a09c51f477da01dd6a9b7 a void:Dataset ;
+    void:class <http://genome-variation.org/resource#Variation> ;
+    void:entities 14265786 .
+
+:dd82bf3e4e79c002c6ea26a2dab6fc06 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#cdna_position_length> ;
+    void:triples 663101 ;
+    sbm:classRelation :028c298a37952cd47612d5413e2281b0 .
+
+:de262c2b63aeb297727e84b5610fa57d a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#consequence_label> ;
+    void:triples 330893879 ;
+    sbm:classRelation :69db62443a735fb90f54a062e18827c6 .
+
+:de47f3a6087d32b6641ecf3da8ed3ca8 a sbm:ClassRelation ;
+    void:triples 14265786 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource#Variation> .
+
+:e29cd47660d5670b21cb3fd3e04ee29d a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 59 ;
+    sbm:classRelation :c2ddf826e39b13ec4955c85167300469,
+        :d74a1e4887a5ca0e5bc807acc8eeeee9,
+        :f22fc9ad54637ca236da665eda246480 .
+
+:e2ce826348fc5450f682a361061ce4a1 a sbm:ClassRelation ;
+    void:triples 544801684 ;
+    sbm:objectClass <http://genome-variation.org/resource/vcf#GenotypeCall> ;
+    sbm:subjectClass <http://genome-variation.org/resource#SNV> .
+
+:e423fea777979d92d45504958bc44d9e a sbm:ClassRelation ;
+    void:triples 157881010 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:e490abac08ee2788a8a37a0c4d4b03a1 a sbm:ClassRelation ;
+    void:triples 157702888 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:e60a1d57fcfd8fc59a7d714ca6916156 a sbm:ClassRelation ;
+    void:triples 1725132 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:e72ea35e0262b6d77a1ea154f206b27b a sbm:ClassRelation ;
+    void:triples 278831395 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:e83e6f1b0e24f5021f151375eb143d0b a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 4 .
+
+:e910d58928290ebd7da3f8fb9f490367 a sbm:ClassRelation ;
+    void:triples 7041705 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vep#ConsequenceAnnotation> .
+
+:ebbf2d329197e328e4d0608e209d8303 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass rdf:Property .
+
+:eee12d1c9ff5a008aa6127262993f685 a sbm:ClassRelation ;
+    void:triples 68113 ;
+    sbm:objectClass <http://genome-variation.org/resource/vcf#InfoField> ;
+    sbm:subjectClass <http://genome-variation.org/resource#Variation> .
+
+:eff11de119b7963450c7d6dbcf1cce64 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#id> ;
+    void:triples 55 ;
+    sbm:classRelation :1a3201f4d7013642ec3da8c705534296,
+        :1e427a7d6e25e27bc33b4863d460fc70 .
+
+:effda43b2785deee97097545f02daa3c a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vep#biotype> ;
+    void:triples 230676133 ;
+    sbm:classRelation :c90c739e20cce26ac09205c365c02a0a .
+
+:f22fc9ad54637ca236da665eda246480 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:f2d8dcf4c8fa14104fbca9983542a815 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/vcf#info_key> ;
+    void:triples 293355 ;
+    sbm:classRelation :333b8a35c1d545ce268d2e308a56452d .
+
+:f33cce82866eec0df716df1809ba8169 a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:f4e5b4e0d4ccfda8f889893faa11a897 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#FormatFieldDefinition> .
+
+:f9172e55fb4fbe76c968a366eae66157 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:f9478fc7bf7f7a51ee5a66dcadae98f5 a void:Dataset ;
+    void:class <http://genome-variation.org/resource#SNV> ;
+    void:entities 131856375 .
+
+:fb35e4d1fe2ca603a131c9cce95463c7 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#gene_id> ;
+    void:triples 157702887 ;
+    sbm:classRelation :6029f90fbcd6958f0764d7a522a92e54 .
+
+:fd70b13054f49e37ccd43bd567ff2b54 a sbm:ClassRelation ;
+    void:triples 293355 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#InfoField> .
+
+:fd736b828e30341fe9621a352e5e0c21 a sbm:ClassRelation ;
+    void:triples 409521720 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://genome-variation.org/resource/vcf#GenotypeCall> .
+
+:fe0fe9636d60efb6e78ce5202f2f51c8 a sbm:ClassRelation ;
+    void:triples 663111 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:fe4d8e5222a398d252eb2216df3e932f a void:Dataset ;
+    void:property <http://genome-variation.org/resource/snpeff#aa_position_length> ;
+    void:triples 663141 ;
+    sbm:classRelation :21cde620549052289cb392f1dae15d38 .
+
+:ffb7d0eaf6fad10f6dcbfd358756a77e a sbm:ClassRelation ;
+    void:triples 157702888 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/snpeff#Annotation> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :1d0728dcd52e7650e1ba40c4c93e81b1 .
+
+:sparql-default-graph a sd:Graph .
+
+:1d0728dcd52e7650e1ba40c4c93e81b1 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :1464ee164270faa85f8f0521396311c2,
+        :177b2bf82e7693504f2098e31f6d6157,
+        :1dc3c03755c315109401c50d0799b73f,
+        :295430a041d94f823ffcc8e432a550fa,
+        :2da087beb1e1da8db7a92d85c0011766,
+        :81635a120c59bacba74c63878b33d0a5,
+        :928f201bd23f8ad4e1653ae1bcf9f672,
+        :9d56be31df4283d3b3196ffd725469ac,
+        :bff81a33ba0834f2a0f0e3f1944e4105,
+        :c1b8364d2114dab0d4ea7e8eab32ae71,
+        :c61c6d78c9e5fc57f3da24ad95297b41,
+        :d844cb3b8f41c13ec0fb6f06e12e6474,
+        :dbb032a6bc0a09c51f477da01dd6a9b7,
+        :e83e6f1b0e24f5021f151375eb143d0b,
+        :f9478fc7bf7f7a51ee5a66dcadae98f5 ;
+    void:classes 15 ;
+    void:distinctObjects 1474488946 ;
+    void:distinctSubjects 1405915030 ;
+    void:properties 70 ;
+    void:propertyPartition :051967dc69c6967835ae74f13d9d9726,
+        :0704a6d0d60ee0343f46df8030f553f9,
+        :09a6fe5063d4aa9808c34fd21b86844d,
+        :0bb918135834003abe16848193c2bfb8,
+        :0e51087f6b2a9132b79eed913ed32c93,
+        :1143d56ff71df1f7ecb93657bcd1c26e,
+        :124274a032d6063a30fb8f67b998a051,
+        :12739f501b5c4114a8c53ee2d8db1e80,
+        :1d806497dbaa26260dbd654ab0358c8b,
+        :1e1ee7965d0a155a7d1afcd71a5229f4,
+        :215e90df8adad6899d052bd8f0cc796c,
+        :275ecc59aecbf9ef53b9cb763c69127f,
+        :2a0637853142914aa955823f10d85371,
+        :2b1b800288c7741722a6378b16864ead,
+        :300681a208358923fae16ccb2ba43b55,
+        :3244dfdac04c9606bec1bd2a8d6aaf71,
+        :335b985d0220250f6abefe229cc43c90,
+        :3a352e17bbc6f35e4af901bffaadbd6a,
+        :3d45a8b20c3208a6fd0a333b0f448d9e,
+        :42da0141531de8b7193999b5f2f502b5,
+        :433ff213659a2ac0e7f75f27dd1a6806,
+        :4aec4fde24fc12676e2858edf1dffdb1,
+        :4d5d5c2965bc9e813d4343c4509b44a0,
+        :4e155e52966b70a603099ba04afbe98d,
+        :508c459629ad4907f26f3383dd8b92ab,
+        :51ffff511babd6e9cfc3ff66979974a9,
+        :595f071e61e7305997614e93052abb02,
+        :5e17c152db95e57241f7c17b46dc2ab7,
+        :63eec29977f0d55b6525de4a08cbc268,
+        :6671456cbd2fae968e414d35c2a5a421,
+        :6a538d9be1158a6e3e2cd218025b8dd1,
+        :6ae51fbf02fa47996e9d28774b8cf10f,
+        :754c0a18b30195f8a19e8d92fb27d130,
+        :8155fae44dc4c92f11f80d9aed4fe932,
+        :84874178b8cfc39c079f368a8e9d7cd5,
+        :949d19f75152e55cc1b4903737c25d85,
+        :978ee386591236e5fdc89341fa6a2eb9,
+        :99baa89d5b1e4de18b954bc60f8dffde,
+        :9a13674d24f72058d1f0c190b56ff6c1,
+        :9b11e26067cb2222518c45af44b62084,
+        :9da7b2b7821a0155526eb4326a8564df,
+        :9f2a62dd779eecff5e9800e1854bd9db,
+        :a17346d0ef60a02b11b8a32a2294ffb9,
+        :a4ea61bdff44d289a5108fafda8a7844,
+        :a6227ae7317db58ddecc9185d779b58a,
+        :a8db0ee5e3aaea49a3925e2bada6de43,
+        :acb3ee7a2f714989eca78339d07d5a2c,
+        :adfbf614c270faa8ae5088b90ca9c80f,
+        :ae761441e0940c9b2c979492b9ee0ec0,
+        :b031e09824cefaeff9d3121602600d81,
+        :b588e0cc103d63b6d89e5ca0c7f0ca39,
+        :b6ee51f28d804ecaf16dca09e2f91d00,
+        :ba697095a7fe7ccc65a701bf971d5c25,
+        :bbb41a05e11819af461e799bd21b120a,
+        :c31f978ec7fc2bf54a268f8ff2600082,
+        :c746ebfc03254803259eb92c1bc11368,
+        :c80ef32a789f3eb68b92f2f0b05361dc,
+        :ca71c67cf9079b6c65db6cd87a66bbb2,
+        :d279e506c8cad73d528b0657df3434d5,
+        :d3d7a0971b63ae768b88e17a421c2cb0,
+        :d59ac1090721039724e7093883bf3675,
+        :d8479566227b61530e950c944f6ebefa,
+        :dd82bf3e4e79c002c6ea26a2dab6fc06,
+        :de262c2b63aeb297727e84b5610fa57d,
+        :e29cd47660d5670b21cb3fd3e04ee29d,
+        :eff11de119b7963450c7d6dbcf1cce64,
+        :effda43b2785deee97097545f02daa3c,
+        :f2d8dcf4c8fa14104fbca9983542a815,
+        :fb35e4d1fe2ca603a131c9cce95463c7,
+        :fe4d8e5222a398d252eb2216df3e932f ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 12376862684 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :1d0728dcd52e7650e1ba40c4c93e81b1 ;
+    sd:name <http://rdfportal.org/dataset/mogplus> .
+

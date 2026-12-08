@@ -1,0 +1,147 @@
+- Glycoprotein:
+  - a: ns1:Glycoprotein
+  - ns1:has_glycan_epitope:
+    - glycoprotein_ns1_has_glycan_epitope: GlycanEpitope
+  - rdfs:label:
+    - glycoprotein_rdfs_label: string # xsd:string
+- Statement:
+  - a: rdf:Statement
+  - rdf:object:
+    - statement_rdf_object:
+      - CellLine
+      - ns3:Taxon
+      - ns2:Elisa_ria
+      - Receptor
+      - ns2:Histochemistry
+      - ns2:Immunoblot
+      - Glycoprotein
+      - Tissue
+      - ns2:Flow_cytometry
+      - ns2:Immunoprecipitation
+      - Glycolipid
+      - string # xsd:string
+  - rdf:subject:
+    - statement_rdf_subject:
+      - Antibody
+      - GlycanEpitope
+- GlycanEpitope:
+  - a: ns1:Glycan_epitope
+  - ns2:organism:
+    - glycan_epitope_ns2_organism: ns3:Taxon
+  - dcterms:isPartOf:
+    - glycan_epitope_dcterms_is_part_of:
+      - Glycoprotein
+      - Glycolipid
+  - ns1:has_glycosequence:
+    - glycan_epitope_ns1_has_glycosequence: Glycosequence
+  - ns1:catalized_by:
+    - glycan_epitope_ns1_catalized_by: Reaction
+  - ns2:has_antibody:
+    - glycan_epitope_ns2_has_antibody: Antibody
+  - ns2:has_affinity_to:
+    - glycan_epitope_ns2_has_affinity_to: Receptor
+  - ns2:tissue:
+    - glycan_epitope_ns2_tissue: Tissue
+  - ns1:has_resource_entry:
+    - glycan_epitope_ns1_has_resource_entry: ResourceEntry
+  - ns2:found_in:
+    - glycan_epitope_ns2_found_in: CellLine
+  - ns2:development_change:
+    - glycan_epitope_ns2_development_change: string # xsd:string
+  - rdfs:label:
+    - glycan_epitope_rdfs_label: string # xsd:string
+  - skos:altLabel:
+    - glycan_epitope_skos_alt_label: string # xsd:string
+  - dcterms:identifier:
+    - glycan_epitope_dcterms_identifier: string # xsd:string
+- Antibody:
+  - a: ns1:Antibody
+  - ns2:application:
+    - antibody_ns2_application:
+      - ns2:Elisa_ria
+      - ns2:Flow_cytometry
+      - ns2:Immunoprecipitation
+      - ns2:Immunoblot
+      - ns2:Histochemistry
+  - ns2:has_affinity_to:
+    - antibody_ns2_has_affinity_to: GlycanEpitope
+  - ns2:organism:
+    - antibody_ns2_organism: string # xsd:string
+  - dcterms:identifier:
+    - antibody_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - antibody_rdfs_label: string # xsd:string
+- Reaction:
+  - a: ns1:Reaction
+  - ns1:has_enzyme:
+    - reaction_ns1_has_enzyme: Enzyme
+- Enzyme:
+  - a: ns1:Enzyme
+  - ns2:has_reaction:
+    - enzyme_ns2_has_reaction: Reaction
+  - ns2:has_EC_number:
+    - enzyme_ns2_has_ec_number: EcNumber
+  - dcterms:description:
+    - enzyme_dcterms_description: string # xsd:string
+  - rdfs:label:
+    - enzyme_rdfs_label: string # xsd:string
+- Glycolipid:
+  - a: ns1:Glycolipid
+  - ns1:has_glycan_epitope:
+    - glycolipid_ns1_has_glycan_epitope: GlycanEpitope
+  - rdfs:label:
+    - glycolipid_rdfs_label: string # xsd:string
+  - ns1:has_sequence:
+    - glycolipid_ns1_has_sequence: ns1:carbohydrate_format_glycoepitope
+  - skos:altLabel:
+    - glycolipid_skos_alt_label: string # xsd:string
+- Glycosequence:
+  - a: ns1:Glycosequence
+  - ns1:has_sequence:
+    - glycosequence_ns1_has_sequence: string # xsd:string
+- Tissue:
+  - a: ns3:Tissue
+  - rdfs:label:
+    - tissue_rdfs_label: string # xsd:string
+- EcNumber:
+  - a: ns2:Ec_number
+  - dcterms:identifier:
+    - ec_number_dcterms_identifier: string # xsd:string
+- ResourceEntry:
+  - a: ns1:Resource_entry
+  - dcterms:identifier:
+    - resource_entry_dcterms_identifier: string # xsd:string
+- Receptor:
+  - a: ns2:Receptor
+  - rdfs:label:
+    - receptor_rdfs_label: string # xsd:string
+- CellLine:
+  - a: ns2:Cell_line
+  - rdfs:label:
+    - cell_line_rdfs_label: string # xsd:string
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - rdfs:domain:
+    - datatype_property_rdfs_domain: Class
+  - rdfs:comment:
+    - datatype_property_rdfs_comment: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - rdfs:comment:
+    - object_property_rdfs_comment: string # xsd:string
+- Class:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of: Class
+  - rdfs:comment:
+    - class_rdfs_comment: string # xsd:string
+- FunctionalProperty:
+  - a: owl:FunctionalProperty
+  - rdfs:domain:
+    - functional_property_rdfs_domain: Class
+  - rdfs:comment:
+    - functional_property_rdfs_comment: string # xsd:string

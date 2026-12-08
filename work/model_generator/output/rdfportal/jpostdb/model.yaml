@@ -1,0 +1,829 @@
+- Protein:
+  - a: ns1:Protein
+  - ns1:hasLeadingProtein:
+    - protein_ns1_has_leading_protein:
+      - RepresentativeIsoform
+      - MS1002401
+      - Protein
+      - MS1001591
+  - ns2:SIO_000216:
+    - protein_ns2_sio_000216:
+      - MS1002153
+      - MS1001097
+  - ns1:hasIsoform:
+    - protein_ns1_has_isoform:
+      - ProteinIsoform
+      - RepresentativeIsoform
+  - ns1:hasPeptideEvidence:
+    - protein_ns1_has_peptide_evidence: PeptideEvidence
+  - ns1:inProteinGroup:
+    - protein_ns1_in_protein_group: ns1:ProteinGroup
+  - dcterms:identifier:
+    - protein_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - protein_rdfs_label: string # xsd:string
+- PeptideSpectrumMatch:
+  - a: ns1:PeptideSpectrumMatch
+  - ns2:SIO_000216:
+    - peptide_spectrum_match_ns2_sio_000216:
+      - MS1001331
+      - MS1001172
+      - MS1002252
+      - MS1001901
+      - MS1002338
+      - CalculatedMassToCharge
+      - MS1001330
+      - MS1000041
+      - MS1002257
+      - ExperimentalMassToCharge
+      - UniScore
+      - MS1001171
+      - MS1000894
+  - ns1:hasSpectrum:
+    - peptide_spectrum_match_ns1_has_spectrum: Spectrum
+  - ns1:hasModification:
+    - peptide_spectrum_match_ns1_has_modification:
+      - UNIMOD28
+      - Modification
+      - UNIMOD897
+      - UNIMOD737
+      - UNIMOD4
+      - UNIMOD121
+      - UNIMOD2016
+      - UNIMOD188
+      - UNIMOD259
+      - UNIMOD35
+      - UNIMOD39
+      - UNIMOD5
+      - UNIMOD267
+      - UNIMOD21
+      - UNIMOD510
+      - UNIMOD1031
+      - UNIMOD7
+      - UNIMOD481
+      - AmbiguousModification
+      - UNIMOD730
+      - UNIMOD214
+      - UNIMOD27
+      - UNIMOD739
+  - dcterms:identifier:
+    - peptide_spectrum_match_dcterms_identifier: string # xsd:string
+- SharedPeptideAtMsLevel:
+  - a: ns1:SharedPeptideAtMsLevel
+  - ns1:hasIndistinguishablePeptide:
+    - shared_peptide_at_ms_level_ns1_has_indistinguishable_peptide:
+      - UniquePeptide
+      - SharedPeptideAtMsLevel
+      - SharedPeptide
+      - Peptide
+  - ns2:SIO_000216:
+    - shared_peptide_at_ms_level_ns2_sio_000216:
+      - MS1001364
+      - NumOfPsms
+      - UniScore
+  - ns1:hasSequence:
+    - shared_peptide_at_ms_level_ns1_has_sequence: MS1001344
+  - ns1:hasPsm:
+    - shared_peptide_at_ms_level_ns1_has_psm: PeptideSpectrumMatch
+  - dcterms:identifier:
+    - shared_peptide_at_ms_level_dcterms_identifier: string # xsd:string
+- UniquePeptide:
+  - a: ns1:UniquePeptide
+  - ns1:hasIndistinguishablePeptide:
+    - unique_peptide_ns1_has_indistinguishable_peptide:
+      - SharedPeptideAtMsLevel
+      - SharedPeptide
+      - UniquePeptide
+      - Peptide
+  - ns2:SIO_000216:
+    - unique_peptide_ns2_sio_000216:
+      - NumOfPsms
+      - MS1001364
+      - UniScore
+  - ns1:hasSequence:
+    - unique_peptide_ns1_has_sequence: MS1001344
+  - ns1:hasPsm:
+    - unique_peptide_ns1_has_psm: PeptideSpectrumMatch
+  - dcterms:identifier:
+    - unique_peptide_dcterms_identifier: string # xsd:string
+- ExactPosition:
+  - a: ns4:ExactPosition
+  - ns4:reference:
+    - exact_position_ns4_reference:
+      - ProteinIsoform
+      - SharedPeptideAtMsLevel
+      - UniquePeptide
+      - MS1002401
+      - Peptide
+      - UniquePeptideAtMsLevel
+      - Protein
+      - MS1001595
+      - SharedPeptide
+      - MS1001597
+      - RepresentativeIsoform
+      - MS1001591
+      - MS1001599
+  - ns4:position:
+    - exact_position_ns4_position: 12345  # xsd:integer
+  - ns1:modificationSite:
+    - exact_position_ns1_modification_site: string # xsd:string
+- Dataset:
+  - a: ns1:Dataset
+  - ns1:hasProfile:
+    - dataset_ns1_has_profile: Profile
+  - ns2:SIO_000216:
+    - dataset_ns2_sio_000216:
+      - NumOfSpectra
+      - NumOfProteinsWithUniquePeptide
+      - NumOfPeptides
+      - NumOfMatchedProteins
+      - NumOfRawData
+      - NumOfLeadingProteins
+      - NumOfPsms
+  - ns1:hasProtein:
+    - dataset_ns1_has_protein:
+      - MS1001597
+      - MS1001599
+      - MS1001591
+      - MS1002401
+      - Protein
+      - MS1001595
+      - RepresentativeIsoform
+  - ns1:hasPeptide:
+    - dataset_ns1_has_peptide:
+      - SharedPeptideAtMsLevel
+      - UniquePeptideAtMsLevel
+      - Peptide
+      - UniquePeptide
+      - SharedPeptide
+  - dcterms:identifier:
+    - dataset_dcterms_identifier: string # xsd:string
+- UNIMOD739:
+  - a: ns3:UNIMOD_739
+  - ns4:location:
+    - unimod739_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod739_ns1_modification_site: string # xsd:string
+- Peptide:
+  - a: ns1:Peptide
+  - ns1:hasIndistinguishablePeptide:
+    - peptide_ns1_has_indistinguishable_peptide:
+      - SharedPeptide
+      - UniquePeptide
+      - Peptide
+      - SharedPeptideAtMsLevel
+  - ns1:hasPsm:
+    - peptide_ns1_has_psm: PeptideSpectrumMatch
+  - ns2:SIO_000216:
+    - peptide_ns2_sio_000216:
+      - MS1001364
+      - NumOfPsms
+      - UniScore
+  - ns1:hasSequence:
+    - peptide_ns1_has_sequence: MS1001344
+  - dcterms:identifier:
+    - peptide_dcterms_identifier: string # xsd:string
+- RepresentativeIsoform:
+  - a: ns1:RepresentativeIsoform
+  - ns1:inProteinGroup:
+    - representative_isoform_ns1_in_protein_group: ns1:ProteinGroup
+  - ns2:SIO_000216:
+    - representative_isoform_ns2_sio_000216:
+      - MS1002153
+      - MS1001097
+  - ns1:hasIsoform:
+    - representative_isoform_ns1_has_isoform:
+      - ProteinIsoform
+      - RepresentativeIsoform
+  - ns1:hasPeptideEvidence:
+    - representative_isoform_ns1_has_peptide_evidence: PeptideEvidence
+  - dcterms:identifier:
+    - representative_isoform_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - representative_isoform_rdfs_label: string # xsd:string
+- MS1001599:
+  - a: obo:MS_1001599
+  - ns2:SIO_000216:
+    - ms1001599_ns2_sio_000216:
+      - MS1001097
+      - MS1002153
+  - ns1:inProteinGroup:
+    - ms1001599_ns1_in_protein_group: ns1:ProteinGroup
+  - ns1:hasPeptideEvidence:
+    - ms1001599_ns1_has_peptide_evidence: PeptideEvidence
+  - ns1:hasIsoform:
+    - ms1001599_ns1_has_isoform: ProteinIsoform
+  - dcterms:identifier:
+    - ms1001599_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - ms1001599_rdfs_label: string # xsd:string
+- SharedPeptide:
+  - a: ns1:SharedPeptide
+  - ns2:SIO_000216:
+    - shared_peptide_ns2_sio_000216:
+      - NumOfPsms
+      - MS1001364
+      - UniScore
+  - ns1:hasIndistinguishablePeptide:
+    - shared_peptide_ns1_has_indistinguishable_peptide:
+      - SharedPeptideAtMsLevel
+      - Peptide
+      - UniquePeptide
+  - ns1:hasSequence:
+    - shared_peptide_ns1_has_sequence: MS1001344
+  - ns1:hasPsm:
+    - shared_peptide_ns1_has_psm: PeptideSpectrumMatch
+  - dcterms:identifier:
+    - shared_peptide_dcterms_identifier: string # xsd:string
+- Profile:
+  - a: ns1:Profile
+  - ns1:hasMsMode:
+    - profile_ns1_has_ms_mode: ns1:MsMode
+  - ns1:hasSample:
+    - profile_ns1_has_sample: ns1:Sample
+  - ns1:hasEnzymeAndModification:
+    - profile_ns1_has_enzyme_and_modification: EnzymeAndModification
+  - ns1:hasRawData:
+    - profile_ns1_has_raw_data: RawData
+- EnzymeAndModification:
+  - a: ns1:EnzymeAndModification
+  - ns1:fixedModification:
+    - enzyme_and_modification_ns1_fixed_modification:
+      - UNIMOD4
+      - UNIMOD737
+      - UNIMOD2016
+      - UNIMOD739
+      - UNIMOD730
+      - UNIMOD39
+      - UNIMOD214
+  - ns1:variableModification:
+    - enzyme_and_modification_ns1_variable_modification:
+      - UNIMOD1
+      - UNIMOD35
+      - UNIMOD267
+      - UNIMOD4
+      - UNIMOD21
+      - UNIMOD121
+      - UNIMOD897
+      - UNIMOD28
+      - UNIMOD27
+      - UNIMOD259
+      - UNIMOD188
+      - UNIMOD5
+      - UNIMOD1031
+      - UNIMOD36
+      - UNIMOD481
+      - UNIMOD510
+      - UNIMOD214
+      - UNIMOD7
+- MS1001597:
+  - a: obo:MS_1001597
+  - ns1:hasPeptideEvidence:
+    - ms1001597_ns1_has_peptide_evidence: PeptideEvidence
+  - ns1:hasIsoform:
+    - ms1001597_ns1_has_isoform: ProteinIsoform
+  - ns1:hasLeadingProtein:
+    - ms1001597_ns1_has_leading_protein:
+      - RepresentativeIsoform
+      - MS1002401
+      - MS1001591
+      - Protein
+  - ns2:SIO_000216:
+    - ms1001597_ns2_sio_000216:
+      - MS1002153
+      - MS1001097
+  - ns1:inProteinGroup:
+    - ms1001597_ns1_in_protein_group: ns1:ProteinGroup
+  - rdfs:label:
+    - ms1001597_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - ms1001597_dcterms_identifier: string # xsd:string
+- UNIMOD481:
+  - a: ns3:UNIMOD_481
+  - ns4:location:
+    - unimod481_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod481_ns1_modification_site: string # xsd:string
+- MS1002401:
+  - a: obo:MS_1002401
+  - ns1:hasPeptideEvidence:
+    - ms1002401_ns1_has_peptide_evidence: PeptideEvidence
+  - ns2:SIO_000216:
+    - ms1002401_ns2_sio_000216:
+      - MS1001097
+      - MS1002153
+  - ns1:hasIsoform:
+    - ms1002401_ns1_has_isoform:
+      - ProteinIsoform
+      - RepresentativeIsoform
+  - ns1:inProteinGroup:
+    - ms1002401_ns1_in_protein_group: ns1:ProteinGroup
+  - dcterms:identifier:
+    - ms1002401_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - ms1002401_rdfs_label: string # xsd:string
+- PeptideEvidence:
+  - a: ns1:PeptideEvidence
+  - ns1:hasPeptide:
+    - peptide_evidence_ns1_has_peptide:
+      - UniquePeptide
+      - UniquePeptideAtMsLevel
+      - SharedPeptideAtMsLevel
+      - SharedPeptide
+      - Peptide
+  - ns4:location:
+    - peptide_evidence_ns4_location: Region
+- OneOfPosition:
+  - a: ns4:OneOfPosition
+  - ns4:possiblePosition:
+    - one_of_position_ns4_possible_position: ExactPosition
+- UNIMOD7:
+  - a: ns3:UNIMOD_7
+  - ns4:location:
+    - unimod7_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod7_ns1_modification_site: string # xsd:string
+- UNIMOD267:
+  - a: ns3:UNIMOD_267
+  - ns4:location:
+    - unimod267_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod267_ns1_modification_site: string # xsd:string
+- UNIMOD737:
+  - a: ns3:UNIMOD_737
+  - ns4:location:
+    - unimod737_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod737_ns1_modification_site: string # xsd:string
+- Project:
+  - a: ns1:Project
+  - dcterms:contributor:
+    - project_dcterms_contributor:
+      - MS1002332
+      - MS1002037
+      - Person
+  - ns1:hasDataset:
+    - project_ns1_has_dataset: Dataset
+  - rdfs:label:
+    - project_rdfs_label: string # xsd:string
+  - dcterms:date:
+    - project_dcterms_date: 2000-01-01 # xsd:date
+  - dcterms:dateSubmitted:
+    - project_dcterms_date_submitted: 2000-01-01 # xsd:date
+  - dcterms:identifier:
+    - project_dcterms_identifier: string # xsd:string
+  - dcterms:title:
+    - project_dcterms_title: string # xsd:string
+  - dcterms:description:
+    - project_dcterms_description: string # xsd:string
+- UNIMOD510:
+  - a: ns3:UNIMOD_510
+  - ns4:location:
+    - unimod510_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod510_ns1_modification_site: string # xsd:string
+- UNIMOD21:
+  - a: ns3:UNIMOD_21
+  - ns4:location:
+    - unimod21_ns4_location:
+      - ExactPosition
+      - OneOfPosition
+  - ns1:modificationSite:
+    - unimod21_ns1_modification_site: string # xsd:string
+  - ns1:hasCorrespondingConfirmedSite:
+    - unimod21_ns1_has_corresponding_confirmed_site: true # xsd:boolean
+- ProteinIsoform:
+  - a: ns1:ProteinIsoform
+  - ns2:SIO_000216:
+    - protein_isoform_ns2_sio_000216:
+      - MS1001097
+      - MS1002153
+  - ns1:hasPeptideEvidence:
+    - protein_isoform_ns1_has_peptide_evidence: PeptideEvidence
+  - dcterms:identifier:
+    - protein_isoform_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - protein_isoform_rdfs_label: string # xsd:string
+- MS1001595:
+  - a: obo:MS_1001595
+  - ns2:SIO_000216:
+    - ms1001595_ns2_sio_000216:
+      - MS1001097
+      - MS1002153
+  - ns1:hasLeadingProtein:
+    - ms1001595_ns1_has_leading_protein:
+      - Protein
+      - MS1002401
+      - RepresentativeIsoform
+      - MS1001591
+  - ns1:inProteinGroup:
+    - ms1001595_ns1_in_protein_group: ns1:ProteinGroup
+  - ns1:hasIsoform:
+    - ms1001595_ns1_has_isoform: ProteinIsoform
+  - ns1:hasPeptideEvidence:
+    - ms1001595_ns1_has_peptide_evidence: PeptideEvidence
+  - dcterms:identifier:
+    - ms1001595_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - ms1001595_rdfs_label: string # xsd:string
+- Region:
+  - a: ns4:Region
+  - ns4:begin:
+    - region_ns4_begin: ExactPosition
+  - ns4:end:
+    - region_ns4_end: ExactPosition
+- UNIMOD35:
+  - a: ns3:UNIMOD_35
+  - ns4:location:
+    - unimod35_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod35_ns1_modification_site: string # xsd:string
+- MS1001591:
+  - a: obo:MS_1001591
+  - ns1:hasPeptideEvidence:
+    - ms1001591_ns1_has_peptide_evidence: PeptideEvidence
+  - ns1:hasIsoform:
+    - ms1001591_ns1_has_isoform:
+      - RepresentativeIsoform
+      - ProteinIsoform
+  - ns2:SIO_000216:
+    - ms1001591_ns2_sio_000216:
+      - MS1001097
+      - MS1002153
+  - ns1:inProteinGroup:
+    - ms1001591_ns1_in_protein_group: ns1:ProteinGroup
+  - rdfs:label:
+    - ms1001591_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - ms1001591_dcterms_identifier: string # xsd:string
+- UNIMOD27:
+  - a: ns3:UNIMOD_27
+  - ns4:location:
+    - unimod27_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod27_ns1_modification_site: string # xsd:string
+- UNIMOD259:
+  - a: ns3:UNIMOD_259
+  - ns4:location:
+    - unimod259_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod259_ns1_modification_site: string # xsd:string
+- UniquePeptideAtMsLevel:
+  - a: ns1:UniquePeptideAtMsLevel
+  - ns1:hasSequence:
+    - unique_peptide_at_ms_level_ns1_has_sequence: MS1001344
+  - ns2:SIO_000216:
+    - unique_peptide_at_ms_level_ns2_sio_000216:
+      - NumOfPsms
+      - UniScore
+      - MS1001364
+  - ns1:hasPsm:
+    - unique_peptide_at_ms_level_ns1_has_psm: PeptideSpectrumMatch
+  - dcterms:identifier:
+    - unique_peptide_at_ms_level_dcterms_identifier: string # xsd:string
+- UNIMOD1031:
+  - a: ns3:UNIMOD_1031
+  - ns4:location:
+    - unimod1031_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod1031_ns1_modification_site: string # xsd:string
+- UNIMOD2016:
+  - a: ns3:UNIMOD_2016
+  - ns4:location:
+    - unimod2016_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod2016_ns1_modification_site: string # xsd:string
+- UNIMOD730:
+  - a: ns3:UNIMOD_730
+  - ns4:location:
+    - unimod730_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod730_ns1_modification_site: string # xsd:string
+- Modification:
+  - a: ns1:Modification
+  - ns4:location:
+    - modification_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - modification_ns1_modification_site: string # xsd:string
+  - rdfs:label:
+    - modification_rdfs_label: string # xsd:string
+- AmbiguousModification:
+  - a: ns1:AmbiguousModification
+  - ns4:location:
+    - ambiguous_modification_ns4_location: OneOfPosition
+  - ns1:hasCorrespondingConfirmedSite:
+    - ambiguous_modification_ns1_has_corresponding_confirmed_site: true # xsd:boolean
+- UNIMOD188:
+  - a: ns3:UNIMOD_188
+  - ns4:location:
+    - unimod188_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod188_ns1_modification_site: string # xsd:string
+- UNIMOD28:
+  - a: ns3:UNIMOD_28
+  - ns4:location:
+    - unimod28_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod28_ns1_modification_site: string # xsd:string
+- UNIMOD39:
+  - a: ns3:UNIMOD_39
+  - ns4:location:
+    - unimod39_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod39_ns1_modification_site: string # xsd:string
+- UNIMOD121:
+  - a: ns3:UNIMOD_121
+  - ns4:location:
+    - unimod121_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod121_ns1_modification_site: string # xsd:string
+- Spectrum:
+  - a: ns1:Spectrum
+  - ns1:inRawData:
+    - spectrum_ns1_in_raw_data: RawData
+  - rdfs:label:
+    - spectrum_rdfs_label: string # xsd:string
+- UNIMOD897:
+  - a: ns3:UNIMOD_897
+  - ns4:location:
+    - unimod897_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod897_ns1_modification_site: string # xsd:string
+- UNIMOD5:
+  - a: ns3:UNIMOD_5
+  - ns4:location:
+    - unimod5_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod5_ns1_modification_site: string # xsd:string
+- UNIMOD214:
+  - a: ns3:UNIMOD_214
+  - ns4:location:
+    - unimod214_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod214_ns1_modification_site: string # xsd:string
+- UNIMOD4:
+  - a: ns3:UNIMOD_4
+  - ns4:location:
+    - unimod4_ns4_location: ExactPosition
+  - ns1:modificationSite:
+    - unimod4_ns1_modification_site: string # xsd:string
+- RawData:
+  - a: ns1:RawData
+  - rdfs:label:
+    - raw_data_rdfs_label: string # xsd:string
+- NumOfPsms:
+  - a: ns1:NumOfPsms
+  - ns2:SIO_000300:
+    - num_of_psms_ns2_sio_000300: 12345  # xsd:integer
+  - rdfs:label:
+    - num_of_psms_rdfs_label: string # xsd:string
+- MS1002153:
+  - a: obo:MS_1002153
+  - ns2:SIO_000300:
+    - ms1002153_ns2_sio_000300: 12345  # xsd:integer
+- UNIMOD36:
+  - a: ns3:UNIMOD_36
+  - ns1:modificationSite:
+    - unimod36_ns1_modification_site: string # xsd:string
+- ExperimentalMassToCharge:
+  - a: ns1:ExperimentalMassToCharge
+  - ns2:SIO_000300:
+    - experimental_mass_to_charge_ns2_sio_000300:
+      - 123.45  # xsd:decimal
+      - 12345  # xsd:integer
+- NumOfLeadingProteins:
+  - a: ns1:NumOfLeadingProteins
+  - rdfs:label:
+    - num_of_leading_proteins_rdfs_label: string # xsd:string
+  - ns2:SIO_000300:
+    - num_of_leading_proteins_ns2_sio_000300: 12345  # xsd:integer
+- NumOfSpectra:
+  - a: ns1:NumOfSpectra
+  - rdfs:label:
+    - num_of_spectra_rdfs_label: string # xsd:string
+  - ns2:SIO_000300:
+    - num_of_spectra_ns2_sio_000300: 12345  # xsd:integer
+- UniScore:
+  - a: ns1:UniScore
+  - ns2:SIO_000300:
+    - uni_score_ns2_sio_000300: 123.45  # xsd:decimal
+- NumOfMatchedProteins:
+  - a: ns1:NumOfMatchedProteins
+  - ns2:SIO_000300:
+    - num_of_matched_proteins_ns2_sio_000300: 12345  # xsd:integer
+  - rdfs:label:
+    - num_of_matched_proteins_rdfs_label: string # xsd:string
+- MS1000894:
+  - a: obo:MS_1000894
+  - ns2:SIO_000300:
+    - ms1000894_ns2_sio_000300:
+      - 123.45  # xsd:decimal
+      - 12345  # xsd:integer
+- ProteinFractionation:
+  - a: ns1:ProteinFractionation
+  - ns1:replicates:
+    - protein_fractionation_ns1_replicates: 12345  # xsd:integer
+  - rdfs:label:
+    - protein_fractionation_rdfs_label: string # xsd:string
+  - ns1:fractions:
+    - protein_fractionation_ns1_fractions: 12345  # xsd:integer
+- MS1001364:
+  - a: obo:MS_1001364
+  - ns2:SIO_000300:
+    - ms1001364_ns2_sio_000300: 123.45  # xsd:decimal
+- MS1001344:
+  - a: obo:MS_1001344
+  - rdf:value:
+    - ms1001344_rdf_value: string # xsd:string
+- NumOfRawData:
+  - a: ns1:NumOfRawData
+  - ns2:SIO_000300:
+    - num_of_raw_data_ns2_sio_000300: 12345  # xsd:integer
+  - rdfs:label:
+    - num_of_raw_data_rdfs_label: string # xsd:string
+- MS1001172:
+  - a: obo:MS_1001172
+  - ns2:SIO_000300:
+    - ms1001172_ns2_sio_000300: 123.45  # xsd:double
+- Person:
+  - a: foaf:Person
+  - ns5:organization-name:
+    - person_ns5_organization_name: string # xsd:string
+  - foaf:name:
+    - person_foaf_name: string # xsd:string
+- MS1001171:
+  - a: obo:MS_1001171
+  - ns2:SIO_000300:
+    - ms1001171_ns2_sio_000300: 123.45  # xsd:decimal
+- SubcellularFractionation:
+  - a: ns1:SubcellularFractionation
+  - rdfs:label:
+    - subcellular_fractionation_rdfs_label: string # xsd:string
+  - ns1:replicates:
+    - subcellular_fractionation_ns1_replicates: 12345  # xsd:integer
+- NumOfProteinsWithUniquePeptide:
+  - a: ns1:NumOfProteinsWithUniquePeptide
+  - rdfs:label:
+    - num_of_proteins_with_unique_peptide_rdfs_label: string # xsd:string
+  - ns2:SIO_000300:
+    - num_of_proteins_with_unique_peptide_ns2_sio_000300: 12345  # xsd:integer
+- CalculatedMassToCharge:
+  - a: ns1:CalculatedMassToCharge
+  - ns2:SIO_000300:
+    - calculated_mass_to_charge_ns2_sio_000300: 123.45  # xsd:decimal
+- PeptideFractionation:
+  - a: ns1:PeptideFractionation
+  - ns1:fractions:
+    - peptide_fractionation_ns1_fractions: 12345  # xsd:integer
+  - ns1:replicates:
+    - peptide_fractionation_ns1_replicates: 12345  # xsd:integer
+  - rdfs:label:
+    - peptide_fractionation_rdfs_label: string # xsd:string
+- MS1002037:
+  - a: obo:MS_1002037
+  - ns5:organization-name:
+    - ms1002037_ns5_organization_name: string # xsd:string
+  - foaf:name:
+    - ms1002037_foaf_name: string # xsd:string
+- UNIMOD1:
+  - a: ns3:UNIMOD_1
+  - ns1:modificationSite:
+    - unimod1_ns1_modification_site: string # xsd:string
+- NumOfPeptides:
+  - a: ns1:NumOfPeptides
+  - ns2:SIO_000300:
+    - num_of_peptides_ns2_sio_000300: 12345  # xsd:integer
+  - rdfs:label:
+    - num_of_peptides_rdfs_label: string # xsd:string
+- MS1001097:
+  - a: obo:MS_1001097
+  - ns2:SIO_000300:
+    - ms1001097_ns2_sio_000300: 12345  # xsd:integer
+- MS1001330:
+  - a: obo:MS_1001330
+  - ns2:SIO_000300:
+    - ms1001330_ns2_sio_000300: 123.45  # xsd:double
+- MS1002332:
+  - a: obo:MS_1002332
+  - foaf:name:
+    - ms1002332_foaf_name: string # xsd:string
+- MS1001901:
+  - a: obo:MS_1001901
+  - ns2:SIO_000300:
+    - ms1001901_ns2_sio_000300: 123.45  # xsd:double
+- MS1001331:
+  - a: obo:MS_1001331
+  - ns2:SIO_000300:
+    - ms1001331_ns2_sio_000300: 123.45  # xsd:decimal
+- MS1000041:
+  - a: obo:MS_1000041
+  - ns2:SIO_000300:
+    - ms1000041_ns2_sio_000300: 12345  # xsd:integer
+- MS1002338:
+  - a: obo:MS_1002338
+  - ns2:SIO_000300:
+    - ms1002338_ns2_sio_000300: 123.45  # xsd:decimal
+- MS1002257:
+  - a: obo:MS_1002257
+  - ns2:SIO_000300:
+    - ms1002257_ns2_sio_000300: 123.45  # xsd:double
+- MS1002252:
+  - a: obo:MS_1002252
+  - ns2:SIO_000300:
+    - ms1002252_ns2_sio_000300: 123.45  # xsd:decimal
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - object_property_rdfs_comment: string # xsd:string
+  - dc:description:
+    - object_property_dc_description: string # xsd:string
+- InstrumentPurpose:
+  - a: ns1:InstrumentPurpose
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - instrument_purpose_rdfs_sub_class_of: Class
+  - dcterms:identifier:
+    - instrument_purpose_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - instrument_purpose_rdfs_label: string # xsd:string
+- InstrumentMode:
+  - a: ns1:InstrumentMode
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - instrument_mode_rdfs_sub_class_of: Class
+  - rdfs:label:
+    - instrument_mode_rdfs_label: string # xsd:string
+  - dc:description:
+    - instrument_mode_dc_description: string # xsd:string
+  - dcterms:identifier:
+    - instrument_mode_dcterms_identifier: string # xsd:string
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - rdfs:domain:
+    - datatype_property_rdfs_domain: Class
+  - dc:description:
+    - datatype_property_dc_description: string # xsd:string
+  - rdfs:label:
+    - datatype_property_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - datatype_property_rdfs_comment: string # xsd:string
+- QuantificationPlatform:
+  - a: ns1:QuantificationPlatform
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - quantification_platform_rdfs_sub_class_of: Class
+  - rdfs:label:
+    - quantification_platform_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - quantification_platform_dcterms_identifier: string # xsd:string
+- NamedIndividual:
+  - a: owl:NamedIndividual
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - named_individual_rdfs_sub_class_of: Class
+  - dcterms:identifier:
+    - named_individual_dcterms_identifier: string # xsd:string
+  - dc:description:
+    - named_individual_dc_description: string # xsd:string
+  - rdfs:label:
+    - named_individual_rdfs_label: string # xsd:string
+- ModificationClass:
+  - a: ns1:ModificationClass
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - modification_class_rdfs_sub_class_of: Class
+  - rdfs:label:
+    - modification_class_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - modification_class_dcterms_identifier: string # xsd:string
+- Class:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of: Class
+  - a: owl:Class
+  - skos:prefLabel:
+    - class_skos_pref_label: string # xsd:string
+  - dc:description:
+    - class_dc_description: string # xsd:string
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - class_dcterms_description: string # xsd:string
+  - dcterms:identifier:
+    - class_dcterms_identifier: string # xsd:string
+- Ontology:
+  - a: owl:Ontology
+  - rdfs:label:
+    - ontology_rdfs_label: string # xsd:string
+  - dc:creator:
+    - ontology_dc_creator: string # xsd:string
+  - owl:versionInfo:
+    - ontology_owl_version_info: 123.45  # xsd:decimal
+  - dc:description:
+    - ontology_dc_description: string # xsd:string

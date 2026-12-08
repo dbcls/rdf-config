@@ -1,0 +1,654 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0018537b5142d2f181e08fb40eb8f647 a sbm:ClassRelation ;
+    void:triples 8 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:004e9619744c0b5924c6b941824a72ba a sbm:ClassRelation ;
+    void:triples 595 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> .
+
+:01029416db21069845f8f18829cef4d3 a void:Dataset ;
+    void:class <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Receptor> ;
+    void:entities 66 .
+
+:087ea59e19900d609f8dd04521862cf9 a sbm:ClassRelation ;
+    void:triples 261 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycoprotein> .
+
+:08a5a20e185ca6fea849c7d223ce3d50 a sbm:ClassRelation ;
+    void:triples 70 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Cell_line> ;
+    sbm:subjectClass rdf:Statement .
+
+:09446753232cdcc05d3136ef63f048a3 a sbm:ClassRelation ;
+    void:triples 111 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Enzyme> .
+
+:094c1dd8a4df30995d727c204909107f a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#Enzyme> ;
+    void:entities 111 .
+
+:0dbf8d0acd621de684b0f85b70039458 a sbm:ClassRelation ;
+    void:triples 31 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:0e462dd2a105290a95b2cc25d4d381f3 a sbm:ClassRelation ;
+    void:triples 155 ;
+    sbm:objectClass <http://www.uniprot.org/core/Taxon> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:109479acdefefccd8a3fdc41746ebede a sbm:ClassRelation ;
+    void:triples 233 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycolipid> .
+
+:1111d54f5b077f64530909099bae141d a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_resource_entry> ;
+    void:triples 108 ;
+    sbm:classRelation :e9f2a6866b9e708e610844b48544e8b5 .
+
+:14e693dfcdc1ef7c654652289fad84e5 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#catalized_by> ;
+    void:triples 114 ;
+    sbm:classRelation :626f924a6d426d265f4d317f83f315d9 .
+
+:152d9c8628175db514f50cefbe3d9a28 a sbm:ClassRelation ;
+    void:triples 227 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycosequence> .
+
+:1b8bf82206a1757520c7c90400d514a1 a sbm:ClassRelation ;
+    void:triples 66 ;
+    sbm:objectClass <http://www.uniprot.org/core/Taxon> ;
+    sbm:subjectClass rdf:Statement .
+
+:1bf08f891fc0b8da054af9ca3b429b3b a void:Dataset ;
+    void:property <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#has_EC_number> ;
+    void:triples 111 ;
+    sbm:classRelation :b0abb88d0a08f6a17fad369faeafdb44 .
+
+:1eef069283b00513e8c7d54c42cbf121 a sbm:ClassRelation ;
+    void:triples 215 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.uniprot.org/core/Tissue> .
+
+:20b22a5f0911dd9b7dcd29318eb6a7a4 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 42 ;
+    sbm:classRelation :0dbf8d0acd621de684b0f85b70039458,
+        :c13651bb4ad314f05cad37d0b071e177,
+        :d5c6e3b8d76e4c03ee0e0a9ade769bd9 .
+
+:22277adbadecf141f88a01871337a4ce a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 11 .
+
+:25fdb8c5677475618786867a0e619057 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:28c5df998ee56922285a25fc83bade5c a sbm:ClassRelation ;
+    void:triples 261 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Glycoprotein> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:292af05fbab9a9f7156766668b991441 a sbm:ClassRelation ;
+    void:triples 233 ;
+    sbm:objectDatatype <http://purl.jp/bio/12/glyco/glycan#carbohydrate_format_glycoepitope> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycolipid> .
+
+:2adece499b31de3c66193d678b74b95e a sbm:ClassRelation ;
+    void:triples 261 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycoprotein> .
+
+:2be455399a7e358e65846f229fc67163 a sbm:ClassRelation ;
+    void:triples 326 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Elisa_ria> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> .
+
+:2cd4fe34a61f0a906a19e55b3b2521d7 a sbm:ClassRelation ;
+    void:triples 436 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Elisa_ria> ;
+    sbm:subjectClass rdf:Statement .
+
+:2fcf9291c7d11a5638d60975bc247bec a sbm:ClassRelation ;
+    void:triples 37 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Ec_number> .
+
+:31564b7277b129f66a8eecdce0eaa684 a void:Dataset ;
+    void:class <http://www.uniprot.org/core/Tissue> ;
+    void:entities 215 .
+
+:326aeca32ac2e0740e687a9e74ff357f a sbm:ClassRelation ;
+    void:triples 614 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> .
+
+:32801d7875d9517986fceb673d1c4d19 a sbm:ClassRelation ;
+    void:triples 72 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Flow_cytometry> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> .
+
+:34bc12050b731fc7770033dfec6d6d14 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:3a15f24f4b3b47de6ed080cedcd6cda5 a sbm:ClassRelation ;
+    void:triples 614 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> .
+
+:3fb290039ddeea62a69a4876c5e2cc42 a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:41a8344dc51a258e81643157166d25e3 a void:Dataset ;
+    void:property <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#application> ;
+    void:triples 1045 ;
+    sbm:classRelation :2be455399a7e358e65846f229fc67163,
+        :32801d7875d9517986fceb673d1c4d19,
+        :a7593272d1998aa15f043254b42fb8e1,
+        :cb834dc07978e5ca25975b9ceee8e0c9,
+        :ff2b1a450b86cb47daa7485d8c813e2c .
+
+:41bc6cba013c6898ecc3dbe74c8e98cf a sbm:ClassRelation ;
+    void:triples 173 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:42c8de42e95623ed2f0e2f36ee80f001 a void:Dataset ;
+    void:property <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#development_change> ;
+    void:triples 16 ;
+    sbm:classRelation :34bc12050b731fc7770033dfec6d6d14 .
+
+:49557725a6e248213ae7c7959b1971e5 a sbm:ClassRelation ;
+    void:triples 227 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Glycosequence> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:49a6aa878af55af0ae437740853797bf a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_glycosequence> ;
+    void:triples 227 ;
+    sbm:classRelation :49557725a6e248213ae7c7959b1971e5 .
+
+:522cdca9592124cb1afab3b0822e5e00 a void:Dataset ;
+    void:property rdf:subject ;
+    void:triples 2354 ;
+    sbm:classRelation :7c509e25c1e01043d18ed124ef5a5fbe,
+        :b5a9dae8b4e040ab8e4adcaa39af2255 .
+
+:53dc7fe96fee9eb08c4dd48771e41369 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#Glycoprotein> ;
+    void:entities 261 .
+
+:5be120d152c27c8960de6e431aebf155 a void:Dataset ;
+    void:property <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#has_reaction> ;
+    void:triples 111 ;
+    sbm:classRelation :862e9905c41d155f0a6e1584f6539965 .
+
+:626f924a6d426d265f4d317f83f315d9 a sbm:ClassRelation ;
+    void:triples 114 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Reaction> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:65f98528c94ad57a13636230395ed317 a void:Dataset ;
+    void:property <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#has_affinity_to> ;
+    void:triples 907 ;
+    sbm:classRelation :a53d6d841114717167b7ea7783358ad2,
+        :f7df939afeb6394bf3cf2c084150e6c7 .
+
+:6758e03556a0150bab589b668933b3db a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#Antibody> ;
+    void:entities 614 .
+
+:676952cd739e09b126325366b3260db8 a void:Dataset ;
+    void:property <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#has_antibody> ;
+    void:triples 841 ;
+    sbm:classRelation :68fd975f708d15913bd7292da6600e55 .
+
+:68fd975f708d15913bd7292da6600e55 a sbm:ClassRelation ;
+    void:triples 841 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:699d0a2b763d1de744e1797bd87040b2 a sbm:ClassRelation ;
+    void:triples 22 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:6b16347af6044e8d919130e4b382d004 a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 35 ;
+    sbm:classRelation :0018537b5142d2f181e08fb40eb8f647,
+        :25fdb8c5677475618786867a0e619057,
+        :6d0af07fa55a88287a27b1dc9310038e,
+        :d71bc6039539e2fa6af8cd0c080f6be4 .
+
+:6d0af07fa55a88287a27b1dc9310038e a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:70b92c83a38f523449fab39d8c40a375 a sbm:ClassRelation ;
+    void:triples 18 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdf:Statement .
+
+:7184d47dec10672eb6313ed36c2cbcad a sbm:ClassRelation ;
+    void:triples 89 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Resource_entry> .
+
+:734718cd7c95a4d5dfc8959be1812a40 a sbm:ClassRelation ;
+    void:triples 72 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Receptor> ;
+    sbm:subjectClass rdf:Statement .
+
+:76416d47269955fcbc65ec8a79f0884f a sbm:ClassRelation ;
+    void:triples 111 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Enzyme> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Reaction> .
+
+:765090ad70092fba902dc056028821b2 a void:Dataset ;
+    void:property <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#organism> ;
+    void:triples 750 ;
+    sbm:classRelation :004e9619744c0b5924c6b941824a72ba,
+        :0e462dd2a105290a95b2cc25d4d381f3 .
+
+:7a8f3732f4df10c695a7699c94556a99 a void:Dataset ;
+    void:property skos:altLabel ;
+    void:triples 161 ;
+    sbm:classRelation :a4df7092254085233f69cd65f9311003,
+        :dfd1f4398a52c01b80481fef805aacf9 .
+
+:7c509e25c1e01043d18ed124ef5a5fbe a sbm:ClassRelation ;
+    void:triples 1551 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> ;
+    sbm:subjectClass rdf:Statement .
+
+:7e9a3939d5b663926f37214e755899fd a void:Dataset ;
+    void:property <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#found_in> ;
+    void:triples 102 ;
+    sbm:classRelation :ef3132c504e6a2e772c37e8924522442 .
+
+:802a22a904182c52764d4b7612aa2fd8 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_sequence> ;
+    void:triples 460 ;
+    sbm:classRelation :152d9c8628175db514f50cefbe3d9a28,
+        :292af05fbab9a9f7156766668b991441 .
+
+:862e9905c41d155f0a6e1584f6539965 a sbm:ClassRelation ;
+    void:triples 111 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Reaction> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Enzyme> .
+
+:9030345095aca739ce0086bdb551b22c a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#Glycosequence> ;
+    void:entities 227 .
+
+:92c0fdba826b617131b6585449505455 a void:Dataset ;
+    void:property rdf:object ;
+    void:triples 2354 ;
+    sbm:classRelation :08a5a20e185ca6fea849c7d223ce3d50,
+        :1b8bf82206a1757520c7c90400d514a1,
+        :2cd4fe34a61f0a906a19e55b3b2521d7,
+        :70b92c83a38f523449fab39d8c40a375,
+        :734718cd7c95a4d5dfc8959be1812a40,
+        :9353ff344b545fd079e2ba2c4916880a,
+        :a1f57fb41d337045ee6307b3d3035913,
+        :a1fb12ca74b555fa77c31f41954aa964,
+        :b1b4ce2922200a768255f1b9812e199b,
+        :cd3a1ff60b8bff39370a0ea61b31f795,
+        :d51647c63c56316766a7514375804aac,
+        :e03ea44ecfc9f5006f7f46675a99827a .
+
+:9353ff344b545fd079e2ba2c4916880a a sbm:ClassRelation ;
+    void:triples 478 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Histochemistry> ;
+    sbm:subjectClass rdf:Statement .
+
+:96d6c67a567e7ec20ea246e56b57e05b a void:Dataset ;
+    void:property <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#tissue> ;
+    void:triples 292 ;
+    sbm:classRelation :ba5084b6ad3f4add3e5ce7fa15a0e901 .
+
+:975902cad329b1f121efa96033171860 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#Glycolipid> ;
+    void:entities 233 .
+
+:9abcf7fcec565c2a834030863491b4ee a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#Reaction> ;
+    void:entities 114 .
+
+:9e8235060ec663753ce56ddb2191848c a sbm:ClassRelation ;
+    void:triples 66 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Receptor> .
+
+:9f6341626560335b8120fd6b6c754c5b a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 4702 ;
+    sbm:classRelation :109479acdefefccd8a3fdc41746ebede,
+        :1eef069283b00513e8c7d54c42cbf121,
+        :2adece499b31de3c66193d678b74b95e,
+        :3a15f24f4b3b47de6ed080cedcd6cda5,
+        :41bc6cba013c6898ecc3dbe74c8e98cf,
+        :9e8235060ec663753ce56ddb2191848c,
+        :a5410bfa7b6ad79c9a3d84693b90f22f,
+        :e87c6cf51fe18536a228a94a23871ad6 .
+
+:a032e9cd8594ef54f2bfc0772eecbb5d a sbm:ClassRelation ;
+    void:triples 233 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycolipid> .
+
+:a1f57fb41d337045ee6307b3d3035913 a sbm:ClassRelation ;
+    void:triples 514 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Immunoblot> ;
+    sbm:subjectClass rdf:Statement .
+
+:a1fb12ca74b555fa77c31f41954aa964 a sbm:ClassRelation ;
+    void:triples 305 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Glycoprotein> ;
+    sbm:subjectClass rdf:Statement .
+
+:a2fa86dfbbcb80c1614e1de83b7f1877 a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 31 .
+
+:a4df7092254085233f69cd65f9311003 a sbm:ClassRelation ;
+    void:triples 90 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycolipid> .
+
+:a53d6d841114717167b7ea7783358ad2 a sbm:ClassRelation ;
+    void:triples 66 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Receptor> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:a5410bfa7b6ad79c9a3d84693b90f22f a sbm:ClassRelation ;
+    void:triples 111 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Enzyme> .
+
+:a7593272d1998aa15f043254b42fb8e1 a sbm:ClassRelation ;
+    void:triples 38 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Immunoprecipitation> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> .
+
+:ac19e834c50446ba8df11689eb7a63b3 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_glycan_epitope> ;
+    void:triples 494 ;
+    sbm:classRelation :087ea59e19900d609f8dd04521862cf9,
+        :a032e9cd8594ef54f2bfc0772eecbb5d .
+
+:aec5b0b45c5265d4056572f4df858b9f a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 111 ;
+    sbm:classRelation :09446753232cdcc05d3136ef63f048a3 .
+
+:b0abb88d0a08f6a17fad369faeafdb44 a sbm:ClassRelation ;
+    void:triples 111 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Ec_number> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Enzyme> .
+
+:b1b4ce2922200a768255f1b9812e199b a sbm:ClassRelation ;
+    void:triples 243 ;
+    sbm:objectClass <http://www.uniprot.org/core/Tissue> ;
+    sbm:subjectClass rdf:Statement .
+
+:b5a9dae8b4e040ab8e4adcaa39af2255 a sbm:ClassRelation ;
+    void:triples 803 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> ;
+    sbm:subjectClass rdf:Statement .
+
+:ba5084b6ad3f4add3e5ce7fa15a0e901 a sbm:ClassRelation ;
+    void:triples 292 ;
+    sbm:objectClass <http://www.uniprot.org/core/Tissue> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:be397b82902f222c75d49849c4ba40ec a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 913 ;
+    sbm:classRelation :2fcf9291c7d11a5638d60975bc247bec,
+        :326aeca32ac2e0740e687a9e74ff357f,
+        :7184d47dec10672eb6313ed36c2cbcad,
+        :ebd7bb631b264175bb868d3541416b78 .
+
+:c13651bb4ad314f05cad37d0b071e177 a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:cb834dc07978e5ca25975b9ceee8e0c9 a sbm:ClassRelation ;
+    void:triples 338 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Immunoblot> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> .
+
+:cd3a1ff60b8bff39370a0ea61b31f795 a sbm:ClassRelation ;
+    void:triples 79 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Flow_cytometry> ;
+    sbm:subjectClass rdf:Statement .
+
+:cfb86b1b16d58454aaf75ee8cd52251b a sbm:ClassRelation ;
+    void:triples 233 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Glycolipid> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d15908434e270ec2ec774209628e432d a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 25 .
+
+:d51647c63c56316766a7514375804aac a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Immunoprecipitation> ;
+    sbm:subjectClass rdf:Statement .
+
+:d5c6e3b8d76e4c03ee0e0a9ade769bd9 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:d71bc6039539e2fa6af8cd0c080f6be4 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:d81f75747963dec11309128ea13a139a a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 42 ;
+    sbm:classRelation :3fb290039ddeea62a69a4876c5e2cc42 .
+
+:dfd1f4398a52c01b80481fef805aacf9 a sbm:ClassRelation ;
+    void:triples 71 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:e03ea44ecfc9f5006f7f46675a99827a a sbm:ClassRelation ;
+    void:triples 29 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Glycolipid> ;
+    sbm:subjectClass rdf:Statement .
+
+:e507988103a0b83cbdb278bacb16fe51 a void:Dataset ;
+    void:class owl:FunctionalProperty ;
+    void:entities 1 .
+
+:e5211d2c863b95cffd4914a6ca1a8fb9 a void:Dataset ;
+    void:class <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Ec_number> ;
+    void:entities 37 .
+
+:e87c6cf51fe18536a228a94a23871ad6 a sbm:ClassRelation ;
+    void:triples 81 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Cell_line> .
+
+:e9f2a6866b9e708e610844b48544e8b5 a sbm:ClassRelation ;
+    void:triples 108 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Resource_entry> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:eac8a8507ddd0ddeb4171da6b6e9335f a void:Dataset ;
+    void:class <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Cell_line> ;
+    void:entities 81 .
+
+:eb732205a32a933c88571fbc46659eeb a void:Dataset ;
+    void:property dcterms:isPartOf ;
+    void:triples 494 ;
+    sbm:classRelation :28c5df998ee56922285a25fc83bade5c,
+        :cfb86b1b16d58454aaf75ee8cd52251b .
+
+:eb96d3977404cbe0a0e0a44e3d4d0a22 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#Resource_entry> ;
+    void:entities 89 .
+
+:eb9c890974d9277236721bd9649b805a a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_enzyme> ;
+    void:triples 114 ;
+    sbm:classRelation :76416d47269955fcbc65ec8a79f0884f .
+
+:ebd7bb631b264175bb868d3541416b78 a sbm:ClassRelation ;
+    void:triples 173 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:ec658f6e9d4e7bd5383d667a24d0bd94 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> ;
+    void:entities 173 .
+
+:ef3132c504e6a2e772c37e8924522442 a sbm:ClassRelation ;
+    void:triples 102 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Cell_line> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> .
+
+:f2ac3ffde9e486bd62b2983a2193d9a8 a void:Dataset ;
+    void:class rdf:Statement ;
+    void:entities 2354 .
+
+:f6e67049f56983853f78289bebb0b73f a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 22 ;
+    sbm:classRelation :699d0a2b763d1de744e1797bd87040b2 .
+
+:f7df939afeb6394bf3cf2c084150e6c7 a sbm:ClassRelation ;
+    void:triples 841 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#Glycan_epitope> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> .
+
+:ff2b1a450b86cb47daa7485d8c813e2c a sbm:ClassRelation ;
+    void:triples 271 ;
+    sbm:objectClass <http://www.glycoepitope.jp/epitopes/glycoepitope.owl#Histochemistry> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#Antibody> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :b8f3632c67540d13f238d04f3f731964,
+        :f312ef4510c468660d989f7d923d0790 .
+
+:sparql-default-graph a sd:Graph .
+
+:b8f3632c67540d13f238d04f3f731964 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :22277adbadecf141f88a01871337a4ce,
+        :a2fa86dfbbcb80c1614e1de83b7f1877,
+        :d15908434e270ec2ec774209628e432d,
+        :e507988103a0b83cbdb278bacb16fe51 ;
+    void:classes 4 ;
+    void:distinctObjects 61 ;
+    void:distinctSubjects 72 ;
+    void:properties 4 ;
+    void:propertyPartition :20b22a5f0911dd9b7dcd29318eb6a7a4,
+        :6b16347af6044e8d919130e4b382d004,
+        :d81f75747963dec11309128ea13a139a,
+        :f6e67049f56983853f78289bebb0b73f ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 220 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :b8f3632c67540d13f238d04f3f731964 ;
+    sd:name <http://www.glycoepitope.jp/epitopes/glycoepitope.owl> .
+
+:f312ef4510c468660d989f7d923d0790 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :01029416db21069845f8f18829cef4d3,
+        :094c1dd8a4df30995d727c204909107f,
+        :31564b7277b129f66a8eecdce0eaa684,
+        :53dc7fe96fee9eb08c4dd48771e41369,
+        :6758e03556a0150bab589b668933b3db,
+        :9030345095aca739ce0086bdb551b22c,
+        :975902cad329b1f121efa96033171860,
+        :9abcf7fcec565c2a834030863491b4ee,
+        :e5211d2c863b95cffd4914a6ca1a8fb9,
+        :eac8a8507ddd0ddeb4171da6b6e9335f,
+        :eb96d3977404cbe0a0e0a44e3d4d0a22,
+        :ec658f6e9d4e7bd5383d667a24d0bd94,
+        :f2ac3ffde9e486bd62b2983a2193d9a8 ;
+    void:classes 13 ;
+    void:distinctObjects 10662 ;
+    void:distinctSubjects 8606 ;
+    void:properties 22 ;
+    void:propertyPartition :1111d54f5b077f64530909099bae141d,
+        :14e693dfcdc1ef7c654652289fad84e5,
+        :1bf08f891fc0b8da054af9ca3b429b3b,
+        :41a8344dc51a258e81643157166d25e3,
+        :42c8de42e95623ed2f0e2f36ee80f001,
+        :49a6aa878af55af0ae437740853797bf,
+        :522cdca9592124cb1afab3b0822e5e00,
+        :5be120d152c27c8960de6e431aebf155,
+        :65f98528c94ad57a13636230395ed317,
+        :676952cd739e09b126325366b3260db8,
+        :765090ad70092fba902dc056028821b2,
+        :7a8f3732f4df10c695a7699c94556a99,
+        :7e9a3939d5b663926f37214e755899fd,
+        :802a22a904182c52764d4b7612aa2fd8,
+        :92c0fdba826b617131b6585449505455,
+        :96d6c67a567e7ec20ea246e56b57e05b,
+        :9f6341626560335b8120fd6b6c754c5b,
+        :ac19e834c50446ba8df11689eb7a63b3,
+        :aec5b0b45c5265d4056572f4df858b9f,
+        :be397b82902f222c75d49849c4ba40ec,
+        :eb732205a32a933c88571fbc46659eeb,
+        :eb9c890974d9277236721bd9649b805a ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 29930 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :f312ef4510c468660d989f7d923d0790 ;
+    sd:name <http://rdf.glycoinfo.org/glycoepitope> .
+

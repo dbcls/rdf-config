@@ -1,0 +1,1081 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0095fcd7b0a3c48470326d52ab71a42e a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasMainSolution> ;
+    void:triples 8523 ;
+    sbm:classRelation :bf60a623e046431ea04c572a40e8ba1b,
+        :d5cf31c747c5cb9b137959091092a38b .
+
+:00fa7c90b2a3a26fe7d2eae1fcd94cef a sbm:ClassRelation ;
+    void:triples 5833 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/OperationalStep> .
+
+:01cea2f629aea617b0f7b51c836ac001 a sbm:ClassRelation ;
+    void:triples 8523 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Solution> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:02810d1d5fd8bd6ce465c63c6a5c5803 a sbm:ClassRelation ;
+    void:triples 2208 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Ingredient> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ModificationDetail> .
+
+:028c0e87838b291b340ef65d0b5713f3 a sbm:ClassRelation ;
+    void:triples 2542 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:04f58ea58cdedaa7ff8f77348f3ac71c a sbm:ClassRelation ;
+    void:triples 40471 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:05844dd605e52ad4a392ee933d5c8bea a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasSpecies> ;
+    void:triples 45588 ;
+    sbm:classRelation :2874a02ff293829be1a8e0b60235e6d0 .
+
+:0792f4c48c9756460fedc6204c1edde2 a sbm:ClassRelation ;
+    void:triples 1545 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ModificationDetail> .
+
+:0924252b95004c68e5eb923c98659bf1 a sbm:ClassRelation ;
+    void:triples 2481 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:0acab1f1d4cb8fe45b927ab73eaee2d7 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasDSMNumber> ;
+    void:triples 30760 ;
+    sbm:classRelation :569d960fd3d222487b85d5f769a42a23 .
+
+:0ba1d534c83b882f13a9769f84ec876f a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/partOfMedium> ;
+    void:triples 147346 ;
+    sbm:classRelation :5dbf6a79f4b4d0ded0612144081e1e3c,
+        :9020544dba2766dddb0ad2e113bb47e7,
+        :d3d6f5e210c13986a9e07863d8becb6b,
+        :d49050d563bf5535372f6643f66e9847,
+        :e725fd38a3ef1770e18e2f6d2294dc6f,
+        :e8d9a57b89aa22a5ec0dd0374be88e32,
+        :f14dbaa56d506baf2963b36651951336,
+        :fb24d956de1abb58d3718c3568bf8429 .
+
+:1196c12606399353ce8f30d4b19f74cd a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasFormula> ;
+    void:triples 825 ;
+    sbm:classRelation :fb51ee7c09f5e67eaf97711816ca8748 .
+
+:11f16e970abc0d6e2a32c4823abe528f a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasCAS> ;
+    void:triples 872 ;
+    sbm:classRelation :1e722aa3c96b29af225ffc1bd355688c .
+
+:124491ecc33d4642745a8eb89eeeaca2 a sbm:ClassRelation ;
+    void:triples 5048 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Modification> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:15c406efe4ab4ffa7ba7a377013bac88 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasMinPH> ;
+    void:triples 2542 ;
+    sbm:classRelation :d73dff4166d0536bd2c03667f7954c9c,
+        :dcc91754f06b906e68f17ff7dcd21597 .
+
+:15ef721f51875261d1db199a99476d23 a sbm:ClassRelation ;
+    void:triples 68001 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:169bdc3acc6aee44c7ac9f80bd39a98b a sbm:ClassRelation ;
+    void:triples 40471 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:16d9b2d95e6c4d9284bc2f5e1701236a a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/modifiedAttribute> ;
+    void:triples 29 ;
+    sbm:classRelation :3d9940c24f8ef57ebff08802f4fc66b6 .
+
+:17d3c22e499cdcc01659981810abd246 a sbm:ClassRelation ;
+    void:triples 3288 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:18426592a187b98a23e4995dc27adc86 a sbm:ClassRelation ;
+    void:triples 5164 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Equipment> .
+
+:18bc8d86959e6c43a16dac74e6e28242 a sbm:ClassRelation ;
+    void:triples 3101 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ModificationDetail> .
+
+:19c3ef3f9560e49a5c586dd60f5dfe97 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasOxygenRequirement> ;
+    void:triples 11784 ;
+    sbm:classRelation :a49ae3b9b23924ca1fa1ed94f5863e61 .
+
+:1a8571f673fc5f5c5885fe3a175d05d9 a sbm:ClassRelation ;
+    void:triples 616 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:1c04b7b5eb2a18a28e0691df1acb5c29 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasSVGImage> ;
+    void:triples 72 ;
+    sbm:classRelation :3135c4c4b6287a43332da11bd7ea7be1 .
+
+:1c2f0695a54281b60933823fa905ef80 a sbm:ClassRelation ;
+    void:triples 5737 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Solution> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/OperationalStep> .
+
+:1e722aa3c96b29af225ffc1bd355688c a sbm:ClassRelation ;
+    void:triples 872 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:237a3faa4d1d37818574872684b5e0c1 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasZVG> ;
+    void:triples 417 ;
+    sbm:classRelation :60e12183baa8b335f3ee39d32b52b668 .
+
+:24788bb07b26b62cc99ed90d14ac79d8 a sbm:ClassRelation ;
+    void:triples 5428 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/CultureMedium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Solution> .
+
+:277c1c92b44e49736181aa79e62f09d4 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasGrowthIndicator> ;
+    void:triples 68001 ;
+    sbm:classRelation :15ef721f51875261d1db199a99476d23 .
+
+:2874a02ff293829be1a8e0b60235e6d0 a sbm:ClassRelation ;
+    void:triples 45588 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Strain> .
+
+:2995ad6418e57ea2ed2ca2ed57c08d24 a sbm:ClassRelation ;
+    void:triples 2648 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Solution> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Modification> .
+
+:2aabab2b323da79435380544492dc5af a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/includesIngredient> ;
+    void:triples 35541 ;
+    sbm:classRelation :7a2bdf2291c4111a94a3ddde2367aa7b .
+
+:2e4566b899751ba3dd3438e56e373db8 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/positionInRecipe> ;
+    void:triples 41457 ;
+    sbm:classRelation :04f58ea58cdedaa7ff8f77348f3ac71c,
+        :50399fe652c6cd8dbe5c5b079d330970 .
+
+:2fffcdd7f8242af89852ae4349e86fc6 a sbm:ClassRelation ;
+    void:triples 153 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:3135c4c4b6287a43332da11bd7ea7be1 a sbm:ClassRelation ;
+    void:triples 72 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:32d71ebb0679e5e7be7a29d67ec6f625 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/partOfModification> ;
+    void:triples 3101 ;
+    sbm:classRelation :cb62d438f35dd97e9f73a281073a33f0 .
+
+:355fd556d09b4db409853dc4a28f0b62 a sbm:ClassRelation ;
+    void:triples 28229 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:37efa6e157e12397708c6f276a4011bb a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/relatedIngredient> ;
+    void:triples 2290 ;
+    sbm:classRelation :02810d1d5fd8bd6ce465c63c6a5c5803 .
+
+:38dbfa542ded233a8295e49b85c7b44c a sbm:ClassRelation ;
+    void:triples 2633 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Modification> .
+
+:390393a92c43bc008f4daa8b00d83cc8 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/belongsToGroup> ;
+    void:triples 3071 ;
+    sbm:classRelation :431e9c5199fd115b9a784276301a3245,
+        :b01443bf0681df22fff273b10737332c,
+        :f6f134d2bddafe72220eaf448f03f5db .
+
+:3a73f99237d027cb39adbb95b3fb3604 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/relatedSolution> ;
+    void:triples 139 ;
+    sbm:classRelation :b90747241e123aead6bea02c5280b1ad .
+
+:3b5ad1c6809fb3cc4d878a9559eec5bf a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/modifiedUnit> ;
+    void:triples 1545 ;
+    sbm:classRelation :a31d8bdf7b5f969d756b6f31f105a9be .
+
+:3c0c6c81fec59f9a85f5682cc5d305fd a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/relatedToSolution> ;
+    void:triples 5958 ;
+    sbm:classRelation :1c2f0695a54281b60933823fa905ef80 .
+
+:3d9940c24f8ef57ebff08802f4fc66b6 a sbm:ClassRelation ;
+    void:triples 29 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ModificationDetail> .
+
+:3d9ba49eeccd71ac90cc393d950a2069 a sbm:ClassRelation ;
+    void:triples 5258 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Solution> .
+
+:3f1ab7951624ea345f63d177b788553f a sbm:ClassRelation ;
+    void:triples 1203 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GasComponent> .
+
+:40f2a717c72b3ec93a715de2364ab9b7 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/actionDetails> ;
+    void:triples 3101 ;
+    sbm:classRelation :4186ff93f998b001e69f05b107b21e73 .
+
+:4186ff93f998b001e69f05b107b21e73 a sbm:ClassRelation ;
+    void:triples 3101 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ModificationDetail> .
+
+:431e9c5199fd115b9a784276301a3245 a sbm:ClassRelation ;
+    void:triples 1096 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:44e9a6acd2e3982a22b963bc14d0410e a sbm:ClassRelation ;
+    void:triples 9173 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:44faeeb85fb8367b3b4fffb8faa09213 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/incubationPeriod> ;
+    void:triples 9173 ;
+    sbm:classRelation :44e9a6acd2e3982a22b963bc14d0410e .
+
+:47344d851f9b58a44ae05cb3d82a5dc7 a sbm:ClassRelation ;
+    void:triples 2648 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Medium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Modification> .
+
+:47bb2209ecff1a34110d525814d192e4 a sbm:ClassRelation ;
+    void:triples 5685 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:4874b255796d79597a2a8c6743c9a271 a sbm:ClassRelation ;
+    void:triples 3289 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:4909b2e442aca94fb523fd946ba190f2 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/fromSource> ;
+    void:triples 3289 ;
+    sbm:classRelation :e76d4f3585c9b53ab3da58e624b19297,
+        :f14e637b852c72368631b3bbc4be8880 .
+
+:49960b8425ac10617f06cf91a36f2010 a sbm:ClassRelation ;
+    void:triples 46 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:4a4c8c20c076432680de902865ff678a a sbm:ClassRelation ;
+    void:triples 5434 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Medium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Solution> .
+
+:4ae41e9dcc202d83436f9f7ff072fd4c a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Equipment> ;
+    void:entities 5164 .
+
+:4e6e947312ebb77d9c45468744f0f9ef a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasMass> ;
+    void:triples 704 ;
+    sbm:classRelation :9fba932dbaa10e2c1de6c1b3c62b854c .
+
+:4eadc46283434d75f78797312bcc733d a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasMaxPH> ;
+    void:triples 2542 ;
+    sbm:classRelation :028c0e87838b291b340ef65d0b5713f3,
+        :fe045145ca42a4cb9891ad2bbe388555 .
+
+:4fe9d8822e826e4b30270d6ffcd89b78 a sbm:ClassRelation ;
+    void:triples 1211 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:50399fe652c6cd8dbe5c5b079d330970 a sbm:ClassRelation ;
+    void:triples 986 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/OperationalStep> .
+
+:5054f956dd50882946aea7049028d975 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 46 ;
+    sbm:classRelation :49960b8425ac10617f06cf91a36f2010,
+        :ab2884ee8a3653ddd52afffd34ba7689 .
+
+:50ef2487e3de3f5ca4e8401ae74288e7 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/appliesToSolution> ;
+    void:triples 2648 ;
+    sbm:classRelation :2995ad6418e57ea2ed2ca2ed57c08d24 .
+
+:51fa424ac1d1b3daa1e2cf29010f33fc a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/usedInSolution> ;
+    void:triples 5164 ;
+    sbm:classRelation :8b180f67d977a97ed3e424782ad6bfcf .
+
+:5443f281e1961b7fb7ba04346a4b9c74 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/firstDefinedInMedium> ;
+    void:triples 5547 ;
+    sbm:classRelation :24788bb07b26b62cc99ed90d14ac79d8,
+        :4a4c8c20c076432680de902865ff678a .
+
+:569d960fd3d222487b85d5f769a42a23 a sbm:ClassRelation ;
+    void:triples 30760 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Strain> .
+
+:58d539091a258e6dab15065ddf1502bb a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/ModificationDetail> ;
+    void:entities 3101 .
+
+:5bb40f5b2d2a770fe1d527e3da94b71e a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/growthTemperature> ;
+    void:triples 38910 ;
+    sbm:classRelation :fe6dab14eeb5ae6e32522558685cc166 .
+
+:5dbf6a79f4b4d0ded0612144081e1e3c a sbm:ClassRelation ;
+    void:triples 1203 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/CultureMedium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GasComponent> .
+
+:60e12183baa8b335f3ee39d32b52b668 a sbm:ClassRelation ;
+    void:triples 417 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:61dc5950bb8db39556fe53fe41ddf4ca a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasKEGG> ;
+    void:triples 285 ;
+    sbm:classRelation :a6597d1c3e911f49a9844c84f46ae658 .
+
+:638516b1962253e5f06d35152c056441 a sbm:ClassRelation ;
+    void:triples 23374 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:63e89001429e9ac2382945d449d4a841 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/ingredientUnit> ;
+    void:triples 40429 ;
+    sbm:classRelation :a54349881d2bd1b6605cca74fd709292 .
+
+:64161df5db508ad12efe9203b35378c4 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Solution> ;
+    void:entities 5613 .
+
+:64625c40e765e0bb4d3468c8f7d16234 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/OperationalStep> ;
+    void:entities 5958 .
+
+:64a1643c26476cf0e3dec3417ea52aea a sbm:ClassRelation ;
+    void:triples 3289 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:64efaafd4d4bdc579494420a4ae3cedf a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/GasComponent> ;
+    void:entities 1203 .
+
+:6541788d484f9d96830007ae9f1704da a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/isComplexCarbonSource> ;
+    void:triples 1211 ;
+    sbm:classRelation :ac5cde237a0cc70ef59da657aad65445 .
+
+:66f32e2ffa7b2c4dfa2c5950f336f44f a sbm:ClassRelation ;
+    void:triples 57465 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MediumComposition> .
+
+:683dd276723759135919341025a295ec a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/relatedToStrain> ;
+    void:triples 68001 ;
+    sbm:classRelation :ab17cdf4c8f366e57598d580c749a110 .
+
+:68737ccfd8a798ef719018b56331dfbc a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/MediumComposition> ;
+    void:entities 72184 .
+
+:6b440d762147c184c22f9e7bb03d4e79 a sbm:ClassRelation ;
+    void:triples 1203 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GasComponent> .
+
+:77ae3f9c8c5108679b9f919d08740ff6 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/includesSolution> ;
+    void:triples 8523 ;
+    sbm:classRelation :01cea2f629aea617b0f7b51c836ac001,
+        :b67a275ed090b214dbc348008dcb1ecc .
+
+:78a20ec9a034faf51438dbdee67608e7 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasGrowthRate> ;
+    void:triples 153 ;
+    sbm:classRelation :2fffcdd7f8242af89852ae4349e86fc6 .
+
+:7a2bdf2291c4111a94a3ddde2367aa7b a sbm:ClassRelation ;
+    void:triples 35541 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Ingredient> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:7dc9a9a1891e2dc3ebc098b9fca629f4 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasChEBI> ;
+    void:triples 687 ;
+    sbm:classRelation :8bed079f32205c0b09faff6760bdb07e .
+
+:7e53b7bf247c150942ce225788605ee2 a sbm:ClassRelation ;
+    void:triples 72184 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MediumComposition> .
+
+:7ea2c3fe694f8e0ea9a34cdfd7f2a0e8 a sbm:ClassRelation ;
+    void:triples 3288 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:7fc9e072102ba955c562af8af3a8002f a sbm:ClassRelation ;
+    void:triples 2225 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Solution> .
+
+:801a5ef28b9d14dce4818a33a77b37c1 a sbm:ClassRelation ;
+    void:triples 66 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:871e2f5dcd9e40936d121d7c2d13b536 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasPubChem> ;
+    void:triples 616 ;
+    sbm:classRelation :1a8571f673fc5f5c5885fe3a175d05d9 .
+
+:87520d9b85050db64129d833e62d6e38 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/modificationDifference> ;
+    void:triples 72184 ;
+    sbm:classRelation :7e53b7bf247c150942ce225788605ee2 .
+
+:88a83b52324de7c244b60fdefa1aba64 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/modifiedBy> ;
+    void:triples 24143 ;
+    sbm:classRelation :124491ecc33d4642745a8eb89eeeaca2,
+        :f2e7ed9ba6539a1980edb33babfdce95 .
+
+:8b180f67d977a97ed3e424782ad6bfcf a sbm:ClassRelation ;
+    void:triples 4978 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Solution> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Equipment> .
+
+:8bed079f32205c0b09faff6760bdb07e a sbm:ClassRelation ;
+    void:triples 687 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:8cc29f699f0df9078d3336919657d8ba a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Modification> ;
+    void:entities 2649 .
+
+:8d845ce13117cbf6fdde4966fc156d15 a sbm:ClassRelation ;
+    void:triples 5958 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/OperationalStep> .
+
+:8da12e4cd68a3c4b3201492c85e33d50 a sbm:ClassRelation ;
+    void:triples 135 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:9020544dba2766dddb0ad2e113bb47e7 a sbm:ClassRelation ;
+    void:triples 72184 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Medium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MediumComposition> .
+
+:90468806a370d0b6af7c95b42975adff a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/modifiedAmount> ;
+    void:triples 1545 ;
+    sbm:classRelation :0792f4c48c9756460fedc6204c1edde2 .
+
+:908179fa020848fb97414248ae2aacc7 a sbm:ClassRelation ;
+    void:triples 2481 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:90f62ce8fceda18a13a5f09fdec5932c a sbm:ClassRelation ;
+    void:triples 33226 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Strain> .
+
+:90fe8a7776e21ff84f671175cdd75a0a a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/appliesToMedium> ;
+    void:triples 2649 ;
+    sbm:classRelation :47344d851f9b58a44ae05cb3d82a5dc7,
+        :9730ff324e75e93150ab1e1c851d181b .
+
+:939f16b4156e12dbeb05a02fb9d0e285 a sbm:ClassRelation ;
+    void:triples 5613 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Solution> .
+
+:9730ff324e75e93150ab1e1c851d181b a sbm:ClassRelation ;
+    void:triples 2648 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/CultureMedium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Modification> .
+
+:9a1fde9f6c20f59c011f3cddbc29d192 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/ingredientAmount> ;
+    void:triples 40430 ;
+    sbm:classRelation :f0c9b522c990ec94a19b7368ee43d234 .
+
+:9b1a7d63d9e112364a90e7367511f679 a sbm:ClassRelation ;
+    void:triples 5164 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Equipment> .
+
+:9b82acffad0272d164e69e0f00bed1b4 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 107294 ;
+    sbm:classRelation :18426592a187b98a23e4995dc27adc86,
+        :4fe9d8822e826e4b30270d6ffcd89b78,
+        :8d845ce13117cbf6fdde4966fc156d15,
+        :9ccec95c8ffc398676c0b191a281aaad,
+        :c00e3bf34b47475971c5ecc16dae2f2b,
+        :ddc6b0fe378d03855eff9e7b039f56e8 .
+
+:9b9bf316ffe4eb8ca018be0c54b2e87d a sbm:ClassRelation ;
+    void:triples 11266 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:9c3fa9505bf9317b166e555f277ae7ba a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/underCondition> ;
+    void:triples 594 ;
+    sbm:classRelation :af9519f1c3ece3d29811aa28d7430190 .
+
+:9ccec95c8ffc398676c0b191a281aaad a sbm:ClassRelation ;
+    void:triples 40471 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:9d30d7b6d13d750cb9b76d8db4a7e44a a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Medium> ;
+    void:entities 3291 .
+
+:9e3f2a9a561c007e4005626953448ffa a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Ingredient> ;
+    void:entities 1489 .
+
+:9fba932dbaa10e2c1de6c1b3c62b854c a sbm:ClassRelation ;
+    void:triples 704 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:a1ba062d957ba10b5a3918a120290e7b a sbm:ClassRelation ;
+    void:triples 72151 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Ingredient> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MediumComposition> .
+
+:a1fedcd5fea384ca0041fdd6100faf35 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasBacDiveID> ;
+    void:triples 33226 ;
+    sbm:classRelation :90f62ce8fceda18a13a5f09fdec5932c .
+
+:a31d8bdf7b5f969d756b6f31f105a9be a sbm:ClassRelation ;
+    void:triples 1545 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ModificationDetail> .
+
+:a3b60d566ad6782ff7ecc80878cb879e a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/CultureMedium> ;
+    void:entities 3289 .
+
+:a3e5390b6abe4bed2b5118f002a41ab0 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/gasType> ;
+    void:triples 1203 ;
+    sbm:classRelation :6b440d762147c184c22f9e7bb03d4e79 .
+
+:a49ae3b9b23924ca1fa1ed94f5863e61 a sbm:ClassRelation ;
+    void:triples 11784 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:a54349881d2bd1b6605cca74fd709292 a sbm:ClassRelation ;
+    void:triples 40429 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:a6597d1c3e911f49a9844c84f46ae658 a sbm:ClassRelation ;
+    void:triples 285 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:ab17cdf4c8f366e57598d580c749a110 a sbm:ClassRelation ;
+    void:triples 68001 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Strain> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:ab2884ee8a3653ddd52afffd34ba7689 a sbm:ClassRelation ;
+    void:triples 46 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:abd9e431f4fd619dce70383963ba1229 a sbm:ClassRelation ;
+    void:triples 5958 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/OperationalStep> .
+
+:ac5cde237a0cc70ef59da657aad65445 a sbm:ClassRelation ;
+    void:triples 1211 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:af9519f1c3ece3d29811aa28d7430190 a sbm:ClassRelation ;
+    void:triples 594 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:b01443bf0681df22fff273b10737332c a sbm:ClassRelation ;
+    void:triples 1974 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:b27c9e531aef5c4ac9cc93abda8d83af a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/isStockSolution> ;
+    void:triples 2282 ;
+    sbm:classRelation :7fc9e072102ba955c562af8af3a8002f,
+        :f469e2c2e18e3f1bf5e19ca0867bc733 .
+
+:b53ae5f6d62cc7c9c610ebe559c8a1af a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/description> ;
+    void:triples 8466 ;
+    sbm:classRelation :00fa7c90b2a3a26fe7d2eae1fcd94cef,
+        :38dbfa542ded233a8295e49b85c7b44c .
+
+:b5fbd8207cc8e2a7e4eaecd99df993c4 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/stepOrder> ;
+    void:triples 5958 ;
+    sbm:classRelation :abd9e431f4fd619dce70383963ba1229 .
+
+:b67a275ed090b214dbc348008dcb1ecc a sbm:ClassRelation ;
+    void:triples 8517 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Solution> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:b88cb07746cbe5de8ce1beb1f5a6398c a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasSynonym> ;
+    void:triples 121769 ;
+    sbm:classRelation :9b9bf316ffe4eb8ca018be0c54b2e87d,
+        :c41812842a18c8fd4b8b6508608d01f5 .
+
+:b90747241e123aead6bea02c5280b1ad a sbm:ClassRelation ;
+    void:triples 139 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Solution> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ModificationDetail> .
+
+:ba1f76e3f92d202377375870f6616834 a sbm:ClassRelation ;
+    void:triples 1211 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:ba538f7f7882042c626f912ab78c0b76 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/ingredientAttribute> ;
+    void:triples 5685 ;
+    sbm:classRelation :47bb2209ecff1a34110d525814d192e4 .
+
+:bf60a623e046431ea04c572a40e8ba1b a sbm:ClassRelation ;
+    void:triples 8517 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Solution> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:c00e3bf34b47475971c5ecc16dae2f2b a sbm:ClassRelation ;
+    void:triples 45588 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Strain> .
+
+:c41812842a18c8fd4b8b6508608d01f5 a sbm:ClassRelation ;
+    void:triples 110503 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Strain> .
+
+:c5aeb7794bd0987ab133fcc417c1bf6b a sbm:ClassRelation ;
+    void:triples 111 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:c7552d67fa6f2afa82fd810d682f6d45 a sbm:ClassRelation ;
+    void:triples 72184 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MediumComposition> .
+
+:c7f0220b47970f7b7b28c5f71d862777 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasMetaCyc> ;
+    void:triples 135 ;
+    sbm:classRelation :8da12e4cd68a3c4b3201492c85e33d50 .
+
+:c992c6af3878f3dd36a5e95e5ad15fde a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/mmolPerLiter> ;
+    void:triples 80839 ;
+    sbm:classRelation :638516b1962253e5f06d35152c056441,
+        :66f32e2ffa7b2c4dfa2c5950f336f44f .
+
+:cb62d438f35dd97e9f73a281073a33f0 a sbm:ClassRelation ;
+    void:triples 3093 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Modification> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ModificationDetail> .
+
+:ccbd0018c8b04cc0cd321046a1a9834e a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/actionType> ;
+    void:triples 3101 ;
+    sbm:classRelation :18bc8d86959e6c43a16dac74e6e28242 .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d051da11c0d7051a2315fea4be7770f5 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/isOptionalIngredient> ;
+    void:triples 72184 ;
+    sbm:classRelation :c7552d67fa6f2afa82fd810d682f6d45 .
+
+:d3d6f5e210c13986a9e07863d8becb6b a sbm:ClassRelation ;
+    void:triples 1203 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Medium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GasComponent> .
+
+:d49050d563bf5535372f6643f66e9847 a sbm:ClassRelation ;
+    void:triples 67388 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Medium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:d5cf31c747c5cb9b137959091092a38b a sbm:ClassRelation ;
+    void:triples 8523 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Solution> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:d73dff4166d0536bd2c03667f7954c9c a sbm:ClassRelation ;
+    void:triples 2541 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:d7ddd8477020eb5e9ec5fab45406c984 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/isComplex> ;
+    void:triples 3289 ;
+    sbm:classRelation :17d3c22e499cdcc01659981810abd246,
+        :64a1643c26476cf0e3dec3417ea52aea .
+
+:d978fa2bca803a16e30bafa670f07237 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/GrowthCondition> ;
+    void:entities 68001 .
+
+:d9bec5cb77e0f3952e0e519e05edc5af a sbm:ClassRelation ;
+    void:triples 65420 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MediumComposition> .
+
+:db54af547d826baa3febcd4de74b29ce a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasFinalPH> ;
+    void:triples 2481 ;
+    sbm:classRelation :0924252b95004c68e5eb923c98659bf1,
+        :908179fa020848fb97414248ae2aacc7 .
+
+:dcc91754f06b906e68f17ff7dcd21597 a sbm:ClassRelation ;
+    void:triples 2542 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:dd644a6400340f385a20641b1b8bbec9 a sbm:ClassRelation ;
+    void:triples 45492 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Strain> .
+
+:ddc6b0fe378d03855eff9e7b039f56e8 a sbm:ClassRelation ;
+    void:triples 5613 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Solution> .
+
+:de5a66e8008fdeff7e18701576e10d41 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Strain> ;
+    void:entities 45685 .
+
+:df482f3b1da91541e7f7a7cacf628553 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/isIngredientOptional> ;
+    void:triples 40471 ;
+    sbm:classRelation :169bdc3acc6aee44c7ac9f80bd39a98b .
+
+:e0ab2a4fdacd2d42b6777894f64bdede a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 15277 ;
+    sbm:classRelation :4874b255796d79597a2a8c6743c9a271,
+        :7ea2c3fe694f8e0ea9a34cdfd7f2a0e8,
+        :939f16b4156e12dbeb05a02fb9d0e285,
+        :9b1a7d63d9e112364a90e7367511f679,
+        :ba1f76e3f92d202377375870f6616834 .
+
+:e1c5b64685d9832d611780aca39e109d a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/belongsTaxGroup> ;
+    void:triples 45492 ;
+    sbm:classRelation :dd644a6400340f385a20641b1b8bbec9 .
+
+:e1e4d5a882067e733dcb96145aede3fa a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/SolutionRecipe> ;
+    void:entities 40471 .
+
+:e1ec5b1ed956404f149ae9acc6fe2b18 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasVolume> ;
+    void:triples 5258 ;
+    sbm:classRelation :3d9ba49eeccd71ac90cc393d950a2069 .
+
+:e3f290952d51bc06f8b1c704d33ae557 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/partOfSolution> ;
+    void:triples 40471 ;
+    sbm:classRelation :fa933639d6b96f667c9a921ef83a502c .
+
+:e725fd38a3ef1770e18e2f6d2294dc6f a sbm:ClassRelation ;
+    void:triples 72184 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/CultureMedium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MediumComposition> .
+
+:e76d4f3585c9b53ab3da58e624b19297 a sbm:ClassRelation ;
+    void:triples 3289 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:e8d9a57b89aa22a5ec0dd0374be88e32 a sbm:ClassRelation ;
+    void:triples 67388 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/CultureMedium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:ebee71ba8f39c03bc99b9976db3734f5 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/gramsPerLiter> ;
+    void:triples 93649 ;
+    sbm:classRelation :355fd556d09b4db409853dc4a28f0b62,
+        :d9bec5cb77e0f3952e0e519e05edc5af .
+
+:edd6c7ceda5b1fe712873f53bfa2b912 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/gasPercentage> ;
+    void:triples 1203 ;
+    sbm:classRelation :3f1ab7951624ea345f63d177b788553f .
+
+:ef4b18e425342c031d841f70e70c610a a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasDensity> ;
+    void:triples 111 ;
+    sbm:classRelation :c5aeb7794bd0987ab133fcc417c1bf6b .
+
+:f0c9b522c990ec94a19b7368ee43d234 a sbm:ClassRelation ;
+    void:triples 40430 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:f14dbaa56d506baf2963b36651951336 a sbm:ClassRelation ;
+    void:triples 5563 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/CultureMedium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/OperationalStep> .
+
+:f14e637b852c72368631b3bbc4be8880 a sbm:ClassRelation ;
+    void:triples 3288 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:f2e7ed9ba6539a1980edb33babfdce95 a sbm:ClassRelation ;
+    void:triples 18446 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Modification> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MediumComposition> .
+
+:f469e2c2e18e3f1bf5e19ca0867bc733 a sbm:ClassRelation ;
+    void:triples 57 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Solution> .
+
+:f52992e0e1d445095b94561195431f05 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/growthPH> ;
+    void:triples 5491 ;
+    sbm:classRelation :fd9b228b634d60290ec7b1e4a4c9c7dd .
+
+:f6f134d2bddafe72220eaf448f03f5db a sbm:ClassRelation ;
+    void:triples 1975 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/CultureMedium> .
+
+:fa933639d6b96f667c9a921ef83a502c a sbm:ClassRelation ;
+    void:triples 40380 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Solution> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/SolutionRecipe> .
+
+:fb24d956de1abb58d3718c3568bf8429 a sbm:ClassRelation ;
+    void:triples 5568 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Medium> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/OperationalStep> .
+
+:fb51ee7c09f5e67eaf97711816ca8748 a sbm:ClassRelation ;
+    void:triples 825 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Ingredient> .
+
+:fd9b228b634d60290ec7b1e4a4c9c7dd a sbm:ClassRelation ;
+    void:triples 5491 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:fde0afc8a7f79c42ba002f10da406b53 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasGrowthQuality> ;
+    void:triples 66 ;
+    sbm:classRelation :801a5ef28b9d14dce4818a33a77b37c1 .
+
+:fe045145ca42a4cb9891ad2bbe388555 a sbm:ClassRelation ;
+    void:triples 2541 ;
+    sbm:objectDatatype xsd:float ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Medium> .
+
+:fe6dab14eeb5ae6e32522558685cc166 a sbm:ClassRelation ;
+    void:triples 38910 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GrowthCondition> .
+
+:ff42cf5d80d539abe7d2c3df2cd22b20 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/containsIngredient> ;
+    void:triples 72184 ;
+    sbm:classRelation :a1ba062d957ba10b5a3918a120290e7b .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :52fb259fb9c95cec3949c9305ccd0d11 .
+
+:sparql-default-graph a sd:Graph .
+
+:52fb259fb9c95cec3949c9305ccd0d11 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :4ae41e9dcc202d83436f9f7ff072fd4c,
+        :58d539091a258e6dab15065ddf1502bb,
+        :64161df5db508ad12efe9203b35378c4,
+        :64625c40e765e0bb4d3468c8f7d16234,
+        :64efaafd4d4bdc579494420a4ae3cedf,
+        :68737ccfd8a798ef719018b56331dfbc,
+        :8cc29f699f0df9078d3336919657d8ba,
+        :9d30d7b6d13d750cb9b76d8db4a7e44a,
+        :9e3f2a9a561c007e4005626953448ffa,
+        :a3b60d566ad6782ff7ecc80878cb879e,
+        :d978fa2bca803a16e30bafa670f07237,
+        :de5a66e8008fdeff7e18701576e10d41,
+        :e1e4d5a882067e733dcb96145aede3fa ;
+    void:classes 13 ;
+    void:distinctObjects 316733 ;
+    void:distinctSubjects 254810 ;
+    void:properties 69 ;
+    void:propertyPartition :0095fcd7b0a3c48470326d52ab71a42e,
+        :05844dd605e52ad4a392ee933d5c8bea,
+        :0acab1f1d4cb8fe45b927ab73eaee2d7,
+        :0ba1d534c83b882f13a9769f84ec876f,
+        :1196c12606399353ce8f30d4b19f74cd,
+        :11f16e970abc0d6e2a32c4823abe528f,
+        :15c406efe4ab4ffa7ba7a377013bac88,
+        :16d9b2d95e6c4d9284bc2f5e1701236a,
+        :19c3ef3f9560e49a5c586dd60f5dfe97,
+        :1c04b7b5eb2a18a28e0691df1acb5c29,
+        :237a3faa4d1d37818574872684b5e0c1,
+        :277c1c92b44e49736181aa79e62f09d4,
+        :2aabab2b323da79435380544492dc5af,
+        :2e4566b899751ba3dd3438e56e373db8,
+        :32d71ebb0679e5e7be7a29d67ec6f625,
+        :37efa6e157e12397708c6f276a4011bb,
+        :390393a92c43bc008f4daa8b00d83cc8,
+        :3a73f99237d027cb39adbb95b3fb3604,
+        :3b5ad1c6809fb3cc4d878a9559eec5bf,
+        :3c0c6c81fec59f9a85f5682cc5d305fd,
+        :40f2a717c72b3ec93a715de2364ab9b7,
+        :44faeeb85fb8367b3b4fffb8faa09213,
+        :4909b2e442aca94fb523fd946ba190f2,
+        :4e6e947312ebb77d9c45468744f0f9ef,
+        :4eadc46283434d75f78797312bcc733d,
+        :5054f956dd50882946aea7049028d975,
+        :50ef2487e3de3f5ca4e8401ae74288e7,
+        :51fa424ac1d1b3daa1e2cf29010f33fc,
+        :5443f281e1961b7fb7ba04346a4b9c74,
+        :5bb40f5b2d2a770fe1d527e3da94b71e,
+        :61dc5950bb8db39556fe53fe41ddf4ca,
+        :63e89001429e9ac2382945d449d4a841,
+        :6541788d484f9d96830007ae9f1704da,
+        :683dd276723759135919341025a295ec,
+        :77ae3f9c8c5108679b9f919d08740ff6,
+        :78a20ec9a034faf51438dbdee67608e7,
+        :7dc9a9a1891e2dc3ebc098b9fca629f4,
+        :871e2f5dcd9e40936d121d7c2d13b536,
+        :87520d9b85050db64129d833e62d6e38,
+        :88a83b52324de7c244b60fdefa1aba64,
+        :90468806a370d0b6af7c95b42975adff,
+        :90fe8a7776e21ff84f671175cdd75a0a,
+        :9a1fde9f6c20f59c011f3cddbc29d192,
+        :9b82acffad0272d164e69e0f00bed1b4,
+        :9c3fa9505bf9317b166e555f277ae7ba,
+        :a1fedcd5fea384ca0041fdd6100faf35,
+        :a3e5390b6abe4bed2b5118f002a41ab0,
+        :b27c9e531aef5c4ac9cc93abda8d83af,
+        :b53ae5f6d62cc7c9c610ebe559c8a1af,
+        :b5fbd8207cc8e2a7e4eaecd99df993c4,
+        :b88cb07746cbe5de8ce1beb1f5a6398c,
+        :ba538f7f7882042c626f912ab78c0b76,
+        :c7f0220b47970f7b7b28c5f71d862777,
+        :c992c6af3878f3dd36a5e95e5ad15fde,
+        :ccbd0018c8b04cc0cd321046a1a9834e,
+        :d051da11c0d7051a2315fea4be7770f5,
+        :d7ddd8477020eb5e9ec5fab45406c984,
+        :db54af547d826baa3febcd4de74b29ce,
+        :df482f3b1da91541e7f7a7cacf628553,
+        :e0ab2a4fdacd2d42b6777894f64bdede,
+        :e1c5b64685d9832d611780aca39e109d,
+        :e1ec5b1ed956404f149ae9acc6fe2b18,
+        :e3f290952d51bc06f8b1c704d33ae557,
+        :ebee71ba8f39c03bc99b9976db3734f5,
+        :edd6c7ceda5b1fe712873f53bfa2b912,
+        :ef4b18e425342c031d841f70e70c610a,
+        :f52992e0e1d445095b94561195431f05,
+        :fde0afc8a7f79c42ba002f10da406b53,
+        :ff42cf5d80d539abe7d2c3df2cd22b20 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 1772251 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :52fb259fb9c95cec3949c9305ccd0d11 ;
+    sd:name <http://rdfportal.org/dataset/mediadive> .
+

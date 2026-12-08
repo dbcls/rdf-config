@@ -91,6 +91,15 @@ class RDFConfig
           end
         end
       end
+
+      def clear
+        super.clear
+
+        @sd_graph = {}
+        @class_partition = {}
+        @property_partition = {}
+        @class_relation = {}
+      end
     end
   end
 end

@@ -1,0 +1,189 @@
+- PLA:
+  - a: ns1:PLA
+  - ns1:hasOverlappedAnnotation:
+    - pla_ns1_has_overlapped_annotation:
+      - ScreenCcre
+      - Fantom5Enhancer
+      - ChipAtlasAntigen
+      - Fantom5CagePeak
+  - ns1:hasRefTSS:
+    - pla_ns1_has_ref_tss: ReferenceTSS
+  - ns1:hasTSS:
+    - pla_ns1_has_tss:
+      - NearestTSS
+      - TSS
+  - ns3:SIO_000216:
+    - pla_ns3_sio_000216: Directionality
+  - ns2:location:
+    - pla_ns2_location: Region
+  - ns3:SIO_000395:
+    - pla_ns3_sio_000395: SO0000123
+  - rdfs:label:
+    - pla_rdfs_label: string # xsd:string
+  - skos:altLabel:
+    - pla_skos_alt_label: string # xsd:string
+  - dcterms:identifier:
+    - pla_dcterms_identifier: string # xsd:string
+- Region:
+  - a: ns2:Region
+  - ns2:end:
+    - region_ns2_end: ExactPosition
+  - ns2:begin:
+    - region_ns2_begin: ExactPosition
+- ChipAtlasAntigen:
+  - a: ns1:ChipAtlasAntigen
+  - ns1:hasExperiment:
+    - chip_atlas_antigen_ns1_has_experiment: SIO000994
+  - ns3:SIO_000216:
+    - chip_atlas_antigen_ns3_sio_000216: MaxQscore
+  - rdfs:seeAlso:
+    - chip_atlas_antigen_rdfs_see_also: ns4:ncbigene
+  - rdfs:label:
+    - chip_atlas_antigen_rdfs_label: string # xsd:string
+- NearestTSS:
+  - a: ns1:NearestTSS
+  - rdfs:seeAlso:
+    - nearest_tss_rdfs_see_also:
+      - ns4:ensembl
+      - ns4:insdc
+      - ns4:refseq
+  - ns3:SIO_000216:
+    - nearest_tss_ns3_sio_000216: TSSDistance
+- ELA:
+  - a: ns1:ELA
+  - ns1:hasOverlappedAnnotation:
+    - ela_ns1_has_overlapped_annotation:
+      - ScreenCcre
+      - Fantom5CagePeak
+      - ChipAtlasAntigen
+      - Fantom5Enhancer
+  - ns1:hasTSS:
+    - ela_ns1_has_tss:
+      - NearestTSS
+      - TSS
+  - ns2:location:
+    - ela_ns2_location: Region
+  - ns1:hasRefTSS:
+    - ela_ns1_has_ref_tss: ReferenceTSS
+  - ns3:SIO_000395:
+    - ela_ns3_sio_000395: SO0000123
+  - ns3:SIO_000216:
+    - ela_ns3_sio_000216: Directionality
+  - skos:altLabel:
+    - ela_skos_alt_label: string # xsd:string
+  - dcterms:identifier:
+    - ela_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - ela_rdfs_label: string # xsd:string
+- CisRegulatoryElement:
+  - a: ns1:CisRegulatoryElement
+  - ns2:location:
+    - cis_regulatory_element_ns2_location: Region
+  - ns1:hasOverlappedAnnotation:
+    - cis_regulatory_element_ns1_has_overlapped_annotation:
+      - Fantom5Enhancer
+      - ChipAtlasAntigen
+      - ScreenCcre
+      - Fantom5CagePeak
+  - ns3:SIO_000395:
+    - cis_regulatory_element_ns3_sio_000395: SO0000123
+  - ns3:SIO_000216:
+    - cis_regulatory_element_ns3_sio_000216: Directionality
+  - ns1:hasRefTSS:
+    - cis_regulatory_element_ns1_has_ref_tss: ReferenceTSS
+  - ns1:hasTSS:
+    - cis_regulatory_element_ns1_has_tss:
+      - NearestTSS
+      - TSS
+  - dcterms:identifier:
+    - cis_regulatory_element_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - cis_regulatory_element_rdfs_label: string # xsd:string
+  - skos:altLabel:
+    - cis_regulatory_element_skos_alt_label: string # xsd:string
+- TSS:
+  - a: ns1:TSS
+  - rdfs:seeAlso:
+    - tss_rdfs_see_also:
+      - ns4:refseq
+      - ns4:insdc
+      - ns4:ensembl
+  - ns3:SIO_000216:
+    - tss_ns3_sio_000216: TSSDistance
+- SO0000123:
+  - a: obo:SO_0000123
+  - rdfs:seeAlso:
+    - so0000123_rdfs_see_also:
+      - ns4:hgnc
+      - ns4:mgi
+      - ns4:ncbigene
+      - ns4:uniprot
+  - ns1:hasTSSGeneSource:
+    - so0000123_ns1_has_tss_gene_source:
+      - ns4:hgnc
+      - ns4:mgi
+      - ns4:ncbigene
+  - rdfs:label:
+    - so0000123_rdfs_label: string # xsd:string
+  - dcterms:alternative:
+    - so0000123_dcterms_alternative: string # xsd:string
+  - skos:altLabel:
+    - so0000123_skos_alt_label: string # xsd:string
+- SIO000994:
+  - a: ns3:SIO_000994
+  - ns3:SIO_000216:
+    - sio000994_ns3_sio_000216: Qscore
+  - dcterms:identifier:
+    - sio000994_dcterms_identifier: string # xsd:string
+- TSSDistance:
+  - a: ns1:TSSDistance
+  - ns3:SIO_000300:
+    - tss_distance_ns3_sio_000300: 12345  # xsd:integer
+- SIO000750:
+  - a: ns3:SIO_000750
+  - dcterms:created:
+    - sio000750_dcterms_created: 2000-01-01 # xsd:date
+  - rdfs:label:
+    - sio000750_rdfs_label: string # xsd:string
+  - dcterms:title:
+    - sio000750_dcterms_title: string # xsd:string
+  - dcterms:description:
+    - sio000750_dcterms_description: string # xsd:string
+  - ns5:version:
+    - sio000750_ns5_version: string # xsd:string
+- Fantom5Enhancer:
+  - a: ns1:Fantom5Enhancer
+  - dcterms:identifier:
+    - fantom5_enhancer_dcterms_identifier: string # xsd:string
+- Fantom5CagePeak:
+  - a: ns1:Fantom5CagePeak
+  - rdfs:label:
+    - fantom5_cage_peak_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - fantom5_cage_peak_dcterms_identifier: string # xsd:string
+- Qscore:
+  - a: ns1:Qscore
+  - ns3:SIO_000300:
+    - qscore_ns3_sio_000300: 12345  # xsd:integer
+- MaxQscore:
+  - a: ns1:MaxQscore
+  - ns3:SIO_000300:
+    - max_qscore_ns3_sio_000300: 12345  # xsd:integer
+- ScreenCcre:
+  - a: ns1:ScreenCcre
+  - rdfs:label:
+    - screen_ccre_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - screen_ccre_dcterms_identifier: string # xsd:string
+- Directionality:
+  - a: ns1:Directionality
+  - ns3:SIO_000300:
+    - directionality_ns3_sio_000300: 123.45  # xsd:decimal
+- ReferenceTSS:
+  - a: ns1:ReferenceTSS
+  - dcterms:identifier:
+    - reference_tss_dcterms_identifier: string # xsd:string
+- ExactPosition:
+  - a: ns2:ExactPosition
+  - ns2:position:
+    - exact_position_ns2_position: 12345  # xsd:integer

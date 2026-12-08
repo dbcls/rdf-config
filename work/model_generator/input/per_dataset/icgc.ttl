@@ -1,0 +1,871 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:007596c6d244d7933c131fb033cd7096 a sbm:ClassRelation ;
+    void:triples 4662305 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:02a746eb49a78638a9daf8a04aea3c36 a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Project> .
+
+:03f25304efeeb64735fca229e0568cd9 a void:Dataset ;
+    void:property <http://icgc.link/vocab/relapse_type> ;
+    void:triples 1738 ;
+    sbm:classRelation :7aeb7c595e2c7328371b38b0d3338fbb .
+
+:057164397102ce1551536e82d47eb0e5 a sbm:ClassRelation ;
+    void:triples 10677343 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:0596c5f5fd0744944b13c8f6409d15ce a sbm:ClassRelation ;
+    void:triples 30725124 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Effect> .
+
+:06420c3886a1b5dfecc7231c7075368c a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:0b1f0d6cc5afe8f319be860a4de68d77 a sbm:ClassRelation ;
+    void:triples 17355 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:0c923ba290e2088fa8c744ea8358985f a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:0dc66bb8ba36252ae80dbc5054649e32 a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:0e088edf5123d4c67dffb927cdaf1a57 a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:0f533842380327f93431c3b6d52e5316 a void:Dataset ;
+    void:property <http://icgc.link/vocab/donor> ;
+    void:triples 10677343 ;
+    sbm:classRelation :d063c4a2f6160e9c67f7d272aeb8a28e .
+
+:11e43e02747f3c7ca6e36954987bc048 a void:Dataset ;
+    void:property <http://icgc.link/vocab/tumour_stage_at_diagnosis_supplemental> ;
+    void:triples 811 ;
+    sbm:classRelation :707f97e3ce621e2aac5fca46e75f1531 .
+
+:12ace6193bb7846939cd81d8869e3c3f a sbm:ClassRelation ;
+    void:triples 10677343 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:1458feef3471327a038175f6e6e4ba7f a sbm:ClassRelation ;
+    void:triples 4832 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:169c8c0b9a08ebfa3f66bec2c0b85b56 a sbm:ClassRelation ;
+    void:triples 16185 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:1833864ef14578dfaaff0fa3bea0b470 a void:Dataset ;
+    void:property <http://icgc.link/vocab/diagnosis_icd10> ;
+    void:triples 16185 ;
+    sbm:classRelation :169c8c0b9a08ebfa3f66bec2c0b85b56 .
+
+:185003657d550609e7c380fb97f3acb2 a sbm:ClassRelation ;
+    void:triples 12714 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:18f7d22a9d8fce7c9ff3e6e6124435cd a void:Dataset ;
+    void:property <http://icgc.link/vocab/interval_of_last_followup> ;
+    void:triples 12714 ;
+    sbm:classRelation :185003657d550609e7c380fb97f3acb2 .
+
+:195e402a3a33a6e4355144deadc075c8 a sbm:ClassRelation ;
+    void:triples 9944145 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:1ba15d8d4f223725f0b052185638ee7b a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:1f1ac21ee33978a16b0ec53663204ae1 a sbm:ClassRelation ;
+    void:triples 3032869 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:20e68b847248a001f8eeb4bdf0930f54 a sbm:ClassRelation ;
+    void:triples 71651 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:21971f02fea0b20232ea461aafa9fce7 a sbm:ClassRelation ;
+    void:triples 10624349 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:21d068d43cab66eeec374aa8dfc53ec7 a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Project> .
+
+:27cba54d68d2ac199a1940837faceb02 a void:Dataset ;
+    void:property <http://icgc.link/vocab/chromosome> ;
+    void:triples 9932579 ;
+    sbm:classRelation :0dc66bb8ba36252ae80dbc5054649e32 .
+
+:291dc62a6b2bd9f7428f51c03235478b a void:Dataset ;
+    void:class <http://icgc.link/Mutation> ;
+    void:entities 9932579 .
+
+:2c86545bd789006f1ece3ebc367e15a9 a sbm:ClassRelation ;
+    void:triples 17355 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:2d8a4f1a5a04edcd410b0f309945ebb4 a sbm:ClassRelation ;
+    void:triples 30725124 ;
+    sbm:objectClass <http://icgc.link/Gene> ;
+    sbm:subjectClass <http://icgc.link/Effect> .
+
+:2f29275b5f9a68f9b541ad99d2c8ff6a a void:Dataset ;
+    void:property <http://icgc.link/vocab/submitted_sample_id> ;
+    void:triples 10680108 ;
+    sbm:classRelation :86318a971540e131e1df356a756c4e91 .
+
+:2f831ac0f48152c2eea28bb9ac6b7abc a sbm:ClassRelation ;
+    void:triples 15896 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:303fb63dc48b2d4379dfcaae9f262949 a void:Dataset ;
+    void:property <http://icgc.link/vocab/verification_platform> ;
+    void:triples 1910719 ;
+    sbm:classRelation :a2dcfa471185506b3cd4974b7dd9ce7c .
+
+:3136297d9fda66879a2f60525ba2dd20 a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Project> .
+
+:328e07d844ab7402c6a2ca14b81cdb57 a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://icgc.link/Project> .
+
+:33e8c23b9b0654431ac3abb266e2d96c a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:366662cb34cece8376188824066e2f64 a void:Dataset ;
+    void:property <http://icgc.link/vocab/aa_mutation> ;
+    void:triples 3677757 ;
+    sbm:classRelation :d859d168467f2e190509af4c96c85f3b .
+
+:36eafa33964b39f150f63bb0f2500cbd a sbm:ClassRelation ;
+    void:triples 10677343 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:390bcd6437ff0735db8b4f477aa61d4e a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:3c3c3710becb92c938b0278063b19227 a sbm:ClassRelation ;
+    void:triples 13840 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:3e6b24e9c5a7fca85dfbb4a83846bb40 a void:Dataset ;
+    void:property <http://icgc.link/vocab/project> ;
+    void:triples 10694698 ;
+    sbm:classRelation :6ddbf7fb90a597e6578b02474bd0804e,
+        :c77d798b30ecf1c4f0578ee36a8461a9 .
+
+:3eb09fbe4e7fbca98819039e75ecfab9 a sbm:ClassRelation ;
+    void:triples 8632101 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:3ef0f8f6a72e9475088908b1caf70054 a void:Dataset ;
+    void:property <http://icgc.link/vocab/biological_validation_status> ;
+    void:triples 10624349 ;
+    sbm:classRelation :21971f02fea0b20232ea461aafa9fce7 .
+
+:431939566e5722a321ff237be1c6e6e4 a sbm:ClassRelation ;
+    void:triples 3513915 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Effect> .
+
+:484a3457e24f5a92ea61ed655ff0c1a7 a void:Dataset ;
+    void:property <http://icgc.link/vocab/donor_id> ;
+    void:triples 10694698 ;
+    sbm:classRelation :057164397102ce1551536e82d47eb0e5,
+        :bec5ab94b809e2d689d8c661aaafae67 .
+
+:4905d7ee2816845187d19e389827edde a void:Dataset ;
+    void:property <http://icgc.link/vocab/gene_affected> ;
+    void:triples 30725124 ;
+    sbm:classRelation :2d8a4f1a5a04edcd410b0f309945ebb4 .
+
+:4ad7dd366eae0fe0cfe1367a63b07f8f a sbm:ClassRelation ;
+    void:triples 2757901 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:4bbc30ab5b2c37f9b9412cb49b15dfe5 a void:Dataset ;
+    void:property <http://icgc.link/vocab/chromosome_start> ;
+    void:triples 9932579 ;
+    sbm:classRelation :b2d50013221fd26d5df06a9cb4533354 .
+
+:4df8db48ec012be48f1db03aaa85735c a void:Dataset ;
+    void:property <http://icgc.link/vocab/atched_icgc_sample_id> ;
+    void:triples 10677650 ;
+    sbm:classRelation :5553b0524462c4cc1d4287d6361873a3 .
+
+:4e9ab8ed17931b7fa68d5f51ae4b1e24 a void:Dataset ;
+    void:property <http://icgc.link/vocab/age_at_diagnosis> ;
+    void:triples 16495 ;
+    sbm:classRelation :66f3a369c0a47541e6b15a1f3490d0a5 .
+
+:505fc22b8c8d31fea0ef3b3ae8c5fd34 a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:5185e402865dec85af4fbeb2c809897e a sbm:ClassRelation ;
+    void:triples 10680144 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:51bb3d0413a810b43f4b08a8f57961f3 a sbm:ClassRelation ;
+    void:triples 30725124 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Effect> .
+
+:52d1ef99efe86ca57fa8479f01c4cdf5 a void:Dataset ;
+    void:property <http://icgc.link/vocab/sex> ;
+    void:triples 17055 ;
+    sbm:classRelation :54ca9ef461ef809ddf50d9cd9aadcc01 .
+
+:535f7d38872ec59a1f7a673ceb6dfe7d a void:Dataset ;
+    void:property <http://icgc.link/vocab/quality_score> ;
+    void:triples 633049 ;
+    sbm:classRelation :d7714651b02b12ebd71effe06765f07a .
+
+:54ca9ef461ef809ddf50d9cd9aadcc01 a sbm:ClassRelation ;
+    void:triples 17055 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:550065a71490da7ee21062fe7bd8cca5 a void:Dataset ;
+    void:property <http://icgc.link/vocab/mutation_id> ;
+    void:triples 20609922 ;
+    sbm:classRelation :0c923ba290e2088fa8c744ea8358985f,
+        :bba2821cb43bd51bb4bcc57544f74dc9 .
+
+:5553b0524462c4cc1d4287d6361873a3 a sbm:ClassRelation ;
+    void:triples 10677650 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:55f9412fb901e8ef0b9b76ace656a25d a sbm:ClassRelation ;
+    void:triples 10677343 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:5916ed23699010ed1e284ae507b2f13a a void:Dataset ;
+    void:property <http://icgc.link/vocab/primary_site> ;
+    void:triples 60 ;
+    sbm:classRelation :21d068d43cab66eeec374aa8dfc53ec7 .
+
+:59d3ded2c217d900fcadd2e41efe1e8a a void:Dataset ;
+    void:property <http://icgc.link/vocab/sequencing_strategy> ;
+    void:triples 10680144 ;
+    sbm:classRelation :5185e402865dec85af4fbeb2c809897e .
+
+:5cdd59ef8a1656b8d3dd05009cb8c5b2 a sbm:ClassRelation ;
+    void:triples 6893678 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:6038f7b68ad2e8a3c43ae2eaf4cd829f a void:Dataset ;
+    void:property <http://icgc.link/vocab/platform> ;
+    void:triples 10679561 ;
+    sbm:classRelation :7a50685ca3a9ac7a7098812798e0a9d7 .
+
+:62be0f5d4b3b5faa9e8e5f0b4ca3f17a a void:Dataset ;
+    void:property <http://icgc.link/vocab/other_analysis_algorithm> ;
+    void:triples 4662305 ;
+    sbm:classRelation :007596c6d244d7933c131fb033cd7096 .
+
+:66f3a369c0a47541e6b15a1f3490d0a5 a sbm:ClassRelation ;
+    void:triples 16495 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:6730b365e059435b1853864f5deab886 a sbm:ClassRelation ;
+    void:triples 6149 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:69857cc77feb69221231d6fb18b1d48d a void:Dataset ;
+    void:property <http://icgc.link/vocab/reference_genome_allele> ;
+    void:triples 9932579 ;
+    sbm:classRelation :33e8c23b9b0654431ac3abb266e2d96c .
+
+:6ddbf7fb90a597e6578b02474bd0804e a sbm:ClassRelation ;
+    void:triples 10677343 ;
+    sbm:objectClass <http://icgc.link/Project> ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:6ef326468312b7da2254009f4942811f a void:Dataset ;
+    void:property <http://icgc.link/vocab/tumour_stage_at_diagnosis> ;
+    void:triples 4259 ;
+    sbm:classRelation :e6f40494aca7f8bf38122bc2ddae12ec .
+
+:707f97e3ce621e2aac5fca46e75f1531 a sbm:ClassRelation ;
+    void:triples 811 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:7107bc1140efe0208a39038577fd96a1 a void:Dataset ;
+    void:class <http://icgc.link/Donor> ;
+    void:entities 17355 .
+
+:750b0b403186dfc07069d691227dd3df a sbm:ClassRelation ;
+    void:triples 17355 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:77abd566250e6f7b0a75d9cddab0045a a sbm:ClassRelation ;
+    void:triples 10677343 ;
+    sbm:objectClass <http://icgc.link/Mutation> ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:7a50685ca3a9ac7a7098812798e0a9d7 a sbm:ClassRelation ;
+    void:triples 10679561 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:7aeb7c595e2c7328371b38b0d3338fbb a sbm:ClassRelation ;
+    void:triples 1738 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:7af474f0b800f1e1398a30cd80c03965 a void:Dataset ;
+    void:property <http://icgc.link/vocab/experimental_protocol> ;
+    void:triples 9944145 ;
+    sbm:classRelation :195e402a3a33a6e4355144deadc075c8 .
+
+:7cefd3da73f9327b646b034e02b66dd7 a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Project> .
+
+:7f8447cb03d5225d661cd43b62c08578 a void:Dataset ;
+    void:property <http://icgc.link/vocab/survival_time> ;
+    void:triples 8071 ;
+    sbm:classRelation :c0703b965bc0372aa54bde15dd6449d7 .
+
+:7fd1fad891a28baa4119ced3128d1332 a void:Dataset ;
+    void:property <http://icgc.link/vocab/project_code> ;
+    void:triples 10677403 ;
+    sbm:classRelation :12ace6193bb7846939cd81d8869e3c3f,
+        :b7bdd33514aa109eeb86b163f4c9e3f9 .
+
+:825df937d4098251780c40a9dd1a6394 a void:Dataset ;
+    void:property <http://icgc.link/vocab/total_read_count> ;
+    void:triples 6902781 ;
+    sbm:classRelation :91dc096d5a10ba6843d5fbbae499f6e6 .
+
+:83a62cdfd8fb6c427bbbd7789b44f3f0 a void:Dataset ;
+    void:property <http://icgc.link/vocab/biological_validation_platform> ;
+    void:triples 71651 ;
+    sbm:classRelation :20e68b847248a001f8eeb4bdf0930f54 .
+
+:843960935a1b700b057931ec43062dbc a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:85444c453b832d5bdce16eda9b4ba512 a void:Dataset ;
+    void:property <http://icgc.link/vocab/probability> ;
+    void:triples 2757901 ;
+    sbm:classRelation :4ad7dd366eae0fe0cfe1367a63b07f8f .
+
+:86318a971540e131e1df356a756c4e91 a sbm:ClassRelation ;
+    void:triples 10680108 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:89377de9ae9876077e32d8cea152dcc6 a void:Dataset ;
+    void:property <http://icgc.link/vocab/transcript_affected> ;
+    void:triples 30725124 ;
+    sbm:classRelation :51bb3d0413a810b43f4b08a8f57961f3 .
+
+:8ae85f6f65523f3f579fe840cec4789d a void:Dataset ;
+    void:property <http://icgc.link/vocab/raw_data_repository> ;
+    void:triples 10677343 ;
+    sbm:classRelation :b55deedcc15f7175ef4e698b4a43daf0 .
+
+:8b5b42270543c0d4b561b5d3be9a6777 a sbm:ClassRelation ;
+    void:triples 57483 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Gene> .
+
+:8c5f0df5e1840e791eb7f7924698235b a void:Dataset ;
+    void:property <http://icgc.link/vocab/mutation> ;
+    void:triples 41402467 ;
+    sbm:classRelation :77abd566250e6f7b0a75d9cddab0045a,
+        :fecd38e176f7fc9ecd25555a0c507995 .
+
+:8c9ddff3411c6e7b8e35b9c71fcebe15 a void:Dataset ;
+    void:property <http://icgc.link/vocab/disease_status_last_followup> ;
+    void:triples 10265 ;
+    sbm:classRelation :cb960732efcb73751e44ef883f0bd4a8 .
+
+:8cbc7c7dd2bbed99681a80e353f62ceb a sbm:ClassRelation ;
+    void:triples 10680108 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:8dc043321eb6afa1ac416180cdd05f84 a void:Dataset ;
+    void:property <http://icgc.link/vocab/age_at_enrollment> ;
+    void:triples 6149 ;
+    sbm:classRelation :6730b365e059435b1853864f5deab886 .
+
+:8dfda303a2bf508850a473ecaf94afc2 a void:Dataset ;
+    void:property <http://icgc.link/vocab/alignment_algorithm> ;
+    void:triples 9588661 ;
+    sbm:classRelation :cc8953a955227d284356237beff44fa4 .
+
+:8ed8c373f7a60ac353beafc4704fd7aa a void:Dataset ;
+    void:property <http://icgc.link/vocab/mutated_to_allele> ;
+    void:triples 9932579 ;
+    sbm:classRelation :843960935a1b700b057931ec43062dbc .
+
+:8f055b103e652250c83aae17f01c1556 a sbm:ClassRelation ;
+    void:triples 30725124 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Effect> .
+
+:91dc096d5a10ba6843d5fbbae499f6e6 a sbm:ClassRelation ;
+    void:triples 6902781 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:926594a8b8d0cb393df2063549124627 a sbm:ClassRelation ;
+    void:triples 8664956 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:962df677d94a7f252c1ae2a774f3824d a void:Dataset ;
+    void:class <http://icgc.link/Detection> ;
+    void:entities 10677343 .
+
+:9655a2d925e023eb469f3b81a383fc4f a void:Dataset ;
+    void:class <http://icgc.link/Project> ;
+    void:entities 60 .
+
+:9692bb1c9e2b4730b759ca41bb31670d a void:Dataset ;
+    void:property <http://icgc.link/vocab/variation_calling_algorithm> ;
+    void:triples 8632101 ;
+    sbm:classRelation :3eb09fbe4e7fbca98819039e75ecfab9 .
+
+:96cb5ee0273c76bf3c8726da29e655fa a void:Dataset ;
+    void:class <http://icgc.link/Gene> ;
+    void:entities 57483 .
+
+:9ca2a475c60506d8941ef00dc7191f3b a void:Dataset ;
+    void:property <http://icgc.link/vocab/consequence_type> ;
+    void:triples 30725124 ;
+    sbm:classRelation :8f055b103e652250c83aae17f01c1556 .
+
+:9da0a4c4fbf116b69fbb105f6f485fdb a void:Dataset ;
+    void:property <http://icgc.link/vocab/verification_status> ;
+    void:triples 10678983 ;
+    sbm:classRelation :e81daff78d5c737bc98e5e928e7e8caf .
+
+:9e6c8b1849b51ef73fed6869b48ce04f a void:Dataset ;
+    void:property <http://icgc.link/vocab/mutated_from_allele> ;
+    void:triples 9932579 ;
+    sbm:classRelation :390bcd6437ff0735db8b4f477aa61d4e .
+
+:a011fa477225fe7c3df2abc813f5aa4c a void:Dataset ;
+    void:property <http://icgc.link/vocab/chromosome_end> ;
+    void:triples 9932579 ;
+    sbm:classRelation :a25c50abec0f6941fc161f8e8f63e637 .
+
+:a04d43851f61db22ac2367939a226f68 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 10007477 ;
+    sbm:classRelation :02a746eb49a78638a9daf8a04aea3c36,
+        :1ba15d8d4f223725f0b052185638ee7b,
+        :750b0b403186dfc07069d691227dd3df,
+        :8b5b42270543c0d4b561b5d3be9a6777 .
+
+:a25c50abec0f6941fc161f8e8f63e637 a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:a2dcfa471185506b3cd4974b7dd9ce7c a sbm:ClassRelation ;
+    void:triples 1910719 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:a55c61bde7d69fddb3c659adf0432faa a void:Dataset ;
+    void:property <http://icgc.link/vocab/chromosome_strand> ;
+    void:triples 9932579 ;
+    sbm:classRelation :e4a8e1cdb95421fae04f5aa786aaf74a .
+
+:a770bf4f536563d1faf9c482acfe6d39 a void:Dataset ;
+    void:property <http://icgc.link/vocab/raw_data_accession> ;
+    void:triples 10684034 ;
+    sbm:classRelation :ff122ecce48d6c78ac9a90bcc2236569 .
+
+:aafeb4a2f33baad019e4ffa06b94e28e a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Project> .
+
+:ab9d6f0addf408d7aa70eb8f7896c302 a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:ad25a7e5ac2a312400494ab625362a2d a void:Dataset ;
+    void:property <http://icgc.link/vocab/project_name> ;
+    void:triples 60 ;
+    sbm:classRelation :aafeb4a2f33baad019e4ffa06b94e28e .
+
+:af7205b66fab0cd34d5f67a28b7f59f0 a sbm:ClassRelation ;
+    void:triples 57483 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Gene> .
+
+:b2ba42220f706404b1b6a60e0be66c83 a void:Dataset ;
+    void:class <http://icgc.link/Effect> ;
+    void:entities 30725124 .
+
+:b2d50013221fd26d5df06a9cb4533354 a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:b3c10b4512669a5a1fede7e5b8a19373 a void:Dataset ;
+    void:property <http://icgc.link/vocab/cds_mutation> ;
+    void:triples 3513915 ;
+    sbm:classRelation :431939566e5722a321ff237be1c6e6e4 .
+
+:b55deedcc15f7175ef4e698b4a43daf0 a sbm:ClassRelation ;
+    void:triples 10677343 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:b63c0e4c1ea3488904a4fae20c754563 a sbm:ClassRelation ;
+    void:triples 10677650 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:b7bdd33514aa109eeb86b163f4c9e3f9 a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Project> .
+
+:b9ea890dd958b88462a41a5481182dc3 a sbm:ClassRelation ;
+    void:triples 2866 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:bba2821cb43bd51bb4bcc57544f74dc9 a sbm:ClassRelation ;
+    void:triples 10677343 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:bec5ab94b809e2d689d8c661aaafae67 a sbm:ClassRelation ;
+    void:triples 17355 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:c0703b965bc0372aa54bde15dd6449d7 a sbm:ClassRelation ;
+    void:triples 8071 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:c1abc9c0578f5706454b6f58673c3523 a void:Dataset ;
+    void:property <http://icgc.link/vocab/vital_status> ;
+    void:triples 15896 ;
+    sbm:classRelation :2f831ac0f48152c2eea28bb9ac6b7abc .
+
+:c71f9664e727c5561af7b65be7eadf3e a void:Dataset ;
+    void:property <http://icgc.link/vocab/tumour_staging_system_at_diagnosis> ;
+    void:triples 4832 ;
+    sbm:classRelation :1458feef3471327a038175f6e6e4ba7f .
+
+:c77d798b30ecf1c4f0578ee36a8461a9 a sbm:ClassRelation ;
+    void:triples 17355 ;
+    sbm:objectClass <http://icgc.link/Project> ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:c8c5c7f698ff53a613bda47fdef72ca1 a void:Dataset ;
+    void:property <http://icgc.link/vocab/base_calling_algorithm> ;
+    void:triples 8664956 ;
+    sbm:classRelation :926594a8b8d0cb393df2063549124627 .
+
+:c9b5d2244580a541ef6025668d4ed1a6 a void:Dataset ;
+    void:property <http://icgc.link/vocab/submitted_matched_sample_id> ;
+    void:triples 10677650 ;
+    sbm:classRelation :b63c0e4c1ea3488904a4fae20c754563 .
+
+:cb960732efcb73751e44ef883f0bd4a8 a sbm:ClassRelation ;
+    void:triples 10265 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:cbe7e3d2e7ea2105e5eb7ded771b2aed a void:Dataset ;
+    void:property <http://icgc.link/vocab/seq_coverage> ;
+    void:triples 3032869 ;
+    sbm:classRelation :1f1ac21ee33978a16b0ec53663204ae1 .
+
+:cc8953a955227d284356237beff44fa4 a sbm:ClassRelation ;
+    void:triples 9588661 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d063c4a2f6160e9c67f7d272aeb8a28e a sbm:ClassRelation ;
+    void:triples 10677343 ;
+    sbm:objectClass <http://icgc.link/Donor> ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:d629bc4212ca14e254d2c462a7066036 a void:Dataset ;
+    void:property <http://icgc.link/vocab/mutation_type> ;
+    void:triples 9932579 ;
+    sbm:classRelation :06420c3886a1b5dfecc7231c7075368c .
+
+:d7714651b02b12ebd71effe06765f07a a sbm:ClassRelation ;
+    void:triples 633049 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:d859d168467f2e190509af4c96c85f3b a sbm:ClassRelation ;
+    void:triples 3677757 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Effect> .
+
+:e4a8e1cdb95421fae04f5aa786aaf74a a sbm:ClassRelation ;
+    void:triples 9932579 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Mutation> .
+
+:e61ccb609bb642de385633cdf5a603e8 a void:Dataset ;
+    void:property <http://icgc.link/vocab/mutant_allele_read_count> ;
+    void:triples 6893678 ;
+    sbm:classRelation :5cdd59ef8a1656b8d3dd05009cb8c5b2 .
+
+:e6f40494aca7f8bf38122bc2ddae12ec a sbm:ClassRelation ;
+    void:triples 4259 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Donor> .
+
+:e7a58b7f42cbb95c2266773e978d1972 a void:Dataset ;
+    void:property <http://icgc.link/vocab/relapse_interval> ;
+    void:triples 2866 ;
+    sbm:classRelation :b9ea890dd958b88462a41a5481182dc3 .
+
+:e81daff78d5c737bc98e5e928e7e8caf a sbm:ClassRelation ;
+    void:triples 10678983 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:ea6e61cd4e01e5521383c7e5c6f71aca a void:Dataset ;
+    void:property <http://icgc.link/vocab/sample_id> ;
+    void:triples 10680108 ;
+    sbm:classRelation :8cbc7c7dd2bbed99681a80e353f62ceb .
+
+:ee7fdb4e656636c7259f17fb689aeb13 a sbm:ClassRelation ;
+    void:triples 30725124 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://icgc.link/Effect> .
+
+:f0502666987ba705c1c2fa0c7bda786c a void:Dataset ;
+    void:property <http://icgc.link/vocab/gene_build_version> ;
+    void:triples 30725124 ;
+    sbm:classRelation :0596c5f5fd0744944b13c8f6409d15ce .
+
+:f1caf516693eba16b990239854495edf a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 51410015 ;
+    sbm:classRelation :0e088edf5123d4c67dffb927cdaf1a57,
+        :2c86545bd789006f1ece3ebc367e15a9,
+        :328e07d844ab7402c6a2ca14b81cdb57,
+        :36eafa33964b39f150f63bb0f2500cbd,
+        :ee7fdb4e656636c7259f17fb689aeb13 .
+
+:f32df32e80228bd21f9d96e4a55d4bfb a void:Dataset ;
+    void:property <http://icgc.link/vocab/assembly_version> ;
+    void:triples 9932579 ;
+    sbm:classRelation :ab9d6f0addf408d7aa70eb8f7896c302 .
+
+:fdc6e98bbddc8341939cb5050b661227 a void:Dataset ;
+    void:property <http://icgc.link/vocab/countries> ;
+    void:triples 60 ;
+    sbm:classRelation :3136297d9fda66879a2f60525ba2dd20 .
+
+:fecd38e176f7fc9ecd25555a0c507995 a sbm:ClassRelation ;
+    void:triples 30725124 ;
+    sbm:objectClass <http://icgc.link/Mutation> ;
+    sbm:subjectClass <http://icgc.link/Effect> .
+
+:fee1575a9612bc2fca03640af6ec6634 a void:Dataset ;
+    void:property <http://icgc.link/vocab/age_at_last_followup> ;
+    void:triples 13840 ;
+    sbm:classRelation :3c3c3710becb92c938b0278063b19227 .
+
+:ff122ecce48d6c78ac9a90bcc2236569 a sbm:ClassRelation ;
+    void:triples 10684034 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://icgc.link/Detection> .
+
+:ff7536ef8536ea6d2773ecf827285ea4 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 10007477 ;
+    sbm:classRelation :0b1f0d6cc5afe8f319be860a4de68d77,
+        :505fc22b8c8d31fea0ef3b3ae8c5fd34,
+        :7cefd3da73f9327b646b034e02b66dd7,
+        :af7205b66fab0cd34d5f67a28b7f59f0 .
+
+:ffa7a75e82d4c24ec78476755aaa6eca a void:Dataset ;
+    void:property <http://icgc.link/vocab/specimen_id> ;
+    void:triples 10677343 ;
+    sbm:classRelation :55f9412fb901e8ef0b9b76ace656a25d .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :bdfc0f3c0b972d16c9e34754f178e4bc .
+
+:sparql-default-graph a sd:Graph .
+
+:bdfc0f3c0b972d16c9e34754f178e4bc a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :291dc62a6b2bd9f7428f51c03235478b,
+        :7107bc1140efe0208a39038577fd96a1,
+        :962df677d94a7f252c1ae2a774f3824d,
+        :9655a2d925e023eb469f3b81a383fc4f,
+        :96cb5ee0273c76bf3c8726da29e655fa,
+        :b2ba42220f706404b1b6a60e0be66c83 ;
+    void:classes 6 ;
+    void:distinctObjects 30906909 ;
+    void:distinctSubjects 51410016 ;
+    void:properties 64 ;
+    void:propertyPartition :03f25304efeeb64735fca229e0568cd9,
+        :0f533842380327f93431c3b6d52e5316,
+        :11e43e02747f3c7ca6e36954987bc048,
+        :1833864ef14578dfaaff0fa3bea0b470,
+        :18f7d22a9d8fce7c9ff3e6e6124435cd,
+        :27cba54d68d2ac199a1940837faceb02,
+        :2f29275b5f9a68f9b541ad99d2c8ff6a,
+        :303fb63dc48b2d4379dfcaae9f262949,
+        :366662cb34cece8376188824066e2f64,
+        :3e6b24e9c5a7fca85dfbb4a83846bb40,
+        :3ef0f8f6a72e9475088908b1caf70054,
+        :484a3457e24f5a92ea61ed655ff0c1a7,
+        :4905d7ee2816845187d19e389827edde,
+        :4bbc30ab5b2c37f9b9412cb49b15dfe5,
+        :4df8db48ec012be48f1db03aaa85735c,
+        :4e9ab8ed17931b7fa68d5f51ae4b1e24,
+        :52d1ef99efe86ca57fa8479f01c4cdf5,
+        :535f7d38872ec59a1f7a673ceb6dfe7d,
+        :550065a71490da7ee21062fe7bd8cca5,
+        :5916ed23699010ed1e284ae507b2f13a,
+        :59d3ded2c217d900fcadd2e41efe1e8a,
+        :6038f7b68ad2e8a3c43ae2eaf4cd829f,
+        :62be0f5d4b3b5faa9e8e5f0b4ca3f17a,
+        :69857cc77feb69221231d6fb18b1d48d,
+        :6ef326468312b7da2254009f4942811f,
+        :7af474f0b800f1e1398a30cd80c03965,
+        :7f8447cb03d5225d661cd43b62c08578,
+        :7fd1fad891a28baa4119ced3128d1332,
+        :825df937d4098251780c40a9dd1a6394,
+        :83a62cdfd8fb6c427bbbd7789b44f3f0,
+        :85444c453b832d5bdce16eda9b4ba512,
+        :89377de9ae9876077e32d8cea152dcc6,
+        :8ae85f6f65523f3f579fe840cec4789d,
+        :8c5f0df5e1840e791eb7f7924698235b,
+        :8c9ddff3411c6e7b8e35b9c71fcebe15,
+        :8dc043321eb6afa1ac416180cdd05f84,
+        :8dfda303a2bf508850a473ecaf94afc2,
+        :8ed8c373f7a60ac353beafc4704fd7aa,
+        :9692bb1c9e2b4730b759ca41bb31670d,
+        :9ca2a475c60506d8941ef00dc7191f3b,
+        :9da0a4c4fbf116b69fbb105f6f485fdb,
+        :9e6c8b1849b51ef73fed6869b48ce04f,
+        :a011fa477225fe7c3df2abc813f5aa4c,
+        :a04d43851f61db22ac2367939a226f68,
+        :a55c61bde7d69fddb3c659adf0432faa,
+        :a770bf4f536563d1faf9c482acfe6d39,
+        :ad25a7e5ac2a312400494ab625362a2d,
+        :b3c10b4512669a5a1fede7e5b8a19373,
+        :c1abc9c0578f5706454b6f58673c3523,
+        :c71f9664e727c5561af7b65be7eadf3e,
+        :c8c5c7f698ff53a613bda47fdef72ca1,
+        :c9b5d2244580a541ef6025668d4ed1a6,
+        :cbe7e3d2e7ea2105e5eb7ded771b2aed,
+        :d629bc4212ca14e254d2c462a7066036,
+        :e61ccb609bb642de385633cdf5a603e8,
+        :e7a58b7f42cbb95c2266773e978d1972,
+        :ea6e61cd4e01e5521383c7e5c6f71aca,
+        :f0502666987ba705c1c2fa0c7bda786c,
+        :f1caf516693eba16b990239854495edf,
+        :f32df32e80228bd21f9d96e4a55d4bfb,
+        :fdc6e98bbddc8341939cb5050b661227,
+        :fee1575a9612bc2fca03640af6ec6634,
+        :ff7536ef8536ea6d2773ecf827285ea4,
+        :ffa7a75e82d4c24ec78476755aaa6eca ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 577082774 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :bdfc0f3c0b972d16c9e34754f178e4bc ;
+    sd:name <http://icgc.link/release_20> .
+

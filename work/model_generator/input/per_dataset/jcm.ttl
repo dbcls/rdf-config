@@ -1,0 +1,898 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:00b5a7644a772fa1f3bdbad6173a50d8 a sbm:ClassRelation ;
+    void:triples 20754 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:02f5761218d63a426a360c61a33051c4 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_5> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:058cb534b2c4e54d1ce514f5331c1935 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Class .
+
+:07d1715347cc5f6c7f17ece339d42316 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000014> ;
+    void:triples 19452 ;
+    sbm:classRelation :8a51358477ec84c72a9647fc3798ee53,
+        :c3d431704243c38121d65623ad469f15 .
+
+:0dd5b647f42c6f4224a5241422913b3e a sbm:ClassRelation ;
+    void:triples 26571 ;
+    sbm:objectClass <http://purl.jp/bio/11/gm/Medium> ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000005> .
+
+:0eb12399f3f73e0a32bbb2c7d7120f6e a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 38914 ;
+    sbm:classRelation :1aef45899e5e64c8a374ad57dd13c333,
+        :95a0a794c32b9a07bbd3e31d5266455b,
+        :b6b1fdbe62299e90ee872fec76fa1fcf,
+        :c5b16317d8d0ab00d6610859fa0e2124 .
+
+:10aa5a98eb34951c76ecec12041abd0e a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 337671 ;
+    sbm:classRelation :27260f8f21dd112730a62b5625acb197,
+        :3a77df2405bc7bb7aef47f4a4d095c31,
+        :3f29ab3f9ea3dccd861e5cddab77dac8,
+        :5efd9f27d487129c554571eb3ba511f3,
+        :6791200c0d1cea8d3248aff1331c1c75,
+        :6b6f3cf1be8a48a03536c6de7541fbba,
+        :734df2a00296d5812ee8daf3be4a84bf,
+        :89853462b594156a45a9a6ffb8f3e05c,
+        :8c9be288cdbbea5a48b7396953f92477,
+        :8ee518cc8677e21b855829aeadd819a4,
+        :bd3b573cadb7b4d1e3d4426b2bcd3380,
+        :ea7f673c8b714fd7dfb98715ffd6170e .
+
+:14016832b4bfaaf938eb854800b2c8a9 a sbm:ClassRelation ;
+    void:triples 16423 ;
+    sbm:objectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_7> ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000006> .
+
+:1476e9e946c13cc1bfd1661ca5e94d70 a sbm:ClassRelation ;
+    void:triples 14 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/terms/xsearch#resourceType> .
+
+:1789dcb877766cefe07bf54949c880b0 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 54227 ;
+    sbm:classRelation :1476e9e946c13cc1bfd1661ca5e94d70,
+        :5d2812e923fddf5dacfa74ec025b3365,
+        :5ee97740330626565826b4770106d4a4,
+        :646abc633c83f15092794943229571db,
+        :68ba60b400b5f9482b967f65c572ceaf,
+        :7da48fc34cf8fff8b58dbfa5b1b43b60,
+        :8345dcd360487ed4efc50a3ac6578e48,
+        :87bb6b2042d9e3acd82feb2fe1818570,
+        :b4ab527a614ffd0164b7a55a2e73f5ff .
+
+:19c63e236c40eb6b3aa2169e92985e9c a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Class .
+
+:1aa1c94590f8bdcd5a7eec546f01a4db a void:Dataset ;
+    void:property <http://metadb.riken.jp/terms/xsearch#resourceTypeLink> ;
+    void:triples 19452 ;
+    sbm:classRelation :7060a8533e837907c0d3d03906ba5ff8,
+        :d4b60f18c98dbf894becbcde4e4e51c8 .
+
+:1aef45899e5e64c8a374ad57dd13c333 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass rdfs:Class .
+
+:1e02d48223df21b1148dc30ddbcb951b a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_6> .
+
+:1eb64fd39eb512b2b04f2038bd71c356 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000025> ;
+    void:triples 11936 ;
+    sbm:classRelation :79d384e7a9a26b9334b199f488604c47 .
+
+:25f88ccfac2b519fbcb54eb169339836 a sbm:ClassRelation ;
+    void:triples 1528 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Class .
+
+:27260f8f21dd112730a62b5625acb197 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_001050> .
+
+:2958e9ebff3cc3f3cc1a10bf52be095c a sbm:ClassRelation ;
+    void:triples 9161 ;
+    sbm:objectClass foaf:Image ;
+    sbm:subjectClass rdfs:Class .
+
+:299ca0ab015a65e63c1b039a96121f89 a void:Dataset ;
+    void:class <http://purl.jp/bio/10/mccv#MCCV_000001> ;
+    void:entities 64341 .
+
+:2adc75c4d062b54ff921839ca59fb641 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass <http://purl.jp/bio/10/mccv#MCCV_000005> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:2af293339d8cfe75efe4005376a2e21c a sbm:ClassRelation ;
+    void:triples 17151 ;
+    sbm:objectClass <http://purl.jp/bio/11/gm/Medium> ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_5> .
+
+:2d0a2a84c0662f339f996be29d710059 a void:Dataset ;
+    void:property foaf:depiction ;
+    void:triples 9161 ;
+    sbm:classRelation :a6b3476fb3d43576a68691545116a404,
+        :c7711562db96bbe7a7f05c76920afe86 .
+
+:2d21dea2bbba66074884c8d652227988 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/brso/organism> ;
+    void:triples 9080 ;
+    sbm:classRelation :9ae712930e32ea1cff09e1758a684242,
+        :d849ce1e722f39a486dc0fc59c976786 .
+
+:2d69aa8fd824fd69067810b08535b22d a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Class .
+
+:2ddc939f0183f1b408b5f26c55899a58 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000077> ;
+    void:triples 20754 ;
+    sbm:classRelation :00b5a7644a772fa1f3bdbad6173a50d8,
+        :bb3eea89967746956d577caf41265673 .
+
+:2e359941af42c9b8c32648b61869fffd a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:3004d2acefffd14ccddc5e8978098981 a sbm:ClassRelation ;
+    void:triples 26571 ;
+    sbm:objectClass <http://purl.jp/bio/11/gm/Medium> ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_5> .
+
+:30b896137890e24aecffb5d6a27caae5 a sbm:ClassRelation ;
+    void:triples 1528 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:33047806dafd5a0050fd6ff223685920 a sbm:ClassRelation ;
+    void:triples 17151 ;
+    sbm:objectClass <http://purl.jp/bio/11/gm/Medium> ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000005> .
+
+:35b3b9e4281b133a61bd9df19857ed29 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:3939b2e0d30f481571d7f5446d392144 a void:Dataset ;
+    void:class rdfs:Class ;
+    void:entities 19456 .
+
+:3a77df2405bc7bb7aef47f4a4d095c31 a sbm:ClassRelation ;
+    void:triples 64341 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000001> .
+
+:3acdcc303ff7b0df07733551afd89d10 a void:Dataset ;
+    void:property rdf:value ;
+    void:triples 19452 ;
+    sbm:classRelation :7cf5b45863689f2cfdce001524af7d24 .
+
+:3f29ab3f9ea3dccd861e5cddab77dac8 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_5> .
+
+:42b2a60cf1ba9fc52db3da826514be83 a void:Dataset ;
+    void:class <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_5> ;
+    void:entities 19452 .
+
+:439839d60eedb9de6f70218030210d6e a sbm:ClassRelation ;
+    void:triples 9080 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass rdfs:Class .
+
+:44fdc2efffde57ef45364c6952c4fb34 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:45a57bb71bfeff2888ff4e661964f977 a sbm:ClassRelation ;
+    void:triples 9161 ;
+    sbm:objectClass foaf:Image ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:478f245333c9724c795ca00557894f14 a sbm:ClassRelation ;
+    void:triples 64341 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000001> .
+
+:4986982762a899cb6ea3c08b8aa0356e a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass <http://purl.org/ontology/bibo/Article> ;
+    sbm:subjectClass rdfs:Class .
+
+:4c8ee1faa0fb0e9e5ffe210e94de4673 a sbm:ClassRelation ;
+    void:triples 9080 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_010000> .
+
+:4ee0ebc09936a9de3d14e43b79ebb27e a sbm:ClassRelation ;
+    void:triples 1382 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/gm/Medium> .
+
+:50d4a31ba9cc5535c34819a1897c5508 a sbm:ClassRelation ;
+    void:triples 9080 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:513fb1e33a5ff9cda01240f8538e46c4 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000073> ;
+    void:triples 19452 ;
+    sbm:classRelation :02f5761218d63a426a360c61a33051c4,
+        :2adc75c4d062b54ff921839ca59fb641,
+        :c904eeff1aa5e338a7413f1aa44f62e0,
+        :ca3d79e5e27cf412fa6e77ac49080101 .
+
+:54f1ebd91fbc4c2642fb76f1cea1bbda a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000019> ;
+    void:triples 17151 ;
+    sbm:classRelation :2af293339d8cfe75efe4005376a2e21c,
+        :33047806dafd5a0050fd6ff223685920 .
+
+:5631f89e1616208c1dca1d9a996b0d9e a void:Dataset ;
+    void:property foaf:thumbnail ;
+    void:triples 9161 ;
+    sbm:classRelation :2958e9ebff3cc3f3cc1a10bf52be095c,
+        :45a57bb71bfeff2888ff4e661964f977 .
+
+:56e28882a7be282d2304bfed3bfc1229 a void:Dataset ;
+    void:class <http://purl.jp/bio/10/mccv#MCCV_000005> ;
+    void:entities 19452 .
+
+:58251581781f3f21da107f0d2793e3dc a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass <http://purl.org/ontology/bibo/Article> ;
+    sbm:subjectClass rdfs:Class .
+
+:5b2b453c3c0f6a0f0e9f057e63994869 a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 1382 ;
+    sbm:classRelation :8b09da2ccb7d3f36e0376fdf125cdadd .
+
+:5c77022a78ea9d6b4dc670df0b27b26b a sbm:ClassRelation ;
+    void:triples 1421 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Class .
+
+:5d2812e923fddf5dacfa74ec025b3365 a sbm:ClassRelation ;
+    void:triples 1378 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/gm/Medium> .
+
+:5ee97740330626565826b4770106d4a4 a sbm:ClassRelation ;
+    void:triples 19457 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Class .
+
+:5efd9f27d487129c554571eb3ba511f3 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_6> .
+
+:611146e47daaa91ea3ed69a1e4f7d9b6 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass <http://purl.jp/bio/10/mccv#MCCV_000006> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:646abc633c83f15092794943229571db a sbm:ClassRelation ;
+    void:triples 16424 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_7> .
+
+:6791200c0d1cea8d3248aff1331c1c75 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000005> .
+
+:681bf2848319963f63e6c1131d0d9fa0 a void:Dataset ;
+    void:property <http://purl.org/net/cito/citesAsAuthority> ;
+    void:triples 17504 ;
+    sbm:classRelation :4986982762a899cb6ea3c08b8aa0356e,
+        :76c68adb0cf756efb3ed707ec978ef41,
+        :7bb163af4555e8c53d9b4eb9db059265,
+        :81d9ae50b6bd920506f3b799e2ed18c3,
+        :8d3215608a0363e8c5a6b3fdc996fe29,
+        :abb33eb3d9c41d9f368bb42fa8a512c2 .
+
+:683dc0bbe058b22355a96d106a7f27b1 a sbm:ClassRelation ;
+    void:triples 64341 ;
+    sbm:objectClass <http://purl.jp/bio/10/mccv#MCCV_000001> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:68ba60b400b5f9482b967f65c572ceaf a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_6> .
+
+:6b6f3cf1be8a48a03536c6de7541fbba a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000005> .
+
+:6d6c97e00f81663e61b79ce2e75b52ea a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:7060a8533e837907c0d3d03906ba5ff8 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass <http://metadb.riken.jp/terms/xsearch#resourceType> ;
+    sbm:subjectClass rdfs:Class .
+
+:719ff8b83e070eecbf73e95c95793863 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:7274366483a90a3f5912e29f58d6c016 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000017> ;
+    void:triples 9495 ;
+    sbm:classRelation :7603e249c963f1045315f848858a0176,
+        :b46a29eef102b5fbdbe0eee34dcb514b .
+
+:734df2a00296d5812ee8daf3be4a84bf a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000006> .
+
+:7603e249c963f1045315f848858a0176 a sbm:ClassRelation ;
+    void:triples 9495 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:76c68adb0cf756efb3ed707ec978ef41 a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:77b8a8df1c2dde3064ac11618487d7ce a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass rdfs:Class .
+
+:794a797f7d351262df385a90af0b3bb0 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass <http://semanticscience.org/resource/SIO_001050> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:79b722e349fe850fda373cc9b0f3b80a a void:Dataset ;
+    void:class <http://semanticscience.org/resource/SIO_001050> ;
+    void:entities 16954 .
+
+:79d384e7a9a26b9334b199f488604c47 a sbm:ClassRelation ;
+    void:triples 11936 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000001> .
+
+:79f84971c3ef6750411b6307fe73ccb9 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000033> ;
+    void:triples 1421 ;
+    sbm:classRelation :5c77022a78ea9d6b4dc670df0b27b26b,
+        :b0ed1db220ed6cefa16a5b137450dc74 .
+
+:7bb163af4555e8c53d9b4eb9db059265 a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass <http://rdf.ncbi.nlm.nih.gov/pubmed> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:7cf5b45863689f2cfdce001524af7d24 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.jp/bio/10/mpo#MPO_00102> .
+
+:7da48fc34cf8fff8b58dbfa5b1b43b60 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000006> .
+
+:8171b830dd710e7cd0ceac43ebfdc23e a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass <http://purl.jp/bio/10/mccv#MCCV_000006> ;
+    sbm:subjectClass rdfs:Class .
+
+:81ad3c6ebe2094cc90145ff304f222d9 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_6> ;
+    sbm:subjectClass rdfs:Class .
+
+:81d9ae50b6bd920506f3b799e2ed18c3 a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass rdfs:Class .
+
+:8345dcd360487ed4efc50a3ac6578e48 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Class .
+
+:84b4873eeccfcf5a88e5de6fb81d051c a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000018> ;
+    void:triples 26571 ;
+    sbm:classRelation :0dd5b647f42c6f4224a5241422913b3e,
+        :3004d2acefffd14ccddc5e8978098981 .
+
+:87bb6b2042d9e3acd82feb2fe1818570 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_001050> .
+
+:891b78442745222ea1809c6995c5937c a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass <http://rdf.ncbi.nlm.nih.gov/pubmed> ;
+    sbm:subjectClass rdfs:Class .
+
+:89853462b594156a45a9a6ffb8f3e05c a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_001050> .
+
+:89f0be6e1ff34b7281b83dbd5f9de5b0 a sbm:ClassRelation ;
+    void:triples 64341 ;
+    sbm:objectClass <http://purl.jp/bio/10/mccv#MCCV_000001> ;
+    sbm:subjectClass rdfs:Class .
+
+:8a51358477ec84c72a9647fc3798ee53 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass <http://purl.jp/bio/10/mpo#MPO_00102> ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_5> .
+
+:8b09da2ccb7d3f36e0376fdf125cdadd a sbm:ClassRelation ;
+    void:triples 1382 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://purl.jp/bio/11/gm/Medium> .
+
+:8c9be288cdbbea5a48b7396953f92477 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_5> .
+
+:8cbb56a710fb5b8e1d261dd75685a36b a sbm:ClassRelation ;
+    void:triples 22008 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:8d3215608a0363e8c5a6b3fdc996fe29 a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass <http://purl.org/ontology/bibo/Article> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:8d9c356a10c662771cd513aeacb769ea a sbm:ClassRelation ;
+    void:triples 26065 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_7> .
+
+:8ee518cc8677e21b855829aeadd819a4 a sbm:ClassRelation ;
+    void:triples 16425 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_7> .
+
+:90f247b5eac4bd08eed1f48554967bc9 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000024> ;
+    void:triples 64341 ;
+    sbm:classRelation :683dc0bbe058b22355a96d106a7f27b1,
+        :89f0be6e1ff34b7281b83dbd5f9de5b0 .
+
+:914e5852e9574c6118a2c33e08c4831c a void:Dataset ;
+    void:class <http://purl.jp/bio/10/mpo#MPO_00102> ;
+    void:entities 19452 .
+
+:915be37f3987eef2f41dadeafa58fc22 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000038> ;
+    void:triples 19452 ;
+    sbm:classRelation :44fdc2efffde57ef45364c6952c4fb34,
+        :9c938d0340d955be3450105168df6c4c .
+
+:921a180baae6db46e807c82ff4a5c3c0 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 20834 ;
+    sbm:classRelation :19c63e236c40eb6b3aa2169e92985e9c,
+        :2e359941af42c9b8c32648b61869fffd,
+        :4ee0ebc09936a9de3d14e43b79ebb27e .
+
+:932a89142366b25ac6e73d6363fe00ba a void:Dataset ;
+    void:class <http://semanticscience.org/resource/SIO_010000> ;
+    void:entities 9080 .
+
+:9520a78271205c923f9b0eecf02a780a a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:95a0a794c32b9a07bbd3e31d5266455b a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:97325af91433a3e0cf4c6728b621882e a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000012> ;
+    void:triples 19452 ;
+    sbm:classRelation :2d69aa8fd824fd69067810b08535b22d,
+        :35b3b9e4281b133a61bd9df19857ed29 .
+
+:9736ed1b94825415c0c03d6eae80dd0c a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000221> ;
+    void:triples 19452 ;
+    sbm:classRelation :f3ae3d1012693663ae7730ce4f8927f9 .
+
+:9a547644d0bd338aebb3242acdc2b868 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_001050> .
+
+:9a5b50d4433cd62752a893a770cd9419 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass rdfs:Class .
+
+:9ae712930e32ea1cff09e1758a684242 a sbm:ClassRelation ;
+    void:triples 9080 ;
+    sbm:objectClass <http://semanticscience.org/resource/SIO_010000> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:9af073249c772cf3f2151a01c183867a a sbm:ClassRelation ;
+    void:triples 16423 ;
+    sbm:objectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_7> ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_001050> .
+
+:9b7172e114e270aeed06e51cc2a3f2b1 a sbm:ClassRelation ;
+    void:triples 16423 ;
+    sbm:objectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_7> ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_6> .
+
+:9c938d0340d955be3450105168df6c4c a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass rdfs:Class .
+
+:a0f84b5081da85c486a0e7140139ef30 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000006> .
+
+:a28ed3b9b6e4d574d2841ad91044b8b1 a void:Dataset ;
+    void:class <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_7> ;
+    void:entities 16425 .
+
+:a2beb6b768dcfecc26c2cec4a4c0afdd a void:Dataset ;
+    void:property <http://purl.obolibrary.org/obo/RO_0002162> ;
+    void:triples 27240 ;
+    sbm:classRelation :4c8ee1faa0fb0e9e5ffe210e94de4673 .
+
+:a3049083d27a3fd99f30a292e7b305fe a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass <http://purl.org/ontology/bibo/Article> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:a52b33d7af6f2840d7610865ec13c2e4 a sbm:ClassRelation ;
+    void:triples 22008 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Class .
+
+:a6b3476fb3d43576a68691545116a404 a sbm:ClassRelation ;
+    void:triples 9161 ;
+    sbm:objectClass foaf:Image ;
+    sbm:subjectClass rdfs:Class .
+
+:a8b63bf8bcf529b230e20b7589a4e175 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000072> ;
+    void:triples 16423 ;
+    sbm:classRelation :14016832b4bfaaf938eb854800b2c8a9,
+        :9af073249c772cf3f2151a01c183867a,
+        :9b7172e114e270aeed06e51cc2a3f2b1 .
+
+:aaf0bd9cf11c2dc51bd12b823b194e13 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000011> ;
+    void:triples 22008 ;
+    sbm:classRelation :8cbb56a710fb5b8e1d261dd75685a36b,
+        :a52b33d7af6f2840d7610865ec13c2e4 .
+
+:abb33eb3d9c41d9f368bb42fa8a512c2 a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass <http://rdf.ncbi.nlm.nih.gov/pubmed> ;
+    sbm:subjectClass rdfs:Class .
+
+:af18afc6cc47f0086438ccb17c699c77 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000071> ;
+    void:triples 39973 ;
+    sbm:classRelation :8d9c356a10c662771cd513aeacb769ea .
+
+:afb3d8957a6cc3b759667da7141ebd2d a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass <http://semanticscience.org/resource/SIO_001050> ;
+    sbm:subjectClass rdfs:Class .
+
+:b0098982db583d6a33e9bec7e071cae4 a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass <http://rdf.ncbi.nlm.nih.gov/pubmed> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:b0ed1db220ed6cefa16a5b137450dc74 a sbm:ClassRelation ;
+    void:triples 1421 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:b46a29eef102b5fbdbe0eee34dcb514b a sbm:ClassRelation ;
+    void:triples 9495 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass rdfs:Class .
+
+:b4ab527a614ffd0164b7a55a2e73f5ff a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:b6b1fdbe62299e90ee872fec76fa1fcf a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectClass <http://metadb.riken.jp/terms/xsearch#resourceType> ;
+    sbm:subjectClass <http://metadb.riken.jp/terms/xsearch#resourceType> .
+
+:b96c1b9552b96af8b6aedcdebb3b5c39 a void:Dataset ;
+    void:class <http://purl.jp/bio/10/mccv#MCCV_000006> ;
+    void:entities 16954 .
+
+:ba73a1ad1958741c5e73251845cdcfc0 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000034> ;
+    void:triples 1528 ;
+    sbm:classRelation :25f88ccfac2b519fbcb54eb169339836,
+        :30b896137890e24aecffb5d6a27caae5 .
+
+:bb3eea89967746956d577caf41265673 a sbm:ClassRelation ;
+    void:triples 20754 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass rdfs:Class .
+
+:bd3b573cadb7b4d1e3d4426b2bcd3380 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000006> .
+
+:c1e064798dca8ab168658a2a24ca7c30 a void:Dataset ;
+    void:class <http://purl.jp/bio/10/brso/BiologicalResource> ;
+    void:entities 19452 .
+
+:c3d431704243c38121d65623ad469f15 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass <http://purl.jp/bio/10/mpo#MPO_00102> ;
+    sbm:subjectClass <http://purl.jp/bio/10/mccv#MCCV_000005> .
+
+:c5b16317d8d0ab00d6610859fa0e2124 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass rdfs:Class ;
+    sbm:subjectClass rdfs:Class .
+
+:c7711562db96bbe7a7f05c76920afe86 a sbm:ClassRelation ;
+    void:triples 9161 ;
+    sbm:objectClass foaf:Image ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:c904eeff1aa5e338a7413f1aa44f62e0 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_5> ;
+    sbm:subjectClass rdfs:Class .
+
+:c9806fe4341a8a46340893ac438c7a8d a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000028> ;
+    void:triples 16954 ;
+    sbm:classRelation :611146e47daaa91ea3ed69a1e4f7d9b6,
+        :794a797f7d351262df385a90af0b3bb0,
+        :8171b830dd710e7cd0ceac43ebfdc23e,
+        :81ad3c6ebe2094cc90145ff304f222d9,
+        :afb3d8957a6cc3b759667da7141ebd2d,
+        :d9acd1f628d5f9d92d824ecc67345507 .
+
+:ca3d79e5e27cf412fa6e77ac49080101 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass <http://purl.jp/bio/10/mccv#MCCV_000005> ;
+    sbm:subjectClass rdfs:Class .
+
+:ce26b7105224a6ff29e968c1d8032298 a void:Dataset ;
+    void:class <http://metadb.riken.jp/terms/xsearch#resourceType> ;
+    void:entities 7 .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d4b60f18c98dbf894becbcde4e4e51c8 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass <http://metadb.riken.jp/terms/xsearch#resourceType> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:d849ce1e722f39a486dc0fc59c976786 a sbm:ClassRelation ;
+    void:triples 9080 ;
+    sbm:objectClass <http://semanticscience.org/resource/SIO_010000> ;
+    sbm:subjectClass rdfs:Class .
+
+:d9acd1f628d5f9d92d824ecc67345507 a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_6> ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:da2a7178b4847c7e37f7bfaa776286bb a void:Dataset ;
+    void:property foaf:homepage ;
+    void:triples 19452 ;
+    sbm:classRelation :719ff8b83e070eecbf73e95c95793863,
+        :9a5b50d4433cd62752a893a770cd9419 .
+
+:dde87e15cfc480eadd5b5b61e05ad267 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000027> ;
+    void:triples 19452 ;
+    sbm:classRelation :6d6c97e00f81663e61b79ce2e75b52ea,
+        :f319b0292fcf1207ada011e47a7fb8a5 .
+
+:dea3fe2086304a0e1a916de95713ad8e a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000030> ;
+    void:triples 16954 ;
+    sbm:classRelation :1e02d48223df21b1148dc30ddbcb951b,
+        :9a547644d0bd338aebb3242acdc2b868,
+        :a0f84b5081da85c486a0e7140139ef30 .
+
+:e02be9563a566e81da7464016dd2ea42 a void:Dataset ;
+    void:class <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_6> ;
+    void:entities 16954 .
+
+:e189ead249bd2a8ce874327691b36df1 a sbm:ClassRelation ;
+    void:triples 8752 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://purl.jp/bio/10/brso/BiologicalResource> .
+
+:e884c5529310ef8dcb32476bfc1a4629 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000010> ;
+    void:triples 19452 ;
+    sbm:classRelation :058cb534b2c4e54d1ce514f5331c1935,
+        :9520a78271205c923f9b0eecf02a780a .
+
+:ea7f673c8b714fd7dfb98715ffd6170e a sbm:ClassRelation ;
+    void:triples 16954 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/db/rikenbrc_jcm_microbe/mic_6> .
+
+:f319b0292fcf1207ada011e47a7fb8a5 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Class .
+
+:f380127d8bf70b388fb020287de17616 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000026> ;
+    void:triples 64341 ;
+    sbm:classRelation :478f245333c9724c795ca00557894f14 .
+
+:f3ae3d1012693663ae7730ce4f8927f9 a sbm:ClassRelation ;
+    void:triples 19452 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/10/mpo#MPO_00102> .
+
+:f4d019926dd31a69a7f02196bb49c453 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/gm/Medium> ;
+    void:entities 1382 .
+
+:ff2fc69ffb86673649a3b79976c279e2 a void:Dataset ;
+    void:property <http://purl.jp/bio/10/mccv#MCCV_000023> ;
+    void:triples 27240 ;
+    sbm:classRelation :439839d60eedb9de6f70218030210d6e,
+        :50d4a31ba9cc5535c34819a1897c5508 .
+
+:ff93264faa69190d8a6e637e3a9d0fa6 a void:Dataset ;
+    void:property dcterms:references ;
+    void:triples 17504 ;
+    sbm:classRelation :58251581781f3f21da107f0d2793e3dc,
+        :77b8a8df1c2dde3064ac11618487d7ce,
+        :891b78442745222ea1809c6995c5937c,
+        :a3049083d27a3fd99f30a292e7b305fe,
+        :b0098982db583d6a33e9bec7e071cae4,
+        :e189ead249bd2a8ce874327691b36df1 .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :f52d92c2eb8b085d0761a9e789255831 .
+
+:sparql-default-graph a sd:Graph .
+
+:f52d92c2eb8b085d0761a9e789255831 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :299ca0ab015a65e63c1b039a96121f89,
+        :3939b2e0d30f481571d7f5446d392144,
+        :42b2a60cf1ba9fc52db3da826514be83,
+        :56e28882a7be282d2304bfed3bfc1229,
+        :79b722e349fe850fda373cc9b0f3b80a,
+        :914e5852e9574c6118a2c33e08c4831c,
+        :932a89142366b25ac6e73d6363fe00ba,
+        :a28ed3b9b6e4d574d2841ad91044b8b1,
+        :b96c1b9552b96af8b6aedcdebb3b5c39,
+        :c1e064798dca8ab168658a2a24ca7c30,
+        :ce26b7105224a6ff29e968c1d8032298,
+        :e02be9563a566e81da7464016dd2ea42,
+        :f4d019926dd31a69a7f02196bb49c453 ;
+    void:classes 13 ;
+    void:distinctObjects 442635 ;
+    void:distinctSubjects 259214 ;
+    void:properties 36 ;
+    void:propertyPartition :07d1715347cc5f6c7f17ece339d42316,
+        :0eb12399f3f73e0a32bbb2c7d7120f6e,
+        :10aa5a98eb34951c76ecec12041abd0e,
+        :1789dcb877766cefe07bf54949c880b0,
+        :1aa1c94590f8bdcd5a7eec546f01a4db,
+        :1eb64fd39eb512b2b04f2038bd71c356,
+        :2d0a2a84c0662f339f996be29d710059,
+        :2d21dea2bbba66074884c8d652227988,
+        :2ddc939f0183f1b408b5f26c55899a58,
+        :3acdcc303ff7b0df07733551afd89d10,
+        :513fb1e33a5ff9cda01240f8538e46c4,
+        :54f1ebd91fbc4c2642fb76f1cea1bbda,
+        :5631f89e1616208c1dca1d9a996b0d9e,
+        :5b2b453c3c0f6a0f0e9f057e63994869,
+        :681bf2848319963f63e6c1131d0d9fa0,
+        :7274366483a90a3f5912e29f58d6c016,
+        :79f84971c3ef6750411b6307fe73ccb9,
+        :84b4873eeccfcf5a88e5de6fb81d051c,
+        :90f247b5eac4bd08eed1f48554967bc9,
+        :915be37f3987eef2f41dadeafa58fc22,
+        :921a180baae6db46e807c82ff4a5c3c0,
+        :97325af91433a3e0cf4c6728b621882e,
+        :9736ed1b94825415c0c03d6eae80dd0c,
+        :a2beb6b768dcfecc26c2cec4a4c0afdd,
+        :a8b63bf8bcf529b230e20b7589a4e175,
+        :aaf0bd9cf11c2dc51bd12b823b194e13,
+        :af18afc6cc47f0086438ccb17c699c77,
+        :ba73a1ad1958741c5e73251845cdcfc0,
+        :c9806fe4341a8a46340893ac438c7a8d,
+        :da2a7178b4847c7e37f7bfaa776286bb,
+        :dde87e15cfc480eadd5b5b61e05ad267,
+        :dea3fe2086304a0e1a916de95713ad8e,
+        :e884c5529310ef8dcb32476bfc1a4629,
+        :f380127d8bf70b388fb020287de17616,
+        :ff2fc69ffb86673649a3b79976c279e2,
+        :ff93264faa69190d8a6e637e3a9d0fa6 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 1113740 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :f52d92c2eb8b085d0761a9e789255831 ;
+    sd:name <http://metadb.riken.jp/db/xsearch_jcm_brso> .
+

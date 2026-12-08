@@ -1,0 +1,462 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:010d42db30c6fde2e92bb0ef90f67318 a sbm:ClassRelation ;
+    void:triples 3991946 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:01ef656ebf54cfc6886cab8942555e1d a sbm:ClassRelation ;
+    void:triples 3991946 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#PhredQualityScore> .
+
+:02a316f7b08fcb680ec42011d15fefc7 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:04638f0c3755331b0a8b7e434f612e73 a void:Dataset ;
+    void:class <http://purl.jp/bio/01/quanto/ontology/sos#BaseRatio> ;
+    void:entities 3991946 .
+
+:07836a0583ce1694fdacbf8abfa86089 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:0951848a3857b775bd4a5953ce0f3853 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#filteredSequences> ;
+    void:triples 1995973 ;
+    sbm:classRelation :0a59f7eb14ca444065c1396c412db2a0 .
+
+:09f13a8913bef66bd0ad9a97e78f5bc4 a void:Dataset ;
+    void:class <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadAmount> ;
+    void:entities 3991946 .
+
+:0a59f7eb14ca444065c1396c412db2a0 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadAmount> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:0d0290c3f93ba04a4e9a5252f7a8a5a3 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#BaseRatio> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:178edd672e3303f6439215764a94b115 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#PhredQualityScore> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:1ba79dec85381381954f63d4811b4b6e a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#filename> ;
+    void:triples 1995973 ;
+    sbm:classRelation :fdf034b59f94d7e21c486ac6aac6522d .
+
+:1baf28491b9b2933d5eeb1cab81ab911 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadLength> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:1dca6056fb51c97f74a22bb9e69e298b a sbm:ClassRelation ;
+    void:triples 3991946 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadLength> .
+
+:234ef0b1a5238d2035eb7df3035b6be3 a void:Dataset ;
+    void:property dcterms:creator ;
+    void:triples 1 ;
+    sbm:classRelation :cdd453054d18b56f965d83ecc420c8d4 .
+
+:24de5ee3718cd10b7836489eb924719f a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:265c793320f5af8f5178781b5894964e a void:Dataset ;
+    void:property dcterms:contributor ;
+    void:triples 3991946 ;
+    sbm:classRelation :010d42db30c6fde2e92bb0ef90f67318 .
+
+:2729e8c140b219dfa4399ee89bbe4b4b a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#maxSequenceLength> ;
+    void:triples 1995973 ;
+    sbm:classRelation :8cbcf349cab538c30e8975a5a55fbd2c .
+
+:27cd25b58d99eeb34160ef5f3b4987bf a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 16 .
+
+:286b012dfab8c86445499fc70c08a099 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadLength> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:38a063457f59e3815145a5554d73707f a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:3a1b55575b6dcd77b58cdac2fa6aa322 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#minSequenceLength> ;
+    void:triples 1995973 ;
+    sbm:classRelation :7d04fd920ffcb74c53fb8918af16a8ed .
+
+:4068bfbeb31556b04a668cae647afe70 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:433290a9091a01697a1b8174315185c5 a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 1 ;
+    sbm:classRelation :24de5ee3718cd10b7836489eb924719f .
+
+:456c9bd375691dfcb577baa33881bfae a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#percentGC> ;
+    void:triples 1995973 ;
+    sbm:classRelation :0d0290c3f93ba04a4e9a5252f7a8a5a3 .
+
+:4c61b246dd5f4ff66abfc3eeea3f2073 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 4 ;
+    sbm:classRelation :93147c842eef3c0dde4389b08182b558 .
+
+:5adc60af138f6d8022faa6488b4132d0 a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :92770dad579cd548a82752b97962febe .
+
+:5d2bcc4aa730547cda09d3e33332d1a9 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadAmount> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:5e2ade307b15941918ab2a427c6b6a57 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#BaseRatio> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:5fb215aa1d24ff3676b4464347df8e94 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 20 ;
+    sbm:classRelation :5fcf70657450f5fa21759df5b006cc4e,
+        :f5e6f0483fd9995502fbacc176d8063d .
+
+:5fcf70657450f5fa21759df5b006cc4e a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:61a1a278d8949770833790ffcb829549 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:6802ab11aad73f26d1682054e3365180 a void:Dataset ;
+    void:property dcterms:license ;
+    void:triples 1 ;
+    sbm:classRelation :f9391cd6cd182cfe65d12f58f1c4cb13 .
+
+:6ae0f3022c449de9632a2695dfc56a7f a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:776b02a9f325be695c662d2eb9f84a18 a void:Dataset ;
+    void:class <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadLength> ;
+    void:entities 7983892 .
+
+:780bafe05c1716fa049222bded25e62c a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:795ed9c9db632f3d5ab3b2bfb6296542 a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1995973 ;
+    sbm:classRelation :8892854c30406d58d211f2e54c04b7e3 .
+
+:7a559436ac91abb296f45cc705de4eb5 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#overallNContent> ;
+    void:triples 1995973 ;
+    sbm:classRelation :5e2ade307b15941918ab2a427c6b6a57 .
+
+:7a7fc86bf4bb73f8ef1efde718fd24cc a void:Dataset ;
+    void:property rdf:value ;
+    void:triples 19959730 ;
+    sbm:classRelation :01ef656ebf54cfc6886cab8942555e1d,
+        :1dca6056fb51c97f74a22bb9e69e298b,
+        :a1acae5a3171b17e9f5224ea9d71fed9,
+        :ab761414fa2a1e48c3afc83e3e941ab6,
+        :d9433140e6efc35c97a6b36df8d094da .
+
+:7d04fd920ffcb74c53fb8918af16a8ed a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadLength> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:7edadda591a5b3d241758c4441f3706d a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 14 ;
+    sbm:classRelation :a8adf3417e5be18cc05ff984fbccc386 .
+
+:80d7802ff33f98ecb2d1c0407874b830 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:8892854c30406d58d211f2e54c04b7e3 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:89837d84c0b353079031703183855220 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#fileType> ;
+    void:triples 1995973 ;
+    sbm:classRelation :02a316f7b08fcb680ec42011d15fefc7 .
+
+:8cbcf349cab538c30e8975a5a55fbd2c a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadLength> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:92770dad579cd548a82752b97962febe a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:93147c842eef3c0dde4389b08182b558 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:93233a9e64f8b19ff79bd96d64175422 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :07836a0583ce1694fdacbf8abfa86089 .
+
+:937d8329e9745ec9d6c0edb81d62cda9 a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 4 .
+
+:94a08cdef2ab143dd7fb95e7f9da9f68 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectClass <http://purl.jp/bio/01/quanto/ontology/sos#PhredQualityScore> ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:94d35ab4204ee58f24ffb26a8548131e a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#fastqcVersion> ;
+    void:triples 1995973 ;
+    sbm:classRelation :4068bfbeb31556b04a668cae647afe70 .
+
+:a1acae5a3171b17e9f5224ea9d71fed9 a sbm:ClassRelation ;
+    void:triples 3991946 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadAmount> .
+
+:a1fed25e1f1d87a09c79885cd304896c a void:Dataset ;
+    void:class <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> ;
+    void:entities 1995973 .
+
+:a86cc204d3d25bd2c4fc9d1cf5415b05 a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:a8adf3417e5be18cc05ff984fbccc386 a sbm:ClassRelation ;
+    void:triples 14 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:ab761414fa2a1e48c3afc83e3e941ab6 a sbm:ClassRelation ;
+    void:triples 3991946 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#BaseRatio> .
+
+:b3b3732c945a1da6d166443f97761de3 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:b88278e3f7d85e5b1d84dcbdfe25e8d5 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#meanSequenceLength> ;
+    void:triples 1995973 ;
+    sbm:classRelation :1baf28491b9b2933d5eeb1cab81ab911 .
+
+:bd5328877b92eb9cd20c0e5599845c2a a void:Dataset ;
+    void:class <http://purl.jp/bio/01/quanto/ontology/sos#PhredQualityScore> ;
+    void:entities 3991946 .
+
+:bf1e23d78e072e8c2e7b3a5df9a12737 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#encoding> ;
+    void:triples 1995973 ;
+    sbm:classRelation :780bafe05c1716fa049222bded25e62c .
+
+:bfaf95a0772d60de18dae5a0ee340b11 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#overallMedianBaseCallQuality> ;
+    void:triples 1995973 ;
+    sbm:classRelation :178edd672e3303f6439215764a94b115 .
+
+:c6c131b3a64d80c98d5dc583998c34d5 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#overallMeanBaseCallQuality> ;
+    void:triples 1995973 ;
+    sbm:classRelation :94a08cdef2ab143dd7fb95e7f9da9f68 .
+
+:cdd453054d18b56f965d83ecc420c8d4 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:ce0eb61ccf1ed6ce765980715f29dd51 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#medianSequenceLength> ;
+    void:triples 1995973 ;
+    sbm:classRelation :286b012dfab8c86445499fc70c08a099 .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d9433140e6efc35c97a6b36df8d094da a sbm:ClassRelation ;
+    void:triples 3991946 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceReadLength> .
+
+:e05ae3677d6e0bba5c9f0b31b2715a79 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 21 ;
+    sbm:classRelation :38a063457f59e3815145a5554d73707f,
+        :b3b3732c945a1da6d166443f97761de3,
+        :f1b5134c7cb4e7172dcbf3135dfc1001 .
+
+:e8af15fb371c599f505baaeb68b6bfd9 a void:Dataset ;
+    void:property dcterms:modified ;
+    void:triples 1 ;
+    sbm:classRelation :80d7802ff33f98ecb2d1c0407874b830 .
+
+:f1b5134c7cb4e7172dcbf3135dfc1001 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:f44936f71a16610448c887f71f6d2401 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 1995973 ;
+    sbm:classRelation :61a1a278d8949770833790ffcb829549 .
+
+:f5e6f0483fd9995502fbacc176d8063d a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:f9391cd6cd182cfe65d12f58f1c4cb13 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:anyURI ;
+    sbm:subjectClass owl:Ontology .
+
+:fa81390045d6d0edd0e45b5959823872 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/quanto/ontology/sos#totalSequences> ;
+    void:triples 1995973 ;
+    sbm:classRelation :5d2bcc4aa730547cda09d3e33332d1a9 .
+
+:faffbdb610492e681a900fda3772198f a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1995973 ;
+    sbm:classRelation :a86cc204d3d25bd2c4fc9d1cf5415b05 .
+
+:fdf034b59f94d7e21c486ac6aac6522d a sbm:ClassRelation ;
+    void:triples 1995973 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/quanto/ontology/sos#SequenceStatisticsReport> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :6e429afff8fc9d6814c1e90f4df02a0e,
+        :d3d8468a1cfedf0862286803702cf0d3 .
+
+:sparql-default-graph a sd:Graph .
+
+:6e429afff8fc9d6814c1e90f4df02a0e a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :04638f0c3755331b0a8b7e434f612e73,
+        :09f13a8913bef66bd0ad9a97e78f5bc4,
+        :776b02a9f325be695c662d2eb9f84a18,
+        :a1fed25e1f1d87a09c79885cd304896c,
+        :bd5328877b92eb9cd20c0e5599845c2a ;
+    void:classes 5 ;
+    void:distinctObjects 31483971 ;
+    void:distinctSubjects 21955703 ;
+    void:properties 19 ;
+    void:propertyPartition :0951848a3857b775bd4a5953ce0f3853,
+        :1ba79dec85381381954f63d4811b4b6e,
+        :265c793320f5af8f5178781b5894964e,
+        :2729e8c140b219dfa4399ee89bbe4b4b,
+        :3a1b55575b6dcd77b58cdac2fa6aa322,
+        :456c9bd375691dfcb577baa33881bfae,
+        :795ed9c9db632f3d5ab3b2bfb6296542,
+        :7a559436ac91abb296f45cc705de4eb5,
+        :7a7fc86bf4bb73f8ef1efde718fd24cc,
+        :89837d84c0b353079031703183855220,
+        :94d35ab4204ee58f24ffb26a8548131e,
+        :b88278e3f7d85e5b1d84dcbdfe25e8d5,
+        :bf1e23d78e072e8c2e7b3a5df9a12737,
+        :bfaf95a0772d60de18dae5a0ee340b11,
+        :c6c131b3a64d80c98d5dc583998c34d5,
+        :ce0eb61ccf1ed6ce765980715f29dd51,
+        :f44936f71a16610448c887f71f6d2401,
+        :fa81390045d6d0edd0e45b5959823872,
+        :faffbdb610492e681a900fda3772198f ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 107782542 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :6e429afff8fc9d6814c1e90f4df02a0e ;
+    sd:name <http://quanto.dbcls.jp> .
+
+:d3d8468a1cfedf0862286803702cf0d3 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :27cd25b58d99eeb34160ef5f3b4987bf,
+        :6ae0f3022c449de9632a2695dfc56a7f,
+        :937d8329e9745ec9d6c0edb81d62cda9 ;
+    void:classes 3 ;
+    void:distinctObjects 60 ;
+    void:distinctSubjects 26 ;
+    void:properties 10 ;
+    void:propertyPartition :234ef0b1a5238d2035eb7df3035b6be3,
+        :433290a9091a01697a1b8174315185c5,
+        :4c61b246dd5f4ff66abfc3eeea3f2073,
+        :5adc60af138f6d8022faa6488b4132d0,
+        :5fb215aa1d24ff3676b4464347df8e94,
+        :6802ab11aad73f26d1682054e3365180,
+        :7edadda591a5b3d241758c4441f3706d,
+        :93233a9e64f8b19ff79bd96d64175422,
+        :e05ae3677d6e0bba5c9f0b31b2715a79,
+        :e8af15fb371c599f505baaeb68b6bfd9 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 97 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :d3d8468a1cfedf0862286803702cf0d3 ;
+    sd:name <http://purl.jp/bio/01/quanto/ontology/sos#> .
+

@@ -1,0 +1,108 @@
+- Dataset <http://purl.jp/bio/03/dbcatalog/nbdc00001>:
+  - a: ns1:Dataset
+  - ns1:distribution:
+    - dataset_ns1_distribution: _:nodeID://b1664510571
+  - dcterms:publisher:
+    - dataset_dcterms_publisher: Organization
+  - rdfs:seeAlso:
+    - dataset_rdfs_see_also: Dataset
+  - dcterms:references:
+    - dataset_dcterms_references: Article
+  - dcterms:identifier:
+    - dataset_dcterms_identifier: NBDC00001 # xsd:string
+  - foaf:status:
+    - dataset_foaf_status: Active # xsd:string
+  - dcterms:title:
+    - dataset_dcterms_title: "Integbio Database Catalog" # xsd:string
+  - dcterms:description:
+    - dataset_dcterms_description: "This database collects URL information from international life science databases and the associated basic metadata, including descriptions of the database and information about the species. Databases include those independently operated by the Ministry of Education, Culture, Sports, Science and Technology, the Ministry of Health, Labour and Welfare, the Ministry of Agriculture, Forestry and Fisheries, and the Ministry of Economy, Trade and Industry. Since the catalog began in October 2012, the respective ministries have continued to accumulate information for the database, adding to and updating the catalog, which includes:
+
+- Database Catalog
+- WINGpro
+- MEDALS Database Catalog
+- AgrID Database Catalog
+- National Institute of Biomedical Innovation database list" # xsd:string
+  - dcterms:alternative:
+    - dataset_dcterms_alternative: "5'-end serial analysis of gene expression database" # xsd:string
+- CatalogRecord <http://integbio.jp/dbcatalog/en/record/nbdc02523>:
+  - a: ns1:CatalogRecord
+  - foaf:primaryTopic:
+    - catalog_record_foaf_primary_topic: Dataset
+  - dcterms:modified:
+    - catalog_record_dcterms_modified: 2020-04-22 # xsd:date
+  - dcterms:creator:
+    - catalog_record_dcterms_creator: "Integbio Database Catalog" # xsd:string
+  - dcterms:issued:
+    - catalog_record_dcterms_issued: 2020-04-22 # xsd:date
+  - dcterms:source:
+    - catalog_record_dcterms_source: NBDC # xsd:string
+- Catalog <http://integbio.jp/dbcatalog/resource/catalog>:
+  - a: ns1:Catalog
+  - dcterms:publisher:
+    - catalog_dcterms_publisher: Organization
+  - ns1:dataset:
+    - catalog_ns1_dataset: Dataset
+  - ns1:record:
+    - catalog_ns1_record: CatalogRecord
+  - ns1:themeTaxonomy:
+    - catalog_ns1_theme_taxonomy: ConceptScheme
+  - dcterms:title:
+    - catalog_dcterms_title: "Integbio Database Catalog" # xsd:string
+  - rdfs:label:
+    - catalog_rdfs_label: "Integbio Database Catalog" # xsd:string
+- Article <http://rdf.ncbi.nlm.nih.gov/pubmed/23172286>:
+  - a: ns2:Article
+  - dcterms:title:
+    - article_dcterms_title: "WDDD: Worm Developmental Dynamics Database." # xsd:string
+  - dcterms:creator:
+    - article_dcterms_creator: "Kyoda K, Adachi E, Masuda E, Nagai Y, Suzuki Y, Oguro T, Urai M, Arai R, Furukawa M, Shimada K, Kuramochi J, Nagai E, Onami S" # xsd:string
+  - dcterms:date:
+    - article_dcterms_date: '"example value"^^xsd:gYear'
+  - ns5:publicationName:
+    - article_ns5_publication_name: "Nucleic Acids Res" # xsd:string
+- ConceptScheme <http://ddbj.nig.ac.jp/ontologies/taxonomy/>:
+  - a: skos:ConceptScheme
+  - owl:versionInfo:
+    - concept_scheme_owl_version_info: 2017-03-30 # xsd:date
+  - ns3:version:
+    - concept_scheme_ns3_version: "2021-09-28" # xsd:string
+  - rdfs:label:
+    - concept_scheme_rdfs_label: "DDBJ taxonomy ontology" # xsd:string
+  - dc:title:
+    - concept_scheme_dc_title: "Integbio Database Category Tag" # xsd:string
+- Organization _:nodeID://b1664510570:
+  - a: foaf:Organization
+  - ns4:addressCountry:
+    - organization_ns4_address_country: Japan # xsd:string
+  - rdfs:label:
+    - organization_rdfs_label: "独立行政法人科学技術振興機構 バイオサイエンスデータベースセンター" # xsd:string
+- Concept <http://integbio.jp/dbcatalog/dbcatalogtag.owl#T0029>:
+  - a: skos:Concept
+  - skos:descriotion:
+    - concept_skos_descriotion: "画像や動画関連のDB" # xsd:string
+  - skos:comment:
+    - concept_skos_comment: "分子の分類（配列・ドメイン・機能による分類、系統分類等）関連のDB" # xsd:string
+  - skos:prefLabel:
+    - concept_skos_pref_label: Classification # xsd:string
+  - dcterms:identifier:
+    - concept_dcterms_identifier: T0028 # xsd:string
+  - rdfs:label:
+    - concept_rdfs_label: Classification # xsd:string
+  - skos:definition:
+    - concept_skos_definition: "DB for classification of molecules" # xsd:string
+- Ontology <http://integbio.jp/dbcatalog/dbcatalogtag.owl#>:
+  - a: owl:Ontology
+  - ns6:PAVversion:
+    - ontology_ns6_pa_vversion: "2017-09-13" # xsd:string
+  - dcterms:title:
+    - ontology_dcterms_title: "Integbio Database Category Tag" # xsd:string
+  - dc:title:
+    - ontology_dc_title: "Integbio Database Category Tag" # xsd:string
+  - dc:created:
+    - ontology_dc_created: 2016-04-13 # xsd:date
+  - dc:creator:
+    - ontology_dc_creator: "Nobusada Tomoe" # xsd:string
+  - dcterms:contributor:
+    - ontology_dcterms_contributor: "Shuichi Kawashima" # xsd:string
+  - dcterms:description:
+    - ontology_dcterms_description: "この語彙集は、Integbioデータベースカタログにおいて収集されたデータベースについて説明を付与するための語彙を集めたものです。" # xsd:string

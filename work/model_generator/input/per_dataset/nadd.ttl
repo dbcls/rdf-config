@@ -1,0 +1,251 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:00fb74a3cafcc20ed5d41c7a82ca8dfc a sbm:ClassRelation ;
+    void:triples 31 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:01a538db480234ea02eeb1678765d1d4 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:035ead54620caf79f825e3ce540dc7fa a sbm:ClassRelation ;
+    void:triples 43 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C15206> ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:0654dc17bc2b68015c882a2fb2bff92f a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass <http://purl.org/innovation/Innovator> ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:078a48e195318d45d81befd5b2a5afb7 a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000362> ;
+    void:triples 43 ;
+    sbm:classRelation :035ead54620caf79f825e3ce540dc7fa,
+        :6612c3b07994f0c16c199f0b89ce43aa .
+
+:15f0f1fba4198e28399bc44bc30268a9 a sbm:ClassRelation ;
+    void:triples 9 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:161f126dc8ff248a4449a1d07d3489d4 a void:Dataset ;
+    void:class <http://vocab.jst.go.jp/terms/sti#Chemical> ;
+    void:entities 43 .
+
+:1f335df92390f9b6c194cfa08215a7d5 a sbm:ClassRelation ;
+    void:triples 40 ;
+    sbm:objectClass foaf:Organization ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:2d995e164e048cf8d8795bc717d33770 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:3744afdcb09dac0b88c8fd30dc593ee5 a void:Dataset ;
+    void:property dcterms:rightsHolder ;
+    void:triples 3 ;
+    sbm:classRelation :0654dc17bc2b68015c882a2fb2bff92f,
+        :80183b5e0f74713eda9a8c8e53f55512,
+        :b45b0e1b6f9a382bea16dce117d07c44,
+        :f4e3ae4bcab505cd25a6344ec6a91921 .
+
+:5884618028d232f83ea7fc4695be361d a void:Dataset ;
+    void:property <http://purl.org/innovation/developedBy> ;
+    void:triples 49 ;
+    sbm:classRelation :15f0f1fba4198e28399bc44bc30268a9,
+        :1f335df92390f9b6c194cfa08215a7d5,
+        :72dacb6977d733ea22a293b544985688,
+        :921288f0f56e28452a60cd31f46ea1eb,
+        :b39e1bea039be5d9d8abecc9e4faa751,
+        :d2210992347f309671cb90442de32823 .
+
+:60f5e5c73cc246f48cfacb95a5414f97 a void:Dataset ;
+    void:class <http://purl.org/innovation/Innovation> ;
+    void:entities 43 .
+
+:63abcebcfdd6acb5fc5361f9f7a037d9 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:6612c3b07994f0c16c199f0b89ce43aa a sbm:ClassRelation ;
+    void:triples 43 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C15206> ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:6c8ad55a159ab7ef2444d0c65dd3dfc2 a sbm:ClassRelation ;
+    void:triples 50 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:6da6b7b7d4b6be77fac1088f33b8dd5c a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000223> ;
+    void:triples 83 ;
+    sbm:classRelation :2d995e164e048cf8d8795bc717d33770,
+        :63abcebcfdd6acb5fc5361f9f7a037d9 .
+
+:72dacb6977d733ea22a293b544985688 a sbm:ClassRelation ;
+    void:triples 40 ;
+    sbm:objectClass <http://purl.org/innovation/Innovator> ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:80183b5e0f74713eda9a8c8e53f55512 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass <http://purl.org/innovation/Innovator> ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:8806ed6add7550d77b905286f4763ee7 a sbm:ClassRelation ;
+    void:triples 50 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:8c7f38f73ffff8f44f9621324ea9f62f a sbm:ClassRelation ;
+    void:triples 43 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:921288f0f56e28452a60cd31f46ea1eb a sbm:ClassRelation ;
+    void:triples 40 ;
+    sbm:objectClass <http://purl.org/innovation/Innovator> ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:a3069f27b81079481e612ff573446abe a sbm:ClassRelation ;
+    void:triples 26 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/innovation/Innovator> .
+
+:a894bb317afab5dd2d40f481aad93393 a void:Dataset ;
+    void:property skos:altLabel ;
+    void:triples 31 ;
+    sbm:classRelation :00fb74a3cafcc20ed5d41c7a82ca8dfc,
+        :c3116eabdb52aaca08924cb803174365 .
+
+:acdb5a4ec17b5ebe18cad05191e2eb74 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:ae9586508feb0bba25825d3123485b1b a void:Dataset ;
+    void:class foaf:Organization ;
+    void:entities 26 .
+
+:b2da7d5c79138b4093f9a1a02c50f9e1 a sbm:ClassRelation ;
+    void:triples 43 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:b39e1bea039be5d9d8abecc9e4faa751 a sbm:ClassRelation ;
+    void:triples 9 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:b45b0e1b6f9a382bea16dce117d07c44 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass foaf:Organization ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:c3116eabdb52aaca08924cb803174365 a sbm:ClassRelation ;
+    void:triples 31 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:c5c8110be29ae9707225b6b44193ecbf a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 43 ;
+    sbm:classRelation :8c7f38f73ffff8f44f9621324ea9f62f,
+        :b2da7d5c79138b4093f9a1a02c50f9e1 .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d2210992347f309671cb90442de32823 a sbm:ClassRelation ;
+    void:triples 40 ;
+    sbm:objectClass foaf:Organization ;
+    sbm:subjectClass <http://vocab.jst.go.jp/terms/sti#Chemical> .
+
+:dc358e211eac18e33813e01b194ef13b a void:Dataset ;
+    void:class <http://purl.org/innovation/Innovator> ;
+    void:entities 26 .
+
+:f4e3ae4bcab505cd25a6344ec6a91921 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass foaf:Organization ;
+    sbm:subjectClass <http://purl.org/innovation/Innovation> .
+
+:f91fa8b3758e2dd5e34f4de649a2788a a void:Dataset ;
+    void:property <http://purl.obolibrary.org/obo/RO_0002606> ;
+    void:triples 63 ;
+    sbm:classRelation :01a538db480234ea02eeb1678765d1d4,
+        :acdb5a4ec17b5ebe18cad05191e2eb74 .
+
+:f93e8c580a57726091841b45e68ac538 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 76 ;
+    sbm:classRelation :6c8ad55a159ab7ef2444d0c65dd3dfc2,
+        :8806ed6add7550d77b905286f4763ee7,
+        :a3069f27b81079481e612ff573446abe,
+        :fd22b9e019a1df8dfff5aa0c0856b6b0 .
+
+:fd22b9e019a1df8dfff5aa0c0856b6b0 a sbm:ClassRelation ;
+    void:triples 26 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass foaf:Organization .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :f666550d1afdb8ed39b5c0d43cfcd6fc .
+
+:sparql-default-graph a sd:Graph .
+
+:f666550d1afdb8ed39b5c0d43cfcd6fc a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :161f126dc8ff248a4449a1d07d3489d4,
+        :60f5e5c73cc246f48cfacb95a5414f97,
+        :ae9586508feb0bba25825d3123485b1b,
+        :dc358e211eac18e33813e01b194ef13b ;
+    void:classes 4 ;
+    void:distinctObjects 568 ;
+    void:distinctSubjects 112 ;
+    void:properties 8 ;
+    void:propertyPartition :078a48e195318d45d81befd5b2a5afb7,
+        :3744afdcb09dac0b88c8fd30dc593ee5,
+        :5884618028d232f83ea7fc4695be361d,
+        :6da6b7b7d4b6be77fac1088f33b8dd5c,
+        :a894bb317afab5dd2d40f481aad93393,
+        :c5c8110be29ae9707225b6b44193ecbf,
+        :f91fa8b3758e2dd5e34f4de649a2788a,
+        :f93e8c580a57726091841b45e68ac538 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 948 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :f666550d1afdb8ed39b5c0d43cfcd6fc ;
+    sd:name <http://purl.jp/bio/18/nadd/> .
+

@@ -1,0 +1,112 @@
+- OrthologGroup:
+  - a: ns1:OrthologGroup
+  - void:inDataset:
+    - ortholog_group_void_in_dataset: Dataset
+  - ns1:taxon:
+    - ortholog_group_ns1_taxon: ns1:Taxon
+  - ns1:member:
+    - ortholog_group_ns1_member:
+      - OrthologGroup
+      - ParalogGroup
+  - dcterms:description:
+    - ortholog_group_dcterms_description: string # xsd:string
+  - rdfs:label:
+    - ortholog_group_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - ortholog_group_dcterms_identifier: string # xsd:string
+- ParalogGroup:
+  - a: ns1:ParalogGroup
+  - ns1:taxon:
+    - paralog_group_ns1_taxon: ns1:Taxon
+  - void:inDataset:
+    - paralog_group_void_in_dataset: Dataset
+  - ns1:member:
+    - paralog_group_ns1_member: Protein
+  - rdfs:label:
+    - paralog_group_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - paralog_group_dcterms_identifier: string # xsd:string
+  - dcterms:description:
+    - paralog_group_dcterms_description: string # xsd:string
+- Dataset:
+  - a: void:Dataset
+  - ns1:taxon:
+    - dataset_ns1_taxon: ns1:Taxon
+  - ns2:version:
+    - dataset_ns2_version: string # xsd:string
+  - dcterms:title:
+    - dataset_dcterms_title: string # xsd:string
+  - dcterms:description:
+    - dataset_dcterms_description: string # xsd:string
+  - dcterms:created:
+    - dataset_dcterms_created: 2000-01-01 12:00:00 # xsd:dateTime
+  - dcterms:source:
+    - dataset_dcterms_source: string # xsd:string
+- Protein:
+  - a: ns1:Protein
+  - dcterms:description:
+    - protein_dcterms_description: string # xsd:string
+- Class:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of:
+      - Restriction
+      - Class
+  - rdfs:isDefinedBy:
+    - class_rdfs_is_defined_by: Ontology
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+- SymmetricProperty:
+  - a: owl:SymmetricProperty
+  - rdfs:isDefinedBy:
+    - symmetric_property_rdfs_is_defined_by: Ontology
+  - rdfs:range:
+    - symmetric_property_rdfs_range: Class
+  - rdfs:domain:
+    - symmetric_property_rdfs_domain: Class
+  - rdfs:subPropertyOf:
+    - symmetric_property_rdfs_sub_property_of:
+      - ObjectProperty
+      - SymmetricProperty
+  - rdfs:label:
+    - symmetric_property_rdfs_label: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:isDefinedBy:
+    - object_property_rdfs_is_defined_by: Ontology
+  - rdfs:subPropertyOf:
+    - object_property_rdfs_sub_property_of:
+      - SymmetricProperty
+      - ObjectProperty
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - object_property_rdfs_comment: string # xsd:string
+- Restriction:
+  - a: owl:Restriction
+  - owl:allValuesFrom:
+    - restriction_owl_all_values_from: Class
+  - owl:onProperty:
+    - restriction_owl_on_property: ObjectProperty
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - rdfs:isDefinedBy:
+    - datatype_property_rdfs_is_defined_by: Ontology
+  - rdfs:domain:
+    - datatype_property_rdfs_domain: Class
+  - rdfs:subPropertyOf:
+    - datatype_property_rdfs_sub_property_of: DatatypeProperty
+  - rdfs:label:
+    - datatype_property_rdfs_label: string # xsd:string
+- Ontology:
+  - a: owl:Ontology
+  - dcterms:description:
+    - ontology_dcterms_description: string # xsd:string
+  - owl:versionInfo:
+    - ontology_owl_version_info: string # xsd:string
+  - dcterms:title:
+    - ontology_dcterms_title: string # xsd:string

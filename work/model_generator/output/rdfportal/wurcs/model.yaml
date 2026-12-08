@@ -1,0 +1,114 @@
+- LIN:
+  - a: ns1:LIN
+  - ns1:has_GLIPS:
+    - lin_ns1_has_glips: GLIPS
+  - ns1:has_rep_min:
+    - lin_ns1_has_rep_min: 12345  # xsd:integer
+  - ns1:has_MAP:
+    - lin_ns1_has_map: string # xsd:string
+  - ns1:is_repeat:
+    - lin_ns1_is_repeat: true # xsd:boolean
+  - ns1:has_rep_max:
+    - lin_ns1_has_rep_max: 12345  # xsd:integer
+- Glycosequence:
+  - a: ns2:glycosequence
+  - ns1:has_root_RES:
+    - glycosequence_ns1_has_root_res: RES
+  - ns1:has_uniqueRES:
+    - glycosequence_ns1_has_unique_res: ns1:UniqueRES
+  - ns1:has_LIN:
+    - glycosequence_ns1_has_lin: LIN
+  - ns2:has_sequence:
+    - glycosequence_ns2_has_sequence: string # xsd:string
+  - ns1:uniqueRES_count:
+    - glycosequence_ns1_unique_res_count: 12345  # xsd:integer
+  - ns1:RES_count:
+    - glycosequence_ns1_res_count: 12345  # xsd:integer
+  - ns1:LIN_count:
+    - glycosequence_ns1_lin_count: 12345  # xsd:integer
+- RES:
+  - a: ns1:RES
+  - ns1:has_LIN:
+    - res_ns1_has_lin: LIN
+  - ns1:is_uniqueRES:
+    - res_ns1_is_unique_res: ns1:UniqueRES
+- Saccharide:
+  - a: ns2:saccharide
+  - ns2:has_glycosequence:
+    - saccharide_ns2_has_glycosequence: Glycosequence
+- Dataset:
+  - a: void:Dataset
+  - ns3:contributedBy:
+    - dataset_ns3_contributed_by: Person
+  - ns3:version:
+    - dataset_ns3_version: string # xsd:string
+  - dcterms:description:
+    - dataset_dcterms_description: string # xsd:string
+  - dcterms:title:
+    - dataset_dcterms_title: string # xsd:string
+- GLIPS:
+  - a: ns1:GLIPS
+  - ns1:has_GLIP:
+    - glips_ns1_has_glip: GLIP
+  - ns1:is_fuzzy:
+    - glips_ns1_is_fuzzy: true # xsd:boolean
+- Person:
+  - a: foaf:Person
+  - foaf:family_name:
+    - person_foaf_family_name: string # xsd:string
+  - foaf:givenname:
+    - person_foaf_givenname: string # xsd:string
+- GLIP:
+  - a: ns1:GLIP
+  - ns1:has_direction:
+    - glip_ns1_has_direction: string # xsd:string
+  - ns1:has_modification_prob_upper:
+    - glip_ns1_has_modification_prob_upper: 123.45  # xsd:double
+  - ns1:has_modification_prob_lower:
+    - glip_ns1_has_modification_prob_lower: 123.45  # xsd:double
+  - ns1:has_SC_position:
+    - glip_ns1_has_sc_position: 12345  # xsd:integer
+  - ns1:has_MAP_position:
+    - glip_ns1_has_map_position: 12345  # xsd:integer
+- LIPS:
+  - a: ns1:LIPS
+  - ns1:has_LIP:
+    - lips_ns1_has_lip: LIP
+  - ns1:is_fuzzy:
+    - lips_ns1_is_fuzzy: true # xsd:boolean
+- Monosaccharide:
+  - a: ns1:Monosaccharide
+  - ns1:has_MOD:
+    - monosaccharide_ns1_has_mod: MOD
+  - ns1:subsumes:
+    - monosaccharide_ns1_subsumes: Monosaccharide
+  - ns1:has_basetype:
+    - monosaccharide_ns1_has_basetype: Basetype
+  - ns1:has_ring:
+    - monosaccharide_ns1_has_ring: MOD
+  - ns1:has_anomeric_symbol:
+    - monosaccharide_ns1_has_anomeric_symbol: string # xsd:string
+  - ns1:has_anomeric_position:
+    - monosaccharide_ns1_has_anomeric_position: 12345  # xsd:integer
+- MOD:
+  - a: ns1:MOD
+  - ns1:has_LIPS:
+    - mod_ns1_has_lips: LIPS
+  - ns1:has_MAP:
+    - mod_ns1_has_map: string # xsd:string
+- LIP:
+  - a: ns1:LIP
+  - ns1:has_SC_position:
+    - lip_ns1_has_sc_position: 12345  # xsd:integer
+  - ns1:has_modification_prob_lower:
+    - lip_ns1_has_modification_prob_lower: 123.45  # xsd:double
+  - ns1:has_modification_prob_upper:
+    - lip_ns1_has_modification_prob_upper: 123.45  # xsd:double
+  - ns1:has_direction:
+    - lip_ns1_has_direction: string # xsd:string
+  - ns1:has_MAP_position:
+    - lip_ns1_has_map_position: 12345  # xsd:integer
+- Basetype:
+  - a: ns1:basetype
+  - ns1:basetype:
+    - basetype_ns1_basetype: string # xsd:string

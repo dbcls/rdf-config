@@ -1,0 +1,113 @@
+- Protein3DModel:
+  - a: ns1:Protein3DModel
+  - ns1:hasModel:
+    - protein3_d_model_ns1_has_model: Data1460
+  - dcterms:identifier:
+    - protein3_d_model_dcterms_identifier: string # xsd:string
+- Region:
+  - a: ns3:Region
+  - ns3:end:
+    - region_ns3_end:
+      - Position
+      - ExactPosition
+  - ns3:begin:
+    - region_ns3_begin:
+      - Position
+      - ExactPosition
+- Operation0477:
+  - a: ns2:operation_0477
+  - ns2:hasInput:
+    - operation0477_ns2_has_input:
+      - Data1460
+      - Data0863
+- Position:
+  - a: ns3:Position
+  - rdfs:seeAlso:
+    - position_rdfs_see_also: Pdb
+  - ns3:reference:
+    - position_ns3_reference: Data1460
+  - ns3:position:
+    - position_ns3_position: 12345  # xsd:int
+- Data0863:
+  - a: ns2:data_0863
+  - ns1:hasRegion:
+    - data0863_ns1_has_region: Region
+  - ns2:is_output_of:
+    - data0863_ns2_is_output_of: Operation0495
+  - ns1:identity:
+    - data0863_ns1_identity: 12345  # xsd:int
+  - ns1:evalue:
+    - data0863_ns1_evalue: 123.45  # xsd:double
+- Data2976:
+  - a: ns2:data_2976
+  - rdfs:seeAlso:
+    - data2976_rdfs_see_also: ns5:uniprot
+  - rdfs:comment:
+    - data2976_rdfs_comment: string # xsd:string
+- Data1460:
+  - a: ns2:data_1460
+  - ns2:is_output_of:
+    - data1460_ns2_is_output_of: Operation0477
+  - rdfs:seeAlso:
+    - data1460_rdfs_see_also: Pdb
+  - ns1:chain:
+    - data1460_ns1_chain: string # xsd:string
+- ExactPosition:
+  - a: ns3:ExactPosition
+  - ns3:reference:
+    - exact_position_ns3_reference: Data1460
+  - rdfs:seeAlso:
+    - exact_position_rdfs_see_also: Pdb
+  - ns3:position:
+    - exact_position_ns3_position: 12345  # xsd:int
+- Operation0495:
+  - a: ns2:operation_0495
+  - ns2:hasInput:
+    - operation0495_ns2_has_input:
+      - Data2976
+      - Data1460
+- Pdb:
+  - a: ns4:pdb
+  - dcterms:identifier:
+    - pdb_dcterms_identifier: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - skos:prefLabel:
+    - object_property_skos_pref_label: string # xsd:string
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+- TemplateType:
+  - a: ns1:TemplateType
+  - a: owl:Class
+  - skos:prefLabel:
+    - template_type_skos_pref_label: string # xsd:string
+  - rdfs:label:
+    - template_type_rdfs_label: string # xsd:string
+- Class:
+  - a: owl:Class
+  - skos:prefLabel:
+    - class_skos_pref_label: string # xsd:string
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+  - skos:definition:
+    - class_skos_definition: string # xsd:string
+- Ontology:
+  - a: owl:Ontology
+  - dcterms:created:
+    - ontology_dcterms_created: string # xsd:string
+  - dc:contributor:
+    - ontology_dc_contributor: string # xsd:string
+  - owl:versionInfo:
+    - ontology_owl_version_info: string # xsd:string
+  - dc:description:
+    - ontology_dc_description: string # xsd:string
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - skos:prefLabel:
+    - datatype_property_skos_pref_label: string # xsd:string
+  - rdfs:label:
+    - datatype_property_rdfs_label: string # xsd:string

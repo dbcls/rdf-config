@@ -38,8 +38,9 @@ class RDFConfig
 
       BASE_PREFIX = 'ns'
 
-      PREFIX_YAML_FILE = 'prefix.yaml'
       MODEL_YAML_FILE = 'model.yaml'
+      PREFIX_YAML_FILE = 'prefix.yaml'
+      ENDPOINT_YAML_FILE = 'endpoint.yaml'
 
       def initialize(input_file, output_dir, **opts)
         @input_file = File.absolute_path(File.expand_path(input_file))
@@ -54,8 +55,6 @@ class RDFConfig
         @triples = []
         @rdf_types = {}
 
-        read_user_defined_prefix
-
         return if File.exist?(@output_dir)
 
         require 'fileutils'
@@ -63,6 +62,7 @@ class RDFConfig
       end
 
       def generate
+        read_user_defined_prefix
         parse
         warn "Generating model.yaml and prefix.yaml in the #{@output_dir}"
         output_model
@@ -129,6 +129,10 @@ class RDFConfig
 
       def prefix_yaml_file
         File.join(@output_dir, PREFIX_YAML_FILE)
+      end
+
+      def endpoint_yaml_file
+        File.join(@output_dir, ENDPOINT_YAML_FILE)
       end
 
       def read_triple_file(triple_file)
@@ -206,12 +210,13 @@ class RDFConfig
                      end
           { predicate_uri => rdf_type }
         else
-          obj_example = if objects.size == 1
-                          object_example_value(objects.first)
-                        else
-                          objects.map { |object| object_example_value(object) }
-                        end
           variable_name = variable_name(subject_name, predicate_uri.to_s)
+          obj_example = if objects.size == 1
+                          object_example_value(variable_name, objects.first)
+                        else
+                          objects.map { |object| object_example_value(variable_name, object) }
+                        end
+
           { qname_for(predicate_uri) => { variable_name => obj_example } }
         end
       end
@@ -248,9 +253,17 @@ class RDFConfig
       end
 
       def subject_name_for(subject_class_uri)
+        @subject_names ||= @subject_class_uris.map { |uri| split_uri(uri).last }
+
         namespace, subject_class_local_part = split_uri(subject_class_uri)
         prefix = prefix_for(namespace)
-        subject_name = [prefix.to_s, subject_class_local_part].join('_') unless prefix.nil?
+        subject_name_prefix = if @subject_names.count(subject_class_local_part) > 1 ||
+                                 !subject_class_local_part.match?(/\A[A-Za-z]/)
+                                "#{prefix}_"
+                              else
+                                ''
+                              end
+        subject_name = [subject_name_prefix, subject_class_local_part].join unless prefix.nil?
 
         snake_to_camel(subject_name)
       end
@@ -260,7 +273,18 @@ class RDFConfig
       end
 
       def subject_class_uri?(uri)
-        @subject_class_uris.include?(to_rdf_uri_notation(uri))
+        # @subject_class_uris.include?(to_rdf_uri_notation(uri))
+        @subject_class_uris.include?(uri)
+      end
+
+      def clear
+        @user_defined_namespace = {}
+        @new_namespace = {}
+        @ns_number = 0
+
+        @subject_class_uris = []
+        @triples = []
+        @rdf_types = {}
       end
     end
   end

@@ -1,0 +1,46 @@
+- Class <http://nanbyodata.jp/ontology/NANDO_1200001>:
+  - a: owl:Class
+  - ns1:NANDO_memberOf:
+    - class_ns1_nando_member_of: Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of: Class
+  - rdfs:seeAlso:
+    - class_rdfs_see_also: Class
+  - ns1:NANDO_hasNotificationNumber:
+    - class_ns1_nando_has_notification_number: "1" # xsd:string
+  - skos:prefLabel:
+    - class_skos_pref_label: "難病" # xsd:string
+  - dcterms:identifier:
+    - class_dcterms_identifier: "NANDO:0000001" # xsd:string
+  - skos:altLabel:
+    - class_skos_alt_label: KAS # xsd:string
+  - owl:deprecated:
+    - class_owl_deprecated: 1 # xsd:boolean
+  - rdfs:label:
+    - class_rdfs_label: "Intractable disease" # xsd:string
+  - dcterms:description:
+    - class_dcterms_description: "NANDO number no more in use." # xsd:string
+- Ontology <http://nanbyodata.jp/ontology/nando.owl#>:
+  - a: owl:Ontology
+  - dc:creator:
+    - ontology_dc_creator: "Terue Takatsuki" # xsd:string
+  - dc:contributor:
+    - ontology_dc_contributor: "Kota Ninomiya" # xsd:string
+  - owl:versionInfo:
+    - ontology_owl_version_info: "2026-05-22" # xsd:string
+  - dcterms:modified:
+    - ontology_dcterms_modified: 2000-01-01 12:00:00 # xsd:dateTime
+  - owl:versionIRI:
+    - ontology_owl_version_iri: "https://nanbyodata.jp/ontology/2026-05-22/nando.ttl" # xsd:string
+  - dcterms:created:
+    - ontology_dcterms_created: 2000-01-01 12:00:00 # xsd:dateTime
+- ObjectProperty <http://nanbyodata.jp/ontology/NANDO_causal_gene>:
+  - a: owl:ObjectProperty
+  - dc:description:
+    - object_property_dc_description: "疾患に対する原因遺伝子" # xsd:string
+  - rdfs:label:
+    - object_property_rdfs_label: "Causal gene" # xsd:string
+- DatatypeProperty <http://nanbyodata.jp/ontology/NANDO_hasNotificationNumber>:
+  - a: owl:DatatypeProperty
+  - rdfs:label:
+    - datatype_property_rdfs_label: "has notification number" # xsd:string

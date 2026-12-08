@@ -1,0 +1,1363 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0097196726cfe7c17d5e3be0527dcde6 a sbm:ClassRelation ;
+    void:triples 24516 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:01448f18e673d4ded79f3f9b5ea4d7a6 a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:01a3ebfb8c9003f75120ce2432f6fbb1 a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ECNumber> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:022abc48321283badf38480e23bc81a9 a sbm:ClassRelation ;
+    void:triples 171721 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MolecularStructure> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalMaterial> .
+
+:0285dd69999d9eb436b732e842660c5a a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:040fc5d21bdd64cd27d416cea0c4528e a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:04c3ce2e8a8fdbb7706936265b94d69d a sbm:ClassRelation ;
+    void:triples 49738 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Product> .
+
+:0549d88c0f258eb2ccea06fc76df74c1 a sbm:ClassRelation ;
+    void:triples 6479 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalCompound> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:0624012ec67c7e80b9a5271be3f6f1cd a sbm:ClassRelation ;
+    void:triples 49738 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalCompound> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Product> .
+
+:06bbc1937f495bbc37979baea182b951 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasPageRange> ;
+    void:triples 173164 ;
+    sbm:classRelation :6abba763422fa08c43c8af05333bd575 .
+
+:06fe327b6f5b2dd4c7ae9e7fcd052a16 a sbm:ClassRelation ;
+    void:triples 214688 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalCompound> .
+
+:07276fa0b2db11794207f79d5d618bdf a sbm:ClassRelation ;
+    void:triples 569542 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reaction> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:077d6a60a471d0085cfe80768ccce241 a sbm:ClassRelation ;
+    void:triples 171721 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MolecularStructure> .
+
+:08c6ab64b0ed64f1eaa2e53be9b7e6d4 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Reaction> ;
+    void:entities 139860 .
+
+:09a9f35f0f2bb2142a489ea3404a89d8 a sbm:ClassRelation ;
+    void:triples 14413 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Localization> .
+
+:09b1e5a9c6162ddea99e6ad3ffe0f0e8 a sbm:ClassRelation ;
+    void:triples 6878 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> .
+
+:0a3455c3cd04c97ce74bd697a4027fe5 a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GeneProduct> .
+
+:0c2683cc600c1f640f5f221b9d3c94bf a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    void:entities 30338 .
+
+:0ca3f8fcfd2fcbd87b0de6bb6230d08c a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasPMCID> ;
+    void:triples 49548 ;
+    sbm:classRelation :2dc7a9e9493d70b72ff56848c0cef658 .
+
+:0cdad58d1a0f041020ec86c8ceafe6d4 a sbm:ClassRelation ;
+    void:triples 171721 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MolecularStructure> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalCompound> .
+
+:0da84bc34d4687151099a1f8cf1eb320 a sbm:ClassRelation ;
+    void:triples 173164 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reference> .
+
+:0dd2b85df5339fe7a98c8dc81da2658b a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Protein> ;
+    void:entities 54720 .
+
+:10dca8228ccccc5a921967eebffd1838 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Localization> ;
+    void:entities 276 .
+
+:11d6ba312ff9c2afc60cc9b3fe0a36d2 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/activates> ;
+    void:triples 24865 ;
+    sbm:classRelation :2bc5646b9172023802415e858462e79d,
+        :2fcebcf44b7396dd93d943e9f7ea79e8,
+        :4cc383bf894e343e9a03771311a68754,
+        :57ff8b11bceda5eead45c01ae5932a63,
+        :5b6c3d41138d032eaffc96ad0cb5e5f0,
+        :646f0546b3f31214b31490b0178b08e9,
+        :8633b9c45854a7664a88e9af8e1ab42f,
+        :98e9c5a1f5618d2a7b1d22d30fcdf077,
+        :a2724dc54e8bea58ee63a92ce5911a5f,
+        :b0d69b668bd3041816e675ce1a2f044c,
+        :b6fee774c2af7f73378785ecd50b817d,
+        :e819e8ffdeeaabb9bd8702514d7e19e0 .
+
+:12076d58a2d76b70719935908332e8cf a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Pathway> ;
+    void:entities 194 .
+
+:16e007c74690a3b4197411ec375aa490 a sbm:ClassRelation ;
+    void:triples 14976 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/BiologicalMaterial> .
+
+:17068053c8faa4ce3938b5b9a9118962 a sbm:ClassRelation ;
+    void:triples 6878 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Identifier> .
+
+:1a1312b98acbee9c041dc622e4a5debe a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:1af352fdf414129774ef596387c9a078 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Enzyme> ;
+    void:entities 54720 .
+
+:1b9718f6b5bbc07df581ef16a5c3d7fe a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasReaction> ;
+    void:triples 2726 ;
+    sbm:classRelation :4e294735d08708ca026c98573f9836f4 .
+
+:1bb2f0d78f605e449b2204cbbd6374b9 a sbm:ClassRelation ;
+    void:triples 71326 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GeneProduct> .
+
+:1cdc3f18691f62dcf17e15b19b98ee1b a sbm:ClassRelation ;
+    void:triples 549 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalCompound> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Cofactor> .
+
+:1d984c677037fca3ac652734319816d1 a sbm:ClassRelation ;
+    void:triples 20174 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:1fd8ff65f4eb1e864a9c021f2ed94617 a sbm:ClassRelation ;
+    void:triples 5980 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Tissue> .
+
+:219f72ee0e76fae2554d99d9a2956a8e a sbm:ClassRelation ;
+    void:triples 67675 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Tissue> .
+
+:230b7949050749a75b475aa8f0505382 a sbm:ClassRelation ;
+    void:triples 164167 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ECNumber> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:23862205d274a41896db90ab54b417dd a sbm:ClassRelation ;
+    void:triples 32138 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:24966e94e00fa28cbbf16bfb5844bc3b a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:288fd9daf047776f0cee4ad922e36590 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasSystematicName> ;
+    void:triples 6793 ;
+    sbm:classRelation :2b6323296a233344d4c0d05ec0a056bb,
+        :86a5de0a24ede8a2bfe5d18961c8a4e4,
+        :bfd3e007bda86fa21aff1fe09287a159,
+        :c63998b1405beda4f2321a850787cb4c .
+
+:28f46870a0ad6bb0c9e6981bc5797fba a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/ChemicalMaterial> ;
+    void:entities 214688 .
+
+:2936157a18825d7e5220bc609cba9c6b a sbm:ClassRelation ;
+    void:triples 344915 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:2974dec3ae9b2b5f349a337711233d68 a sbm:ClassRelation ;
+    void:triples 173164 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reference> .
+
+:2a3bd7bfeed6cc72d6ee7d308ba31212 a void:Dataset ;
+    void:property dcterms:issued ;
+    void:triples 173164 ;
+    sbm:classRelation :a44a9b322a751033248bf5870a9d90ce .
+
+:2aca21031df41f61e5da66cf242b31ef a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    void:entities 7453 .
+
+:2b6323296a233344d4c0d05ec0a056bb a sbm:ClassRelation ;
+    void:triples 6793 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> .
+
+:2bc5646b9172023802415e858462e79d a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:2cab13e7d47ab709d81b4f7084ceac36 a sbm:ClassRelation ;
+    void:triples 255601 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:2dc7a9e9493d70b72ff56848c0cef658 a sbm:ClassRelation ;
+    void:triples 49548 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reference> .
+
+:2fcebcf44b7396dd93d943e9f7ea79e8 a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:302ee5eb2ca2f48beae8ff937758b2cf a sbm:ClassRelation ;
+    void:triples 1718793 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/BiologicalMaterial> .
+
+:30411ac5f92000d8f1c896f6cb81519a a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ECNumber> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GeneProduct> .
+
+:3053a890059527a2ab612b3fb5458e83 a sbm:ClassRelation ;
+    void:triples 173164 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reference> .
+
+:326d4928ed2af29764f723178074e4df a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Effector> ;
+    void:entities 116666 .
+
+:33d32a1a3977c935b90217be2c9af685 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/ECNumber> ;
+    void:entities 7453 .
+
+:3450fa31c5d14e8ed549180f8be48a24 a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Identifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Protein> .
+
+:34d54dce6363fbc99398b4f47f3cf81e a sbm:ClassRelation ;
+    void:triples 318183 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:36ca46153654ecae16fbdd7e65216b47 a sbm:ClassRelation ;
+    void:triples 278837 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalMaterial> .
+
+:3759f828b2613b43eea2c00cabaa8adc a sbm:ClassRelation ;
+    void:triples 24516 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Cofactor> .
+
+:378b1ceb5ba597a6b3dcc0a5f1ad3d03 a sbm:ClassRelation ;
+    void:triples 110187 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:3aa5b7dd629f8a84dc8464ee2fd4a691 a sbm:ClassRelation ;
+    void:triples 2717 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Pathway> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:3acee47e238d1cce927bb5b31e3003a2 a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:3f0906ace7987a6a2a6eb74f8f6eb54d a sbm:ClassRelation ;
+    void:triples 7452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> .
+
+:3f4adff3d98ad94fb5fedf015368611f a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Identifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:40b4e869ade24ef3705e81b7a51d5bb7 a sbm:ClassRelation ;
+    void:triples 189074 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ECNumber> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:40ddde3667c4a1e46f89664bbc31f602 a sbm:ClassRelation ;
+    void:triples 241705 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GeneProduct> .
+
+:4141430cd4389cdabe658cbb343211aa a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:424861cd466c7493f0b5b2109b6f0a91 a sbm:ClassRelation ;
+    void:triples 173164 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reference> .
+
+:460c997b05f58072f7500151a38683c1 a sbm:ClassRelation ;
+    void:triples 30327 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/BiologicalMaterial> .
+
+:46282b430ae5b5ea774807faab49448a a sbm:ClassRelation ;
+    void:triples 67675 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/AnatomicStructure> .
+
+:494875305074451c63261401a9438efd a sbm:ClassRelation ;
+    void:triples 214688 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalMaterial> .
+
+:4cc383bf894e343e9a03771311a68754 a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:4d110621e851de33ac01096b86b6cf8f a sbm:ClassRelation ;
+    void:triples 23451 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Localization> .
+
+:4e294735d08708ca026c98573f9836f4 a sbm:ClassRelation ;
+    void:triples 2717 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reaction> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Pathway> .
+
+:4e2b550c2939d4054be578392b451daa a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/ConceptualEntity> ;
+    void:entities 228189 .
+
+:4e6504c1254db715318eba1c0dd7d6d1 a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:5051536817b738f9f603ab9ae164ea22 a sbm:ClassRelation ;
+    void:triples 299616 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reaction> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Substrate> .
+
+:505d24f4c0d5366a5f5460fd0ed33208 a sbm:ClassRelation ;
+    void:triples 7452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ECNumber> .
+
+:51fe21d424506082e83d4469eb88487a a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:521921be447158cf4729b4a97bdb466f a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/ChemicalCompound> ;
+    void:entities 214688 .
+
+:5241f301d491b0d57f1be9e3371d86bf a sbm:ClassRelation ;
+    void:triples 214688 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalCompound> .
+
+:52d8334ab3f6458cc9ddb61abb5b03bf a sbm:ClassRelation ;
+    void:triples 6878 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> .
+
+:535c8b500409fbe2a5584d171afd7456 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/isCofactorOf> ;
+    void:triples 24516 ;
+    sbm:classRelation :0097196726cfe7c17d5e3be0527dcde6,
+        :3759f828b2613b43eea2c00cabaa8adc,
+        :9d974252bab7e2412a05f74f7d40ab3b,
+        :a63561e740b34cff02b6758a47fb327c,
+        :b5608b3a77309e981ada4fea18c37426,
+        :d9b4e775ab397c15323a709cc61bc573,
+        :de6ac0a86699ec74a14a69b6c654d8b8,
+        :df91636cc8c8ae1c826e7c4ca721ae8c,
+        :fe08fa938a3557684815591c72b8dda4 .
+
+:57eed39cf7232b7f436b82b2250f060a a sbm:ClassRelation ;
+    void:triples 322852 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:57ff8b11bceda5eead45c01ae5932a63 a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:58abee173059ed40b23e474091c306dd a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:590c5f79780872d69a0f0b287c698340 a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:597f70e22545bcc9d4c534afedf54e5c a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 398915 ;
+    sbm:classRelation :1fd8ff65f4eb1e864a9c021f2ed94617,
+        :3f0906ace7987a6a2a6eb74f8f6eb54d,
+        :460c997b05f58072f7500151a38683c1,
+        :505d24f4c0d5366a5f5460fd0ed33208,
+        :5241f301d491b0d57f1be9e3371d86bf,
+        :5eec44d19439e085f20d2e1745fbdb0b,
+        :807c10b3935af0747a76063f3cd0da50,
+        :946e27d2e64c37d8578dec6af4aecb9c,
+        :9bcd354d5fbbad26510172ce14022e92,
+        :b181818ab42f8426a882bce11e55cc9e,
+        :e0a4f21647b3fe9b73580a3940798917,
+        :e812297b62dc627334d726196f607aac .
+
+:5a81816488ed86c9d5df51d472633a0e a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/catalyzedByClass> ;
+    void:triples 164288 ;
+    sbm:classRelation :230b7949050749a75b475aa8f0505382,
+        :6e7d813c613dacb208fc138779e924d9,
+        :89789de48711bb7cd3bf5914044db1c8,
+        :d7400dd390f9c7d5d4de596c14645614 .
+
+:5b6c3d41138d032eaffc96ad0cb5e5f0 a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:5e3faa329ec44d351bce53d03e9c8b66 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Cofactor> ;
+    void:entities 549 .
+
+:5e65c797ffc4e1febe5d7f52a359c94d a sbm:ClassRelation ;
+    void:triples 23451 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Localization> .
+
+:5eec44d19439e085f20d2e1745fbdb0b a sbm:ClassRelation ;
+    void:triples 407 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Localization> .
+
+:5fdcf66c42b4290c5ecfd5f5ce1e4657 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Inhibitor> ;
+    void:entities 110187 .
+
+:6355e6824a3883c1b58f5d101d53402a a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/isClassifiedAs> ;
+    void:triples 112279 ;
+    sbm:classRelation :0a3455c3cd04c97ce74bd697a4027fe5,
+        :30411ac5f92000d8f1c896f6cb81519a,
+        :3450fa31c5d14e8ed549180f8be48a24,
+        :6932866cac0d9c63e0c8eb398a7b29db,
+        :7b353f6ce86935ebcadf56ae8a99f142,
+        :81e8847b08a1608067bbd623ce901c78,
+        :a6c45bac251032ce869357c291d2a0ff,
+        :c67b722aa0ddd680922290d920b22af2,
+        :cb38526984a56070bc1c5b1f75c841b0,
+        :d87267b5b1afb302c60050d5335993ac,
+        :eb53a70039c82323419e0b6e8249798c,
+        :ebf77106bc964a0526e031d2c4b659e0 .
+
+:63e8f88f38f5c72005ad8a49fc107396 a sbm:ClassRelation ;
+    void:triples 189074 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:646f0546b3f31214b31490b0178b08e9 a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:663dbc5d1cd4dd6229a759040cc7ed11 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasStructure> ;
+    void:triples 278840 ;
+    sbm:classRelation :022abc48321283badf38480e23bc81a9,
+        :0cdad58d1a0f041020ec86c8ceafe6d4 .
+
+:68186b2fc431549f3f734104ca3445b3 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasSynonyms> ;
+    void:triples 121892 ;
+    sbm:classRelation :98bf43f9669222e5ff44dbcf47a33c47,
+        :c1d49275d9216abfcd1561a0216a8a6b,
+        :ccfa1eac74ed5394cab17b2394444d81,
+        :f3df098e4b2d9e55d067911d7bc08e5c .
+
+:6932866cac0d9c63e0c8eb398a7b29db a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Protein> .
+
+:6a6598e234e0dfb9772107fbb5bf2fff a sbm:ClassRelation ;
+    void:triples 569542 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reaction> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:6abba763422fa08c43c8af05333bd575 a sbm:ClassRelation ;
+    void:triples 173164 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reference> .
+
+:6bc396edc53477bc04d6571f379a3f53 a sbm:ClassRelation ;
+    void:triples 67675 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/AnatomicStructure> .
+
+:6df11cea8a32f5938aee9156ea5a72f6 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/GeneProduct> ;
+    void:entities 54720 .
+
+:6e7d813c613dacb208fc138779e924d9 a sbm:ClassRelation ;
+    void:triples 164167 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Identifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:7452690bd363c5c6300d27177d97019a a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasInChI> ;
+    void:triples 171721 ;
+    sbm:classRelation :c26f8b7d0e56218b64c93fd57983d0d9 .
+
+:7604e89c408bc392e77eb8d6948245ae a sbm:ClassRelation ;
+    void:triples 189074 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Identifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:77f8d56124b9f0b1c404b1c8127dc51a a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Identifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:782334f5d6e7b5262027e79c503e300f a sbm:ClassRelation ;
+    void:triples 67675 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Tissue> .
+
+:78a88748c6f606e484689e4da0274200 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Reference> ;
+    void:entities 173164 .
+
+:7b353f6ce86935ebcadf56ae8a99f142 a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Identifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GeneProduct> .
+
+:7c165c6388db320f1d2b019034190960 a sbm:ClassRelation ;
+    void:triples 131819 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Tissue> .
+
+:807c10b3935af0747a76063f3cd0da50 a sbm:ClassRelation ;
+    void:triples 5980 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/AnatomicStructure> .
+
+:8150360447f174ed504991b40c7788b1 a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ECNumber> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:81e8847b08a1608067bbd623ce901c78 a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/GeneProduct> .
+
+:85eed670e98eaec3afcf7d3840a7fac1 a sbm:ClassRelation ;
+    void:triples 301608 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:8633b9c45854a7664a88e9af8e1ab42f a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:86a5de0a24ede8a2bfe5d18961c8a4e4 a sbm:ClassRelation ;
+    void:triples 6793 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> .
+
+:88016e78b1b52bd16dfefb2bb3ca9e92 a sbm:ClassRelation ;
+    void:triples 228178 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:89789de48711bb7cd3bf5914044db1c8 a sbm:ClassRelation ;
+    void:triples 164167 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:8995545626d5673554da0a79ab62c8b8 a sbm:ClassRelation ;
+    void:triples 255601 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:8b59016da285ac785842d39bea9a147b a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:8bb8ee59e3b25b678bccc15e060e8ca4 a sbm:ClassRelation ;
+    void:triples 139860 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:8ceca0797b5c3d6495d33ec36bdfd2d6 a sbm:ClassRelation ;
+    void:triples 20174 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:8e7dd94a1393491f9fe8c2b6f6549730 a sbm:ClassRelation ;
+    void:triples 228178 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:8f1734a741ccd6c755ef2c28b816b6d5 a sbm:ClassRelation ;
+    void:triples 61225 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalCompound> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Substrate> .
+
+:8f256ac31496c63736414521f535f96c a sbm:ClassRelation ;
+    void:triples 43307 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Cofactor> .
+
+:9405458dcae23ba0462b38732467a9ff a sbm:ClassRelation ;
+    void:triples 28455 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Tissue> .
+
+:943f5ea2e958f5693f0bcf83edfe7664 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/isIubmbReaction> ;
+    void:triples 139860 ;
+    sbm:classRelation :8bb8ee59e3b25b678bccc15e060e8ca4 .
+
+:946e27d2e64c37d8578dec6af4aecb9c a sbm:ClassRelation ;
+    void:triples 194 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Pathway> .
+
+:956662a882aa7157dfa8f2df97c446fd a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasTaxID> ;
+    void:triples 14976 ;
+    sbm:classRelation :16e007c74690a3b4197411ec375aa490 .
+
+:959f1176786824eeeb7b4f01d8abfbc8 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/foundIn> ;
+    void:triples 326927 ;
+    sbm:classRelation :1bb2f0d78f605e449b2204cbbd6374b9,
+        :2cab13e7d47ab709d81b4f7084ceac36,
+        :8995545626d5673554da0a79ab62c8b8,
+        :a4bd6f5e8b8a53a31b7108a7b02edc6e,
+        :d4fc7182d258facdd989d49e02819c79,
+        :e005034175f8204d98b63de1f0e03c87,
+        :ebd66fddcf4e8d8f2071d0db10898b40,
+        :fb07250b878f62c415f344de739a9c25 .
+
+:966311448b4f2fdf402246a58612671b a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/expresses> ;
+    void:triples 91126 ;
+    sbm:classRelation :219f72ee0e76fae2554d99d9a2956a8e,
+        :46282b430ae5b5ea774807faab49448a,
+        :4d110621e851de33ac01096b86b6cf8f,
+        :5e65c797ffc4e1febe5d7f52a359c94d,
+        :6bc396edc53477bc04d6571f379a3f53,
+        :782334f5d6e7b5262027e79c503e300f,
+        :99bab9d34bcfbbdffd441aaf01a6680b,
+        :bf12d7480d9d24aace4d274ba3694cd8,
+        :dcabbb2b1bc43bec62d27a5fcb2b55c1 .
+
+:98bf43f9669222e5ff44dbcf47a33c47 a sbm:ClassRelation ;
+    void:triples 121892 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Identifier> .
+
+:98e9c5a1f5618d2a7b1d22d30fcdf077 a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:997aaa88f5eacc4f31365a3945603130 a sbm:ClassRelation ;
+    void:triples 344915 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:99bab9d34bcfbbdffd441aaf01a6680b a sbm:ClassRelation ;
+    void:triples 67675 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/AnatomicStructure> .
+
+:9bcd354d5fbbad26510172ce14022e92 a sbm:ClassRelation ;
+    void:triples 139860 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:9bf5918dd3e48004a55c68bc604412b0 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/refersToCompound> ;
+    void:triples 228178 ;
+    sbm:classRelation :04c3ce2e8a8fdbb7706936265b94d69d,
+        :0549d88c0f258eb2ccea06fc76df74c1,
+        :0624012ec67c7e80b9a5271be3f6f1cd,
+        :1cdc3f18691f62dcf17e15b19b98ee1b,
+        :378b1ceb5ba597a6b3dcc0a5f1ad3d03,
+        :88016e78b1b52bd16dfefb2bb3ca9e92,
+        :8e7dd94a1393491f9fe8c2b6f6549730,
+        :8f1734a741ccd6c755ef2c28b816b6d5,
+        :a33093e9e8a416ce73049510f02a641f,
+        :a869eabaf8bc601c594ca7019d8633b1,
+        :b4b8cd3c32b5f732655801d801fd901f,
+        :bc50056f1eaff353f9526e4b3f3dc0c7,
+        :d2baa9694f2b756277bfa3ea0249b942,
+        :d4823f9d421619760f06e6ec1a994a3c,
+        :e77e9399f546cad381f349e5cceba850,
+        :fe99071c894653088fca20050842cedf .
+
+:9d2d98c5dbaa2c4aeb9cdba633827b00 a sbm:ClassRelation ;
+    void:triples 47344 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Localization> .
+
+:9d974252bab7e2412a05f74f7d40ab3b a sbm:ClassRelation ;
+    void:triples 24516 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:9d9e0336c68a49cc9fd286b78c5f9863 a sbm:ClassRelation ;
+    void:triples 318183 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:9dca62d7b5082e5256b73b35168b80bd a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:a1df348f1f3c5ccdca5824365462c8e7 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 173164 ;
+    sbm:classRelation :3053a890059527a2ab612b3fb5458e83 .
+
+:a2724dc54e8bea58ee63a92ce5911a5f a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:a32abf612e5cafbed7b91f76980edc2f a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Activator> ;
+    void:entities 6479 .
+
+:a33093e9e8a416ce73049510f02a641f a sbm:ClassRelation ;
+    void:triples 116666 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalCompound> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:a44a9b322a751033248bf5870a9d90ce a sbm:ClassRelation ;
+    void:triples 173164 ;
+    sbm:objectDatatype xsd:gYear ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reference> .
+
+:a4bd6f5e8b8a53a31b7108a7b02edc6e a sbm:ClassRelation ;
+    void:triples 71326 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Protein> .
+
+:a63561e740b34cff02b6758a47fb327c a sbm:ClassRelation ;
+    void:triples 24516 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Cofactor> .
+
+:a6c45bac251032ce869357c291d2a0ff a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Identifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Enzyme> .
+
+:a869eabaf8bc601c594ca7019d8633b1 a sbm:ClassRelation ;
+    void:triples 228178 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalCompound> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:aaf05d58337d05b2056aaaca3d960291 a sbm:ClassRelation ;
+    void:triples 269926 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reaction> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Product> .
+
+:ad52e95e734d73405da2b1099120968a a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 6878 ;
+    sbm:classRelation :09b1e5a9c6162ddea99e6ad3ffe0f0e8,
+        :17068053c8faa4ce3938b5b9a9118962,
+        :52d8334ab3f6458cc9ddb61abb5b03bf,
+        :cdfa3017c503c4530b6889224d6d8ab7 .
+
+:adb3b46935fa0ab255ed7b8d80d4092e a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:b05f8458947e1f3704d8eda12f237383 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasPubMedID> ;
+    void:triples 173164 ;
+    sbm:classRelation :f7d14a18a76407cb9ae4c965449e37fa .
+
+:b091f7b2941d6167a31098c57e87714c a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasJournalAbbreviation> ;
+    void:triples 173164 ;
+    sbm:classRelation :0da84bc34d4687151099a1f8cf1eb320 .
+
+:b0d69b668bd3041816e675ce1a2f044c a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:b177611a6ee40e432faccde3ff31a0b1 a sbm:ClassRelation ;
+    void:triples 318183 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:b181818ab42f8426a882bce11e55cc9e a sbm:ClassRelation ;
+    void:triples 7452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Identifier> .
+
+:b4b8cd3c32b5f732655801d801fd901f a sbm:ClassRelation ;
+    void:triples 6479 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:b5608b3a77309e981ada4fea18c37426 a sbm:ClassRelation ;
+    void:triples 24516 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:b6fee774c2af7f73378785ecd50b817d a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:b784ca076283448400fc3a82e5c871d5 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Product> ;
+    void:entities 49738 .
+
+:b8421f024b33e34e63287b28858b7e1e a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Identifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:bc50056f1eaff353f9526e4b3f3dc0c7 a sbm:ClassRelation ;
+    void:triples 549 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Cofactor> .
+
+:bd5224f8a0597d99431c5206a39d25d1 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/affectsClass> ;
+    void:triples 209287 ;
+    sbm:classRelation :01a3ebfb8c9003f75120ce2432f6fbb1,
+        :040fc5d21bdd64cd27d416cea0c4528e,
+        :1d984c677037fca3ac652734319816d1,
+        :3f4adff3d98ad94fb5fedf015368611f,
+        :40b4e869ade24ef3705e81b7a51d5bb7,
+        :4e6504c1254db715318eba1c0dd7d6d1,
+        :63e8f88f38f5c72005ad8a49fc107396,
+        :7604e89c408bc392e77eb8d6948245ae,
+        :77f8d56124b9f0b1c404b1c8127dc51a,
+        :8150360447f174ed504991b40c7788b1,
+        :8ceca0797b5c3d6495d33ec36bdfd2d6,
+        :adb3b46935fa0ab255ed7b8d80d4092e,
+        :b8421f024b33e34e63287b28858b7e1e,
+        :be2c5ec1511ea9e2f2f8617c8326f16e,
+        :c8b47d1256eeaa2b662ad13b4ba47283,
+        :d20629b1afb92e4df3d36a063ef84153,
+        :d9d62cc76e8538cd6a9dd43895d40b68,
+        :e70fb446ce78b16795ac11b04fdce0f5,
+        :ef044f8f02648093f2905b5e3db5f14e,
+        :f69bb3274f3c5ddc4eacc1ef10430dd5 .
+
+:be2c5ec1511ea9e2f2f8617c8326f16e a sbm:ClassRelation ;
+    void:triples 189074 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:be45d7598dd63b755a48aaf7b1e32a2d a sbm:ClassRelation ;
+    void:triples 278837 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalCompound> .
+
+:bef741945c6e85da3ac5914dc1ae509e a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/MolecularStructure> ;
+    void:entities 171721 .
+
+:bf12d7480d9d24aace4d274ba3694cd8 a sbm:ClassRelation ;
+    void:triples 23451 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Localization> .
+
+:bfd3e007bda86fa21aff1fe09287a159 a sbm:ClassRelation ;
+    void:triples 6793 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Identifier> .
+
+:c02fbdb0e73be5690db1d7034cc0beab a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/partOf> ;
+    void:triples 632391 ;
+    sbm:classRelation :07276fa0b2db11794207f79d5d618bdf,
+        :09a9f35f0f2bb2142a489ea3404a89d8,
+        :3aa5b7dd629f8a84dc8464ee2fd4a691,
+        :5051536817b738f9f603ab9ae164ea22,
+        :6a6598e234e0dfb9772107fbb5bf2fff,
+        :9405458dcae23ba0462b38732467a9ff,
+        :aaf05d58337d05b2056aaaca3d960291,
+        :fe80901485126a23e52efa33b376ba64 .
+
+:c1d49275d9216abfcd1561a0216a8a6b a sbm:ClassRelation ;
+    void:triples 121892 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> .
+
+:c26f8b7d0e56218b64c93fd57983d0d9 a sbm:ClassRelation ;
+    void:triples 171721 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MolecularStructure> .
+
+:c63998b1405beda4f2321a850787cb4c a sbm:ClassRelation ;
+    void:triples 6793 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ECNumber> .
+
+:c67b722aa0ddd680922290d920b22af2 a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Enzyme> .
+
+:c8b47d1256eeaa2b662ad13b4ba47283 a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:ca00b09f47612ef531364dc79acc36e0 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasInChIKey> ;
+    void:triples 171721 ;
+    sbm:classRelation :077d6a60a471d0085cfe80768ccce241 .
+
+:ca4ffb10f044bb63a4809dbf1ff494f2 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/inhibits> ;
+    void:triples 240494 ;
+    sbm:classRelation :01448f18e673d4ded79f3f9b5ea4d7a6,
+        :0285dd69999d9eb436b732e842660c5a,
+        :1a1312b98acbee9c041dc622e4a5debe,
+        :24966e94e00fa28cbbf16bfb5844bc3b,
+        :3acee47e238d1cce927bb5b31e3003a2,
+        :4141430cd4389cdabe658cbb343211aa,
+        :51fe21d424506082e83d4469eb88487a,
+        :58abee173059ed40b23e474091c306dd,
+        :590c5f79780872d69a0f0b287c698340,
+        :8b59016da285ac785842d39bea9a147b,
+        :9dca62d7b5082e5256b73b35168b80bd,
+        :f09d2560ac0804b0f0c5b70f92bd5a98 .
+
+:cb38526984a56070bc1c5b1f75c841b0 a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ECNumber> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Protein> .
+
+:ccfa1eac74ed5394cab17b2394444d81 a sbm:ClassRelation ;
+    void:triples 121892 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> .
+
+:cdfa3017c503c4530b6889224d6d8ab7 a sbm:ClassRelation ;
+    void:triples 6878 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ECNumber> .
+
+:cf10fe0e6bfc5f7405524506d21f3db4 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Substrate> ;
+    void:entities 61225 .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d20629b1afb92e4df3d36a063ef84153 a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ECNumber> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:d2baa9694f2b756277bfa3ea0249b942 a sbm:ClassRelation ;
+    void:triples 110187 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalCompound> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:d4823f9d421619760f06e6ec1a994a3c a sbm:ClassRelation ;
+    void:triples 61225 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Substrate> .
+
+:d4fc7182d258facdd989d49e02819c79 a sbm:ClassRelation ;
+    void:triples 23567 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:d63c44541ffa68ef3bbda3e43efe0c91 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasBibliographicInformation> ;
+    void:triples 519492 ;
+    sbm:classRelation :fb57bd5a133bf1f8b1dfdaa11c55786c .
+
+:d7400dd390f9c7d5d4de596c14645614 a sbm:ClassRelation ;
+    void:triples 164167 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reaction> .
+
+:d7658978bb816b46681f8c8dd366cc4b a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasSynonym> ;
+    void:triples 1997630 ;
+    sbm:classRelation :302ee5eb2ca2f48beae8ff937758b2cf,
+        :36ca46153654ecae16fbdd7e65216b47,
+        :be45d7598dd63b755a48aaf7b1e32a2d .
+
+:d7883e8061dd7cebcae582c1095b2a9a a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/catalyzedBy> ;
+    void:triples 318185 ;
+    sbm:classRelation :34d54dce6363fbc99398b4f47f3cf81e,
+        :9d9e0336c68a49cc9fd286b78c5f9863,
+        :b177611a6ee40e432faccde3ff31a0b1 .
+
+:d7d8aec553615a0cfed38b52e2fb5ffc a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasReference> ;
+    void:triples 1123269 ;
+    sbm:classRelation :23862205d274a41896db90ab54b417dd,
+        :2936157a18825d7e5220bc609cba9c6b,
+        :40ddde3667c4a1e46f89664bbc31f602,
+        :57eed39cf7232b7f436b82b2250f060a,
+        :7c165c6388db320f1d2b019034190960,
+        :85eed670e98eaec3afcf7d3840a7fac1,
+        :8f256ac31496c63736414521f535f96c,
+        :997aaa88f5eacc4f31365a3945603130,
+        :9d2d98c5dbaa2c4aeb9cdba633827b00,
+        :d8acc958b031b8f5d190dfc14f2f6523,
+        :e0bb0133e85e1f24d009ea94f787ce09,
+        :ea26d462d51bdb7cf19a94bce3a96a53,
+        :fb83de69ea23fa50130c0e441da01aa9 .
+
+:d87267b5b1afb302c60050d5335993ac a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Enzyme> .
+
+:d8acc958b031b8f5d190dfc14f2f6523 a sbm:ClassRelation ;
+    void:triples 241705 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Enzyme> .
+
+:d9b4e775ab397c15323a709cc61bc573 a sbm:ClassRelation ;
+    void:triples 24516 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:d9d62cc76e8538cd6a9dd43895d40b68 a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:dc292313c3305e957f25c68c2723b8aa a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    void:entities 7453 .
+
+:dcabbb2b1bc43bec62d27a5fcb2b55c1 a sbm:ClassRelation ;
+    void:triples 67675 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Protein> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Tissue> .
+
+:de6ac0a86699ec74a14a69b6c654d8b8 a sbm:ClassRelation ;
+    void:triples 24516 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:df91636cc8c8ae1c826e7c4ca721ae8c a sbm:ClassRelation ;
+    void:triples 24516 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Cofactor> .
+
+:dfd883d967c48ff9865861a6e472ead1 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasIdentifier> ;
+    void:triples 259979 ;
+    sbm:classRelation :06fe327b6f5b2dd4c7ae9e7fcd052a16,
+        :494875305074451c63261401a9438efd .
+
+:e005034175f8204d98b63de1f0e03c87 a sbm:ClassRelation ;
+    void:triples 232034 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:e0a4f21647b3fe9b73580a3940798917 a sbm:ClassRelation ;
+    void:triples 214688 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalMaterial> .
+
+:e0bb0133e85e1f24d009ea94f787ce09 a sbm:ClassRelation ;
+    void:triples 241705 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Protein> .
+
+:e13e766eb5e660aa909cb18731e969ad a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/ChemicalRole> ;
+    void:entities 228178 .
+
+:e70fb446ce78b16795ac11b04fdce0f5 a sbm:ClassRelation ;
+    void:triples 209248 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:e77e9399f546cad381f349e5cceba850 a sbm:ClassRelation ;
+    void:triples 116666 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:e812297b62dc627334d726196f607aac a sbm:ClassRelation ;
+    void:triples 7452 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/MoleculeIdentifier> .
+
+:e819e8ffdeeaabb9bd8702514d7e19e0 a sbm:ClassRelation ;
+    void:triples 24865 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Enzyme> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:ea1718d0d74b5a521768e782c9d6a4e5 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/AnatomicStructure> ;
+    void:entities 4815 .
+
+:ea26d462d51bdb7cf19a94bce3a96a53 a sbm:ClassRelation ;
+    void:triples 269470 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Inhibitor> .
+
+:eb53a70039c82323419e0b6e8249798c a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ECNumber> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Enzyme> .
+
+:ebd66fddcf4e8d8f2071d0db10898b40 a sbm:ClassRelation ;
+    void:triples 255601 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Effector> .
+
+:ebf77106bc964a0526e031d2c4b659e0 a sbm:ClassRelation ;
+    void:triples 112240 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/EnzymeIdentifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Protein> .
+
+:ef044f8f02648093f2905b5e3db5f14e a sbm:ClassRelation ;
+    void:triples 20174 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Identifier> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:f09d2560ac0804b0f0c5b70f92bd5a98 a sbm:ClassRelation ;
+    void:triples 240494 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:f38dd2494fe044ec0facb07230b7e650 a void:Dataset ;
+    void:property <https://purl.dsmz.de/schema/hasVolume> ;
+    void:triples 173164 ;
+    sbm:classRelation :424861cd466c7493f0b5b2109b6f0a91 .
+
+:f3df098e4b2d9e55d067911d7bc08e5c a sbm:ClassRelation ;
+    void:triples 121892 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ECNumber> .
+
+:f57143bc1e4eb1c19f884af1a5bd071c a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Identifier> ;
+    void:entities 7453 .
+
+:f69bb3274f3c5ddc4eacc1ef10430dd5 a sbm:ClassRelation ;
+    void:triples 20174 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ECNumber> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Activator> .
+
+:f7d14a18a76407cb9ae4c965449e37fa a sbm:ClassRelation ;
+    void:triples 173164 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reference> .
+
+:f8cd904735b660f99fb65cfd020d4753 a void:Dataset ;
+    void:property dcterms:creator ;
+    void:triples 173164 ;
+    sbm:classRelation :2974dec3ae9b2b5f349a337711233d68 .
+
+:fb07250b878f62c415f344de739a9c25 a sbm:ClassRelation ;
+    void:triples 71326 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Enzyme> .
+
+:fb57bd5a133bf1f8b1dfdaa11c55786c a sbm:ClassRelation ;
+    void:triples 519492 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/Reference> .
+
+:fb83de69ea23fa50130c0e441da01aa9 a sbm:ClassRelation ;
+    void:triples 131819 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/Reference> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/AnatomicStructure> .
+
+:fe08fa938a3557684815591c72b8dda4 a sbm:ClassRelation ;
+    void:triples 24516 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/GeneProduct> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ConceptualEntity> .
+
+:fe80901485126a23e52efa33b376ba64 a sbm:ClassRelation ;
+    void:triples 28455 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/BiologicalMaterial> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/AnatomicStructure> .
+
+:fe99071c894653088fca20050842cedf a sbm:ClassRelation ;
+    void:triples 228178 ;
+    sbm:objectClass <https://purl.dsmz.de/schema/ChemicalCompound> ;
+    sbm:subjectClass <https://purl.dsmz.de/schema/ChemicalRole> .
+
+:ffafeb023f5f1f613eca26629f577c23 a void:Dataset ;
+    void:class <https://purl.dsmz.de/schema/Tissue> ;
+    void:entities 4815 .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :cdc480b16522bd5b83cbb657d1e0bcf2 .
+
+:sparql-default-graph a sd:Graph .
+
+:cdc480b16522bd5b83cbb657d1e0bcf2 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :08c6ab64b0ed64f1eaa2e53be9b7e6d4,
+        :0c2683cc600c1f640f5f221b9d3c94bf,
+        :0dd2b85df5339fe7a98c8dc81da2658b,
+        :10dca8228ccccc5a921967eebffd1838,
+        :12076d58a2d76b70719935908332e8cf,
+        :1af352fdf414129774ef596387c9a078,
+        :28f46870a0ad6bb0c9e6981bc5797fba,
+        :2aca21031df41f61e5da66cf242b31ef,
+        :326d4928ed2af29764f723178074e4df,
+        :33d32a1a3977c935b90217be2c9af685,
+        :4e2b550c2939d4054be578392b451daa,
+        :521921be447158cf4729b4a97bdb466f,
+        :5e3faa329ec44d351bce53d03e9c8b66,
+        :5fdcf66c42b4290c5ecfd5f5ce1e4657,
+        :6df11cea8a32f5938aee9156ea5a72f6,
+        :78a88748c6f606e484689e4da0274200,
+        :a32abf612e5cafbed7b91f76980edc2f,
+        :b784ca076283448400fc3a82e5c871d5,
+        :bef741945c6e85da3ac5914dc1ae509e,
+        :cf10fe0e6bfc5f7405524506d21f3db4,
+        :dc292313c3305e957f25c68c2723b8aa,
+        :e13e766eb5e660aa909cb18731e969ad,
+        :ea1718d0d74b5a521768e782c9d6a4e5,
+        :f57143bc1e4eb1c19f884af1a5bd071c,
+        :ffafeb023f5f1f613eca26629f577c23 ;
+    void:classes 25 ;
+    void:distinctObjects 2729305 ;
+    void:distinctSubjects 1036304 ;
+    void:properties 33 ;
+    void:propertyPartition :06bbc1937f495bbc37979baea182b951,
+        :0ca3f8fcfd2fcbd87b0de6bb6230d08c,
+        :11d6ba312ff9c2afc60cc9b3fe0a36d2,
+        :1b9718f6b5bbc07df581ef16a5c3d7fe,
+        :288fd9daf047776f0cee4ad922e36590,
+        :2a3bd7bfeed6cc72d6ee7d308ba31212,
+        :535c8b500409fbe2a5584d171afd7456,
+        :597f70e22545bcc9d4c534afedf54e5c,
+        :5a81816488ed86c9d5df51d472633a0e,
+        :6355e6824a3883c1b58f5d101d53402a,
+        :663dbc5d1cd4dd6229a759040cc7ed11,
+        :68186b2fc431549f3f734104ca3445b3,
+        :7452690bd363c5c6300d27177d97019a,
+        :943f5ea2e958f5693f0bcf83edfe7664,
+        :956662a882aa7157dfa8f2df97c446fd,
+        :959f1176786824eeeb7b4f01d8abfbc8,
+        :966311448b4f2fdf402246a58612671b,
+        :9bf5918dd3e48004a55c68bc604412b0,
+        :a1df348f1f3c5ccdca5824365462c8e7,
+        :ad52e95e734d73405da2b1099120968a,
+        :b05f8458947e1f3704d8eda12f237383,
+        :b091f7b2941d6167a31098c57e87714c,
+        :bd5224f8a0597d99431c5206a39d25d1,
+        :c02fbdb0e73be5690db1d7034cc0beab,
+        :ca00b09f47612ef531364dc79acc36e0,
+        :ca4ffb10f044bb63a4809dbf1ff494f2,
+        :d63c44541ffa68ef3bbda3e43efe0c91,
+        :d7658978bb816b46681f8c8dd366cc4b,
+        :d7883e8061dd7cebcae582c1095b2a9a,
+        :d7d8aec553615a0cfed38b52e2fb5ffc,
+        :dfd883d967c48ff9865861a6e472ead1,
+        :f38dd2494fe044ec0facb07230b7e650,
+        :f8cd904735b660f99fb65cfd020d4753 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 10798737 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :cdc480b16522bd5b83cbb657d1e0bcf2 ;
+    sd:name <http://rdfportal.org/dataset/brenda> .
+

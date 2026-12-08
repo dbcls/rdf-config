@@ -1,0 +1,3577 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0042ff5c1ba76dace0d864a9f2523d24 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:00899c14109c85c3e63a029c8a2b9a3c a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Trisialoglycosphingolipids> .
+
+:0090f8bfb2a769353796379cfde240c5 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#diseasesClassificationAnimal> ;
+    void:triples 13 ;
+    sbm:classRelation :094715bec41ac429dbafd5ad857c45ff,
+        :193ca01b56e97afeb029f0481dcaf13f,
+        :30a949ef92bb39ce5d1a13d4ca36a01f,
+        :e26e6952f2145161aa80603bfa4e0be7 .
+
+:010bd4506589507295dab9cb35316271 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Polyglycosylceramides> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:026df6fd7b22f0dc3d2ec4772d8878d5 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#polysaccharide> .
+
+:02749b86401da19aa6a247876b50da6b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:0377c6dad264e54f1af7c51d501d823d a sbm:ClassRelation ;
+    void:triples 89 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass skos:Concept .
+
+:0405042b54b7fdeb341a3e1396b91cf1 a sbm:ClassRelation ;
+    void:triples 236 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> ;
+    sbm:subjectClass skos:Concept .
+
+:04194eb38856655b9a31b5f5ade2e2de a void:Dataset ;
+    void:property owl:cardinality ;
+    void:triples 3 ;
+    sbm:classRelation :330f2b54958c2b0da560088de190183c .
+
+:04594523e0e079dd21dd69c3c604d9a5 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_component> ;
+    void:triples 501 ;
+    sbm:classRelation :69e21949b77d5965acc4ed4e4c4db27b,
+        :cc14bb7a64e042accca03abb8d29f5da .
+
+:045ad1784c95775ab6208421ec513293 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Disaccharides> ;
+    void:entities 1 .
+
+:04e604a388fc45dfa09f815f93c17a4b a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass skos:Concept .
+
+:0519f20f45cfb11aad73c1dcc29017bd a void:Dataset ;
+    void:class <http://purl.uniprot.org/core/Strain> ;
+    void:entities 371 .
+
+:05b70bab7894da40c4126ac9cd37c081 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Polyglycosylceramides> .
+
+:05e6412c1dda27ece7d8b2d1af470744 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:05f04cca17e77822912945b0cd083a25 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:06289881e3237a49ce37ba69f4120343 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#isPreferredName> ;
+    void:triples 75 ;
+    sbm:classRelation :4aa5c1ae14d02b95f0811409bd3a58ac,
+        :8d4090e99cac9a3e19ade7fa6a704c32 .
+
+:0631ac687ab565a67b0ff1f1f2c00c8e a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disialoglycosphingolipids> .
+
+:065a37803b8965ff20b2519198466e0f a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> ;
+    void:entities 767 .
+
+:0671a3e2a72e96725b88573aaa9e5d5d a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> .
+
+:06e7b6ba8a6dd2dcb7d0f68600ac2dda a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sulfoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:08f8de28542bee3339a715dd38a6e5d2 a void:Dataset ;
+    void:property dcterms:modified ;
+    void:triples 1 ;
+    sbm:classRelation :99525b8dd0f85e0a83e689a3ab986c17 .
+
+:0906f58198204c3741f38e2010a6a0cc a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#glycan_epitope> ;
+    void:entities 78 .
+
+:094715bec41ac429dbafd5ad857c45ff a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:09d98e4e23d6f780637790c1918e26e7 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesClassificationsMeSH> .
+
+:0a2390677b3fc395c2552dad201a7d55 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligosaccharides> .
+
+:0a451f633cb4a938400ee1fc3ac6f75d a sbm:ClassRelation ;
+    void:triples 1238 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:0a4898e17f20433ed835ae8a59831349 a sbm:ClassRelation ;
+    void:triples 879 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:0a70809ec2ebab64bac7c6c1fd919c58 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:0aa3274cbb8bcc4bbfdfc13de97f103c a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:0ac2fa306d56debd0f354cacbee8a294 a sbm:ClassRelation ;
+    void:triples 128 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:0b34c9961fed789b7dc862f1ee2528ea a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:0bd9107b90e4a67caf759ffb67c58b29 a sbm:ClassRelation ;
+    void:triples 1145 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:0bda1b87a98f28bd77d491804280d40a a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Disialoglycosphingolipids> ;
+    void:entities 1 .
+
+:0bf2d52ff9e653cf66ef1438312db86b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Trisialoglycosphingolipids> .
+
+:0c35c9d80c16324bda83f717c5f4baf6 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/ggdonto-schema#umlsCUI> ;
+    void:triples 454 ;
+    sbm:classRelation :0e876464ac71f99ffc98b4a7bee5896a,
+        :e85d5715fc7c6b04ed9cb3fb10fe42ac,
+        :e9030aa08218f0e74d4c20fd2fb18379 .
+
+:0c3a5547f254c5104694692e481a0854 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#SemanticRelationsPAConto> .
+
+:0cbeb4334791774ebf3d727fc5f26893 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#StructuralPartNames> .
+
+:0d58855798c6d6a09a01a24a4d3812b8 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycolipid> .
+
+:0d63eb9e49f30a57a4f8e596c27f2643 a sbm:ClassRelation ;
+    void:triples 741 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:0e860a447ecc3a92c2977bd2f0c90df4 a void:Dataset ;
+    void:class owl:Restriction ;
+    void:entities 21 .
+
+:0e876464ac71f99ffc98b4a7bee5896a a sbm:ClassRelation ;
+    void:triples 454 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:0e8c50c3f3012f8664d5191cff7281f8 a sbm:ClassRelation ;
+    void:triples 125 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:0f142b3a8391af42dac87a276da0af44 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:103e732bc38b184767d04828dd433c1e a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    void:entities 1 .
+
+:111aaef8e46e8f970a974e44371c7321 a sbm:ClassRelation ;
+    void:triples 397 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:1189e9cb6501722f97f8f4998f7c8370 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#NonGlycosylatedLipids> ;
+    void:entities 1 .
+
+:11ea7cdd0765f522849fff1e744af088 a sbm:ClassRelation ;
+    void:triples 48 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligoglycosylceramides> ;
+    sbm:subjectClass skos:Concept .
+
+:124c669cd50682013880420e3b379893 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#SemanticRelationsPAConto> .
+
+:12dea92a02a1bd442aff7b248ed7d4bd a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:1327a063f75eec75347b3fa05be7ffa1 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligosaccharides> .
+
+:138cb71004b1dc49a2c321dc7b856193 a sbm:ClassRelation ;
+    void:triples 48 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligoglycosylceramides> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:13aec699d1abb2bae5e3124eddb6a253 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#jcggdbMotifId> ;
+    void:triples 128 ;
+    sbm:classRelation :0ac2fa306d56debd0f354cacbee8a294,
+        :5b82cc7ace6a91f9653dae239ab68f31 .
+
+:13e31febf0ba947ccd6affb5dd29b492 a sbm:ClassRelation ;
+    void:triples 323 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:140fb6252d6dd8d72fc6f02f2874a17f a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> ;
+    void:entities 466 .
+
+:14517281d26f950c8024f762bd28576b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:nonNegativeInteger ;
+    sbm:subjectClass owl:Restriction .
+
+:14e508c228e5a6589742ab468807634f a void:Dataset ;
+    void:class <http://purl.uniprot.org/core/Rank> ;
+    void:entities 1 .
+
+:15c8504adb0c3ba2818f3a22a880c109 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:168c5dfd19a9e97de873d0df9160c8a8 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:16a069b6b4c8c50d4154266d8dc8c673 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ConnectionToDiseasesClassif> .
+
+:171f964debc95dd0f6819f8ab63b8379 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#jcggdbGlycanId> ;
+    void:triples 123 ;
+    sbm:classRelation :695ce2ea89ba3c918c1dbec86d1c8be6,
+        :83382f10c967e64845af5f334090fe8a .
+
+:177a1a82f485f9588af2763835a4ac82 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#broaderInDisClassifSystems> ;
+    void:triples 152 ;
+    sbm:classRelation :437dfc3b31eede361ebac27a179353c4,
+        :520653ae9559d83827b916b50eac77d7,
+        :84abb066743078fa27c05d476febb407,
+        :cd4e1bac0941ecf2d9c8f4017c68d048 .
+
+:17a5f81e8a147f74b1fcaf4e6d148bdd a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#glycoprotein> ;
+    void:entities 1 .
+
+:17e83015d0d0294c975dd9482851d2cd a sbm:ClassRelation ;
+    void:triples 97 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:18210040a142fe6001587d88932cf4dd a sbm:ClassRelation ;
+    void:triples 82 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoprotein> ;
+    sbm:subjectClass skos:Concept .
+
+:18cab70cb7026757972394c3f292d419 a sbm:ClassRelation ;
+    void:triples 296 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> .
+
+:190d0b09c02658e282df0b262893895e a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/gmncbi-schema#conceptualPartOf> ;
+    void:triples 25 ;
+    sbm:classRelation :05f04cca17e77822912945b0cd083a25,
+        :57fcdb8be0b04d5e91e35bdf278e2c48,
+        :ac32a7f2fd9f015c35b331817318e6af,
+        :e5fe198d97550809a2f5625a3515d7db .
+
+:193ca01b56e97afeb029f0481dcaf13f a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:19796a8c1759539facb4aeee469319a0 a sbm:ClassRelation ;
+    void:triples 767 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:19d25dad3bb8f41370928edb3d690e42 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 2 ;
+    sbm:classRelation :4acd574f0f3ddd8cbe95e329819a18a0,
+        :8198db9f974b01398b1cf150022bccca .
+
+:1a0f093c1b4d136bfda47cdbaa11ff3d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:1abf59f543f3eaa03357cff0cf03057e a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:1b760d5a7bb7f0a5453493e354428b60 a sbm:ClassRelation ;
+    void:triples 630 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:1c88127773fea3eb6d63407530d57e45 a void:Dataset ;
+    void:property skos:scopeNote ;
+    void:triples 6 ;
+    sbm:classRelation :16a069b6b4c8c50d4154266d8dc8c673,
+        :ced716563cbe86e4ecc5fae1aa5d7e37 .
+
+:1ca7a801ee5b7bafd08283fccd8d0434 a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:1cd7a6f3fb72b54018021c5ef1b44269 a sbm:ClassRelation ;
+    void:triples 296 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> .
+
+:1d678ee0efe8e759f789bb464692750c a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#SemanticRelationsPAConto> .
+
+:1d95e8f35148c7386e3a81ebec7dd84c a sbm:ClassRelation ;
+    void:triples 97 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:1dd79399839cd68d1d543b62d418f190 a sbm:ClassRelation ;
+    void:triples 466 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:1de2aca052c7d7840ad6c05329f97477 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#diseasesClassificationPathogens> ;
+    void:triples 65 ;
+    sbm:classRelation :77be55bbaa11e3dc3fbb1e3247bed0e7,
+        :84186a1243f2c0ce5a590dbcea5afd8b,
+        :866a30ce23f1fefa246d41edffa837e0,
+        :eb687c65fff52beb17e85f14329c8f50 .
+
+:1e3ba85658f5ee046faa26d2391a3fb0 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:1e4cf217d183dfb6c61e6152cbfc094f a sbm:ClassRelation ;
+    void:triples 32 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:1ec70637c5886ff262803312315de15b a void:Dataset ;
+    void:class skos:Concept ;
+    void:entities 2700 .
+
+:1fc9353d9ae659cb0988c10ab5406c89 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:2036e2c085ad8b0ed46da9f8a9bdfa27 a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:2079b4ac9da73f2f82ade4d5747394ee a sbm:ClassRelation ;
+    void:triples 20 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monosialoglycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:20a9a24787e91274f6df28e9fe48bea8 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Trisialoglycosphingolipids> .
+
+:210c356ca6cd5dfedf05edd57331b313 a sbm:ClassRelation ;
+    void:triples 1237 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:210f2a23d3dddd86c9cc078ce84e81dd a void:Dataset ;
+    void:property <http://purl.uniprot.org/core/strain> ;
+    void:triples 371 ;
+    sbm:classRelation :82cba372466787fa9df8fee71ff3de4c,
+        :953df43ae3b00496da7deab060ff487b,
+        :a773eda654656a52a627263b2984bf53,
+        :cb254eca01f42d7f51b403b4a3721d5a .
+
+:2160e2f502f21b9612c038abbffc2f11 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    void:entities 316 .
+
+:21754e87789a6a819b8ea3f26ce617d9 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OrganismForms> .
+
+:223d615fb81e7f4c02a81e84a6de988a a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#SemanticRelationsPAConto> .
+
+:2280aae3616efa5b54a5ef951121bdb9 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:22e7941ab33d14ffa7d011146bbae2ca a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disialoglycosphingolipids> .
+
+:2336f8c40fb7fa56e1c9e856b9ea1d62 a sbm:ClassRelation ;
+    void:triples 296 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> .
+
+:233b784441e5aaef13e0e0f25550ac99 a sbm:ClassRelation ;
+    void:triples 38 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto#StructuralPartNames> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:241282f66d5e34d1ae1de27a462fe6c3 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:2518479f80493956243852d9dba2d689 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#monosaccharide> .
+
+:255508a5367ad51c47ff03f5dbccfdd5 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Polyglycosylceramides> ;
+    sbm:subjectClass skos:Concept .
+
+:257061c9990262df0c55a860616f6c31 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 2664 ;
+    sbm:classRelation :00899c14109c85c3e63a029c8a2b9a3c,
+        :026df6fd7b22f0dc3d2ec4772d8878d5,
+        :0d58855798c6d6a09a01a24a4d3812b8,
+        :1a0f093c1b4d136bfda47cdbaa11ff3d,
+        :1dd79399839cd68d1d543b62d418f190,
+        :22e7941ab33d14ffa7d011146bbae2ca,
+        :2518479f80493956243852d9dba2d689,
+        :2736406de9639247db685221dfa6963a,
+        :2e3fd195072ce2817dda0c7c428b2650,
+        :327149fdf16047ef373c419392f851b1,
+        :34477571142ab46bbcdb1dbcaac879b9,
+        :35e6e485146e2c1a1b42765e653266df,
+        :3ae0fc1590822f4086bdd47a23293547,
+        :494d640baed09ece67c40ebae80044ea,
+        :4c7b94cb6ebe5af9d907ca4901d19352,
+        :4d44602aedda9a93199fb3ae06870eb8,
+        :53c77d514150645d2939c2207f9e961c,
+        :654dee05b5e3d6f6f8da7cf6ad868c63,
+        :692be5335c18ad17eb46e44195dc9369,
+        :6aa9020b9ef23c66504dc42dc2afbef5,
+        :780d040c6a25ae4460090a8bfe55e322,
+        :7c865439a8bf6f85fef2f386e3b8b5a4,
+        :7e17b6c388b421d8e540eb0d610e4f3b,
+        :8be4213c2985fcb24b242dd316d67367,
+        :8dc17dc4bec444cf9087fbd0823bd010,
+        :96fc6e8c3de19056ed573694b91b5d68,
+        :9d91ee24135ecbca7869bf029cffbc27,
+        :9e6eb0945e4247ab8f9e810e7b161423,
+        :a0eab5fd1011b93918c2fdc4cc26f8ba,
+        :affe4d04f7a99f30f72544fa8e7283c8,
+        :bb71f93d47f6edc88efdaa8a0422bcbb,
+        :c04334f8e0879bbbe0dbb7f55955c301,
+        :c349da4ec5f457b8a0193ef766e83a17,
+        :c429ca6f1fe39a00d1bc522390deb0ad,
+        :d2a980ace7cae2b937eb5a25e1b54cb5,
+        :d3a225a21be4b087936c674ad0ab191f,
+        :ec367401931387a2fd51d206809b8c0b,
+        :f6e1d108526d994a4721ec05d1dec77a,
+        :fdac017e4e50339b24b247cbb3d24c41 .
+
+:264e6842d33ea0e9e1f08e2d483ec01f a void:Dataset ;
+    void:property skos:altLabel ;
+    void:triples 15 ;
+    sbm:classRelation :289871575d65180429af8a236c3e0433,
+        :301f99bf1fc8fe6823f86475ee4b50ec,
+        :3dfd240a9fd81841175b7c5bc17e73bc,
+        :df692be582c7f1be156380537cf1bfbb .
+
+:266db969776dd96d73fa66adb5a5ff50 a sbm:ClassRelation ;
+    void:triples 621 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:2736406de9639247db685221dfa6963a a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycoprotein> .
+
+:278a338ffdfcc424b6768abd37281c77 a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1 ;
+    sbm:classRelation :5b67737e105c00783c79c6fa36a8ebd5 .
+
+:27a5d17868d302ac69bbe28fe84626c3 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Polyglycosylceramides> .
+
+:2840227b8d6c1e6b4a60e7aabba0de8c a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoconjugate> ;
+    sbm:subjectClass skos:Concept .
+
+:289871575d65180429af8a236c3e0433 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Thing .
+
+:296d82bffd84cca5db0281164b81da40 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#interactionType> ;
+    void:triples 5031 ;
+    sbm:classRelation :7d5f741dc75981f8dece7d209cfbef0b,
+        :edca2083539ad9f4a2ebd8e23b4d4b95,
+        :f493b7137d1401f1f3d32114ebeada9f .
+
+:29b5350a1fb01f79a2e9c1f88ec8bc54 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Proteoglycans> .
+
+:29ed79a26cae9d6e5687a1772600d9d9 a sbm:ClassRelation ;
+    void:triples 741 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:2ad2a50d1968bd04a290fe5282e30f38 a sbm:ClassRelation ;
+    void:triples 152 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycan_epitope> ;
+    sbm:subjectClass skos:Concept .
+
+:2b1e59649a555ac3c8cf3bc9ff0d637f a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#AcidicGlycosphingolipids> ;
+    void:entities 1 .
+
+:2b23f5b69839bcc091fb528b2315cbd4 a void:Dataset ;
+    void:property dcterms:source ;
+    void:triples 1 ;
+    sbm:classRelation :424dbca44271f682a3d047d285e1d9d2 .
+
+:2b7308225c91cc21483c08f641e4fea7 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:2b8693617b4679f318d54f8e9ac7b79e a sbm:ClassRelation ;
+    void:triples 65 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:2cfbbffc12697df0f6fe56d44bb2691b a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/ggdonto-schema#ConceptType> .
+
+:2da74798992663fb905ca867fffb127f a sbm:ClassRelation ;
+    void:triples 17 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:2dfee53e68c7fe14585f3dd624ad7a81 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:2e3854202ac6362565416410f8f66f52 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#O-glycan> ;
+    void:entities 1 .
+
+:2e3fd195072ce2817dda0c7c428b2650 a sbm:ClassRelation ;
+    void:triples 316 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:2e6cf874e6fd0006ee69147c8b3d4e5a a sbm:ClassRelation ;
+    void:triples 402 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:2f36b106acb4d8dbe1fbcba2e6429acf a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/publicationDate> ;
+    void:triples 214 ;
+    sbm:classRelation :3ec138a4dcf6537196b869285388770e,
+        :86eed8b36a45f4749219605ac37d02d8 .
+
+:301f99bf1fc8fe6823f86475ee4b50ec a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OrganismForms> .
+
+:303360874a79591f73a44dc283c56197 a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> .
+
+:30a949ef92bb39ce5d1a13d4ca36a01f a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass skos:Concept .
+
+:30b3d5d04fef275c6edbb911f7fa2fe0 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 106 ;
+    sbm:classRelation :0b34c9961fed789b7dc862f1ee2528ea,
+        :2cfbbffc12697df0f6fe56d44bb2691b,
+        :356349887d5b6373ce7a7b7789f35665,
+        :376966a6116604408ebdee842a72bfe5,
+        :3965ff4c041487725e5404e3242c30d7,
+        :4330795fb1cda76847cd9e0d0c9b6cf2,
+        :46484d2cea74ee0470dfaf5c2accdd51,
+        :4ef40ebc61f36d86c6a12d991aa82f14,
+        :599287a3420469b8c105415d133801a4,
+        :7c93ef460262af7736f61702755cfe89,
+        :96a45fce52f1e376ba866bac84e787f1,
+        :9babb7ab29fc10b33713ff15d2a2ee4a .
+
+:30bdc418b4d43f1ba4c0c1d0d541a2c3 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#pacdbRefId> ;
+    void:triples 214 ;
+    sbm:classRelation :7229f2f4f7b46c5841772bf246293385,
+        :8b55b5b01a51b89dff54639516f3c535 .
+
+:30e014d108f27541fc2878b3817dab29 a sbm:ClassRelation ;
+    void:triples 136 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:30ec7eb1a6a721ec9a892c7f403ab3fd a sbm:ClassRelation ;
+    void:triples 316 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:316d66796f49498f3fd37c7e31eb1c83 a sbm:ClassRelation ;
+    void:triples 21 ;
+    sbm:objectClass owl:Restriction ;
+    sbm:subjectClass owl:Class .
+
+:31ac33430e38133758143b5946d03e91 a sbm:ClassRelation ;
+    void:triples 8 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:31d1355213bc3728978829d5fa0128fb a void:Dataset ;
+    void:property dcterms:date ;
+    void:triples 214 ;
+    sbm:classRelation :51b26097f75ab6bb0e63cc7097560fc9,
+        :8903c5065ad3665293c6bcfff04b0178 .
+
+:31e31db59631a31aa391356588a86560 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monoglycosylceramides> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:31e7ad0df05920baaa3f8e8d2906f92e a sbm:ClassRelation ;
+    void:triples 296 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> .
+
+:32036a1a85d36e57a98c9e4629c223cb a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#tropismInReference> ;
+    void:triples 521 ;
+    sbm:classRelation :53344d8356b42420251230f7ea3403af,
+        :5aa6e2efad5cc5f51b57a6a73e268e6e,
+        :9ac0b8d28301657bf68eff3ed5b2a1f0 .
+
+:323196808f847cc4ba162ce60a1bbdab a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#structuralFeature> ;
+    void:triples 3 ;
+    sbm:classRelation :0671a3e2a72e96725b88573aaa9e5d5d .
+
+:327149fdf16047ef373c419392f851b1 a sbm:ClassRelation ;
+    void:triples 2486 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:3285dba6fdca5c80ce117e97c4ccb3ec a void:Dataset ;
+    void:property skos:broader ;
+    void:triples 630 ;
+    sbm:classRelation :0042ff5c1ba76dace0d864a9f2523d24,
+        :0405042b54b7fdeb341a3e1396b91cf1,
+        :04e604a388fc45dfa09f815f93c17a4b,
+        :05b70bab7894da40c4126ac9cd37c081,
+        :0a2390677b3fc395c2552dad201a7d55,
+        :0bf2d52ff9e653cf66ef1438312db86b,
+        :1327a063f75eec75347b3fa05be7ffa1,
+        :15c8504adb0c3ba2818f3a22a880c109,
+        :1b760d5a7bb7f0a5453493e354428b60,
+        :27a5d17868d302ac69bbe28fe84626c3,
+        :2840227b8d6c1e6b4a60e7aabba0de8c,
+        :29b5350a1fb01f79a2e9c1f88ec8bc54,
+        :34b3cbaaf80fca732387d23f9dfc38e4,
+        :3c079c887f386ce1cccda347f58496ee,
+        :3debd48ad1a67ff594ae4c415d542056,
+        :42ce93508e4ce7cea9aea22181450597,
+        :49067bf6f8181e2a01aa875bc6ac498c,
+        :4b1ef6b251aa55b34f56ccb9ad0d2850,
+        :51162af2011ea83d9ce5d0365115a839,
+        :511836b658140494ad8c8792a596dfab,
+        :541eb4b723c16068d5e5b0b9f8b69005,
+        :548fd591e28b5123898505a5e3b961b0,
+        :59b5b64fb43fcd237acc8597232f6c14,
+        :6127b2d4fee67f107e90dde5dc3864ea,
+        :61a6f93167efc1838c14bf56421b2548,
+        :6245481966e99df089f41451754d7691,
+        :6452046da2c58d616796062cb53e6a19,
+        :6460cc5ea7cf95b114a114c46782d582,
+        :6a67f35208c65236ff45281d2a412ea6,
+        :6e642402b8829708309fd2e75f486c4b,
+        :6f40f7e670e72bc9b6ccfa70c2f335ac,
+        :6f74123a33eb1908fad7679fd32f341b,
+        :6f97268d468d2a9146a81d718d05a8ac,
+        :72cb86fcf07e4bb2aef7158a619fa8dc,
+        :7925563cccac59a97920e3f0c339b25d,
+        :7f9b43002e1817a03ceeaa981d43d66a,
+        :8450bf44c088c3fc66d4f8e8f038ecc9,
+        :85aba3b941f5f606ee33c9e23e6476e7,
+        :8d92c44e788efd54f97251eae19a68d5,
+        :8fdba13f074a5cb9bdfd53b4f9a84e82,
+        :961b394f9e099dac59804710382c900a,
+        :99f355362e7b785a1facbdea764b3d4e,
+        :9b44a30abd7132fa63b6cc857d87d1df,
+        :a4d952035f08cef77d4ed16d20c8a2b4,
+        :a7724963ca7d03fb047e03376964b383,
+        :aa93a9bca76f3048df90c627de14e36d,
+        :aaa0b7a2f8866d0bada8ee38851e8600,
+        :ad375c108441b2efdcc78e3aeab09d74,
+        :b6a1fdb408737189d50cba4e667eadf7,
+        :b941e2ef5137055b7f0bba2865750edd,
+        :bc4edf47bd58a6c9bc7f1b023168f4f3,
+        :c45d3d1215f5223316835b388adcb478,
+        :c939e13eaf4b28870c89254b678e446a,
+        :cbc49ae6b840e7c6b6dff3a0518112e3,
+        :d815db25a5ff58e1892ab71506cd5310,
+        :e2b7177f4b7bf4ebb9ba4890831ba321,
+        :e87904e1281eda5e5428a5cce88795dd,
+        :f02df6d6667368a828774b7ef4a5a542,
+        :f1ae349aea9ce752f9b82fd076f6b5ba,
+        :f8e0fe568147948a5fd733a2ddcdcda1,
+        :fb36a480675c560ad6fbb74f072772e4,
+        :fe98e614ff4475abbf0f77ec5ca1d624 .
+
+:330f2b54958c2b0da560088de190183c a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:nonNegativeInteger ;
+    sbm:subjectClass owl:Restriction .
+
+:34477571142ab46bbcdb1dbcaac879b9 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycoconjugate> .
+
+:34726481a32deffb2653fe0f86110f3e a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoconjugate> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:34b3cbaaf80fca732387d23f9dfc38e4 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Trisialoglycosphingolipids> .
+
+:356349887d5b6373ce7a7b7789f35665 a sbm:ClassRelation ;
+    void:triples 20 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:357b25cd6ba85f1fdd62b7e7d93a5b9c a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> ;
+    sbm:subjectClass skos:Concept .
+
+:35db6763f63dd5599a7e6d470b6e369f a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:35e6e485146e2c1a1b42765e653266df a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Tetrasialoglycosphingolipids> .
+
+:361461430d1b55bbd2f92e0713397e3e a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> ;
+    void:entities 1237 .
+
+:3614ccd33068283694f735b7b516dee5 a sbm:ClassRelation ;
+    void:triples 24 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:364f8a09ee233fa150950c475561ceca a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Diosylceramides> ;
+    sbm:subjectClass skos:Concept .
+
+:367d355fcea9d8ccbba5fcc29b772005 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:376966a6116604408ebdee842a72bfe5 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OrganismForms> .
+
+:38973b88c52649e6e65d72cb2a122218 a sbm:ClassRelation ;
+    void:triples 78 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycoEpitopesPACDB> .
+
+:38a06fe1b0da4c7949320d1e4ec76d6c a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> ;
+    void:entities 626 .
+
+:38ca18bd757f191ae190fa53b196b473 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ConnectionToDiseasesClassif> .
+
+:392ada861c53610c380f54e5e650185f a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_strain> ;
+    void:triples 371 ;
+    sbm:classRelation :168c5dfd19a9e97de873d0df9160c8a8,
+        :7492230bb7f221b5feecf18aafd19906 .
+
+:3965ff4c041487725e5404e3242c30d7 a sbm:ClassRelation ;
+    void:triples 24 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:3a87380528107dc7c4a23e62e7dd7449 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#epitopeName> ;
+    void:triples 78 ;
+    sbm:classRelation :38973b88c52649e6e65d72cb2a122218,
+        :76b36ec41348794d18d5d806dafb4f0c .
+
+:3ae0fc1590822f4086bdd47a23293547 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligosaccharides> .
+
+:3b0393d352ad441ccfe0b711cef59ecc a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:3c079c887f386ce1cccda347f58496ee a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#N-glycan> .
+
+:3c28bc6ac09414ce20ed90dc5ad579a0 a sbm:ClassRelation ;
+    void:triples 2548 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:3c40628fdc58ab228983f537e739000a a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:3c7bca749c1000632044eb1ebe747d5b a sbm:ClassRelation ;
+    void:triples 50 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto#StructuralPartNames> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> .
+
+:3cf1645ed0b10a81cf9095d4cff6e5fd a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:3d7d4b8090865b7aa65c72f488be259c a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#OrganismForms> ;
+    void:entities 4 .
+
+:3d8ad1f98e17fd6f5d9bc1fbbc9cda19 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:3debd48ad1a67ff594ae4c415d542056 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disialoglycosphingolipids> .
+
+:3dfd240a9fd81841175b7c5bc17e73bc a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesClassificationsMeSH> .
+
+:3eb415b9288df812373817dfb190f038 a sbm:ClassRelation ;
+    void:triples 1237 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:3ec138a4dcf6537196b869285388770e a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:3f0c61d275202c2ba610c04b9ace7fda a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Tetrasialoglycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:3f87fbfd034ccd3142ec1c2554cb4233 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:3fb28e0b276c3de1797f98986b6a6046 a sbm:ClassRelation ;
+    void:triples 241 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycoconjugate_sequence> .
+
+:3fcaadfc8295a7fe636d098d6d2d6440 a sbm:ClassRelation ;
+    void:triples 388 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:408e71f693848a14f089b404ae54636e a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:40b87a74dd0f881d17851f6da0b0f538 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#journalTitleIso> ;
+    void:triples 214 ;
+    sbm:classRelation :1fc9353d9ae659cb0988c10ab5406c89,
+        :6a9ad0f93c166cc8aaaadab91f00474f .
+
+:410cf6f52bd50728bdcfcc01aa0ce288 a sbm:ClassRelation ;
+    void:triples 711 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:41eae7449559180d44ed2fa8f0c91ef0 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Tetrasialoglycosphingolipids> .
+
+:424dbca44271f682a3d047d285e1d9d2 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:4251915c44b86ecadec59f2658deb71c a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#adherenceInteractionType> ;
+    void:triples 5032 ;
+    sbm:classRelation :0a451f633cb4a938400ee1fc3ac6f75d,
+        :472b504d245c015a4c564ad322ba927a,
+        :764feab6f001f527dbc972e1c1a68629 .
+
+:42ce93508e4ce7cea9aea22181450597 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycoprotein> .
+
+:4330795fb1cda76847cd9e0d0c9b6cf2 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ConnectionToDiseasesClassif> .
+
+:437dfc3b31eede361ebac27a179353c4 a sbm:ClassRelation ;
+    void:triples 152 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:458bd54b84f6b0bf8f309d2017df6176 a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosaminoglycans> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:4592409917cb572221b9584537cedf08 a sbm:ClassRelation ;
+    void:triples 215 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:45b82df66fb5656af356e53a572493f9 a sbm:ClassRelation ;
+    void:triples 65 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:46484d2cea74ee0470dfaf5c2accdd51 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Rank> .
+
+:4703a88a6d5c68ae195a2b26d1105dbb a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Proteoglycans> ;
+    sbm:subjectClass skos:Concept .
+
+:472b504d245c015a4c564ad322ba927a a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:472c9748e785771df863e6915a041ca1 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Diosylceramides> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:47570b762a475d8f102dd28a959f3211 a sbm:ClassRelation ;
+    void:triples 78 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycoEpitopesPACDB> .
+
+:47d6efd8ca1f940b98254c48d1bbe99c a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 37 .
+
+:49067bf6f8181e2a01aa875bc6ac498c a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Diosylceramides> .
+
+:493e30de70e9d2b433c2915863fefbf5 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesClassificationsMeSH> .
+
+:4946a2783d6930f5230a2c0d2f081044 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:494d640baed09ece67c40ebae80044ea a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#StructuralPartNames> .
+
+:49ac88900a510c841cb4469f5e5d3c28 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#describedInReference> ;
+    void:triples 5953 ;
+    sbm:classRelation :18cab70cb7026757972394c3f292d419,
+        :2336f8c40fb7fa56e1c9e856b9ea1d62,
+        :616c127752803d78ed7aab80b6d78ca7,
+        :7340f43d1c48756401e6b09d2681f33b,
+        :a2c62461d4bad03bfd912f611cad1ffe,
+        :bd8caa9ef7e2bab34d1054fb90e84b76,
+        :db8a9496c5261b1b7f0adb49a38e8444,
+        :e5527f675970d0693b83dbe5cb2ff217,
+        :f2a9105b44c0c3e2edd1706c7eaf69f2,
+        :fd069e6cccd52539919cd3cabcf4924a .
+
+:49e15a2e222ee5f86736a18612b1e3b0 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#pathogenMaterialType> ;
+    void:triples 371 ;
+    sbm:classRelation :aaf60d826491ef98081cf80c685ed3e0,
+        :cff06d3c4244656e470e549a8e91382b .
+
+:49ff9a6ef8cc1f713b3f741afa4c0a39 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosphingolipids> ;
+    void:entities 1 .
+
+:4a293bb5def563ecb1d43fd225a43924 a sbm:ClassRelation ;
+    void:triples 24 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:4a87ad519e1cd56c132339b79f457004 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#hasInteractionWith> ;
+    void:triples 1237 ;
+    sbm:classRelation :3eb415b9288df812373817dfb190f038,
+        :d6d9c16c9e6ace705294fd40547331e9 .
+
+:4a93beae98cb4626b2038f3f8ae37919 a sbm:ClassRelation ;
+    void:triples 1220 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:4aa5c1ae14d02b95f0811409bd3a58ac a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#StructuralPartNames> .
+
+:4ac6a9859abfa031df8c1087dc8c49b7 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:4acd574f0f3ddd8cbe95e329819a18a0 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:ConceptScheme .
+
+:4b1ef6b251aa55b34f56ccb9ad0d2850 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monosialoglycosphingolipids> .
+
+:4bbe981ad9959ea402e73d64bf7e71ea a sbm:ClassRelation ;
+    void:triples 225 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:4c7b94cb6ebe5af9d907ca4901d19352 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#N-glycan> .
+
+:4ce237198de64ac565d0ed66a3e8461b a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:4d21d92ea2448f5fdf61b4e73299d67b a sbm:ClassRelation ;
+    void:triples 908 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:4d44602aedda9a93199fb3ae06870eb8 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:4d7459bcddc090130471bc9aa2899067 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#SemanticRelationsPAConto> ;
+    void:entities 3 .
+
+:4db5096f79a6ee7402db157d6d9e3f5e a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> ;
+    void:entities 1 .
+
+:4de2a700a0980c16755b4559c9e08d49 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_epitope> ;
+    void:triples 152 ;
+    sbm:classRelation :2ad2a50d1968bd04a290fe5282e30f38,
+        :77c722ecb305ec36d9789cac0e2715aa,
+        :beb44922b0603ef5a136fa2790a907de,
+        :ce47b53a14a95b5a58400688307de622 .
+
+:4e3247bb91a673973c89f2cc3ec334c3 a sbm:ClassRelation ;
+    void:triples 89 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:4ebe203565b6b0e61b5edab44df9f113 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#inBioSource> ;
+    void:triples 2477 ;
+    sbm:classRelation :0bd9107b90e4a67caf759ffb67c58b29,
+        :266db969776dd96d73fa66adb5a5ff50,
+        :410cf6f52bd50728bdcfcc01aa0ce288,
+        :5adf4b945c88127fa412899c194bacb5,
+        :a35c03b35cfb5ae644348ce0e8b6fe56,
+        :b310e0481dce91771eba726c4685d4ec .
+
+:4ef40ebc61f36d86c6a12d991aa82f14 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#SemanticRelationsPAConto> .
+
+:4f1ff4308368e455f433ebd5fade1d6d a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/publicationName> ;
+    void:triples 214 ;
+    sbm:classRelation :1abf59f543f3eaa03357cff0cf03057e,
+        :c944de444b0bea383d27d55ccfccd683 .
+
+:51143f491140f4159289eb24c5abc75c a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass rdf:Property ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:51162af2011ea83d9ce5d0365115a839 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:511836b658140494ad8c8792a596dfab a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Proteoglycans> ;
+    sbm:subjectClass skos:Concept .
+
+:51b26097f75ab6bb0e63cc7097560fc9 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:51b2ec2900c6cf5feb8ac97858adb149 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 214 ;
+    sbm:classRelation :537573eb5605f00d875ae6bf17924076,
+        :b544d4fefefa71898bca14416362e343 .
+
+:520653ae9559d83827b916b50eac77d7 a sbm:ClassRelation ;
+    void:triples 152 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass skos:Concept .
+
+:5237238a385a9a94ee8b2dcd04a1b156 a sbm:ClassRelation ;
+    void:triples 20 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:53344d8356b42420251230f7ea3403af a sbm:ClassRelation ;
+    void:triples 521 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> ;
+    sbm:subjectClass skos:Concept .
+
+:537573eb5605f00d875ae6bf17924076 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:53c77d514150645d2939c2207f9e961c a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligoglycosylceramides> .
+
+:541eb4b723c16068d5e5b0b9f8b69005 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoconjugate> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycolipid> .
+
+:548fd591e28b5123898505a5e3b961b0 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#monosaccharide> .
+
+:559051171606eed7b832af828b985be2 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#glycoconjugate> ;
+    void:entities 1 .
+
+:5625bbc0de037661c86676d152c4410b a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Tetrasialoglycosphingolipids> ;
+    void:entities 1 .
+
+:571da8fc380acddba364a16ba9a43aff a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#journalTitle> ;
+    void:triples 214 ;
+    sbm:classRelation :1e3ba85658f5ee046faa26d2391a3fb0,
+        :4ce237198de64ac565d0ed66a3e8461b .
+
+:57af05cf9bb7a0d6c13478d55d953a73 a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :408e71f693848a14f089b404ae54636e .
+
+:57fcdb8be0b04d5e91e35bdf278e2c48 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> ;
+    sbm:subjectClass skos:Concept .
+
+:585c74d2a2d6148bc7501d999fd52cc9 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> ;
+    void:entities 1233 .
+
+:58b7997dfb5b3b12bb331b3f97f1ffb3 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:59092ce02ab4b41d5ffc704c0cec6af5 a void:Dataset ;
+    void:property owl:someValuesFrom ;
+    void:triples 16 ;
+    sbm:classRelation :81fe8afe868b6d31d0463c47a7b2378b .
+
+:592b36ff0d58ee392050512984aa586b a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:599287a3420469b8c105415d133801a4 a sbm:ClassRelation ;
+    void:triples 37 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:59b5b64fb43fcd237acc8597232f6c14 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monosialoglycosphingolipids> .
+
+:5a222f3b02bc90b69119e243c4fa0889 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#hasStructuralPartName> ;
+    void:triples 132 ;
+    sbm:classRelation :233b784441e5aaef13e0e0f25550ac99,
+        :3c7bca749c1000632044eb1ebe747d5b,
+        :74f33def1bf64fd696d5921e52e6511f,
+        :863428e7cdbd8d55990b18e49a7dc580,
+        :dd3207cdaa4856b284c78f0235c2b545,
+        :f451bd9829af1fc777d64de7ede7a010 .
+
+:5aa6e2efad5cc5f51b57a6a73e268e6e a sbm:ClassRelation ;
+    void:triples 113 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:5adf4b945c88127fa412899c194bacb5 a sbm:ClassRelation ;
+    void:triples 1145 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:5b67737e105c00783c79c6fa36a8ebd5 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:5b82cc7ace6a91f9653dae239ab68f31 a sbm:ClassRelation ;
+    void:triples 128 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:5b9457a08304285a4174b5fcc23d7983 a void:Dataset ;
+    void:property dcterms:creator ;
+    void:triples 4 ;
+    sbm:classRelation :a36698f6c6f7d8b14fd69a83d41e2d12 .
+
+:5d73b1a3b8db3a91de5ad07e33d2c98f a sbm:ClassRelation ;
+    void:triples 51 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligosaccharides> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:5fc9f6dbbebad6efc0432016cfffa4bd a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disaccharides> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:5fd010ffabc24bdbbb50f0a14ddccc86 a sbm:ClassRelation ;
+    void:triples 125 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:6053e4c2050efe8604bdd810a57a682a a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:611c819a5f7b58481be63250dc7aebf8 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:6127b2d4fee67f107e90dde5dc3864ea a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Tetrasialoglycosphingolipids> .
+
+:615adfc8c580bd921e0c2bec197475b5 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:616c127752803d78ed7aab80b6d78ca7 a sbm:ClassRelation ;
+    void:triples 1237 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:61a6f93167efc1838c14bf56421b2548 a sbm:ClassRelation ;
+    void:triples 236 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:61e346563d68637051188141c7b64d44 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#speciesForStrain> ;
+    void:triples 371 ;
+    sbm:classRelation :592b36ff0d58ee392050512984aa586b,
+        :68d9884836cf6217ea3103dbbacf6609 .
+
+:6245481966e99df089f41451754d7691 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoconjugate> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycoprotein> .
+
+:634db30e149a1805e2a2d6313d9c5fc7 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:63ca266e7864879420f5ac2c25251c93 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#O-glycan> ;
+    sbm:subjectClass skos:Concept .
+
+:6452046da2c58d616796062cb53e6a19 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:6460cc5ea7cf95b114a114c46782d582 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Proteoglycans> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosaminoglycans> .
+
+:64e12055b24d1425c17fdbb4da5a9d60 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#glycoconjugate_sequence> ;
+    void:entities 241 .
+
+:654dee05b5e3d6f6f8da7cf6ad868c63 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monosialoglycosphingolipids> .
+
+:663826aca492cb497cf7d66a6a071529 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#pathogenAdherMolecName> ;
+    void:triples 754 ;
+    sbm:classRelation :6c17055df7cc8f021dd542ec3e45ab16,
+        :99808e0b48ae1c64e5686b3f3f249bb2,
+        :a94f5afa0230eade11d119f990f85785 .
+
+:66dbbda834a3b0dc32c3420b1a54df5c a sbm:ClassRelation ;
+    void:triples 626 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> .
+
+:6755ec338588a8d5b32ddb7713e7d245 a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosaminoglycans> ;
+    sbm:subjectClass skos:Concept .
+
+:67831989f410c414788c5dd6e4653e4d a void:Dataset ;
+    void:class owl:Thing ;
+    void:entities 18 .
+
+:67909f4a832c49975b184aa3763e525f a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> .
+
+:67c6d54b333a8b095ae0230d03320d69 a sbm:ClassRelation ;
+    void:triples 225 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:680378be864bea3ac7d28ebdf522cfec a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:68821f34a0809d14a1f6dcceb47ca66b a sbm:ClassRelation ;
+    void:triples 754 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:68d9884836cf6217ea3103dbbacf6609 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:68f7bd91f68bbc9ec6a9588ca9f7ea03 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#monosaccharide> ;
+    void:entities 1 .
+
+:6917cd4092bb019a97d21f544f246203 a sbm:ClassRelation ;
+    void:triples 106 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:692be5335c18ad17eb46e44195dc9369 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Polyglycosylceramides> .
+
+:695ce2ea89ba3c918c1dbec86d1c8be6 a sbm:ClassRelation ;
+    void:triples 123 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:69a1013a86229ded82b4f76ebfee0b10 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto#StructuralPartNames> ;
+    void:entities 50 .
+
+:69e21949b77d5965acc4ed4e4c4db27b a sbm:ClassRelation ;
+    void:triples 501 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:6a67f35208c65236ff45281d2a412ea6 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoprotein> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Proteoglycans> .
+
+:6a9ad0f93c166cc8aaaadab91f00474f a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:6aa9020b9ef23c66504dc42dc2afbef5 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sulfoglycosphingolipids> .
+
+:6b965e918355a947e22737528de8ed01 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#targetClassification> ;
+    void:triples 550 ;
+    sbm:classRelation :81037b4305219a50a8f167146051894f,
+        :b518686f98d96b5be9faa96c67dbe1fd,
+        :b9927a17ec14de157ebf5dbd0c7542b9,
+        :e1c689477b8cb54cff112fcfefc69457 .
+
+:6c17055df7cc8f021dd542ec3e45ab16 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> .
+
+:6c433c9c6ff7d0cdb6f7261acac1671c a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> ;
+    sbm:subjectClass skos:Concept .
+
+:6d591fe39dd24ae4bcdbe7ff9195a383 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#ConnectionToDiseasesClassif> ;
+    void:entities 3 .
+
+:6e642402b8829708309fd2e75f486c4b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycolipid> .
+
+:6e8ad1ea2faf29526cfd56297a97d47e a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> ;
+    void:entities 125 .
+
+:6eb669426151e96b6e5b0faea3dd4908 a sbm:ClassRelation ;
+    void:triples 402 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:6f40f7e670e72bc9b6ccfa70c2f335ac a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monoglycosylceramides> .
+
+:6f74123a33eb1908fad7679fd32f341b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosaminoglycans> .
+
+:6f97268d468d2a9146a81d718d05a8ac a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligoglycosylceramides> .
+
+:7003f56733922f1f3eba67b7b0d68b68 a sbm:ClassRelation ;
+    void:triples 9 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Thing .
+
+:71e25f214ed2ee9f028ca7ed6723cb82 a sbm:ClassRelation ;
+    void:triples 388 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass skos:Concept .
+
+:7229f2f4f7b46c5841772bf246293385 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:72a2fcfd1e613e56ed44855b39857026 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NonGlycosylatedLipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:72cb86fcf07e4bb2aef7158a619fa8dc a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AcidicGlycosphingolipids> .
+
+:733f79f37504549a7e99da7af068f198 a sbm:ClassRelation ;
+    void:triples 20 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monosialoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:7340f43d1c48756401e6b09d2681f33b a sbm:ClassRelation ;
+    void:triples 626 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> .
+
+:7398cd105199b7fede72c8e11e20f937 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> ;
+    sbm:subjectClass skos:Concept .
+
+:7492230bb7f221b5feecf18aafd19906 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:74f33def1bf64fd696d5921e52e6511f a sbm:ClassRelation ;
+    void:triples 19 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#StructuralPartNames> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:752ed2820621502d8e4657c2122e32ea a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monosialoglycosphingolipids> .
+
+:7576a1eefdc897987731dc4f79d0d906 a sbm:ClassRelation ;
+    void:triples 241 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoconjugate_sequence> ;
+    sbm:subjectClass skos:Concept .
+
+:75a0cc3d5fcabb65a3f3400e833be843 a sbm:ClassRelation ;
+    void:triples 23 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#monosaccharide> ;
+    sbm:subjectClass skos:Concept .
+
+:764feab6f001f527dbc972e1c1a68629 a sbm:ClassRelation ;
+    void:triples 1233 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:76b36ec41348794d18d5d806dafb4f0c a sbm:ClassRelation ;
+    void:triples 78 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_epitope> .
+
+:76eb4a6c63b8f8fb9bc1ff6bc4325f18 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> ;
+    void:entities 402 .
+
+:775bd90d07ac1d4f0e32a88d17d960cb a sbm:ClassRelation ;
+    void:triples 741 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:77ba6114ffdac37eb26832d85c8a60ac a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/ggdonto-schema#meshUniqueID> ;
+    void:triples 215 ;
+    sbm:classRelation :4592409917cb572221b9584537cedf08,
+        :9c1f689b6ef1614795e8a3be463d95f9 .
+
+:77be55bbaa11e3dc3fbb1e3247bed0e7 a sbm:ClassRelation ;
+    void:triples 65 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass skos:Concept .
+
+:77c722ecb305ec36d9789cac0e2715aa a sbm:ClassRelation ;
+    void:triples 152 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycoEpitopesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:77f4901d98739ccb38c74f92fb4e4399 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:Restriction .
+
+:780d040c6a25ae4460090a8bfe55e322 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> .
+
+:7871701792f14ae22e6e2ca235c11820 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monoglycosylceramides> ;
+    sbm:subjectClass skos:Concept .
+
+:7925563cccac59a97920e3f0c339b25d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> .
+
+:79919807fb976cf5ff194404a8c5e2a1 a sbm:ClassRelation ;
+    void:triples 123 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:7afe03f17da0a21d9ecce1be4a4a1314 a sbm:ClassRelation ;
+    void:triples 1233 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:7c865439a8bf6f85fef2f386e3b8b5a4 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> .
+
+:7c93ef460262af7736f61702755cfe89 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesClassificationsMeSH> .
+
+:7d04c9694ced2d67641c1f1f89df3837 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:7d40ad5ec08bc1708363c55fc0e96202 a sbm:ClassRelation ;
+    void:triples 397 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:7d4105e1e7edde3774ea38f34318c19e a sbm:ClassRelation ;
+    void:triples 123 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:7d5f741dc75981f8dece7d209cfbef0b a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:7df188de1ff8ff73f81a6f44705e39bb a sbm:ClassRelation ;
+    void:triples 17 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:7e17b6c388b421d8e540eb0d610e4f3b a sbm:ClassRelation ;
+    void:triples 125 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:7f6b071b1aae0a0312a82b71675798ed a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#broaderStructuralFeature> ;
+    void:triples 12 ;
+    sbm:classRelation :b382c2a076ac848bb9ded5b887431542 .
+
+:7f77d4fcf90cd1c58610895dbfc39c79 a sbm:ClassRelation ;
+    void:triples 29 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:7f9b43002e1817a03ceeaa981d43d66a a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Diosylceramides> .
+
+:805350c55905ea59efbdb358c839df9f a sbm:ClassRelation ;
+    void:triples 525 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:807dd9fbbfe9d1e0be552ee117960d1d a sbm:ClassRelation ;
+    void:triples 106 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:81037b4305219a50a8f167146051894f a sbm:ClassRelation ;
+    void:triples 541 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:815909571aab183188ee899defa250c9 a sbm:ClassRelation ;
+    void:triples 51 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligosaccharides> ;
+    sbm:subjectClass skos:Concept .
+
+:8198db9f974b01398b1cf150022bccca a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:81a40a37b49081b257f995cf55810aee a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#pathogenAdherMolecGenomicName> ;
+    void:triples 136 ;
+    sbm:classRelation :30e014d108f27541fc2878b3817dab29,
+        :fbb1e7734d459c8862879147985c519f .
+
+:81bd31b0ccb8e80536bd6dfd542d4eba a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/ggdonto-schema#ConceptType> ;
+    void:entities 10 .
+
+:81fe8afe868b6d31d0463c47a7b2378b a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Restriction .
+
+:82293427914ea9fb8ecc6f1c16cdcf51 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#structuralDetail> ;
+    void:triples 13 ;
+    sbm:classRelation :d608f7dd581f503146fa60aae2ee835b .
+
+:82b969816008b0ac2d0c1a96dd0431bc a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:82cba372466787fa9df8fee71ff3de4c a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectClass <http://purl.uniprot.org/core/Strain> ;
+    sbm:subjectClass skos:Concept .
+
+:83382f10c967e64845af5f334090fe8a a sbm:ClassRelation ;
+    void:triples 123 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:8344cb538d4742123e6d45a73046e927 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:840da8a2d563c7a6dd71063e6f19a992 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 65 .
+
+:84186a1243f2c0ce5a590dbcea5afd8b a sbm:ClassRelation ;
+    void:triples 65 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:8450bf44c088c3fc66d4f8e8f038ecc9 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:84abb066743078fa27c05d476febb407 a sbm:ClassRelation ;
+    void:triples 152 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:8539037c0c1bd1f5470d45b8b7951944 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:853f4dc2340e9226b31a925d4b190a26 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#hasStructuralFeature> ;
+    void:triples 177 ;
+    sbm:classRelation :e313d89903f37a405825b61af3ce0e13,
+        :f3eb6624095b8112b583485b5395b8a7 .
+
+:859704fea012b0168f29a2412a7fa1ab a sbm:ClassRelation ;
+    void:triples 138 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:85aba3b941f5f606ee33c9e23e6476e7 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligoglycosylceramides> .
+
+:85dd8f72588b9f9dd49dc4f59a130359 a sbm:ClassRelation ;
+    void:triples 193 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> .
+
+:863428e7cdbd8d55990b18e49a7dc580 a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#StructuralPartNames> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> .
+
+:866a30ce23f1fefa246d41edffa837e0 a sbm:ClassRelation ;
+    void:triples 65 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:86eed8b36a45f4749219605ac37d02d8 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:86f3521d47eaeaaea7a7f5ef246fc63d a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/number> ;
+    void:triples 214 ;
+    sbm:classRelation :0a70809ec2ebab64bac7c6c1fd919c58,
+        :d50d8eeaafa0efc85d50663274a0e4c3 .
+
+:86f49b4020ce74f39b1f44179fe47b3d a void:Dataset ;
+    void:property rdfs:subPropertyOf ;
+    void:triples 16 ;
+    sbm:classRelation :1d678ee0efe8e759f789bb464692750c,
+        :2dfee53e68c7fe14585f3dd624ad7a81,
+        :51143f491140f4159289eb24c5abc75c .
+
+:872640e865a6abaff7b81d331069dd31 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:8764900459166fbc95a0e4545915487d a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> ;
+    void:entities 1 .
+
+:88532a24fe780734a4d06cf574d12458 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#StructuralPartNames> ;
+    void:entities 25 .
+
+:8903c5065ad3665293c6bcfff04b0178 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:89199c2d9904039afb5a3c12b49cdad8 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ConnectionToDiseasesClassif> .
+
+:89c842d47ef639d8eb92c8eb54246dc2 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#SemanticRelationsPAConto> .
+
+:8b55b5b01a51b89dff54639516f3c535 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:8bc5420cf10b2ea8c4f783e58b99f83b a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 226 ;
+    sbm:classRelation :09d98e4e23d6f780637790c1918e26e7,
+        :21754e87789a6a819b8ea3f26ce617d9,
+        :89c842d47ef639d8eb92c8eb54246dc2,
+        :b302cfe71c71d64c4f64e33b7e66aa9f,
+        :fdd3f106ea77a1dd63b7ccae3aa4c522 .
+
+:8be4213c2985fcb24b242dd316d67367 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> .
+
+:8bfab1a99032f0ce288e3fd9644a0982 a void:Dataset ;
+    void:property <http://purl.org/ontology/bibo/pmid> ;
+    void:triples 214 ;
+    sbm:classRelation :680378be864bea3ac7d28ebdf522cfec,
+        :82b969816008b0ac2d0c1a96dd0431bc .
+
+:8c3170259b1c9995d47fb79c1cc24e2a a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:8c693b13b7cc8edff7a3aa813dfb4311 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligoglycosylceramides> ;
+    void:entities 1 .
+
+:8cac474f311c2fea0fca1ebbac017c8b a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#articleInfo> ;
+    void:triples 214 ;
+    sbm:classRelation :35db6763f63dd5599a7e6d470b6e369f,
+        :634db30e149a1805e2a2d6313d9c5fc7 .
+
+:8d4090e99cac9a3e19ade7fa6a704c32 a sbm:ClassRelation ;
+    void:triples 50 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto#StructuralPartNames> .
+
+:8d92c44e788efd54f97251eae19a68d5 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> ;
+    sbm:subjectClass skos:Concept .
+
+:8dc17dc4bec444cf9087fbd0823bd010 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosaminoglycans> .
+
+:8e6b583cee682dbdcb9e57b75741f698 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:DatatypeProperty ;
+    sbm:subjectClass owl:Restriction .
+
+:8f4affadb6dec2217d42290411511878 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:8fae89a2aa1119f2a7dcc798b98a562d a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#epitopeID> ;
+    void:triples 78 ;
+    sbm:classRelation :47570b762a475d8f102dd28a959f3211,
+        :efff424f660bd4de9f01a972304737ff .
+
+:8fdba13f074a5cb9bdfd53b4f9a84e82 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycolipid> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosphingolipids> .
+
+:9035d88bbf41bac5f5bc017ea541dd93 a void:Dataset ;
+    void:property dcterms:references ;
+    void:triples 5953 ;
+    sbm:classRelation :1cd7a6f3fb72b54018021c5ef1b44269,
+        :2036e2c085ad8b0ed46da9f8a9bdfa27,
+        :210c356ca6cd5dfedf05edd57331b313,
+        :31e7ad0df05920baaa3f8e8d2906f92e,
+        :66dbbda834a3b0dc32c3420b1a54df5c,
+        :7afe03f17da0a21d9ecce1be4a4a1314,
+        :8c3170259b1c9995d47fb79c1cc24e2a,
+        :a6a828b989229af1e4f4e6ffbf0868ac,
+        :c104fc106c72cade30708cbb713b828f,
+        :cc7f4f9fb91cf6578b6cb232d35c273d .
+
+:910b4b7564fd843ac4e05b16f6008aff a sbm:ClassRelation ;
+    void:triples 323 ;
+    sbm:objectClass <http://purl.uniprot.org/core/Strain> ;
+    sbm:subjectClass skos:Concept .
+
+:92146842ba97669b1734f116a918bac3 a void:Dataset ;
+    void:property skos:altLabel ;
+    void:triples 29 ;
+    sbm:classRelation :0631ac687ab565a67b0ff1f1f2c00c8e,
+        :20a9a24787e91274f6df28e9fe48bea8,
+        :31ac33430e38133758143b5946d03e91,
+        :41eae7449559180d44ed2fa8f0c91ef0,
+        :6053e4c2050efe8604bdd810a57a682a,
+        :752ed2820621502d8e4657c2122e32ea,
+        :7f77d4fcf90cd1c58610895dbfc39c79,
+        :9c9cae14a71224a14ff0e59393af496f .
+
+:92c889897c6d82a1d44f3e35a17d0700 a sbm:ClassRelation ;
+    void:triples 2661 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:92e5f149ea8d2f3759189459e902cd87 a sbm:ClassRelation ;
+    void:triples 741 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:9305f6f3d5e5f2bd76151ea5c3f86ba2 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#hasStructuralDetail> ;
+    void:triples 138 ;
+    sbm:classRelation :859704fea012b0168f29a2412a7fa1ab,
+        :cefdcf340ff23b4eb4187545a2e5bce9 .
+
+:945b6d4c1d2e0f7fb04500886f04da1f a void:Dataset ;
+    void:property dcterms:contributor ;
+    void:triples 1 ;
+    sbm:classRelation :cf378497746d04a0441705ec5bf3b365 .
+
+:949c7e7b518a3f4b722cde2e839601dd a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoconjugate> ;
+    sbm:subjectClass skos:Concept .
+
+:953df43ae3b00496da7deab060ff487b a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectClass <http://purl.uniprot.org/core/Strain> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:961b394f9e099dac59804710382c900a a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AcidicGlycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> .
+
+:96a45fce52f1e376ba866bac84e787f1 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:96e65cb24598c621c876dc936ee23dac a sbm:ClassRelation ;
+    void:triples 5122 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:96fc6e8c3de19056ed573694b91b5d68 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosphingolipids> .
+
+:97c2161d885ad887dd553a19a0e1cdf8 a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 17 ;
+    sbm:classRelation :e058c3a5fa4010f1b5af250222c142ed,
+        :f6e1281ae21a03679e61a52d6279b1d8 .
+
+:97cecb44ee7a6dde5c36d24420018dfd a void:Dataset ;
+    void:property <http://purl.uniprot.org/core/organism> ;
+    void:triples 626 ;
+    sbm:classRelation :85dd8f72588b9f9dd49dc4f59a130359,
+        :a88777deff9d356382d2c4f4c4990132,
+        :be537fd8782e7fbed4895be64a124e71 .
+
+:99525b8dd0f85e0a83e689a3ab986c17 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:99808e0b48ae1c64e5686b3f3f249bb2 a sbm:ClassRelation ;
+    void:triples 754 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:99db6a1cc8313166f6a2c2a3a32bb49b a sbm:ClassRelation ;
+    void:triples 65 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:99f355362e7b785a1facbdea764b3d4e a sbm:ClassRelation ;
+    void:triples 236 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:9ac0b8d28301657bf68eff3ed5b2a1f0 a sbm:ClassRelation ;
+    void:triples 408 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:9af8646db97a12ecfa6075308b8bcd6b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#O-glycan> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:9b44a30abd7132fa63b6cc857d87d1df a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disialoglycosphingolipids> .
+
+:9babb7ab29fc10b33713ff15d2a2ee4a a sbm:ClassRelation ;
+    void:triples 18 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Thing .
+
+:9bf6f7be5a974bedaf618a66e8ec96ab a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 50 ;
+    sbm:classRelation :223d615fb81e7f4c02a81e84a6de988a,
+        :38ca18bd757f191ae190fa53b196b473,
+        :3d8ad1f98e17fd6f5d9bc1fbbc9cda19,
+        :a42251dbb3a81e3641e3d32bff06565e .
+
+:9c1f689b6ef1614795e8a3be463d95f9 a sbm:ClassRelation ;
+    void:triples 215 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:9c93858a657d1de0bcad9fdd7770aeed a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#polysaccharide> ;
+    void:entities 1 .
+
+:9c9cae14a71224a14ff0e59393af496f a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> .
+
+:9d6891f37582888eb18981aad2a421b4 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Oligosaccharides> ;
+    void:entities 1 .
+
+:9d91ee24135ecbca7869bf029cffbc27 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Proteoglycans> .
+
+:9e2a1648c6cf2023865ba9f0f5054cce a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Proteoglycans> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:9e591f45a3472c1a4ef5ac07d1ddc91f a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#broaderInDisClassifAnimal> ;
+    void:triples 10 ;
+    sbm:classRelation :0f142b3a8391af42dac87a276da0af44,
+        :367d355fcea9d8ccbba5fcc29b772005,
+        :4946a2783d6930f5230a2c0d2f081044,
+        :9fd24a7786107d8012cf2da4dddf5116 .
+
+:9e6eb0945e4247ab8f9e810e7b161423 a sbm:ClassRelation ;
+    void:triples 402 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:9f02f1475b3340dcffd8b53af3c9cb5e a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:9fd24a7786107d8012cf2da4dddf5116 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass skos:Concept .
+
+:a03957e42a2580934b638659d8bed11e a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#glycanType> ;
+    void:triples 397 ;
+    sbm:classRelation :010bd4506589507295dab9cb35316271,
+        :05e6412c1dda27ece7d8b2d1af470744,
+        :06e7b6ba8a6dd2dcb7d0f68600ac2dda,
+        :111aaef8e46e8f970a974e44371c7321,
+        :11ea7cdd0765f522849fff1e744af088,
+        :138cb71004b1dc49a2c321dc7b856193,
+        :18210040a142fe6001587d88932cf4dd,
+        :1ca7a801ee5b7bafd08283fccd8d0434,
+        :2079b4ac9da73f2f82ade4d5747394ee,
+        :255508a5367ad51c47ff03f5dbccfdd5,
+        :2da74798992663fb905ca867fffb127f,
+        :31e31db59631a31aa391356588a86560,
+        :34726481a32deffb2653fe0f86110f3e,
+        :364f8a09ee233fa150950c475561ceca,
+        :3b0393d352ad441ccfe0b711cef59ecc,
+        :3f0c61d275202c2ba610c04b9ace7fda,
+        :458bd54b84f6b0bf8f309d2017df6176,
+        :4703a88a6d5c68ae195a2b26d1105dbb,
+        :472c9748e785771df863e6915a041ca1,
+        :5d73b1a3b8db3a91de5ad07e33d2c98f,
+        :5fc9f6dbbebad6efc0432016cfffa4bd,
+        :63ca266e7864879420f5ac2c25251c93,
+        :6755ec338588a8d5b32ddb7713e7d245,
+        :72a2fcfd1e613e56ed44855b39857026,
+        :733f79f37504549a7e99da7af068f198,
+        :75a0cc3d5fcabb65a3f3400e833be843,
+        :7871701792f14ae22e6e2ca235c11820,
+        :7d40ad5ec08bc1708363c55fc0e96202,
+        :7df188de1ff8ff73f81a6f44705e39bb,
+        :815909571aab183188ee899defa250c9,
+        :949c7e7b518a3f4b722cde2e839601dd,
+        :9af8646db97a12ecfa6075308b8bcd6b,
+        :9e2a1648c6cf2023865ba9f0f5054cce,
+        :a17dac9c8e288e8ebe4b1fbbe9d99cee,
+        :a445a1237aa45f81086043a418ac12f4,
+        :a49e6fe3285b51a9ead863f1cab9b41a,
+        :aa33b9a74e4116e257261dc5d0fe777d,
+        :aedb4e747840ccd03bee4e17f22d6b6e,
+        :b267015fa466e79f51067c2d704c55a4,
+        :b6c2c4db6d3a90d979788b44587e92c5,
+        :b704a67c21ad8267e42a3b758d12c519,
+        :b9567933e6eeb9b5558027daf28db3b3,
+        :bb3fa41c22f1501314d232f1e5541d9d,
+        :c27e6cdcf6045a1e32a00ba167aaba3e,
+        :c6aa71411fc72c30446246f8fb1baaf1,
+        :d501c359cfe37cbec144c34bcfd2b635,
+        :df2483946189822f1586aade68984907,
+        :e22ebcd27e72c46a7f8a6b0d278ba1cc,
+        :e2c99535266d2da653633340be3949f3,
+        :ed73d07207e562d5a36c4421bcd9ecb1,
+        :f31968d3d84816f5cbc71b64e1bdc4a0,
+        :f3ad5851d364878c44795d4c85b423ad,
+        :f548c645c645c2d1d26be9bbcb64b0c2,
+        :fc92bcbb7e124636250fd6a7db5f76d8 .
+
+:a0e4243b3fed9a4b237fe1f1e4950584 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_glycoconjugate_sequence> ;
+    void:triples 241 ;
+    sbm:classRelation :7576a1eefdc897987731dc4f79d0d906,
+        :dbe86f49c80b7367c0d3f4a396e60286 .
+
+:a0eab5fd1011b93918c2fdc4cc26f8ba a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disaccharides> .
+
+:a111481b64afc324cf0575d3e1b98945 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#interactionInReference> ;
+    void:triples 2561 ;
+    sbm:classRelation :6c433c9c6ff7d0cdb6f7261acac1671c,
+        :a36471df296a6056902ad799a8499895,
+        :d42615ed343109e48021e6ee8d78f7c1 .
+
+:a17dac9c8e288e8ebe4b1fbbe9d99cee a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#polysaccharide> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:a1995cb3e1e4a40396697f130092b0f2 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1 ;
+    sbm:classRelation :dc29dc64ef881034da5788b3e3cd3e84 .
+
+:a2468b0c51a7ce93cbe03685eabc2bf9 a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 62 ;
+    sbm:classRelation :316d66796f49498f3fd37c7e31eb1c83,
+        :c9566f43c7b4e26df630107935c8a5b4 .
+
+:a2c62461d4bad03bfd912f611cad1ffe a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:a30f3d0ee64d73d4f42ddabf71621e9c a sbm:ClassRelation ;
+    void:triples 106 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:a35c03b35cfb5ae644348ce0e8b6fe56 a sbm:ClassRelation ;
+    void:triples 711 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:a36471df296a6056902ad799a8499895 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> .
+
+:a36698f6c6f7d8b14fd69a83d41e2d12 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:a42251dbb3a81e3641e3d32bff06565e a sbm:ClassRelation ;
+    void:triples 19 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:a445a1237aa45f81086043a418ac12f4 a sbm:ClassRelation ;
+    void:triples 82 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoprotein> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:a46ff1c4b7a8672d8c57051df78a5619 a sbm:ClassRelation ;
+    void:triples 65 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> ;
+    sbm:subjectClass skos:Concept .
+
+:a49e6fe3285b51a9ead863f1cab9b41a a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disialoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:a4d425c2ed4aabe60099da569164242b a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesClassificationsMeSH> ;
+    void:entities 3 .
+
+:a4d952035f08cef77d4ed16d20c8a2b4 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycolipid> ;
+    sbm:subjectClass skos:Concept .
+
+:a55464524ea408e7cccd5b0b8f9e06c9 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#glycolipid> ;
+    void:entities 1 .
+
+:a6a828b989229af1e4f4e6ffbf0868ac a sbm:ClassRelation ;
+    void:triples 626 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> .
+
+:a7724963ca7d03fb047e03376964b383 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#monosaccharide> .
+
+:a773eda654656a52a627263b2984bf53 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:a7de10fe8a895eb6b1fc3866e138b809 a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/ggdonto-schema#ConceptType> .
+
+:a88777deff9d356382d2c4f4c4990132 a sbm:ClassRelation ;
+    void:triples 626 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> .
+
+:a8b74a7f101048d0659cf6ecd57fec90 a sbm:ClassRelation ;
+    void:triples 316 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:a94f5afa0230eade11d119f990f85785 a sbm:ClassRelation ;
+    void:triples 741 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:a9e655e9618d2da4654b973cd0cf4167 a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 91 ;
+    sbm:classRelation :02749b86401da19aa6a247876b50da6b,
+        :0c3a5547f254c5104694692e481a0854,
+        :1e4cf217d183dfb6c61e6152cbfc094f,
+        :3614ccd33068283694f735b7b516dee5,
+        :493e30de70e9d2b433c2915863fefbf5,
+        :5237238a385a9a94ee8b2dcd04a1b156,
+        :7003f56733922f1f3eba67b7b0d68b68,
+        :89199c2d9904039afb5a3c12b49cdad8,
+        :a7de10fe8a895eb6b1fc3866e138b809 .
+
+:aa33b9a74e4116e257261dc5d0fe777d a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Trisialoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:aa93a9bca76f3048df90c627de14e36d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disaccharides> .
+
+:aaa0b7a2f8866d0bada8ee38851e8600 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Tetrasialoglycosphingolipids> .
+
+:aaf60d826491ef98081cf80c685ed3e0 a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:ac0a7ba5564047386ca44734ed46b7f5 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/gmncbi-schema#causedBy> ;
+    void:triples 388 ;
+    sbm:classRelation :3fcaadfc8295a7fe636d098d6d2d6440,
+        :45b82df66fb5656af356e53a572493f9,
+        :910b4b7564fd843ac4e05b16f6008aff,
+        :a46ff1c4b7a8672d8c57051df78a5619,
+        :c245f9bdee917b494428d56c068e9adc,
+        :e930faa64c06384e98988f0f0190d6da .
+
+:ac32a7f2fd9f015c35b331817318e6af a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:accaa1662d4c4eaa75d421f92147718d a sbm:ClassRelation ;
+    void:triples 402 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:ad375c108441b2efdcc78e3aeab09d74 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AcidicGlycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sulfoglycosphingolipids> .
+
+:aedb4e747840ccd03bee4e17f22d6b6e a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NonGlycosylatedLipids> ;
+    sbm:subjectClass skos:Concept .
+
+:aeec33ac540906427e8d54c43faa10c8 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:af656d9daa4575d1836b0e452b12f8ac a void:Dataset ;
+    void:class owl:FunctionalProperty ;
+    void:entities 1 .
+
+:affe4d04f7a99f30f72544fa8e7283c8 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> .
+
+:b089f185fd9cc75575fe342c09bee72d a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> ;
+    void:entities 296 .
+
+:b206b01bf8db8f1d675d90bf975b7c40 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Diosylceramides> ;
+    void:entities 1 .
+
+:b22a9f7cce0f5178e894138ac2aaebbc a sbm:ClassRelation ;
+    void:triples 851 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:b267015fa466e79f51067c2d704c55a4 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycolipid> ;
+    sbm:subjectClass skos:Concept .
+
+:b2f60b25935e3110ab9f09bf00ac8e3a a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Polyglycosylceramides> ;
+    void:entities 1 .
+
+:b302cfe71c71d64c4f64e33b7e66aa9f a sbm:ClassRelation ;
+    void:triples 7 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Thing .
+
+:b310e0481dce91771eba726c4685d4ec a sbm:ClassRelation ;
+    void:triples 621 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:b382c2a076ac848bb9ded5b887431542 a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> .
+
+:b42afb5c75c72b90ab2d2b0e5e436a1d a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#pathogenAdherMolecForm> ;
+    void:triples 741 ;
+    sbm:classRelation :29ed79a26cae9d6e5687a1772600d9d9,
+        :775bd90d07ac1d4f0e32a88d17d960cb,
+        :92e5f149ea8d2f3759189459e902cd87,
+        :b46f32a8a5d0b038792724e6bda2dfc3 .
+
+:b46df998f192776adfe66911d520ed50 a sbm:ClassRelation ;
+    void:triples 26 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:b46f32a8a5d0b038792724e6bda2dfc3 a sbm:ClassRelation ;
+    void:triples 741 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> ;
+    sbm:subjectClass skos:Concept .
+
+:b4f05dac1f0869d1c828e828e915fe82 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#broaderInDisClassifPathogens> ;
+    void:triples 89 ;
+    sbm:classRelation :0377c6dad264e54f1af7c51d501d823d,
+        :4e3247bb91a673973c89f2cc3ec334c3,
+        :befe31f2cb58894f95e3b13992b8d44c,
+        :d3abeec6388c1066dba00b40bd7d201e .
+
+:b518686f98d96b5be9faa96c67dbe1fd a sbm:ClassRelation ;
+    void:triples 541 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:b544d4fefefa71898bca14416362e343 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:b68918cd4b65b38994e1c636b47043ef a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:b6970ce23d4b5a1c0aea6a7fb47e3ed4 a void:Dataset ;
+    void:property owl:maxCardinality ;
+    void:triples 1 ;
+    sbm:classRelation :cc069266c000925ada5a1ecf0af29cfd .
+
+:b699af6b5b788847a1f1168ee0665572 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/gmncbi-schema#hasConceptualPart> ;
+    void:triples 25 ;
+    sbm:classRelation :12dea92a02a1bd442aff7b248ed7d4bd,
+        :2b7308225c91cc21483c08f641e4fea7,
+        :7398cd105199b7fede72c8e11e20f937,
+        :8344cb538d4742123e6d45a73046e927 .
+
+:b6a1fdb408737189d50cba4e667eadf7 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monoglycosylceramides> .
+
+:b6c2c4db6d3a90d979788b44587e92c5 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AcidicGlycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:b704a67c21ad8267e42a3b758d12c519 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Trisialoglycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:b941e2ef5137055b7f0bba2865750edd a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoprotein> ;
+    sbm:subjectClass skos:Concept .
+
+:b9567933e6eeb9b5558027daf28db3b3 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AcidicGlycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:b9927a17ec14de157ebf5dbd0c7542b9 a sbm:ClassRelation ;
+    void:triples 541 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> ;
+    sbm:subjectClass skos:Concept .
+
+:b9a3cfca3ee0efbcb564fc76760f317f a sbm:ClassRelation ;
+    void:triples 241 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:b9fef83d73d54469fc00c40bd16a1752 a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/endingPage> ;
+    void:triples 214 ;
+    sbm:classRelation :0aa3274cbb8bcc4bbfdfc13de97f103c,
+        :9f02f1475b3340dcffd8b53af3c9cb5e .
+
+:bb17f8edf7d18c500c26d3c244a632c6 a sbm:ClassRelation ;
+    void:triples 267 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:bb3fa41c22f1501314d232f1e5541d9d a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sulfoglycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:bb5a5570b0f540089200cc880750af2a a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:bb71f93d47f6edc88efdaa8a0422bcbb a sbm:ClassRelation ;
+    void:triples 767 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:bc4edf47bd58a6c9bc7f1b023168f4f3 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#polysaccharide> .
+
+:bca107b7ad9cdd484572b789c2472488 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#diseaseClass> ;
+    void:triples 97 ;
+    sbm:classRelation :17e83015d0d0294c975dd9482851d2cd,
+        :1d95e8f35148c7386e3a81ebec7dd84c .
+
+:bce21bbae8c2b5c2dce8838d12fa5644 a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/startingPage> ;
+    void:triples 214 ;
+    sbm:classRelation :4ac6a9859abfa031df8c1087dc8c49b7,
+        :8539037c0c1bd1f5470d45b8b7951944 .
+
+:bd8caa9ef7e2bab34d1054fb90e84b76 a sbm:ClassRelation ;
+    void:triples 1233 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:be387d26cc43d8b1366db1a322eac72c a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosaminoglycans> ;
+    void:entities 1 .
+
+:be537fd8782e7fbed4895be64a124e71 a sbm:ClassRelation ;
+    void:triples 433 ;
+    sbm:objectClass <http://purl.uniprot.org/core/Strain> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> .
+
+:beb44922b0603ef5a136fa2790a907de a sbm:ClassRelation ;
+    void:triples 152 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycoEpitopesPACDB> ;
+    sbm:subjectClass skos:Concept .
+
+:befe31f2cb58894f95e3b13992b8d44c a sbm:ClassRelation ;
+    void:triples 89 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:bfd6ba5668feed972e197695ea2489a3 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> ;
+    void:entities 2561 .
+
+:c04334f8e0879bbbe0dbb7f55955c301 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#O-glycan> .
+
+:c104fc106c72cade30708cbb713b828f a sbm:ClassRelation ;
+    void:triples 1233 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:c107dd144a730c43e1d8d58e06bcc863 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#diseasesClassificationSystems> ;
+    void:triples 106 ;
+    sbm:classRelation :6917cd4092bb019a97d21f544f246203,
+        :807dd9fbbfe9d1e0be552ee117960d1d,
+        :a30f3d0ee64d73d4f42ddabf71621e9c,
+        :f5b55a9804a381011187f47503466320 .
+
+:c17fc5c8e814462e750ffe5cc243c2c2 a sbm:ClassRelation ;
+    void:triples 323 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass <http://purl.uniprot.org/core/Strain> .
+
+:c209588123812bbcb855a2ffacb44e09 a sbm:ClassRelation ;
+    void:triples 741 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:c245f9bdee917b494428d56c068e9adc a sbm:ClassRelation ;
+    void:triples 388 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:c27e6cdcf6045a1e32a00ba167aaba3e a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#N-glycan> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:c2be99811845a30cc7b696e5a945e356 a void:Dataset ;
+    void:property dcterms:publisher ;
+    void:triples 1 ;
+    sbm:classRelation :611c819a5f7b58481be63250dc7aebf8 .
+
+:c349da4ec5f457b8a0193ef766e83a17 a sbm:ClassRelation ;
+    void:triples 78 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_epitope> .
+
+:c429ca6f1fe39a00d1bc522390deb0ad a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NonGlycosylatedLipids> .
+
+:c45d3d1215f5223316835b388adcb478 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sialoglycosphingolipids> .
+
+:c68627f130fce249a9865b522ec9dc21 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#articleTitle> ;
+    void:triples 214 ;
+    sbm:classRelation :8f4affadb6dec2217d42290411511878,
+        :bb5a5570b0f540089200cc880750af2a .
+
+:c6aa71411fc72c30446246f8fb1baaf1 a sbm:ClassRelation ;
+    void:triples 21 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass skos:Concept .
+
+:c7cb0f9094a7be050e92e4ede7b72de1 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:c815261aa58157b2a33f520be014add4 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 41 .
+
+:c893f1ab8f5f75bdc66ea3c1c2d0273d a sbm:ClassRelation ;
+    void:triples 1233 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:c939e13eaf4b28870c89254b678e446a a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disaccharides> .
+
+:c944de444b0bea383d27d55ccfccd683 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:c9566f43c7b4e26df630107935c8a5b4 a sbm:ClassRelation ;
+    void:triples 32 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:c98445c1da5d6d79f32d6b4bcb2c350c a void:Dataset ;
+    void:class skos:ConceptScheme ;
+    void:entities 1 .
+
+:c9ab94782e435105bbe9ad34eaa9edc8 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#pathogenAdherMolecType> ;
+    void:triples 754 ;
+    sbm:classRelation :68821f34a0809d14a1f6dcceb47ca66b,
+        :c209588123812bbcb855a2ffacb44e09,
+        :eb35497302b689a47c2352890f2dc3b0 .
+
+:c9e2660842775818e8f66b8a9f2d1944 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> .
+
+:cacf142a74bf4bcdda4b08042b39dabf a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Monoglycosylceramides> ;
+    void:entities 1 .
+
+:cb254eca01f42d7f51b403b4a3721d5a a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Microorganisms> .
+
+:cb2e0d873b91dfd1e918e7434320fb6d a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#bioSourceName> ;
+    void:triples 225 ;
+    sbm:classRelation :4bbe981ad9959ea402e73d64bf7e71ea,
+        :67c6d54b333a8b095ae0230d03320d69 .
+
+:cb6548ad48640bc32c378bd54e5b8292 a sbm:ClassRelation ;
+    void:triples 388 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:cbc49ae6b840e7c6b6dff3a0518112e3 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Sulfoglycosphingolipids> .
+
+:cbc9c2d078ec8fa6c4582a30586217a1 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#hasTropismTo> ;
+    void:triples 296 ;
+    sbm:classRelation :d5a057b1fe2640b58253a607c55300c6,
+        :ec6b779acb3f020ea5c2eef025808671 .
+
+:cc069266c000925ada5a1ecf0af29cfd a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:nonNegativeInteger ;
+    sbm:subjectClass owl:Restriction .
+
+:cc14bb7a64e042accca03abb8d29f5da a sbm:ClassRelation ;
+    void:triples 501 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> ;
+    sbm:subjectClass skos:Concept .
+
+:cc7f4f9fb91cf6578b6cb232d35c273d a sbm:ClassRelation ;
+    void:triples 1237 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:cce821f2608a1067d8d6cff372841e84 a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :3f87fbfd034ccd3142ec1c2554cb4233 .
+
+:cd4e1bac0941ecf2d9c8f4017c68d048 a sbm:ClassRelation ;
+    void:triples 152 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:ce47b53a14a95b5a58400688307de622 a sbm:ClassRelation ;
+    void:triples 152 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycan_epitope> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:ced716563cbe86e4ecc5fae1aa5d7e37 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#SemanticRelationsPAConto> .
+
+:cee2275f3af02c78247db532fa8325db a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Proteoglycans> ;
+    void:entities 1 .
+
+:cefdcf340ff23b4eb4187545a2e5bce9 a sbm:ClassRelation ;
+    void:triples 138 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> ;
+    sbm:subjectClass skos:Concept .
+
+:cf378497746d04a0441705ec5bf3b365 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:cff06d3c4244656e470e549a8e91382b a sbm:ClassRelation ;
+    void:triples 371 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d2a980ace7cae2b937eb5a25e1b54cb5 a sbm:ClassRelation ;
+    void:triples 78 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycoEpitopesPACDB> .
+
+:d3a225a21be4b087936c674ad0ab191f a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Diosylceramides> .
+
+:d3abeec6388c1066dba00b40bd7d201e a sbm:ClassRelation ;
+    void:triples 89 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:d42615ed343109e48021e6ee8d78f7c1 a sbm:ClassRelation ;
+    void:triples 2548 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:d4b669032b5c0a10a5b2d7048b94e7a3 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    void:entities 214 .
+
+:d501c359cfe37cbec144c34bcfd2b635 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disialoglycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:d50d8eeaafa0efc85d50663274a0e4c3 a sbm:ClassRelation ;
+    void:triples 214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> .
+
+:d5a057b1fe2640b58253a607c55300c6 a sbm:ClassRelation ;
+    void:triples 296 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> .
+
+:d608f7dd581f503146fa60aae2ee835b a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> .
+
+:d6d9c16c9e6ace705294fd40547331e9 a sbm:ClassRelation ;
+    void:triples 1237 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:d798e81dd2bab3d5a3cedd1e6b43a343 a void:Dataset ;
+    void:property skos:prefLabel ;
+    void:triples 342 ;
+    sbm:classRelation :0cbeb4334791774ebf3d727fc5f26893,
+        :b46df998f192776adfe66911d520ed50,
+        :b9a3cfca3ee0efbcb564fc76760f317f,
+        :bb17f8edf7d18c500c26d3c244a632c6,
+        :fc03c34dd5f5a1ec4d127505156b43c7 .
+
+:d7dcb5fd379c80541c493bfa964eb639 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 2661 ;
+    sbm:classRelation :19796a8c1759539facb4aeee469319a0,
+        :2280aae3616efa5b54a5ef951121bdb9,
+        :5fd010ffabc24bdbbb50f0a14ddccc86,
+        :872640e865a6abaff7b81d331069dd31,
+        :92c889897c6d82a1d44f3e35a17d0700,
+        :a8b74a7f101048d0659cf6ecd57fec90,
+        :accaa1662d4c4eaa75d421f92147718d,
+        :e6166f44541fabdb263dc157590a686b .
+
+:d815db25a5ff58e1892ab71506cd5310 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#N-glycan> .
+
+:d8221751e3845d7024e24a1099c99551 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#carbohydrateLigandName> ;
+    void:triples 402 ;
+    sbm:classRelation :2e6cf874e6fd0006ee69147c8b3d4e5a,
+        :6eb669426151e96b6e5b0faea3dd4908 .
+
+:d99589e22c5a1c74fb7dec8bd08d0365 a sbm:ClassRelation ;
+    void:triples 316 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass skos:Concept .
+
+:da46bd89ab9221dd33290a227ad2e528 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycoEpitopesPACDB> ;
+    void:entities 78 .
+
+:da6735c7dac9ba3198252f36b96f00a8 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#interactingMolecule> ;
+    void:triples 5122 ;
+    sbm:classRelation :3c28bc6ac09414ce20ed90dc5ad579a0,
+        :96e65cb24598c621c876dc936ee23dac,
+        :b68918cd4b65b38994e1c636b47043ef,
+        :c7cb0f9094a7be050e92e4ede7b72de1 .
+
+:db8a9496c5261b1b7f0adb49a38e8444 a sbm:ClassRelation ;
+    void:triples 1237 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:dbe86f49c80b7367c0d3f4a396e60286 a sbm:ClassRelation ;
+    void:triples 241 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycoconjugate_sequence> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:dc29dc64ef881034da5788b3e3cd3e84 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:dd2baeed9bad7bd38739038dc6cf76ce a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> ;
+    void:entities 41 .
+
+:dd3207cdaa4856b284c78f0235c2b545 a sbm:ClassRelation ;
+    void:triples 19 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#StructuralPartNames> ;
+    sbm:subjectClass skos:Concept .
+
+:de747c4ac66fb1e97a467b0db1aa23ab a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ConnectionToDiseasesClassif> .
+
+:de8951631d9fe723df87e3a047cdedab a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Monosialoglycosphingolipids> ;
+    void:entities 1 .
+
+:df2483946189822f1586aade68984907 a sbm:ClassRelation ;
+    void:triples 21 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:df692be582c7f1be156380537cf1bfbb a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:e058c3a5fa4010f1b5af250222c142ed a sbm:ClassRelation ;
+    void:triples 14 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Thing .
+
+:e12ead82003cf4b1c9f4383df9850a4f a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 50 ;
+    sbm:classRelation :124c669cd50682013880420e3b379893,
+        :241282f66d5e34d1ae1de27a462fe6c3,
+        :4a293bb5def563ecb1d43fd225a43924,
+        :de747c4ac66fb1e97a467b0db1aa23ab,
+        :f50b7410f1298daa85d07765f3936d3d .
+
+:e1c689477b8cb54cff112fcfefc69457 a sbm:ClassRelation ;
+    void:triples 541 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:e22ebcd27e72c46a7f8a6b0d278ba1cc a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#N-glycan> ;
+    sbm:subjectClass skos:Concept .
+
+:e26e6952f2145161aa80603bfa4e0be7 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:e2a999f7704252e3a4caf77df9e58608 a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/volume> ;
+    void:triples 214 ;
+    sbm:classRelation :58b7997dfb5b3b12bb331b3f97f1ffb3,
+        :aeec33ac540906427e8d54c43faa10c8 .
+
+:e2b7177f4b7bf4ebb9ba4890831ba321 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AcidicGlycosphingolipids> .
+
+:e2c99535266d2da653633340be3949f3 a sbm:ClassRelation ;
+    void:triples 23 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#monosaccharide> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:e313d89903f37a405825b61af3ce0e13 a sbm:ClassRelation ;
+    void:triples 177 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> ;
+    sbm:subjectClass skos:Concept .
+
+:e3b3dd8bee6be86caad1009ba05747d7 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> ;
+    void:entities 13 .
+
+:e5527f675970d0693b83dbe5cb2ff217 a sbm:ClassRelation ;
+    void:triples 1233 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:e5fe198d97550809a2f5625a3515d7db a sbm:ClassRelation ;
+    void:triples 25 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass skos:Concept .
+
+:e6166f44541fabdb263dc157590a686b a sbm:ClassRelation ;
+    void:triples 466 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:e6a4926156188fcf40bef3183552f727 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#occurInOrganismInReference> ;
+    void:triples 864 ;
+    sbm:classRelation :b22a9f7cce0f5178e894138ac2aaebbc,
+        :c9e2660842775818e8f66b8a9f2d1944,
+        :f94fbe396f63e4617f12317b9327f88e .
+
+:e85d5715fc7c6b04ed9cb3fb10fe42ac a sbm:ClassRelation ;
+    void:triples 216 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:e87904e1281eda5e5428a5cce88795dd a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#O-glycan> .
+
+:e9030aa08218f0e74d4c20fd2fb18379 a sbm:ClassRelation ;
+    void:triples 238 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TargetTissuesAndCells> .
+
+:e930faa64c06384e98988f0f0190d6da a sbm:ClassRelation ;
+    void:triples 323 ;
+    sbm:objectClass <http://purl.uniprot.org/core/Strain> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:eb35497302b689a47c2352890f2dc3b0 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#PathogenGlycans> .
+
+:eb687c65fff52beb17e85f14329c8f50 a sbm:ClassRelation ;
+    void:triples 65 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> .
+
+:ec01c45562c6811b9ee3aad97ed15bfb a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_affinity_to> ;
+    void:triples 1233 ;
+    sbm:classRelation :4a93beae98cb4626b2038f3f8ae37919,
+        :7d04c9694ced2d67641c1f1f89df3837,
+        :c893f1ab8f5f75bdc66ea3c1c2d0273d .
+
+:ec05369d33cbeba7503c3b99b676aa0f a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#ncbiTaxonomyId> ;
+    void:triples 123 ;
+    sbm:classRelation :79919807fb976cf5ff194404a8c5e2a1,
+        :7d4105e1e7edde3774ea38f34318c19e .
+
+:ec367401931387a2fd51d206809b8c0b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Monoglycosylceramides> .
+
+:ec6b779acb3f020ea5c2eef025808671 a sbm:ClassRelation ;
+    void:triples 296 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#TropismInReference> .
+
+:ed73d07207e562d5a36c4421bcd9ecb1 a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:edca2083539ad9f4a2ebd8e23b4d4b95 a sbm:ClassRelation ;
+    void:triples 1233 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AffinityInReference> .
+
+:ef1918fb7b7741e1bd604f1a7a5fe34c a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#N-glycan> ;
+    void:entities 1 .
+
+:efb0f4180707f5e4582e25ef3dbabe22 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_sequence> ;
+    void:triples 241 ;
+    sbm:classRelation :3fb28e0b276c3de1797f98986b6a6046 .
+
+:efd5b836765c01df7c1d822af29e1aee a void:Dataset ;
+    void:property <http://purl.uniprot.org/core/scientificName> ;
+    void:triples 879 ;
+    sbm:classRelation :0a4898e17f20433ed835ae8a59831349,
+        :0d63eb9e49f30a57a4f8e596c27f2643,
+        :0e8c50c3f3012f8664d5191cff7281f8,
+        :67909f4a832c49975b184aa3763e525f .
+
+:efff424f660bd4de9f01a972304737ff a sbm:ClassRelation ;
+    void:triples 78 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_epitope> .
+
+:f02df6d6667368a828774b7ef4a5a542 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AcidicGlycosphingolipids> ;
+    sbm:subjectClass skos:Concept .
+
+:f043479ef5a93ee8ab3dbf4a53fa0dbc a void:Dataset ;
+    void:property owl:minCardinality ;
+    void:triples 1 ;
+    sbm:classRelation :14517281d26f950c8024f762bd28576b .
+
+:f1ae349aea9ce752f9b82fd076f6b5ba a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#polysaccharide> .
+
+:f1cf1589258b3a59bb5595b0da49fa66 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/gmncbi-schema#causes> ;
+    void:triples 388 ;
+    sbm:classRelation :13e31febf0ba947ccd6affb5dd29b492,
+        :2b8693617b4679f318d54f8e9ac7b79e,
+        :71e25f214ed2ee9f028ca7ed6723cb82,
+        :99db6a1cc8313166f6a2c2a3a32bb49b,
+        :c17fc5c8e814462e750ffe5cc243c2c2,
+        :cb6548ad48640bc32c378bd54e5b8292 .
+
+:f2a9105b44c0c3e2edd1706c7eaf69f2 a sbm:ClassRelation ;
+    void:triples 626 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> .
+
+:f2bd5fb5ef7e0312935e708bd87517c2 a void:Dataset ;
+    void:property owl:onProperty ;
+    void:triples 21 ;
+    sbm:classRelation :77f4901d98739ccb38c74f92fb4e4399,
+        :8e6b583cee682dbdcb9e57b75741f698 .
+
+:f31968d3d84816f5cbc71b64e1bdc4a0 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycolipid> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:f391665b4e03d0b03fdb44e033f19248 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/gdgdb-schema#diseaseNames> ;
+    void:triples 316 ;
+    sbm:classRelation :30ec7eb1a6a721ec9a892c7f403ab3fd,
+        :d99589e22c5a1c74fb7dec8bd08d0365 .
+
+:f3ad5851d364878c44795d4c85b423ad a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Disaccharides> ;
+    sbm:subjectClass skos:Concept .
+
+:f3eb6624095b8112b583485b5395b8a7 a sbm:ClassRelation ;
+    void:triples 177 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#LigandsStructuralFeatures> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:f451bd9829af1fc777d64de7ede7a010 a sbm:ClassRelation ;
+    void:triples 38 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto#StructuralPartNames> ;
+    sbm:subjectClass skos:Concept .
+
+:f493b7137d1401f1f3d32114ebeada9f a sbm:ClassRelation ;
+    void:triples 1237 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractionInReference> .
+
+:f50b7410f1298daa85d07765f3936d3d a sbm:ClassRelation ;
+    void:triples 20 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:f548c645c645c2d1d26be9bbcb64b0c2 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Tetrasialoglycosphingolipids> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#GlycansPACDB> .
+
+:f5b55a9804a381011187f47503466320 a sbm:ClassRelation ;
+    void:triples 106 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#DiseasesPACDB> ;
+    sbm:subjectClass skos:Concept .
+
+:f6e1281ae21a03679e61a52d6279b1d8 a sbm:ClassRelation ;
+    void:triples 14 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/ggdonto-schema#ConceptType> .
+
+:f6e1d108526d994a4721ec05d1dec77a a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#AcidicGlycosphingolipids> .
+
+:f71efee9390151358e10bf69d1836e26 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#strainName> ;
+    void:triples 908 ;
+    sbm:classRelation :303360874a79591f73a44dc283c56197,
+        :3cf1645ed0b10a81cf9095d4cff6e5fd,
+        :4d21d92ea2448f5fdf61b4e73299d67b,
+        :805350c55905ea59efbdb358c839df9f .
+
+:f830c30b960e297ac88937268a9b30d7 a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Trisialoglycosphingolipids> ;
+    void:entities 1 .
+
+:f8e0fe568147948a5fd733a2ddcdcda1 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#NeutralGlycosphingolipids> .
+
+:f9316a6c90a9550fa5fd32501d9ffadc a void:Dataset ;
+    void:class <http://jcggdb.jp/rdf/diseases/paconto-schema#Sulfoglycosphingolipids> ;
+    void:entities 1 .
+
+:f94fbe396f63e4617f12317b9327f88e a sbm:ClassRelation ;
+    void:triples 864 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#OccurInOrganismInReference> ;
+    sbm:subjectClass skos:Concept .
+
+:fa57c61f2b5be2cc4f879e44ecddbd14 a void:Dataset ;
+    void:property <http://jcggdb.jp/rdf/diseases/paconto-schema#affinityInReference> ;
+    void:triples 2561 ;
+    sbm:classRelation :357b25cd6ba85f1fdd62b7e7d93a5b9c,
+        :3c40628fdc58ab228983f537e739000a .
+
+:fb36a480675c560ad6fbb74f072772e4 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#Glycosphingolipids> .
+
+:fbb1e7734d459c8862879147985c519f a sbm:ClassRelation ;
+    void:triples 136 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#MicrobialGlycanBindingProteins> .
+
+:fc03c34dd5f5a1ec4d127505156b43c7 a sbm:ClassRelation ;
+    void:triples 50 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto#StructuralPartNames> .
+
+:fc92bcbb7e124636250fd6a7db5f76d8 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#polysaccharide> ;
+    sbm:subjectClass skos:Concept .
+
+:fd069e6cccd52539919cd3cabcf4924a a sbm:ClassRelation ;
+    void:triples 2561 ;
+    sbm:objectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ReferencesPACDB> ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#InteractingAbilityInReference> .
+
+:fdac017e4e50339b24b247cbb3d24c41 a sbm:ClassRelation ;
+    void:triples 50 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto#StructuralPartNames> .
+
+:fdd3f106ea77a1dd63b7ccae3aa4c522 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jcggdb.jp/rdf/diseases/paconto-schema#ConnectionToDiseasesClassif> .
+
+:fe98e614ff4475abbf0f77ec5ca1d624 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass skos:Concept ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#O-glycan> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :2c22274f586374598f1648586f65b5a7,
+        :bbd0fb4475ed7a207ad269848c4fc512 .
+
+:sparql-default-graph a sd:Graph .
+
+:2c22274f586374598f1648586f65b5a7 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :0e860a447ecc3a92c2977bd2f0c90df4,
+        :14e508c228e5a6589742ab468807634f,
+        :3d7d4b8090865b7aa65c72f488be259c,
+        :47d6efd8ca1f940b98254c48d1bbe99c,
+        :4d7459bcddc090130471bc9aa2899067,
+        :615adfc8c580bd921e0c2bec197475b5,
+        :67831989f410c414788c5dd6e4653e4d,
+        :6d591fe39dd24ae4bcdbe7ff9195a383,
+        :81bd31b0ccb8e80536bd6dfd542d4eba,
+        :840da8a2d563c7a6dd71063e6f19a992,
+        :a4d425c2ed4aabe60099da569164242b,
+        :af656d9daa4575d1836b0e452b12f8ac,
+        :c815261aa58157b2a33f520be014add4,
+        :c98445c1da5d6d79f32d6b4bcb2c350c ;
+    void:classes 14 ;
+    void:distinctObjects 380 ;
+    void:distinctSubjects 240 ;
+    void:properties 25 ;
+    void:propertyPartition :04194eb38856655b9a31b5f5ade2e2de,
+        :08f8de28542bee3339a715dd38a6e5d2,
+        :19d25dad3bb8f41370928edb3d690e42,
+        :1c88127773fea3eb6d63407530d57e45,
+        :264e6842d33ea0e9e1f08e2d483ec01f,
+        :278a338ffdfcc424b6768abd37281c77,
+        :2b23f5b69839bcc091fb528b2315cbd4,
+        :30b3d5d04fef275c6edbb911f7fa2fe0,
+        :57af05cf9bb7a0d6c13478d55d953a73,
+        :59092ce02ab4b41d5ffc704c0cec6af5,
+        :5b9457a08304285a4174b5fcc23d7983,
+        :86f49b4020ce74f39b1f44179fe47b3d,
+        :8bc5420cf10b2ea8c4f783e58b99f83b,
+        :945b6d4c1d2e0f7fb04500886f04da1f,
+        :97c2161d885ad887dd553a19a0e1cdf8,
+        :9bf6f7be5a974bedaf618a66e8ec96ab,
+        :a1995cb3e1e4a40396697f130092b0f2,
+        :a2468b0c51a7ce93cbe03685eabc2bf9,
+        :a9e655e9618d2da4654b973cd0cf4167,
+        :b6970ce23d4b5a1c0aea6a7fb47e3ed4,
+        :c2be99811845a30cc7b696e5a945e356,
+        :cce821f2608a1067d8d6cff372841e84,
+        :e12ead82003cf4b1c9f4383df9850a4f,
+        :f043479ef5a93ee8ab3dbf4a53fa0dbc,
+        :f2bd5fb5ef7e0312935e708bd87517c2 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 778 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :2c22274f586374598f1648586f65b5a7 ;
+    sd:name <http://jcggdb.jp/rdf/diseases/paconto-schema.rdf> .
+
+:bbd0fb4475ed7a207ad269848c4fc512 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :045ad1784c95775ab6208421ec513293,
+        :0519f20f45cfb11aad73c1dcc29017bd,
+        :065a37803b8965ff20b2519198466e0f,
+        :0906f58198204c3741f38e2010a6a0cc,
+        :0bda1b87a98f28bd77d491804280d40a,
+        :103e732bc38b184767d04828dd433c1e,
+        :1189e9cb6501722f97f8f4998f7c8370,
+        :140fb6252d6dd8d72fc6f02f2874a17f,
+        :17a5f81e8a147f74b1fcaf4e6d148bdd,
+        :1ec70637c5886ff262803312315de15b,
+        :2160e2f502f21b9612c038abbffc2f11,
+        :2b1e59649a555ac3c8cf3bc9ff0d637f,
+        :2e3854202ac6362565416410f8f66f52,
+        :361461430d1b55bbd2f92e0713397e3e,
+        :38a06fe1b0da4c7949320d1e4ec76d6c,
+        :49ff9a6ef8cc1f713b3f741afa4c0a39,
+        :4db5096f79a6ee7402db157d6d9e3f5e,
+        :559051171606eed7b832af828b985be2,
+        :5625bbc0de037661c86676d152c4410b,
+        :585c74d2a2d6148bc7501d999fd52cc9,
+        :64e12055b24d1425c17fdbb4da5a9d60,
+        :68f7bd91f68bbc9ec6a9588ca9f7ea03,
+        :69a1013a86229ded82b4f76ebfee0b10,
+        :6e8ad1ea2faf29526cfd56297a97d47e,
+        :76eb4a6c63b8f8fb9bc1ff6bc4325f18,
+        :8764900459166fbc95a0e4545915487d,
+        :88532a24fe780734a4d06cf574d12458,
+        :8c693b13b7cc8edff7a3aa813dfb4311,
+        :9c93858a657d1de0bcad9fdd7770aeed,
+        :9d6891f37582888eb18981aad2a421b4,
+        :a55464524ea408e7cccd5b0b8f9e06c9,
+        :b089f185fd9cc75575fe342c09bee72d,
+        :b206b01bf8db8f1d675d90bf975b7c40,
+        :b2f60b25935e3110ab9f09bf00ac8e3a,
+        :be387d26cc43d8b1366db1a322eac72c,
+        :bfd6ba5668feed972e197695ea2489a3,
+        :cacf142a74bf4bcdda4b08042b39dabf,
+        :cee2275f3af02c78247db532fa8325db,
+        :d4b669032b5c0a10a5b2d7048b94e7a3,
+        :da46bd89ab9221dd33290a227ad2e528,
+        :dd2baeed9bad7bd38739038dc6cf76ce,
+        :de8951631d9fe723df87e3a047cdedab,
+        :e3b3dd8bee6be86caad1009ba05747d7,
+        :ef1918fb7b7741e1bd604f1a7a5fe34c,
+        :f830c30b960e297ac88937268a9b30d7,
+        :f9316a6c90a9550fa5fd32501d9ffadc ;
+    void:classes 46 ;
+    void:distinctObjects 16071 ;
+    void:distinctSubjects 9089 ;
+    void:properties 77 ;
+    void:propertyPartition :0090f8bfb2a769353796379cfde240c5,
+        :04594523e0e079dd21dd69c3c604d9a5,
+        :06289881e3237a49ce37ba69f4120343,
+        :0c35c9d80c16324bda83f717c5f4baf6,
+        :13aec699d1abb2bae5e3124eddb6a253,
+        :171f964debc95dd0f6819f8ab63b8379,
+        :177a1a82f485f9588af2763835a4ac82,
+        :190d0b09c02658e282df0b262893895e,
+        :1de2aca052c7d7840ad6c05329f97477,
+        :210f2a23d3dddd86c9cc078ce84e81dd,
+        :257061c9990262df0c55a860616f6c31,
+        :296d82bffd84cca5db0281164b81da40,
+        :2f36b106acb4d8dbe1fbcba2e6429acf,
+        :30bdc418b4d43f1ba4c0c1d0d541a2c3,
+        :31d1355213bc3728978829d5fa0128fb,
+        :32036a1a85d36e57a98c9e4629c223cb,
+        :323196808f847cc4ba162ce60a1bbdab,
+        :3285dba6fdca5c80ce117e97c4ccb3ec,
+        :392ada861c53610c380f54e5e650185f,
+        :3a87380528107dc7c4a23e62e7dd7449,
+        :40b87a74dd0f881d17851f6da0b0f538,
+        :4251915c44b86ecadec59f2658deb71c,
+        :49ac88900a510c841cb4469f5e5d3c28,
+        :49e15a2e222ee5f86736a18612b1e3b0,
+        :4a87ad519e1cd56c132339b79f457004,
+        :4de2a700a0980c16755b4559c9e08d49,
+        :4ebe203565b6b0e61b5edab44df9f113,
+        :4f1ff4308368e455f433ebd5fade1d6d,
+        :51b2ec2900c6cf5feb8ac97858adb149,
+        :571da8fc380acddba364a16ba9a43aff,
+        :5a222f3b02bc90b69119e243c4fa0889,
+        :61e346563d68637051188141c7b64d44,
+        :663826aca492cb497cf7d66a6a071529,
+        :6b965e918355a947e22737528de8ed01,
+        :77ba6114ffdac37eb26832d85c8a60ac,
+        :7f6b071b1aae0a0312a82b71675798ed,
+        :81a40a37b49081b257f995cf55810aee,
+        :82293427914ea9fb8ecc6f1c16cdcf51,
+        :853f4dc2340e9226b31a925d4b190a26,
+        :86f3521d47eaeaaea7a7f5ef246fc63d,
+        :8bfab1a99032f0ce288e3fd9644a0982,
+        :8cac474f311c2fea0fca1ebbac017c8b,
+        :8fae89a2aa1119f2a7dcc798b98a562d,
+        :9035d88bbf41bac5f5bc017ea541dd93,
+        :92146842ba97669b1734f116a918bac3,
+        :9305f6f3d5e5f2bd76151ea5c3f86ba2,
+        :97cecb44ee7a6dde5c36d24420018dfd,
+        :9e591f45a3472c1a4ef5ac07d1ddc91f,
+        :a03957e42a2580934b638659d8bed11e,
+        :a0e4243b3fed9a4b237fe1f1e4950584,
+        :a111481b64afc324cf0575d3e1b98945,
+        :ac0a7ba5564047386ca44734ed46b7f5,
+        :b42afb5c75c72b90ab2d2b0e5e436a1d,
+        :b4f05dac1f0869d1c828e828e915fe82,
+        :b699af6b5b788847a1f1168ee0665572,
+        :b9fef83d73d54469fc00c40bd16a1752,
+        :bca107b7ad9cdd484572b789c2472488,
+        :bce21bbae8c2b5c2dce8838d12fa5644,
+        :c107dd144a730c43e1d8d58e06bcc863,
+        :c68627f130fce249a9865b522ec9dc21,
+        :c9ab94782e435105bbe9ad34eaa9edc8,
+        :cb2e0d873b91dfd1e918e7434320fb6d,
+        :cbc9c2d078ec8fa6c4582a30586217a1,
+        :d798e81dd2bab3d5a3cedd1e6b43a343,
+        :d7dcb5fd379c80541c493bfa964eb639,
+        :d8221751e3845d7024e24a1099c99551,
+        :da6735c7dac9ba3198252f36b96f00a8,
+        :e2a999f7704252e3a4caf77df9e58608,
+        :e6a4926156188fcf40bef3183552f727,
+        :ec01c45562c6811b9ee3aad97ed15bfb,
+        :ec05369d33cbeba7503c3b99b676aa0f,
+        :efb0f4180707f5e4582e25ef3dbabe22,
+        :efd5b836765c01df7c1d822af29e1aee,
+        :f1cf1589258b3a59bb5595b0da49fa66,
+        :f391665b4e03d0b03fdb44e033f19248,
+        :f71efee9390151358e10bf69d1836e26,
+        :fa57c61f2b5be2cc4f879e44ecddbd14 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 81007 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :bbd0fb4475ed7a207ad269848c4fc512 ;
+    sd:name <http://jcggdb.jp/rdf/diseases/paconto> .
+

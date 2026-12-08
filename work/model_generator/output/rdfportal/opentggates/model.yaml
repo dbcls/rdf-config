@@ -1,0 +1,399 @@
+- Pathology <http://purl.jp/bio/101/opentggates/Pathology/1>:
+  - a: ns1:Pathology
+  - ns1:grade:
+    - pathology_ns1_grade: PathologicalGrade
+  - ns1:findings:
+    - pathology_ns1_findings: PathologicalFindings
+  - ns1:topography:
+    - pathology_ns1_topography: Topography
+  - ns1:hasSample:
+    - pathology_ns1_has_sample: Sample
+  - dcterms:identifier:
+    - pathology_dcterms_identifier: "1" # xsd:string
+- ExperimentalCondition <http://purl.jp/bio/101/opentggates/ExperimentalCondition/534501>:
+  - a: ns1:ExperimentalCondition
+  - ns2:SIO_000216:
+    - experimental_condition_ns2_sio_000216:
+      - SacrificePeriod
+      - Dosage
+  - ns1:exposedCompound:
+    - experimental_condition_ns1_exposed_compound: ChemicalCompound
+  - ns1:doseLevel:
+    - experimental_condition_ns1_dose_level: Control # xsd:string
+  - ns1:sinRepType:
+    - experimental_condition_ns1_sin_rep_type: Repeat # xsd:string
+  - ns1:admRoute:
+    - experimental_condition_ns1_adm_route: "not specified" # xsd:string
+  - dcterms:identifier:
+    - experimental_condition_dcterms_identifier: "534501" # xsd:string
+  - ns1:testType:
+    - experimental_condition_ns1_test_type: "in vitro" # xsd:string
+- IndividualAnimal <http://purl.jp/bio/101/opentggates/IndividualAnimal/5353011>:
+  - a: ns1:IndividualAnimal
+  - ns2:SIO_000216:
+    - individual_animal_ns2_sio_000216:
+      - ChlorineMeasurement
+      - CMO0000054
+      - CMO0001170
+      - CMO0000060
+      - CMO0002240
+      - CMO0000586
+      - CMO0000065
+      - CMO0000056
+      - CMO0000369
+      - CMO0000025
+      - CMO0000209
+      - CMO0000061
+      - Ns310001562
+      - CMO0000585
+      - CMO0000081
+      - CMO0000029
+      - CMO0000371
+      - CMO0000548
+      - CMO0000043
+      - CMO0000048
+      - CMO0000537
+      - Ns310038787
+      - CMO0000030
+      - CMO0000210
+      - CMO0000038
+      - CMO0000211
+      - CMO0000374
+      - ERO0001187
+      - CMO0000290
+      - CMO0000045
+      - CMO0000027
+      - CMO0000037
+      - CMO0000083
+      - CMO0000044
+      - CMO0000368
+      - CMO0000092
+      - CMO0000058
+      - CMO0000291
+      - CMO0002334
+      - C90464
+      - CMO0000667
+      - CMO0000588
+      - CMO0000042
+      - CMO0000082
+  - ns1:experimentalCondition:
+    - individual_animal_ns1_experimental_condition: ExperimentalCondition
+  - ns1:sample:
+    - individual_animal_ns1_sample: Sample
+  - dcterms:identifier:
+    - individual_animal_dcterms_identifier: "5353011" # xsd:string
+- Rat2302 <http://purl.jp/bio/101/opentggates/Chip/003017353003>:
+  - a: ns5:Rat230_2
+  - a: ns1:Array
+  - ns2:SIO_000216:
+    - rat2302_ns2_sio_000216: NormalizedSignalIntensity
+  - dcterms:identifier:
+    - rat2302_dcterms_identifier: "003017353003" # xsd:string
+  - ns1:digitizedBy:
+    - rat2302_ns1_digitized_by: MAS5.0 # xsd:string
+  - ns1:normalizationMethod:
+    - rat2302_ns1_normalization_method: MedianNormalization # xsd:string
+- NormalizedSignalIntensity _:nodeID://b54913886:
+  - a: ns1:NormalizedSignalIntensity
+  - ns1:probe:
+    - normalized_signal_intensity_ns1_probe: Probe
+  - ns2:SIO_000300:
+    - normalized_signal_intensity_ns2_sio_000300: 10.4068799900647
+  - ns1:pacall:
+    - normalized_signal_intensity_ns1_pacall: P # xsd:string
+- Sample <http://purl.jp/bio/101/opentggates/Sample/5345011LV>:
+  - a: ns1:Sample
+  - ns1:chip:
+    - sample_ns1_chip: http://purl.jp/bio/101/opentggates/Chip/003016107020
+  - dcterms:isPartOf:
+    - sample_dcterms_is_part_of: IndividualAnimal
+  - ns1:experimentalCondition:
+    - sample_ns1_experimental_condition: ExperimentalCondition
+  - dcterms:identifier:
+    - sample_dcterms_identifier: "5345011LV" # xsd:string
+- HGU133Plus2 <http://purl.jp/bio/101/opentggates/Chip/003016097012>:
+  - a: ns5:HG-U133_Plus_2
+  - ns2:SIO_000216:
+    - hgu133_plus2_ns2_sio_000216: NormalizedSignalIntensity
+  - a: ns1:Array
+  - ns1:normalizationMethod:
+    - hgu133_plus2_ns1_normalization_method: MedianNormalization # xsd:string
+  - dcterms:identifier:
+    - hgu133_plus2_dcterms_identifier: "003016097012" # xsd:string
+  - ns1:digitizedBy:
+    - hgu133_plus2_ns1_digitized_by: MAS5.0 # xsd:string
+- UnitSet <http://purl.jp/bio/101/opentggates/UnitSet/509504_509501_LV>:
+  - a: ns1:UnitSet
+  - ns1:hasControlSample:
+    - unit_set_ns1_has_control_sample: Sample
+  - ns1:hasUnitSetProfile:
+    - unit_set_ns1_has_unit_set_profile: UnitSetProfile
+  - ns1:hasTestSample:
+    - unit_set_ns1_has_test_sample: Sample
+  - dcterms:identifier:
+    - unit_set_dcterms_identifier: "509504_509501_LV" # xsd:string
+- UnitSetProfile <http://purl.jp/bio/101/opentggates/UnitSetProfile/509504_509501_LV>:
+  - a: ns1:UnitSetProfile
+  - ns1:isDerivedFrom:
+    - unit_set_profile_ns1_is_derived_from: UnitSet
+  - ns2:000216:
+    - unit_set_profile_ns2_000216:
+      - Log2Ratio
+      - PValue
+      - CustomizedPACall
+  - dcterms:identifier:
+    - unit_set_profile_dcterms_identifier: "509504_509501_LV" # xsd:string
+- Log2Ratio _:nodeID://b54925010:
+  - a: ns1:Log2Ratio
+  - ns1:probe:
+    - log2_ratio_ns1_probe: Probe
+  - ns2:SIO_000300:
+    - log2_ratio_ns2_sio_000300: 0.083248171344871
+- CustomizedPACall _:nodeID://b54925016:
+  - a: ns1:CustomizedPACall
+  - ns1:probe:
+    - customized_pa_call_ns1_probe: Probe
+  - ns2:SIO_000300:
+    - customized_pa_call_ns2_sio_000300: 1  # xsd:integer
+- ExperimentSet <http://purl.jp/bio/101/opentggates/ExperimentSet/5345>:
+  - a: ns1:ExperimentSet
+  - ns1:hasSample:
+    - experiment_set_ns1_has_sample: Sample
+  - dcterms:identifier:
+    - experiment_set_dcterms_identifier: "5345" # xsd:string
+- Array <http://purl.jp/bio/101/opentggates/Array/Rat230_2>:
+  - a: ns1:Array
+  - ns1:probe:
+    - array_ns1_probe: Probe
+  - dcterms:identifier:
+    - array_dcterms_identifier: Rat230_2 # xsd:string
+- Probe <http://purl.jp/bio/101/opentggates/Probe/AFFX-BioB-3_at>:
+  - a: ns1:Probe
+  - rdfs:seeAlso:
+    - probe_rdfs_see_also: Probe
+  - ns1:geneSymbol:
+    - probe_ns1_gene_symbol: "---" # xsd:string
+  - rdfs:label:
+    - probe_rdfs_label: "---" # xsd:string
+  - dcterms:identifier:
+    - probe_dcterms_identifier: AFFX-BioB-3_at # xsd:string
+- PValue _:nodeID://b54925013:
+  - a: ns1:PValue
+  - ns1:probe:
+    - p_value_ns1_probe: Probe
+  - ns2:SIO_000300:
+    - p_value_ns2_sio_000300: 0.655264045730307
+- Dosage _:nodeID://b54914257:
+  - a: ns1:Dosage
+  - ns2:SIO_000300:
+    - dosage_ns2_sio_000300: 0
+- CMO0000037 _:nodeID://b572035845:
+  - a: obo:CMO_0000037
+  - ns2:SIO_000300:
+    - cmo0000037_ns2_sio_000300: 35.8  # xsd:decimal
+- CMO0000054 _:nodeID://b572035866:
+  - a: obo:CMO_0000054
+  - ns2:SIO_000300:
+    - cmo0000054_ns2_sio_000300: 6.09  # xsd:decimal
+- CMO0000030 _:nodeID://b573733053:
+  - a: obo:CMO_0000030
+  - ns2:SIO_000300:
+    - cmo0000030_ns2_sio_000300: 12  # xsd:decimal
+- PathologicalFindings <http://purl.jp/bio/101/opentggates/PathologicalFindings/FI-K0001>:
+  - a: ns1:PathologicalFindings
+  - ns1:lesion:
+    - pathological_findings_ns1_lesion: "Non-neoplastic lesions" # xsd:string
+  - rdfs:label:
+    - pathological_findings_rdfs_label: DEAD # xsd:string
+  - dcterms:identifier:
+    - pathological_findings_dcterms_identifier: FI-K0001 # xsd:string
+- ChemicalCompound <http://purl.jp/bio/101/opentggates/ChemicalCompound/00154>:
+  - a: ns1:ChemicalCompound
+  - dcterms:identifier:
+    - chemical_compound_dcterms_identifier: "00154" # xsd:string
+  - skos:altLabel:
+    - chemical_compound_skos_alt_label: DNP # xsd:string
+  - rdfs:label:
+    - chemical_compound_rdfs_label: "2,4-dinitrophenol" # xsd:string
+- CMO0000025 _:nodeID://b572035843:
+  - a: obo:CMO_0000025
+  - ns2:SIO_000300:
+    - cmo0000025_ns2_sio_000300: 5.62e+06  # xsd:double
+- CMO0000056 _:nodeID://b572035867:
+  - a: obo:CMO_0000056
+  - ns2:SIO_000300:
+    - cmo0000056_ns2_sio_000300: 3.09  # xsd:decimal
+- CMO0000060 _:nodeID://b572035861:
+  - a: obo:CMO_0000060
+  - ns2:SIO_000300:
+    - cmo0000060_ns2_sio_000300: 141.9  # xsd:decimal
+- CMO0000368 _:nodeID://b573733055:
+  - a: obo:CMO_0000368
+  - ns2:SIO_000300:
+    - cmo0000368_ns2_sio_000300: 0  # xsd:decimal
+- CMO0000209 _:nodeID://b573733060:
+  - a: obo:CMO_0000209
+  - ns2:SIO_000300:
+    - cmo0000209_ns2_sio_000300: 0.278  # xsd:double
+- CMO0002240 _:nodeID://b572035872:
+  - a: obo:CMO_0002240
+  - ns2:SIO_000300:
+    - cmo0002240_ns2_sio_000300: 0.9  # xsd:decimal
+- CMO0000092 _:nodeID://b572035839:
+  - a: obo:CMO_0000092
+  - ns2:SIO_000300:
+    - cmo0000092_ns2_sio_000300: 10.21  # xsd:decimal
+- CMO0000588 _:nodeID://b572035844:
+  - a: obo:CMO_0000588
+  - ns2:SIO_000300:
+    - cmo0000588_ns2_sio_000300: 12.9  # xsd:decimal
+- CMO0000048 _:nodeID://b572035857:
+  - a: obo:CMO_0000048
+  - ns2:SIO_000300:
+    - cmo0000048_ns2_sio_000300: 0.0  # xsd:double
+- CMO0002334 _:nodeID://b572035856:
+  - a: obo:CMO_0002334
+  - ns2:SIO_000300:
+    - cmo0002334_ns2_sio_000300: 0.0  # xsd:double
+- CMO0000044 _:nodeID://b572035870:
+  - a: obo:CMO_0000044
+  - ns2:SIO_000300:
+    - cmo0000044_ns2_sio_000300: 47  # xsd:decimal
+- Ns310001562 _:nodeID://b572035868:
+  - a: ns3:10001562
+  - ns2:SIO_000300:
+    - ns310001562_ns2_sio_000300: 1.03
+- CMO0000369 _:nodeID://b573733054:
+  - a: obo:CMO_0000369
+  - ns2:SIO_000300:
+    - cmo0000369_ns2_sio_000300: 1  # xsd:decimal
+- ChlorineMeasurement _:nodeID://b572035863:
+  - a: ns1:ChlorineMeasurement
+  - ns2:SIO_000300:
+    - chlorine_measurement_ns2_sio_000300: 104  # xsd:decimal
+- ERO0001187 _:nodeID://b64847409:
+  - a: obo:ERO_0001187
+  - ns2:SIO_000300:
+    - ero0001187_ns2_sio_000300: 99.4  # xsd:decimal
+- Topography <http://purl.jp/bio/101/opentggates/PathologicalTopography/TO-K0001>:
+  - a: ns1:Topography
+  - dcterms:identifier:
+    - topography_dcterms_identifier: TO-K0001 # xsd:string
+  - rdfs:label:
+    - topography_rdfs_label: DEAD # xsd:string
+- SacrificePeriod _:nodeID://b54914262:
+  - a: ns1:SacrificePeriod
+  - ns2:SIO_000300:
+    - sacrifice_period_ns2_sio_000300: 8  # xsd:integer
+- CMO0000290 _:nodeID://b572035847:
+  - a: obo:CMO_0000290
+  - ns2:SIO_000300:
+    - cmo0000290_ns2_sio_000300: 22.9  # xsd:decimal
+- CMO0000586 _:nodeID://b572035859:
+  - a: obo:CMO_0000586
+  - ns2:SIO_000300:
+    - cmo0000586_ns2_sio_000300: 0.017  # xsd:double
+- CMO0000042 _:nodeID://b572035858:
+  - a: obo:CMO_0000042
+  - ns2:SIO_000300:
+    - cmo0000042_ns2_sio_000300: 0.193  # xsd:double
+- CMO0000038 _:nodeID://b572035846:
+  - a: obo:CMO_0000038
+  - ns2:SIO_000300:
+    - cmo0000038_ns2_sio_000300: 63.7  # xsd:decimal
+- CMO0000083 _:nodeID://b572035842:
+  - a: obo:CMO_0000083
+  - ns2:SIO_000300:
+    - cmo0000083_ns2_sio_000300: 0.94  # xsd:decimal
+- Ns310038787 _:nodeID://b572035849:
+  - a: ns3:10038787
+  - ns2:SIO_000300:
+    - ns310038787_ns2_sio_000300: 7.6  # xsd:decimal
+- CMO0000667 _:nodeID://b54920859:
+  - a: obo:CMO_0000667
+  - ns2:SIO_000300:
+    - cmo0000667_ns2_sio_000300: 99.5  # xsd:decimal
+- CMO0001170 _:nodeID://b572035855:
+  - a: obo:CMO_0001170
+  - ns2:SIO_000300:
+    - cmo0001170_ns2_sio_000300: 0.139  # xsd:double
+- PathologicalGrade <http://purl.jp/bio/101/opentggates/PathologicalGrade/GRAD0050>:
+  - a: ns1:PathologicalGrade
+  - dcterms:created:
+    - pathological_grade_dcterms_created: 2007-02-28 # xsd:date
+  - rdfs:label:
+    - pathological_grade_rdfs_label: Present # xsd:string
+  - dcterms:identifier:
+    - pathological_grade_dcterms_identifier: GRAD0050 # xsd:string
+- CMO0000374 _:nodeID://b573733056:
+  - a: obo:CMO_0000374
+  - ns2:SIO_000300:
+    - cmo0000374_ns2_sio_000300: 4  # xsd:decimal
+- CMO0000210 _:nodeID://b573733059:
+  - a: obo:CMO_0000210
+  - ns2:SIO_000300:
+    - cmo0000210_ns2_sio_000300: 16.4  # xsd:decimal
+- C90464 _:nodeID://b572035838:
+  - a: ns4:C90464
+  - ns2:SIO_000300:
+    - c90464_ns2_sio_000300: 221.7  # xsd:decimal
+- CMO0000043 _:nodeID://b572035869:
+  - a: obo:CMO_0000043
+  - ns2:SIO_000300:
+    - cmo0000043_ns2_sio_000300: 77  # xsd:decimal
+- CMO0000061 _:nodeID://b572035862:
+  - a: obo:CMO_0000061
+  - ns2:SIO_000300:
+    - cmo0000061_ns2_sio_000300: 4.04  # xsd:decimal
+- CMO0000371 _:nodeID://b573733057:
+  - a: obo:CMO_0000371
+  - ns2:SIO_000300:
+    - cmo0000371_ns2_sio_000300: 83  # xsd:decimal
+- CMO0000045 _:nodeID://b572035852:
+  - a: obo:CMO_0000045
+  - ns2:SIO_000300:
+    - cmo0000045_ns2_sio_000300: 2058  # xsd:decimal
+- CMO0000585 _:nodeID://b572035853:
+  - a: obo:CMO_0000585
+  - ns2:SIO_000300:
+    - cmo0000585_ns2_sio_000300: 0.065  # xsd:double
+- CMO0000081 _:nodeID://b572035840:
+  - a: obo:CMO_0000081
+  - ns2:SIO_000300:
+    - cmo0000081_ns2_sio_000300: 1.88  # xsd:decimal
+- CMO0000029 _:nodeID://b572035850:
+  - a: obo:CMO_0000029
+  - ns2:SIO_000300:
+    - cmo0000029_ns2_sio_000300: 1.166e+06  # xsd:double
+- CMO0000027 _:nodeID://b572035851:
+  - a: obo:CMO_0000027
+  - ns2:SIO_000300:
+    - cmo0000027_ns2_sio_000300: 690.0  # xsd:double
+- CMO0000065 _:nodeID://b572035864:
+  - a: obo:CMO_0000065
+  - ns2:SIO_000300:
+    - cmo0000065_ns2_sio_000300: 0.01053  # xsd:double
+- CMO0000211 _:nodeID://b573733058:
+  - a: obo:CMO_0000211
+  - ns2:SIO_000300:
+    - cmo0000211_ns2_sio_000300: 11.6  # xsd:decimal
+- CMO0000082 _:nodeID://b572035841:
+  - a: obo:CMO_0000082
+  - ns2:SIO_000300:
+    - cmo0000082_ns2_sio_000300: 0.94  # xsd:decimal
+- CMO0000058 _:nodeID://b572035865:
+  - a: obo:CMO_0000058
+  - ns2:SIO_000300:
+    - cmo0000058_ns2_sio_000300: 0.00694  # xsd:double
+- CMO0000291 _:nodeID://b572035848:
+  - a: obo:CMO_0000291
+  - ns2:SIO_000300:
+    - cmo0000291_ns2_sio_000300: 35.9  # xsd:decimal
+- CMO0000537 _:nodeID://b572035860:
+  - a: obo:CMO_0000537
+  - ns2:SIO_000300:
+    - cmo0000537_ns2_sio_000300: 0.00014  # xsd:double
+- CMO0000548 _:nodeID://b572035854:
+  - a: obo:CMO_0000548
+  - ns2:SIO_000300:
+    - cmo0000548_ns2_sio_000300: 0.1048  # xsd:double

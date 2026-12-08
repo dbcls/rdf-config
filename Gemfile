@@ -14,5 +14,4 @@ gem 'rdf-turtle'
 gem 'rdf-vocab'
 gem 'rdf-xsd'
 gem 'rexml'
-
-#gem 'rubocop'
+gem 'sparql-client'

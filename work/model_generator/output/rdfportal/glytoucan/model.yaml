@@ -1,0 +1,157 @@
+- Saccharide:
+  - a: ns1:saccharide
+  - ns1:has_image:
+    - saccharide_ns1_has_image: Image
+  - ns2:has_derivatized_mass:
+    - saccharide_ns2_has_derivatized_mass: DerivatizedMass
+  - ns1:has_resource_entry:
+    - saccharide_ns1_has_resource_entry: ResourceEntry
+  - ns1:has_motif:
+    - saccharide_ns1_has_motif:
+      - GlycanMotif
+      - Saccharide
+  - ns1:has_component:
+    - saccharide_ns1_has_component: Component
+  - ns1:has_glycosequence:
+    - saccharide_ns1_has_glycosequence: Glycosequence
+  - ns2:has_primary_id:
+    - saccharide_ns2_has_primary_id: string # xsd:string
+  - rdfs:label:
+    - saccharide_rdfs_label: string # xsd:string
+- GlycanMotif:
+  - a: ns1:glycan_motif
+  - ns1:has_image:
+    - glycan_motif_ns1_has_image: Image
+  - ns1:has_component:
+    - glycan_motif_ns1_has_component: Component
+  - ns1:has_resource_entry:
+    - glycan_motif_ns1_has_resource_entry: ResourceEntry
+  - ns2:has_derivatized_mass:
+    - glycan_motif_ns2_has_derivatized_mass: DerivatizedMass
+  - ns1:has_motif:
+    - glycan_motif_ns1_has_motif:
+      - GlycanMotif
+      - Saccharide
+  - ns1:has_glycosequence:
+    - glycan_motif_ns1_has_glycosequence: Glycosequence
+  - ns2:has_primary_id:
+    - glycan_motif_ns2_has_primary_id: string # xsd:string
+  - rdfs:label:
+    - glycan_motif_rdfs_label: string # xsd:string
+- ResourceEntry:
+  - a: ns1:resource_entry
+  - ns2:contributor:
+    - resource_entry_ns2_contributor: Person
+  - ns2:date_registered:
+    - resource_entry_ns2_date_registered: '"example value"^^xsd:dateTimeStamp'
+- Monosaccharide:
+  - a: ns1:monosaccharide
+  - ns1:has_alias:
+    - monosaccharide_ns1_has_alias: MonosaccharideAlias
+- Component:
+  - a: ns1:component
+  - ns1:has_monosaccharide:
+    - component_ns1_has_monosaccharide: Monosaccharide
+  - ns1:has_cardinality:
+    - component_ns1_has_cardinality: 12345  # xsd:integer
+- Glycosequence:
+  - a: ns1:glycosequence
+  - ns1:has_sequence:
+    - glycosequence_ns1_has_sequence: string # xsd:string
+- Person:
+  - a: foaf:Person
+  - foaf:name:
+    - person_foaf_name: string # xsd:string
+- MonosaccharideAlias:
+  - a: ns1:monosaccharide_alias
+  - ns1:has_alias_name:
+    - monosaccharide_alias_ns1_has_alias_name: string # xsd:string
+- Image:
+  - a: ns1:image
+  - dc:format:
+    - image_dc_format: string # xsd:string
+- DerivatizedMass:
+  - a: ns2:derivatized_mass
+  - ns2:has_mass:
+    - derivatized_mass_ns2_has_mass: 123.45  # xsd:double
+- AnnotationProperty:
+  - a: owl:AnnotationProperty
+  - rdfs:domain:
+    - annotation_property_rdfs_domain:
+      - Class
+      - rdfs:Datatype
+  - rdfs:range:
+    - annotation_property_rdfs_range: Class
+  - rdfs:label:
+    - annotation_property_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - annotation_property_rdfs_comment: string # xsd:string
+  - rdfs:isDefinedBy:
+    - annotation_property_rdfs_is_defined_by: string # xsd:string
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - rdfs:domain:
+    - datatype_property_rdfs_domain:
+      - Class
+      - rdfs:Datatype
+  - rdfs:comment:
+    - datatype_property_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - datatype_property_rdfs_label: string # xsd:string
+  - rdfs:isDefinedBy:
+    - datatype_property_rdfs_is_defined_by: string # xsd:string
+- DerivatizationType:
+  - a: ns2:derivatization_type
+  - a: owl:Class
+  - rdfs:label:
+    - derivatization_type_rdfs_label: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:domain:
+    - object_property_rdfs_domain:
+      - rdfs:Datatype
+      - Class
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - rdfs:comment:
+    - object_property_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+- GlycanDatabase:
+  - a: ns1:glycan_database
+  - a: owl:Class
+  - rdfs:label:
+    - glycan_database_rdfs_label: string # xsd:string
+  - foaf:name:
+    - glycan_database_foaf_name: string # xsd:string
+  - rdfs:seeAlso:
+    - glycan_database_rdfs_see_also: http://example.com/ # xsd:anyURI
+- FunctionalProperty:
+  - a: owl:FunctionalProperty
+  - rdfs:domain:
+    - functional_property_rdfs_domain: rdfs:Datatype
+  - rdfs:comment:
+    - functional_property_rdfs_comment: string # xsd:string
+  - rdfs:isDefinedBy:
+    - functional_property_rdfs_is_defined_by: string # xsd:string
+  - rdfs:label:
+    - functional_property_rdfs_label: string # xsd:string
+- NamedIndividual:
+  - a: owl:NamedIndividual
+  - a: owl:Class
+  - rdfs:label:
+    - named_individual_rdfs_label: string # xsd:string
+  - rdfs:seeAlso:
+    - named_individual_rdfs_see_also: http://example.com/ # xsd:anyURI
+  - foaf:name:
+    - named_individual_foaf_name: string # xsd:string
+- Class:
+  - a: owl:Class
+  - rdfs:isDefinedBy:
+    - class_rdfs_is_defined_by: string # xsd:string
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+- Ontology:
+  - a: owl:Ontology
+  - rdfs:comment:
+    - ontology_rdfs_comment: string # xsd:string

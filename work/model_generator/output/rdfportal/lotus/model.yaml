@@ -1,0 +1,165 @@
+- Occurrence <http://rdfportal.org/dataset/lotus/occurrence/Q104252963_Q5801983_Q104397666>:
+  - a: ns1:Occurrence
+  - ns1:organism:
+    - occurrence_ns1_organism:
+      - BibliographicResource
+      - Taxon
+  - ns1:structure:
+    - occurrence_ns1_structure: MolecularEntity
+  - dcterms:references:
+    - occurrence_dcterms_references:
+      - Taxon
+      - BibliographicResource
+  - a: owl:Class
+  - ns1:manuallyValidated:
+    - occurrence_ns1_manually_validated: 1 # xsd:boolean
+- FunctionalProperty <http://purl.jp/bio/lotus/ontology/organism>:
+  - a: owl:FunctionalProperty
+  - rdfs:domain:
+    - functional_property_rdfs_domain: Class
+  - rdfs:label:
+    - functional_property_rdfs_label: organism # xsd:string
+  - rdfs:comment:
+    - functional_property_rdfs_comment: "The taxon from which the chemical structure was reported. Exactly one." # xsd:string
+- ObjectProperty <http://purl.jp/bio/lotus/ontology/organism>:
+  - a: owl:ObjectProperty
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - rdfs:comment:
+    - object_property_rdfs_comment: "The taxon from which the chemical structure was reported. Exactly one." # xsd:string
+  - rdfs:label:
+    - object_property_rdfs_label: organism # xsd:string
+- DatatypeProperty <http://purl.jp/bio/lotus/ontology/chemontId>:
+  - a: owl:DatatypeProperty
+  - rdfs:domain:
+    - datatype_property_rdfs_domain: Class
+  - rdfs:label:
+    - datatype_property_rdfs_label: "ChemOnt ID" # xsd:string
+  - rdfs:comment:
+    - datatype_property_rdfs_comment: "ClassyFire ChemOnt classification identifier in zero-padded form, for example CHEMONTID:0002518. A string identifying the assigned chemical class, not an identifier of the compound itself." # xsd:string
+- Taxon <http://www.wikidata.org/entity/Q104104873>:
+  - a: ns2:Taxon
+  - ns1:taxonVarietas:
+    - taxon_ns1_taxon_varietas: "Coffea liberica var. liberica" # xsd:string
+  - ns2:family:
+    - taxon_ns2_family: Fabaceae # xsd:string
+  - ns2:class:
+    - taxon_ns2_class: Magnoliopsida # xsd:string
+  - ns2:order:
+    - taxon_ns2_order: Fabales # xsd:string
+  - ns2:tribe:
+    - taxon_ns2_tribe: Trifolieae # xsd:string
+  - dcterms:title:
+    - taxon_dcterms_title: "Caloplaca lenae" # xsd:string
+  - ns5:doi:
+    - taxon_ns5_doi: "10.1155/2017/7436259" # xsd:string
+  - rdfs:label:
+    - taxon_rdfs_label: Trifolium # xsd:string
+  - ns5:pmid:
+    - taxon_ns5_pmid: "28386292" # xsd:string
+  - ns2:genus:
+    - taxon_ns2_genus: Trifolium # xsd:string
+  - ns2:kingdom:
+    - taxon_ns2_kingdom: Archaeplastida # xsd:string
+  - ns1:taxonSpecies:
+    - taxon_ns1_taxon_species: "Convallaria majalis" # xsd:string
+  - dcterms:issued:
+    - taxon_dcterms_issued: 2017-03-12 # xsd:date
+  - ns1:taxonDomain:
+    - taxon_ns1_taxon_domain: Eukaryota # xsd:string
+  - ns2:scientificName:
+    - taxon_ns2_scientific_name: Trifolium # xsd:string
+  - ns2:phylum:
+    - taxon_ns2_phylum: Streptophyta # xsd:string
+- BibliographicResource <http://www.wikidata.org/entity/Q17387807>:
+  - a: dcterms:BibliographicResource
+  - ns1:taxonDomain:
+    - bibliographic_resource_ns1_taxon_domain: Eukaryota # xsd:string
+  - ns2:genus:
+    - bibliographic_resource_ns2_genus: Caloplaca # xsd:string
+  - rdfs:label:
+    - bibliographic_resource_rdfs_label: "Guaianolides and other constituents from Stevia species" # xsd:string
+  - ns5:pmid:
+    - bibliographic_resource_ns5_pmid: "6611744" # xsd:string
+  - ns2:scientificName:
+    - bibliographic_resource_ns2_scientific_name: "Caloplaca lenae" # xsd:string
+  - dcterms:issued:
+    - bibliographic_resource_dcterms_issued: 1991-01-01 # xsd:date
+  - ns5:doi:
+    - bibliographic_resource_ns5_doi: "10.1016/0031-9422(91)83756-B" # xsd:string
+  - dcterms:title:
+    - bibliographic_resource_dcterms_title: "Guaianolides and other constituents from Stevia species" # xsd:string
+  - ns2:order:
+    - bibliographic_resource_ns2_order: Teloschistales # xsd:string
+  - ns2:family:
+    - bibliographic_resource_ns2_family: Teloschistaceae # xsd:string
+  - ns2:kingdom:
+    - bibliographic_resource_ns2_kingdom: Fungi # xsd:string
+  - ns1:taxonSpecies:
+    - bibliographic_resource_ns1_taxon_species: "Caloplaca lenae" # xsd:string
+  - ns2:phylum:
+    - bibliographic_resource_ns2_phylum: Ascomycota # xsd:string
+  - ns2:class:
+    - bibliographic_resource_ns2_class: Lecanoromycetes # xsd:string
+- Dataset <http://rdfportal.org/dataset/lotus>:
+  - a: void:Dataset
+  - dcterms:description:
+    - dataset_dcterms_description: "Structure-organism occurrences of natural products, each documented by a literature reference. Converted from the LOTUS frozen CSV export." # xsd:string
+  - ns4:createdOn:
+    - dataset_ns4_created_on: 2000-01-01 12:00:00 # xsd:dateTime
+  - dcterms:issued:
+    - dataset_dcterms_issued: 2026-04-13 # xsd:date
+  - dcterms:title:
+    - dataset_dcterms_title: "LOTUS natural products occurrences" # xsd:string
+  - dcterms:creator:
+    - dataset_dcterms_creator: "The LOTUS Initiative" # xsd:string
+  - dcterms:publisher:
+    - dataset_dcterms_publisher: "Database Center for Life Science (DBCLS)" # xsd:string
+  - ns4:version:
+    - dataset_ns4_version: v11 # xsd:string
+- MolecularEntity <http://www.wikidata.org/entity/Q104252965>:
+  - a: ns3:MolecularEntity
+  - ns3:smiles:
+    - molecular_entity_ns3_smiles: "CCN1C[C@@]2(CC[C@@H]([C@@]34C2C([C@@](C31)([C@]5(C[C@@H]([C@H]6CC4C5C6OC)OC)O)O)OC)OC)CO" # xsd:string
+  - ns1:classyfireSuperclass:
+    - molecular_entity_ns1_classyfire_superclass: "Lipids and lipid-like molecules" # xsd:string
+  - ns1:stereocenterCount:
+    - molecular_entity_ns1_stereocenter_count: 13  # xsd:integer
+  - ns1:classyfireDirectParent:
+    - molecular_entity_ns1_classyfire_direct_parent: "Aconitane-type diterpenoid alkaloids" # xsd:string
+  - ns1:classyfireKingdom:
+    - molecular_entity_ns1_classyfire_kingdom: "Organic compounds" # xsd:string
+  - ns1:classyfireClass:
+    - molecular_entity_ns1_classyfire_class: "Prenol lipids" # xsd:string
+  - ns3:iupacName:
+    - molecular_entity_ns3_iupac_name: "(1S,5R,6S,8R,9S,13S,16S)-11-ethyl-13-(hydroxymethyl)-4,6,16,18-tetramethoxy-11-azahexacyclo[7.7.2.12,5.01,10.03,8.013,17]nonadecane-8,9-diol" # xsd:string
+  - ns1:npclassifierPathway:
+    - molecular_entity_ns1_npclassifier_pathway: Alkaloids # xsd:string
+  - ns1:unspecifiedStereocenterCount:
+    - molecular_entity_ns1_unspecified_stereocenter_count: 6  # xsd:integer
+  - ns1:xlogp:
+    - molecular_entity_ns1_xlogp: -0.6  # xsd:decimal
+  - ns3:molecularFormula:
+    - molecular_entity_ns3_molecular_formula: C25H41NO7 # xsd:string
+  - ns3:inChI:
+    - molecular_entity_ns3_in_ch_i: "InChI=1S/C25H41NO7/c1-6-26-11-22(12-27)8-7-16(31-3)24-14-9-13-15(30-2)10-23(28,17(14)18(13)32-4)25(29,21(24)26)20(33-5)19(22)24/h13-21,27-29H,6-12H2,1-5H3/t13-,14?,15+,16+,17?,18?,19?,20?,21?,22+,23-,24+,25-/m1/s1" # xsd:string
+  - ns1:exactMass:
+    - molecular_entity_ns1_exact_mass: 467.28830265  # xsd:decimal
+  - rdfs:label:
+    - molecular_entity_rdfs_label: "(1S,5R,6S,8R,9S,13S,16S)-11-ethyl-13-(hydroxymethyl)-4,6,16,18-tetramethoxy-11-azahexacyclo[7.7.2.12,5.01,10.03,8.013,17]nonadecane-8,9-diol" # xsd:string
+  - ns1:smiles2D:
+    - molecular_entity_ns1_smiles2_d: "CCN1CC2(CCC(C34C2C(C(C31)(C5(CC(C6CC4C5C6OC)OC)O)O)OC)OC)CO" # xsd:string
+  - ns1:npclassifierSuperclass:
+    - molecular_entity_ns1_npclassifier_superclass: Pseudoalkaloids # xsd:string
+  - ns1:chemontId:
+    - molecular_entity_ns1_chemont_id: "CHEMONTID:0003788" # xsd:string
+  - ns1:npclassifierClass:
+    - molecular_entity_ns1_npclassifier_class: "Terpenoid alkaloids" # xsd:string
+  - ns3:inChIKey:
+    - molecular_entity_ns3_in_ch_i_key: YOTUXHIWBVZAJQ-URABJAIZSA-N # xsd:string
+- Class <http://purl.jp/bio/lotus/ontology/Occurrence>:
+  - a: owl:Class
+  - rdfs:comment:
+    - class_rdfs_comment: "A report that one chemical structure was found in one taxon, documented by one literature reference. The same structure-taxon pair can have multiple occurrences supported by different references. The occurrence IRI is deterministically constructed from the three Wikidata QIDs." # xsd:string
+  - rdfs:label:
+    - class_rdfs_label: Occurrence # xsd:string

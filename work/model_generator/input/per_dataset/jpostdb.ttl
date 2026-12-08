@@ -1,0 +1,3051 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:008eb217facb456042766aa3ab2f17fb a sbm:ClassRelation ;
+    void:triples 361089 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:0110cb1175d1c0d65df531c8476e9cfa a sbm:ClassRelation ;
+    void:triples 570236 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_1031> .
+
+:0334287bd01be396dbc69bb1a671eb6b a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasMsMode> ;
+    void:triples 853 ;
+    sbm:classRelation :1b6a27007dbc5fe3c5aea0a4bc712316 .
+
+:04276d3df224cde9949435410a9c1cbf a sbm:ClassRelation ;
+    void:triples 396810 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001331> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:050cdbbd42b0f5dc2bc7f5eda3ce306b a sbm:ClassRelation ;
+    void:triples 10032289 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Spectrum> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:054dd4f0ce2e96ca13dc63c8655c7c42 a sbm:ClassRelation ;
+    void:triples 1962 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RawData> .
+
+:05e162b5f13570af376c073bd62188c6 a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:0614b6d62e128b4d7d008afe0243d9dc a sbm:ClassRelation ;
+    void:triples 1021677 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:06379e879ae1e6d181a1fb1442fd5e39 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasLeadingProtein> ;
+    void:triples 385765 ;
+    sbm:classRelation :008eb217facb456042766aa3ab2f17fb,
+        :2205632ade365bcfafda6af2239b66ed,
+        :46b513e797bcfed34ee43ca9a6ba8e1d,
+        :4fff73b86ad5888b0b83fc595af4421d,
+        :608779a8f2af3698b8feac9d0c601357,
+        :6226f0dd15d47696c2f007cbc543f981,
+        :663d2e84d9f803cf309ba2cc5071d579,
+        :7d0bd6e446fea94d452ffafa3cd57e5b,
+        :9d1cc4c783ef3ffe3662836cd51e5832,
+        :ed6b3f45a6310b1bf7f45da1548cbd26,
+        :f2597ee388142e1f9d5bf917c71bc337,
+        :fc914f1500056a7e3d31218043c5d621 .
+
+:0642a6a2a81f8ad5d8cfc337db8286cf a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#variableModification> ;
+    void:triples 3790 ;
+    sbm:classRelation :2a010fbdcd520530357831c669e8232b,
+        :324549d8e73dbf6d35c5f013c93cae88,
+        :42c2251a36d7214f85080b0644496d37,
+        :45327127144587aba19810d407eafb3f,
+        :7b2e58f2a7b2e8f52ad41649f80fa45e,
+        :7b9b11a9a027e43090f56bbc1239e542,
+        :7f7c2918f6e34d7d4c621f55cef1019d,
+        :866a6d99f11137c2ab33e9fbac131d4d,
+        :ac41223fa69dd7e779b7f004ad9ff272,
+        :b4d1331f96b9f031bdde2e53c406fb1e,
+        :c53ed4a014425562ba1423fb47b10b80,
+        :c7341e74ef1c7f82369ade3dace823a4,
+        :c874d270bcc91c63c8f4757789a1c990,
+        :d628bad9740874d3e21a88f2e3ef4068,
+        :dc108d92a5bb7467b3b1ddcc5e2be7ac,
+        :dcbebf26cb903c5506d384b644f8cfee,
+        :e03c92359be17fbf87858f266c0e20fa,
+        :fabdd17abc4601cbe716cd04ac372e79 .
+
+:071e25fb282a159250da2ef8e1e278f5 a sbm:ClassRelation ;
+    void:triples 1593 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_28> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:07b88c515af3efcc0e416025dae2a00b a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 13 ;
+    sbm:classRelation :afb81094a67fa33d1c67555ab656952a,
+        :cd14219373aa20ac541d4952dcdaae2a .
+
+:085b2c99e27427867611791b61112764 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:0891188ae10bf4e45f81eb0ff05035d8 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideFractionation> ;
+    void:entities 531 .
+
+:09c6925a715ee70490f4527e503ce79e a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1002153> ;
+    void:entities 1627266 .
+
+:09df86d9e5c7a652817d8f2ea7532790 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 15370248 ;
+    sbm:classRelation :0614b6d62e128b4d7d008afe0243d9dc,
+        :2bf39dc351e542a2f0ec25e2e6b6dc21,
+        :3f6a123e6b6e5a87e856a3b36f1c5b0b,
+        :443ed512fb7765ac02afd938e3cd80d8,
+        :4590ad28faf0d4ddcdf4f523cdb7a0a1,
+        :671f19a3bd2bfdd96fb8393d82593bf2,
+        :6e80f4bafe84060a9d968afdb92488a4,
+        :7f5a4ca78868c7a5fb6df45b96c60642,
+        :839fb60d9cb9ed5e00efb25af18b2332,
+        :9e597fae2dc9eeb955b1695f58795186,
+        :a62232e17eb85156f28ebf42c2091bbe,
+        :ae2d9272277810fa6fffbffdecc79bcb,
+        :b8d2b3422523d527694ccee047e534b9,
+        :ed374f3f4804c76559d73d646d8126b3,
+        :fc6b6a30eaaa85d6a90da54fbb5b943b,
+        :ffb25346d865ace95f9770a95280c637 .
+
+:0a0bea94655b7547cfdf8eb7d7d8d9f7 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:0abdffe7508f51ab295c0f0e1196c5dd a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:0b32a9cd421bb58f6640de6399846c72 a sbm:ClassRelation ;
+    void:triples 3707547 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPsms> .
+
+:0d16793fe5a74319565f1acf6259dc90 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#Project> ;
+    void:entities 598 .
+
+:0e25cc261f19d91ba5ef768ea8cf231e a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_737> ;
+    void:entities 288576 .
+
+:0e8c5e3738e4d43bcf1376e3e483413f a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#AmbiguousModification> ;
+    void:entities 142514 .
+
+:0ef658b8f594e96867559e03150f69ef a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> ;
+    void:entities 1021677 .
+
+:0efdd73a03d17a5665d8c65ca2846a6c a sbm:ClassRelation ;
+    void:triples 6599478 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:0f094a38214552d667099ee31dd44b08 a sbm:ClassRelation ;
+    void:triples 1627266 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002153> .
+
+:0f551eeeea8054eed2b859b16e19bfb9 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Profile> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:0fb0d3580f3ec157d79f26844fc01634 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#modificationSite> ;
+    void:triples 6304932 ;
+    sbm:classRelation :0110cb1175d1c0d65df531c8476e9cfa,
+        :14780234ffe2b5f32ed8648d99f405b6,
+        :1a863cef99f0a07b2b27708a9a12986b,
+        :24357da94aabc156b09562bde446275d,
+        :31d66a109104cb83505f6fd6892f99a4,
+        :3ec6a867e24940dfbfecd6b98a52da93,
+        :461b53ba834d2d407645ef0e50ed0cd1,
+        :61546188f3eaa2c0f71c175f93aad22c,
+        :684c04e341d3404d89d94c13332e7c0a,
+        :7259bbdb2b3c2cc8755d6417cc9c82a5,
+        :7fec8309233c4c534899811397a2294d,
+        :801d77d0091178219c2ffe29b5a12b92,
+        :872d0bec75ac88b0e058eae5b44e3d33,
+        :8d02de3e27ee58e6bb7a124aceb730c6,
+        :be4b09065aa6e7dcb2f5be18fd650cb3,
+        :bff92396a3975772bb30500934f874d4,
+        :c963e304e91b19a4637d1d616d72e50b,
+        :cffb842590ee6999081c2b0ffb3bb912,
+        :e6f942432d99c0a5b3c6106b267eb7af,
+        :e875a49b3c94f596a38d229506afaced,
+        :f7f14d1344413c3416b5eb26c9d10dd7,
+        :f86aa98ef2918b575333a5b714a992dd,
+        :f9299d92f290902a2c5058cce2623d24,
+        :fdfb5b9d8b90c4d686efa2b65dbd2a27,
+        :fe404598bab0a0ad1a254568367256e4 .
+
+:10dbbc44cbafc15ac159b7265a5b55ff a sbm:ClassRelation ;
+    void:triples 2191 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:118e7d397b2127c8ee7f8ef617a3072f a sbm:ClassRelation ;
+    void:triples 940553 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001172> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:11a4e3e47a767b4ca49dceb1b9e11fb6 a sbm:ClassRelation ;
+    void:triples 54379 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_739> .
+
+:11ade6612833d9ca63cc4362ebbdb654 a sbm:ClassRelation ;
+    void:triples 2441600 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002252> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:11fd9802ad7e8e297c37faefb8a1b9a2 a sbm:ClassRelation ;
+    void:triples 12518574 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Modification> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:131004bda4031993959222b1be7f13bc a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:13185a99859f5ef9c779f03fa8721cd5 a sbm:ClassRelation ;
+    void:triples 9972535 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:13c3456d10fe5cc987d71f9657f61e63 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfSpectra> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:13ef1d4d444c6754b3f510797d4146e6 a sbm:ClassRelation ;
+    void:triples 588565 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinGroup> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> .
+
+:14780234ffe2b5f32ed8648d99f405b6 a sbm:ClassRelation ;
+    void:triples 1586196 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_21> .
+
+:14892f8ea5fba38c740ca8c5dda60a59 a sbm:ClassRelation ;
+    void:triples 6378 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001097> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001599> .
+
+:14b47eb0bdc16c33f6b67977c3664dc1 a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 214 ;
+    sbm:classRelation :5930ded6304206c3677571205030cf23,
+        :6653732e86279bd3dbcc9e08c717293a,
+        :7fa3cb94a21e95db16671438df314d9e,
+        :8a7916277dedb9a2f17bfe2b69599145,
+        :9dd94bbca288ca5d393857b8c79368f4,
+        :d540adfb98b41a5f2b9cc0f0c030da8a .
+
+:16f250b73622b3936001ffedd4855156 a void:Dataset ;
+    void:property dcterms:dateSubmitted ;
+    void:triples 598 ;
+    sbm:classRelation :636562b518aba87cd3d7fb95e52e3bad .
+
+:1704cdf2ac4d5a8f29345311270c521e a sbm:ClassRelation ;
+    void:triples 198250 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:17252b042ddd450dcc792d1520583087 a sbm:ClassRelation ;
+    void:triples 2633 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_897> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:1739a4ac5190678c97e423cd40d4557c a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasProtein> ;
+    void:triples 1021677 ;
+    sbm:classRelation :3aaebb36f1efa815dce12f342a1d6614,
+        :6df08c27a3d98976a35ad1c64ca75e30,
+        :96baca40debb1f4261332a37996213ce,
+        :9814191c77d942c0ba4bf80ab49b5426,
+        :ba801529767952c45a8b4add2ff43568,
+        :cda2a0f8f7c850b71fc12b2dac5cb087,
+        :de3683c8b4c2cc3585dcf12ad3c8d673 .
+
+:1896a9aaac61f902333728ae276bc18a a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasPeptide> ;
+    void:triples 12320686 ;
+    sbm:classRelation :21f3b6d24b7cd64e6442dc5d71661002,
+        :461576822148edaee6bc85e7c87cf2ff,
+        :5238cc6cbe2d2b09cbc6bbe85cc2d471,
+        :6694eb251db6a23802817be2236e0f0e,
+        :8427b6c2f97faa4f816a173f25d06639,
+        :a91e5b635e69b5ba6642598b7a981b6a,
+        :cfcf4e891d2b3b572df09ce90812cba1,
+        :e888447e2bdeffed31f99e8414480cd2,
+        :f0c7f2d654b02a0c0916ab2c278ba5fd,
+        :faa4d6ce120aceb7e9c152a159e5de90 .
+
+:1901c2acbdf24a5caa61df066d1ec12f a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> ;
+    void:entities 3050659 .
+
+:193868394c08d5b7256bcb373bfccea5 a sbm:ClassRelation ;
+    void:triples 656035 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPsms> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> .
+
+:1938cb0d169f3a24f94c1f7929666938 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 151 ;
+    sbm:classRelation :2d21b3e9b83ff063ccb643fd1d0bad30,
+        :34dfb05cb11e69bc7eb668b856aa43d4,
+        :6c4ac5f62837d1b64e27e6bc91bbc0f8,
+        :6c768bf78f390f759c6072631a644c93,
+        :7f2d5fb0837999b7d160977338433508,
+        :8f85b54fc928e99608bed3cda313588c,
+        :a61d1c923f75e02125b10a0616e133f4,
+        :b5697e9e8431072f2fa075e4e51fac2e,
+        :e28e38a0a1ae968c712afab114d3be28,
+        :f6ecb57e777e7d7313e1e9a303d8182e .
+
+:1a863cef99f0a07b2b27708a9a12986b a sbm:ClassRelation ;
+    void:triples 425 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_36> .
+
+:1aa1b2d4799f3dcfdd1b8fccb50f9dc8 a sbm:ClassRelation ;
+    void:triples 9351476 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Spectrum> .
+
+:1ab090de38f24a1ee46a5f2ba2a05c4f a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasDataset> ;
+    void:triples 853 ;
+    sbm:classRelation :4ed7470f7e824a5e1557354f9992c764 .
+
+:1b6a27007dbc5fe3c5aea0a4bc712316 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#MsMode> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Profile> .
+
+:1b87b23eb5292c74a3221cfbef039240 a sbm:ClassRelation ;
+    void:triples 648 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_4> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:1bf68b6a7b21a9ec37554273fcfbf262 a sbm:ClassRelation ;
+    void:triples 878930 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:1c385dfbe4dddb6d0a409e0172f077e5 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasEnzymeAndModification> ;
+    void:triples 853 ;
+    sbm:classRelation :7226b83e22133209ade6e7ece7579eab .
+
+:1c568daff7300338510c30d5d4860984 a sbm:ClassRelation ;
+    void:triples 10030473 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ExperimentalMassToCharge> .
+
+:1cacb206dffade76cf22348f5dcf3c29 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:1cc8ef8954bd419bce00cf55e0036fdf a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_259> ;
+    void:entities 23737 .
+
+:1d15890eece4c2d1701accb9a938e2ae a sbm:ClassRelation ;
+    void:triples 6244066 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001901> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:1d58a1969bada0b59eba04669e08506d a sbm:ClassRelation ;
+    void:triples 288556 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_737> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:1e0760677ba49234c9b1f230fcdd7e30 a sbm:ClassRelation ;
+    void:triples 37879 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:1e2f243f6b4a251b89bf42947eb7501d a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfSpectra> ;
+    void:entities 853 .
+
+:1e7eab30e7fcbbb9fe36dff9a55e6ccb a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> ;
+    void:entities 621 .
+
+:1fadf0449f5634b83ecb1f995436d6de a sbm:ClassRelation ;
+    void:triples 4478 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_481> .
+
+:1fc4b71fae5732bf7ffe5cbdc93f913d a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#ModificationClass> ;
+    void:entities 18 .
+
+:2176ab0a9d47fdba9900d12f29782cc2 a sbm:ClassRelation ;
+    void:triples 3942068 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002401> .
+
+:21f3b6d24b7cd64e6442dc5d71661002 a sbm:ClassRelation ;
+    void:triples 5733480 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> .
+
+:2205632ade365bcfafda6af2239b66ed a sbm:ClassRelation ;
+    void:triples 385765 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002401> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:224b40068af240db9abf9e97cd043652 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:236e32a026a0b68a9722ec282ef26eb3 a sbm:ClassRelation ;
+    void:triples 5335393 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:24357da94aabc156b09562bde446275d a sbm:ClassRelation ;
+    void:triples 23737 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_259> .
+
+:2464f433b7c67f91103219713f3adf18 a sbm:ClassRelation ;
+    void:triples 360695 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#OneOfPosition> .
+
+:25eb5e68c01da0c695916244b606da07 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPsms> .
+
+:270fc73b017080342b7dfacaa221663b a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001364> ;
+    void:entities 3706694 .
+
+:27a69dab3f16f03601124f06aa076b92 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfLeadingProteins> .
+
+:27c1072c3af464fbc539141d19a12e05 a sbm:ClassRelation ;
+    void:triples 157293 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_7> .
+
+:286898515d59cba19ec5e627644fa8a0 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> ;
+    void:entities 8613992 .
+
+:28a40031bd7ba3a9b88c88dfae7719f2 a sbm:ClassRelation ;
+    void:triples 43421 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_267> .
+
+:28aabf6deb0176dd5c2132776842cbe9 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:293404ab93002827b0d101fcc64c7eaf a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001330> ;
+    void:entities 396810 .
+
+:294969973bdadf8447eeffbc5eac26dd a sbm:ClassRelation ;
+    void:triples 142514 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_21> .
+
+:29bf5be03bca0cb98dfe53d8dc474bd6 a sbm:ClassRelation ;
+    void:triples 288556 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_737> .
+
+:2a010fbdcd520530357831c669e8232b a sbm:ClassRelation ;
+    void:triples 274 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_1> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:2a5e73544a517be22b2333c5712d1d1d a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#replicates> ;
+    void:triples 33 ;
+    sbm:classRelation :3e2dfe6e5344e4d78fc580fe480f636f,
+        :95f72e40b8bbb111291860b98208b884,
+        :99fae878a850fa2cc164ea8b607a0a2b .
+
+:2a6449e0a6d4088f334c3cd2368d2903 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentMode> ;
+    void:entities 4 .
+
+:2ac19268ab00e230fbe93ac5f0f84851 a sbm:ClassRelation ;
+    void:triples 1809451 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_4> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:2b0eb2af57912c79f3e459143ecf64fa a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfSpectra> .
+
+:2b1b80cf2f72d10799af4159642cb8cb a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 598 ;
+    sbm:classRelation :abaedd5ccfb6e5b6985a9568c0960175 .
+
+:2be798ce283f23969ab6a15e68e4d3d6 a sbm:ClassRelation ;
+    void:triples 673263 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002153> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> .
+
+:2bf39dc351e542a2f0ec25e2e6b6dc21 a sbm:ClassRelation ;
+    void:triples 147537 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:2d141b5db80b6c93723126b8489f5128 a sbm:ClassRelation ;
+    void:triples 6244066 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002338> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:2d21b3e9b83ff063ccb643fd1d0bad30 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentMode> .
+
+:2d45e623c9930bd99d13f7dcb5a5e588 a sbm:ClassRelation ;
+    void:triples 7884136 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002401> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:2d7340e4006418b8c40a33cc26ad2c86 a sbm:ClassRelation ;
+    void:triples 12557 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_121> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:2e77de1fe14fcf04eef51fe7441862ac a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :fd27449fc67d1cc6e3b7626b17ab7a08 .
+
+:2e8fe8ecaa74fc3b9e0acb9806b0bd2b a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002332> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:2e9a8c56ac41ac7e78ceacb09279e0e9 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#UniScore> ;
+    void:entities 13738983 .
+
+:2ec381968f2b2b6c2685712afcd9e4df a sbm:ClassRelation ;
+    void:triples 673263 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001097> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> .
+
+:2f8cf0d946da1199052875ffe646c21f a sbm:ClassRelation ;
+    void:triples 656035 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001364> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> .
+
+:2fa4a978e6b6ccc3b874bfab5e894075 a sbm:ClassRelation ;
+    void:triples 20 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_737> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:309d0795fdb12a2f03930721b6c83a9d a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfProteinsWithUniquePeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:310af737f5fdd8770853fe8076dcf6f8 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:31608c7f6d6b734fa38579885972bc21 a sbm:ClassRelation ;
+    void:triples 13738983 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniScore> .
+
+:31642c37f96e8509d72a672f45a8d8d1 a sbm:ClassRelation ;
+    void:triples 6300417 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:31bf0eaf56f1f86b955d2af2922f918b a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_2016> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:31d66a109104cb83505f6fd6892f99a4 a sbm:ClassRelation ;
+    void:triples 288576 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_737> .
+
+:31e10db595ce94bd8d9282bc3f7fb0d9 a sbm:ClassRelation ;
+    void:triples 264264 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_2016> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:324549d8e73dbf6d35c5f013c93cae88 a sbm:ClassRelation ;
+    void:triples 850 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_35> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:3275c70169d500744fba2264dc08587e a sbm:ClassRelation ;
+    void:triples 1019129 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002153> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:33139338a6500926c6c4b37c5d295997 a sbm:ClassRelation ;
+    void:triples 569 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_510> .
+
+:33890275858dda76056e2dfea195b94a a sbm:ClassRelation ;
+    void:triples 1584686 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_21> .
+
+:33907110e292c2e8e051fe7a30008683 a sbm:ClassRelation ;
+    void:triples 5333202 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:33c3f418212bc5d6fb6431d142ba176d a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentPurpose> .
+
+:3471723da07fd10e7ab9c8fe9ee3c735 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfMatchedProteins> .
+
+:34dfb05cb11e69bc7eb668b856aa43d4 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentPurpose> .
+
+:3573f71e25f36293333f6793b4110bf5 a sbm:ClassRelation ;
+    void:triples 608137 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001097> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> .
+
+:35e1cbe2926cfc444b8883855c3109e0 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#reference> ;
+    void:triples 23528439 ;
+    sbm:classRelation :0efdd73a03d17a5665d8c65ca2846a6c,
+        :10dbbc44cbafc15ac159b7265a5b55ff,
+        :236e32a026a0b68a9722ec282ef26eb3,
+        :2d45e623c9930bd99d13f7dcb5a5e588,
+        :31642c37f96e8509d72a672f45a8d8d1,
+        :33907110e292c2e8e051fe7a30008683,
+        :448f37548f07a5643d2f8de1168131ae,
+        :788e72035b9ae45caad8c0db0c3bf114,
+        :8b5af7d388fabfd27f18bc5fccd884ad,
+        :9180edc28923d814c039a68494549229,
+        :9b6711d9230266f95bfb5431dea0f9fa,
+        :b3c13a6a76d22a6b2deeab27d5b15b64,
+        :fd2472f1919f9552e65351e863b19e56 .
+
+:364790abe5c7d99c82c8dfb39532609e a sbm:ClassRelation ;
+    void:triples 27902 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_188> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:379b0ee69109589e5ea47b7fd408e991 a sbm:ClassRelation ;
+    void:triples 147097 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001097> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:3839917b7a7ae222403cbcd946bbd0eb a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#position> ;
+    void:triples 23528439 ;
+    sbm:classRelation :9595f8140ccd6fed160b1c0816ed9a9d .
+
+:38ad672de7bbe5582209a5669c1e19dd a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 6 .
+
+:3952b28c8973dc403f50e3d34c43055e a sbm:ClassRelation ;
+    void:triples 10019164 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1000894> .
+
+:3aaebb36f1efa815dce12f342a1d6614 a sbm:ClassRelation ;
+    void:triples 198250 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001597> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:3ac11f0210b4469fccdd917df0657a20 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001172> ;
+    void:entities 940553 .
+
+:3ad51ca11cae538b14909e3d8624fd9f a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1002252> ;
+    void:entities 2441600 .
+
+:3baa59bacb9dd860398a4d9e6f27b2ef a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPeptides> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:3c892744c86387b315835b06c312a9c0 a sbm:ClassRelation ;
+    void:triples 3050659 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPsms> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:3d20ece537a4aa6b6d71b509258ea766 a sbm:ClassRelation ;
+    void:triples 608137 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:3d4cc224d8d5adc789c3bbef54d0bd75 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 40 .
+
+:3d603591157bd3ebf48362a0e73c02a0 a sbm:ClassRelation ;
+    void:triples 32 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:3e2dfe6e5344e4d78fc580fe480f636f a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinFractionation> .
+
+:3e68e9639477046ccb902668646b9576 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_897> ;
+    void:entities 2639 .
+
+:3ec6a867e24940dfbfecd6b98a52da93 a sbm:ClassRelation ;
+    void:triples 54389 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_739> .
+
+:3f0c3d74002a44ae020fe6d9671b8a58 a sbm:ClassRelation ;
+    void:triples 8613992 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:3f6a123e6b6e5a87e856a3b36f1c5b0b a sbm:ClassRelation ;
+    void:triples 608137 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> .
+
+:3fb3f51056a6644c5303c814f8a54eb5 a void:Dataset ;
+    void:property foaf:name ;
+    void:triples 1196 ;
+    sbm:classRelation :914c0b86709d5b8c4fe0c77bf8187e0e,
+        :a9e77a8d352bfeb9def0d6cc8a060153,
+        :c126f031352de8b571de22a0cba29f1e .
+
+:3fecde02411e9ef814875ff7695e1a1b a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_7> ;
+    void:entities 157324 .
+
+:40295c98307ca26225d3d85e16c4a596 a sbm:ClassRelation ;
+    void:triples 338618 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> .
+
+:4104aec8f668666414d12a1c4b23d34c a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#QuantificationPlatform> ;
+    void:entities 5 .
+
+:416596a78c2206163c61981261af348c a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasPeptideEvidence> ;
+    void:triples 8613992 ;
+    sbm:classRelation :1bf68b6a7b21a9ec37554273fcfbf262,
+        :2176ab0a9d47fdba9900d12f29782cc2,
+        :4268d1186a37dc3c40a99d5af0f9ac2e,
+        :47c55e2a0971fa88ad155f0b1a7d55e2,
+        :b3768239616a82759058ddc0a51d2cc1,
+        :ba86632e2a336c400cd562b4a663848b,
+        :bddfd9c8554a996de6ba5ebea71c4fa8,
+        :cbe9e17963d70db3acca004fce5aa3e8 .
+
+:420d33d11d58e5cca0e2eee9a45df5e9 a sbm:ClassRelation ;
+    void:triples 698441 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_35> .
+
+:4268d1186a37dc3c40a99d5af0f9ac2e a sbm:ClassRelation ;
+    void:triples 4053444 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> .
+
+:42c2251a36d7214f85080b0644496d37 a sbm:ClassRelation ;
+    void:triples 23 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_267> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:43c85969fdb20dc6f1ace5f272057942 a sbm:ClassRelation ;
+    void:triples 3706694 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001364> .
+
+:4403fe3d888d7be68bf88dfc175c94bd a sbm:ClassRelation ;
+    void:triples 3706694 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001344> .
+
+:443ed512fb7765ac02afd938e3cd80d8 a sbm:ClassRelation ;
+    void:triples 3706694 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:448f37548f07a5643d2f8de1168131ae a sbm:ClassRelation ;
+    void:triples 10628506 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:45327127144587aba19810d407eafb3f a sbm:ClassRelation ;
+    void:triples 204 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_4> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:4590ad28faf0d4ddcdf4f523cdb7a0a1 a sbm:ClassRelation ;
+    void:triples 3050038 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> .
+
+:459d3745357ce637b492c6e43d6d99b5 a sbm:ClassRelation ;
+    void:triples 23727 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_259> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:461576822148edaee6bc85e7c87cf2ff a sbm:ClassRelation ;
+    void:triples 621 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:461b53ba834d2d407645ef0e50ed0cd1 a sbm:ClassRelation ;
+    void:triples 5797246 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Modification> .
+
+:46b513e797bcfed34ee43ca9a6ba8e1d a sbm:ClassRelation ;
+    void:triples 223741 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:47c55e2a0971fa88ad155f0b1a7d55e2 a sbm:ClassRelation ;
+    void:triples 266908 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001591> .
+
+:48f83a941a64c5db76e0690c21439bb7 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> ;
+    void:entities 3050038 .
+
+:49727fae2de3ec7d05a81991561dc0b1 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfRawData> .
+
+:4ad073721208c86cb498c3341b393aa4 a sbm:ClassRelation ;
+    void:triples 698441 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_35> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:4b2555c820c6baefb138050f4b7ad66c a sbm:ClassRelation ;
+    void:triples 940553 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001172> .
+
+:4c4c8eca71f43eeaf6f171d5203cd009 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:4c4ed940d6ff7c35dc73910bf4a5adc9 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_739> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:4ed7470f7e824a5e1557354f9992c764 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:4ef0f7ad47828ec6070047262479fb98 a sbm:ClassRelation ;
+    void:triples 197876 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002153> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:4f06071ce562337abed600879876a44e a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:4fff73b86ad5888b0b83fc595af4421d a sbm:ClassRelation ;
+    void:triples 385765 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:501dee69bd62838b7c8d43d9ff821732 a sbm:ClassRelation ;
+    void:triples 67 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:50756ed198af56905545bdfae68a7a7c a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfLeadingProteins> .
+
+:51c1890a897a4a3f2ee7695510f75983 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 17885166 ;
+    sbm:classRelation :054dd4f0ce2e96ca13dc63c8655c7c42,
+        :05e162b5f13570af376c073bd62188c6,
+        :1704cdf2ac4d5a8f29345311270c521e,
+        :1aa1b2d4799f3dcfdd1b8fccb50f9dc8,
+        :25eb5e68c01da0c695916244b606da07,
+        :27a69dab3f16f03601124f06aa076b92,
+        :2b0eb2af57912c79f3e459143ecf64fa,
+        :5aa4fde57e6af165e5b5e9e3f09f28cc,
+        :5f68bcf44f8edf26b436c526ab62f87f,
+        :70ed567866e7faaa68d222c394f45366,
+        :7d65258190e31bfbcf378f8f51b9147c,
+        :8c0b0e63d623e131091f72d6b1577a6a,
+        :8c1a8f107af1af80fddb95c85e3ad0e8,
+        :957dfeff1c2648d9b75c2386ef726b2e,
+        :a05a5ea64866a98a5fed054b05b5289e,
+        :a67cf62e2fef040065edf9851de34342,
+        :b46f495a722913b697ccc69612ba953f,
+        :be793a3c526cd919bf017999b5635aff,
+        :e001d05f41b6c1c887c0a56f48618aac,
+        :e49785332c1493f811e4361e619e9952,
+        :ec91f7d142f15ffa7918024af970f193,
+        :f4a5bc9a2ee2d629cc38db9042183195 .
+
+:5201bf1495084a1bbd6880b8710a70d9 a sbm:ClassRelation ;
+    void:triples 3050659 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001364> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:5227cf919aed4938854b104ac87f4791 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_28> ;
+    void:entities 1597 .
+
+:5238cc6cbe2d2b09cbc6bbe85cc2d471 a sbm:ClassRelation ;
+    void:triples 5732462 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> .
+
+:52735483ba65f974b80d7c44d8a99dbf a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass foaf:Person .
+
+:53b59fa7c7ac9d235110b6611af12faa a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> ;
+    void:entities 853 .
+
+:54e14c3cd1b93e84aa753b469ed89050 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_188> ;
+    void:entities 27906 .
+
+:55f7723b4334bdbd6034eff485bb914c a sbm:ClassRelation ;
+    void:triples 940553 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001171> .
+
+:58d13181e89a9d043276529e55c4cf11 a sbm:ClassRelation ;
+    void:triples 84698 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:5930ded6304206c3677571205030cf23 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentPurpose> .
+
+:5979febff60d21e61a37a4fad4465848 a sbm:ClassRelation ;
+    void:triples 367 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_27> .
+
+:59b7d080428dc3dd4578c90dfa176448 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#Profile> ;
+    void:entities 853 .
+
+:59c7db876c74e7bf94aae79531d95588 a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002037> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:5a06d58db662f6f1b4d667b184555eb9 a sbm:ClassRelation ;
+    void:triples 7304 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_39> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:5aa4fde57e6af165e5b5e9e3f09f28cc a sbm:ClassRelation ;
+    void:triples 533 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SubcellularFractionation> .
+
+:5ba93f593ab29087e33fe596ff3c5383 a sbm:ClassRelation ;
+    void:triples 147097 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002153> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:5c56fc9b543a9ac86389cf39bd3dc526 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPsms> ;
+    void:entities 3707547 .
+
+:5c964f2cf3665615f286154429b228b8 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001591> ;
+    void:entities 76374 .
+
+:5db2bcdc182d05122a6e000fb7ee670c a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPeptides> ;
+    void:entities 853 .
+
+:5e3e7e05a1f8b8321f7f3d1da4ee2b5e a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#Spectrum> ;
+    void:entities 9351476 .
+
+:5e9fc3a006879dedd154e9077306ac87 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_730> ;
+    void:entities 26679 .
+
+:5efb214c247a4a1fc3a58a52cb1153ee a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> ;
+    void:entities 608137 .
+
+:5f1d36e8691b5b428e69a4ec07a51a50 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> ;
+    void:entities 656035 .
+
+:5f68bcf44f8edf26b436c526ab62f87f a sbm:ClassRelation ;
+    void:triples 245 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinFractionation> .
+
+:60432a44d82a0a4cd74e6fa855ee8bff a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinFractionation> ;
+    void:entities 261 .
+
+:608779a8f2af3698b8feac9d0c601357 a sbm:ClassRelation ;
+    void:triples 238107 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002401> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:60eccb3472cdb1f23c59372f4bcf2980 a sbm:ClassRelation ;
+    void:triples 30 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:6137faf13322e1ece51b7e3c59e2dcea a sbm:ClassRelation ;
+    void:triples 5712 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001591> .
+
+:61546188f3eaa2c0f71c175f93aad22c a sbm:ClassRelation ;
+    void:triples 368 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_27> .
+
+:61b1e738756faa48e73dd647ce31b189 a sbm:ClassRelation ;
+    void:triples 23727 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_259> .
+
+:6226f0dd15d47696c2f007cbc543f981 a sbm:ClassRelation ;
+    void:triples 65240 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001591> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:636562b518aba87cd3d7fb95e52e3bad a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:65474ed4e5f9ef9a82f7172297badd0c a sbm:ClassRelation ;
+    void:triples 621 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001364> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:65eee9ac5a746e7658bb97b764acbe8e a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_1031> ;
+    void:entities 570236 .
+
+:663d2e84d9f803cf309ba2cc5071d579 a sbm:ClassRelation ;
+    void:triples 147658 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:6653732e86279bd3dbcc9e08c717293a a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentMode> .
+
+:6694eb251db6a23802817be2236e0f0e a sbm:ClassRelation ;
+    void:triples 1018 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> .
+
+:6705675befe1e9f05394b7c0584a1883 a sbm:ClassRelation ;
+    void:triples 1019129 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001097> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:671f19a3bd2bfdd96fb8393d82593bf2 a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:67981fe326db77984cc3850e27a1d710 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Sample> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Profile> .
+
+:67a76007fcfbef24e83f2732401193db a sbm:ClassRelation ;
+    void:triples 3050659 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001344> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:67da9fb2412a08f2e00f80bede3db4a5 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#fixedModification> ;
+    void:triples 687 ;
+    sbm:classRelation :1b87b23eb5292c74a3221cfbef039240,
+        :2fa4a978e6b6ccc3b874bfab5e894075,
+        :31bf0eaf56f1f86b955d2af2922f918b,
+        :4c4ed940d6ff7c35dc73910bf4a5adc9,
+        :8aeb2b58d593ed4d6dcf8aec8c43c004,
+        :9767f63a07601f60c507f16962958773,
+        :bed6fdfababad55ad0d09d234397696f .
+
+:684c04e341d3404d89d94c13332e7c0a a sbm:ClassRelation ;
+    void:triples 1597 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_28> .
+
+:68b4bc75a7faad8d283fca89fa1f25f2 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_121> ;
+    void:entities 12563 .
+
+:69bfa0328f6c4725683edd12c1aeea73 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001344> ;
+    void:entities 3706694 .
+
+:69e547f5a0553070840251996ade933f a sbm:ClassRelation ;
+    void:triples 32390 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_5> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:6a0c7b28eb6cfc0590dc6fbbdfe7c94e a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001599> ;
+    void:entities 6379 .
+
+:6b35ac2304bacfba6b1ffc65900ac1b1 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1002332> ;
+    void:entities 598 .
+
+:6c4ac5f62837d1b64e27e6bc91bbc0f8 a sbm:ClassRelation ;
+    void:triples 102 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:6c768bf78f390f759c6072631a644c93 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#QuantificationPlatform> .
+
+:6dc0e23225a3f97654082f5a2d610460 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfLeadingProteins> ;
+    void:entities 853 .
+
+:6dd0fe0a7072f3afe778298fdc46dfcb a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfMatchedProteins> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:6df08c27a3d98976a35ad1c64ca75e30 a sbm:ClassRelation ;
+    void:triples 6379 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001599> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:6e80f4bafe84060a9d968afdb92488a4 a sbm:ClassRelation ;
+    void:triples 6379 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001599> .
+
+:6e8254f897e88aee24b4851b6bef4e6c a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfProteinsWithUniquePeptide> ;
+    void:entities 853 .
+
+:6f64f7ee815b5b139bb63ec6c5b58763 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 39 ;
+    sbm:classRelation :3d603591157bd3ebf48362a0e73c02a0,
+        :70c956764d991b3cce0673561396b858 .
+
+:7026b63c68ed968c4ddd4767cc1254ab a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1002257> ;
+    void:entities 2441600 .
+
+:703d11b3d4c05a84f5bed19736528322 a sbm:ClassRelation ;
+    void:triples 3050038 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001344> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> .
+
+:704752896117119034fdb1d0d6b797ce a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_510> ;
+    void:entities 571 .
+
+:70c956764d991b3cce0673561396b858 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:70ed567866e7faaa68d222c394f45366 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfProteinsWithUniquePeptide> .
+
+:7153e4e5591d73ee684c521257b57378 a sbm:ClassRelation ;
+    void:triples 570220 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_1031> .
+
+:71830c019eaa87d0a19f226b031ae43e a sbm:ClassRelation ;
+    void:triples 13125 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1000894> .
+
+:7226b83e22133209ade6e7ece7579eab a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Profile> .
+
+:7240666b0bd63e44578f877a556cab21 a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000300> ;
+    void:triples 84588088 ;
+    sbm:classRelation :0b32a9cd421bb58f6640de6399846c72,
+        :0f094a38214552d667099ee31dd44b08,
+        :1c568daff7300338510c30d5d4860984,
+        :31608c7f6d6b734fa38579885972bc21,
+        :3471723da07fd10e7ab9c8fe9ee3c735,
+        :3952b28c8973dc403f50e3d34c43055e,
+        :43c85969fdb20dc6f1ace5f272057942,
+        :49727fae2de3ec7d05a81991561dc0b1,
+        :4b2555c820c6baefb138050f4b7ad66c,
+        :50756ed198af56905545bdfae68a7a7c,
+        :55f7723b4334bdbd6034eff485bb914c,
+        :71830c019eaa87d0a19f226b031ae43e,
+        :7333ab9c687efe9696bbcc0e29c48d4f,
+        :85c348456655348aa662c2aabeb4c445,
+        :89e83728aa15b5324663d53f8df30bc1,
+        :a8495e2cd22ddd429f9889db9215a14e,
+        :afce58b661a22cd89ada51bc7281dbf1,
+        :c08d25ab27227cd986a088a420d7bfec,
+        :d15692039672b12b595c3222e2b5c468,
+        :d3a2cd5da8f88dcb3d5581ad1138dec6,
+        :d614edd0780607a5a8c2d51aee52049c,
+        :d7d7775d87997c09bbc2b088a5f8e21e,
+        :e22c061493e6151171ba9c4a03ca1696,
+        :f3793152d4bb188b69e91146546ef7ba,
+        :f9b81b09c614c74c4dc85eaf10c839ec .
+
+:7259bbdb2b3c2cc8755d6417cc9c82a5 a sbm:ClassRelation ;
+    void:triples 7305 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_39> .
+
+:7333ab9c687efe9696bbcc0e29c48d4f a sbm:ClassRelation ;
+    void:triples 10032289 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#CalculatedMassToCharge> .
+
+:73df988c67fa0146eee1f1487ead8ee6 a sbm:ClassRelation ;
+    void:triples 221 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinFractionation> .
+
+:740d381e7f2fb5fd880f0d72da3c0c02 a sbm:ClassRelation ;
+    void:triples 142514 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#OneOfPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_21> .
+
+:748d1594005cade7e6e787eae147c6cc a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 104 ;
+    sbm:classRelation :981ed8cb6e8aae86874b811fea579505,
+        :a2d87e811b9ba817b0bcf81dc86d3899,
+        :b85d8c72d61031bcac66dace99589346,
+        :c4e35907b2a0df9fd0fb741eb83031bd,
+        :ee5d8f990e0f91e6662b80fd9a04502b,
+        :fbc08c1874aac88a304c52595783ac88 .
+
+:75c97bd8da208270e72eb5f490d0dc0b a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:76aa937f6e4fc4b311df1b7d81e99657 a sbm:ClassRelation ;
+    void:triples 621 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001344> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:76d4a781b7d4814b11119808e109aee5 a sbm:ClassRelation ;
+    void:triples 10032289 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#CalculatedMassToCharge> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:788e72035b9ae45caad8c0db0c3bf114 a sbm:ClassRelation ;
+    void:triples 857966 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001595> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:7896c110407bca2f0ae052ab020e6943 a sbm:ClassRelation ;
+    void:triples 68 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideFractionation> .
+
+:79fbe34dd6be836ae4540ff23a9b405c a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001595> ;
+    void:entities 147537 .
+
+:7b2e58f2a7b2e8f52ad41649f80fa45e a sbm:ClassRelation ;
+    void:triples 1510 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_21> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:7b815c2b0102f63fb0756c6cf95a0bf7 a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002037> .
+
+:7b9b11a9a027e43090f56bbc1239e542 a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_121> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:7bc1585f8dfb7e89f4319b2e73037adf a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#possiblePosition> ;
+    void:triples 360695 ;
+    sbm:classRelation :2464f433b7c67f91103219713f3adf18 .
+
+:7beda86239f2bb36a001c15301ddadff a sbm:ClassRelation ;
+    void:triples 43421 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_267> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:7d0bd6e446fea94d452ffafa3cd57e5b a sbm:ClassRelation ;
+    void:triples 212777 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001591> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:7d65258190e31bfbcf378f8f51b9147c a sbm:ClassRelation ;
+    void:triples 76374 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001591> .
+
+:7d9c352cb9da73c6ff38cc16f846f21b a sbm:ClassRelation ;
+    void:triples 6378 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002153> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001599> .
+
+:7f0e202d5e155514e057d1a336e3f072 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001171> ;
+    void:entities 940553 .
+
+:7f1ab82f6e87a1791372b5c97d176429 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:7f2d5fb0837999b7d160977338433508 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:7f5a4ca78868c7a5fb6df45b96c60642 a sbm:ClassRelation ;
+    void:triples 76374 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001591> .
+
+:7f7c2918f6e34d7d4c621f55cef1019d a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_897> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:7fa3cb94a21e95db16671438df314d9e a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#QuantificationPlatform> .
+
+:7fec8309233c4c534899811397a2294d a sbm:ClassRelation ;
+    void:triples 274 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_1> .
+
+:801d77d0091178219c2ffe29b5a12b92 a sbm:ClassRelation ;
+    void:triples 32798 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_5> .
+
+:81114f48a3c3ec663ecf0891f03662fc a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001901> ;
+    void:entities 6244066 .
+
+:81a8cf437beea1314a4026c1f214548e a sbm:ClassRelation ;
+    void:triples 264264 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_2016> .
+
+:839fb60d9cb9ed5e00efb25af18b2332 a sbm:ClassRelation ;
+    void:triples 673263 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> .
+
+:83f2bccbefaf583a154055a3d7c30686 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasSequence> ;
+    void:triples 3706694 ;
+    sbm:classRelation :67a76007fcfbef24e83f2732401193db,
+        :703d11b3d4c05a84f5bed19736528322,
+        :76aa937f6e4fc4b311df1b7d81e99657,
+        :b3f8f1f26aea3eefc1249f7bc941892d,
+        :f93144be65dbee4097726e1e8625b944 .
+
+:8427b6c2f97faa4f816a173f25d06639 a sbm:ClassRelation ;
+    void:triples 3050038 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:85c348456655348aa662c2aabeb4c445 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPeptides> .
+
+:866a6d99f11137c2ab33e9fbac131d4d a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_28> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:872d0bec75ac88b0e058eae5b44e3d33 a sbm:ClassRelation ;
+    void:triples 1810303 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_4> .
+
+:88a2e96e6eb9c2e2cb7927b54b6ad216 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1002401> ;
+    void:entities 669511 .
+
+:89e1c793a385856b60ab45cf79b09acc a sbm:ClassRelation ;
+    void:triples 621 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPsms> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:89e83728aa15b5324663d53f8df30bc1 a sbm:ClassRelation ;
+    void:triples 1627266 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001097> .
+
+:8a7916277dedb9a2f17bfe2b69599145 a sbm:ClassRelation ;
+    void:triples 30 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:NamedIndividual .
+
+:8a81e04ac72c34843fd869fa23cd43d7 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_4> ;
+    void:entities 1810303 .
+
+:8aa93ddfdde0c16091583f35ca5830fc a sbm:ClassRelation ;
+    void:triples 26677 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_730> .
+
+:8aeb2b58d593ed4d6dcf8aec8c43c004 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_730> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:8b5af7d388fabfd27f18bc5fccd884ad a sbm:ClassRelation ;
+    void:triples 965024 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:8bbf03ea186d61f64c1eed89fb6b8e53 a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#OneOfPosition> ;
+    void:entities 142514 .
+
+:8c0b0e63d623e131091f72d6b1577a6a a sbm:ClassRelation ;
+    void:triples 608137 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> .
+
+:8c1a8f107af1af80fddb95c85e3ad0e8 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfMatchedProteins> .
+
+:8c2454d3b996f49c7f35541304949641 a sbm:ClassRelation ;
+    void:triples 3050038 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPsms> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> .
+
+:8c6ec268256350c1fc8cb6b9a5d58363 a sbm:ClassRelation ;
+    void:triples 5797246 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Modification> .
+
+:8c75be7ce59bd9efa85b6bbd26958415 a sbm:ClassRelation ;
+    void:triples 6379 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinGroup> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001599> .
+
+:8d02de3e27ee58e6bb7a124aceb730c6 a sbm:ClassRelation ;
+    void:triples 27906 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_188> .
+
+:8d596156bfdaff084b116f9c13a85683 a sbm:ClassRelation ;
+    void:triples 396810 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001330> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:8dc1a55d2c1575490e03d5185e6b43b4 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_2016> ;
+    void:entities 264268 .
+
+:8f85b54fc928e99608bed3cda313588c a sbm:ClassRelation ;
+    void:triples 41 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:914c0b86709d5b8c4fe0c77bf8187e0e a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002037> .
+
+:9180edc28923d814c039a68494549229 a sbm:ClassRelation ;
+    void:triples 1757860 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001597> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:919d3807b4b22a799d066844c51d2272 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> ;
+    void:entities 10032289 .
+
+:91c1185b68cf0d696de0571a6e2a4ac8 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfRawData> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:91e05d46b1efebe77fa9ec393e817ba0 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#Modification> ;
+    void:entities 12518574 .
+
+:927400022d40877742f3a6bb5def2069 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_481> ;
+    void:entities 4493 .
+
+:92b72a65a67aa7fb38616852d859b934 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#QuantificationPlatform> .
+
+:948dc03a36d9195b22a0c3c4d2c41ef4 a sbm:ClassRelation ;
+    void:triples 142514 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#OneOfPosition> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#AmbiguousModification> .
+
+:957dfeff1c2648d9b75c2386ef726b2e a sbm:ClassRelation ;
+    void:triples 147537 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:9581d9a930b7e05a6b9c14601c3cb29a a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1002338> ;
+    void:entities 6244066 .
+
+:95882384ca4d6ab2b0391d2acbb04c71 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#location> ;
+    void:triples 14696266 ;
+    sbm:classRelation :11a4e3e47a767b4ca49dceb1b9e11fb6,
+        :1fadf0449f5634b83ecb1f995436d6de,
+        :27c1072c3af464fbc539141d19a12e05,
+        :28a40031bd7ba3a9b88c88dfae7719f2,
+        :29bf5be03bca0cb98dfe53d8dc474bd6,
+        :33139338a6500926c6c4b37c5d295997,
+        :33890275858dda76056e2dfea195b94a,
+        :420d33d11d58e5cca0e2eee9a45df5e9,
+        :5979febff60d21e61a37a4fad4465848,
+        :61b1e738756faa48e73dd647ce31b189,
+        :7153e4e5591d73ee684c521257b57378,
+        :740d381e7f2fb5fd880f0d72da3c0c02,
+        :81a8cf437beea1314a4026c1f214548e,
+        :8aa93ddfdde0c16091583f35ca5830fc,
+        :8c6ec268256350c1fc8cb6b9a5d58363,
+        :948dc03a36d9195b22a0c3c4d2c41ef4,
+        :a20f2b5247a75455bcb77fb370524f58,
+        :b2b6a8871a8268a4cc8b55b6ac5a3516,
+        :b9eed0a2d33d8de3ab75146d983bce29,
+        :ccf76e17a69be354a0358e9314da03a8,
+        :cf822b31ba2a77662003547a973c16f3,
+        :d47423ef269725f44141592098a1e6f1,
+        :eda2353e5177412008ab620fc31464d9,
+        :fa7f11de0812f419ab02ec751d41290f,
+        :fb5cca2d28babeaed436cd4387844a52 .
+
+:9595f8140ccd6fed160b1c0816ed9a9d a sbm:ClassRelation ;
+    void:triples 23528439 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:95f72e40b8bbb111291860b98208b884 a sbm:ClassRelation ;
+    void:triples 17 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SubcellularFractionation> .
+
+:96baca40debb1f4261332a37996213ce a sbm:ClassRelation ;
+    void:triples 76374 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001591> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:9767f63a07601f60c507f16962958773 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_39> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:97b4e233a7f3df22aba63e23609dd06a a sbm:ClassRelation ;
+    void:triples 30 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:NamedIndividual .
+
+:9814191c77d942c0ba4bf80ab49b5426 a sbm:ClassRelation ;
+    void:triples 669511 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002401> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:981ed8cb6e8aae86874b811fea579505 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#QuantificationPlatform> .
+
+:9977032f005f2fcd3916c1770e8caa9b a sbm:ClassRelation ;
+    void:triples 1727200 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_21> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:99fae878a850fa2cc164ea8b607a0a2b a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideFractionation> .
+
+:9a7e93cdf77970848e6b8737a63f0275 a sbm:ClassRelation ;
+    void:triples 3050659 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniScore> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:9a8d1eaa45c213537a3bff36e1d61d75 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#begin> ;
+    void:triples 8613992 ;
+    sbm:classRelation :3f0c3d74002a44ae020fe6d9671b8a58 .
+
+:9b6711d9230266f95bfb5431dea0f9fa a sbm:ClassRelation ;
+    void:triples 8106888 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:9ce0ff08e581c4b91ba601ee661f11ca a sbm:ClassRelation ;
+    void:triples 27202 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001591> .
+
+:9d1cc4c783ef3ffe3662836cd51e5832 a sbm:ClassRelation ;
+    void:triples 147658 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002401> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:9dd94bbca288ca5d393857b8c79368f4 a sbm:ClassRelation ;
+    void:triples 18 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ModificationClass> .
+
+:9e597fae2dc9eeb955b1695f58795186 a sbm:ClassRelation ;
+    void:triples 669511 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002401> .
+
+:a03b94bae0eb46d7849ea09fd3bbbdad a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentPurpose> ;
+    void:entities 3 .
+
+:a05a5ea64866a98a5fed054b05b5289e a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPeptides> .
+
+:a096a13545cc0daf58439a18e28fcbaa a sbm:ClassRelation ;
+    void:triples 569 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_510> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:a20675b831a0cc0cbc5632781756009c a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_267> ;
+    void:entities 43444 .
+
+:a20f2b5247a75455bcb77fb370524f58 a sbm:ClassRelation ;
+    void:triples 27902 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_188> .
+
+:a25b55b575a1fd4867b8ce50cf669bc4 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> .
+
+:a2794d323b498462e8246d4d0cb7296f a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#inRawData> ;
+    void:triples 9351476 ;
+    sbm:classRelation :d39fbc5fd8a823f51eb4c8ceb0a9e131 .
+
+:a2d87e811b9ba817b0bcf81dc86d3899 a sbm:ClassRelation ;
+    void:triples 97 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:a4810df61d237e07dd37101ae92ddd88 a sbm:ClassRelation ;
+    void:triples 76311 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001097> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001591> .
+
+:a4949f00d87c3f81955de98c77a851d5 a sbm:ClassRelation ;
+    void:triples 3446 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:a6156c309ad0f42bb05a49337a40c742 a sbm:ClassRelation ;
+    void:triples 570220 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_1031> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:a61d1c923f75e02125b10a0616e133f4 a sbm:ClassRelation ;
+    void:triples 18 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ModificationClass> .
+
+:a62232e17eb85156f28ebf42c2091bbe a sbm:ClassRelation ;
+    void:triples 656035 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> .
+
+:a67cf62e2fef040065edf9851de34342 a sbm:ClassRelation ;
+    void:triples 1021677 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:a769c49c63239278262cbe9e87d2c77c a sbm:ClassRelation ;
+    void:triples 76374 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinGroup> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001591> .
+
+:a7b64f6fd6a7f98afe546671ba9ba370 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 107 .
+
+:a8495e2cd22ddd429f9889db9215a14e a sbm:ClassRelation ;
+    void:triples 396810 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001330> .
+
+:a8db523e17e6557c932c8820aa6cf0aa a sbm:ClassRelation ;
+    void:triples 157293 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_7> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:a91e5b635e69b5ba6642598b7a981b6a a sbm:ClassRelation ;
+    void:triples 2880512 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> .
+
+:a9b88d9f9a0173b09a4b317ad27867f7 a sbm:ClassRelation ;
+    void:triples 198250 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinGroup> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:a9e77a8d352bfeb9def0d6cc8a060153 a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002332> .
+
+:abaedd5ccfb6e5b6985a9568c0960175 a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:abe346b3a80a94b68df13933df815daa a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001097> ;
+    void:entities 1627266 .
+
+:ac0c2e2338d1ac372b0b3065b971128a a sbm:ClassRelation ;
+    void:triples 2969 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> .
+
+:ac22c86b4127f9987fb7eeb6c842885e a sbm:ClassRelation ;
+    void:triples 147537 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinGroup> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:ac41223fa69dd7e779b7f004ad9ff272 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_27> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:ae02ddd6db2560597a35674026a315d5 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1000041> ;
+    void:entities 10032289 .
+
+:ae2d9272277810fa6fffbffdecc79bcb a sbm:ClassRelation ;
+    void:triples 10032289 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:afb81094a67fa33d1c67555ab656952a a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:afce58b661a22cd89ada51bc7281dbf1 a sbm:ClassRelation ;
+    void:triples 1816 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ExperimentalMassToCharge> .
+
+:afd6be11877df29dbbca76f8565a30a6 a sbm:ClassRelation ;
+    void:triples 4478 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_481> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:b0cece75224a529177ef9034c5191dab a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasIndistinguishablePeptide> ;
+    void:triples 4 ;
+    sbm:classRelation :085b2c99e27427867611791b61112764,
+        :0a0bea94655b7547cfdf8eb7d7d8d9f7,
+        :0abdffe7508f51ab295c0f0e1196c5dd,
+        :131004bda4031993959222b1be7f13bc,
+        :224b40068af240db9abf9e97cd043652,
+        :28aabf6deb0176dd5c2132776842cbe9,
+        :310af737f5fdd8770853fe8076dcf6f8,
+        :75c97bd8da208270e72eb5f490d0dc0b,
+        :7f1ab82f6e87a1791372b5c97d176429,
+        :a25b55b575a1fd4867b8ce50cf669bc4,
+        :b827408678ac2d77b00af2701e729040,
+        :c07b050a0cc787445daabd38e88da604,
+        :c3033810ecb5c1288eb1f642b915cf17,
+        :e9aa4b4d1646a2ba2bdba166f30fe512,
+        :eb6cfa947309be90f82b66fb55341c4b .
+
+:b2b6a8871a8268a4cc8b55b6ac5a3516 a sbm:ClassRelation ;
+    void:triples 8613992 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> .
+
+:b3768239616a82759058ddc0a51d2cc1 a sbm:ClassRelation ;
+    void:triples 5314253 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:b3aba0378eb0047d13f80d952d2a5be3 a sbm:ClassRelation ;
+    void:triples 667778 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001097> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002401> .
+
+:b3c13a6a76d22a6b2deeab27d5b15b64 a sbm:ClassRelation ;
+    void:triples 533816 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001591> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:b3e8c482ac0dbe75008c66390e4aa827 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    void:entities 673263 .
+
+:b3f8f1f26aea3eefc1249f7bc941892d a sbm:ClassRelation ;
+    void:triples 656035 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001344> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> .
+
+:b46f495a722913b697ccc69612ba953f a sbm:ClassRelation ;
+    void:triples 6894036 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Modification> .
+
+:b48833bc6ad97d18b2fb4c185fd336b8 a sbm:ClassRelation ;
+    void:triples 142514 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#AmbiguousModification> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:b4d1331f96b9f031bdde2e53c406fb1e a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_259> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:b4d7d0b8f1a754965ad78999bb59c1db a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 4 ;
+    sbm:classRelation :b97169fc6ceed2bc7d0855fab0326330 .
+
+:b4f84b5d75396f61e9fd8a655e26c38d a sbm:ClassRelation ;
+    void:triples 1962 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RawData> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Profile> .
+
+:b5697e9e8431072f2fa075e4e51fac2e a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:b5b079952812e118aeb8d71257858769 a sbm:ClassRelation ;
+    void:triples 3706694 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001364> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:b5beca526b6a0d1b71823f73b57c329f a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#ExperimentalMassToCharge> ;
+    void:entities 10032289 .
+
+:b5de44761c696226021395263bb7c3f6 a sbm:ClassRelation ;
+    void:triples 30061 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:b6750fda95b4ec57e1d2bd2b2d002cef a sbm:ClassRelation ;
+    void:triples 1021677 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinGroup> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> .
+
+:b70900d195de8a3863bdff5e7b554833 a sbm:ClassRelation ;
+    void:triples 608137 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002153> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> .
+
+:b770d4f37ac1b7f0f0c6d3a3988e7198 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_27> ;
+    void:entities 368 .
+
+:b827408678ac2d77b00af2701e729040 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> .
+
+:b85d8c72d61031bcac66dace99589346 a sbm:ClassRelation ;
+    void:triples 18 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ModificationClass> .
+
+:b8d2b3422523d527694ccee047e534b9 a sbm:ClassRelation ;
+    void:triples 621 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:b8e81a25ee0f220b6acdc498bbd23e29 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001331> ;
+    void:entities 396810 .
+
+:b904f45696257b94d8a8e9ba15245153 a sbm:ClassRelation ;
+    void:triples 3706694 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPsms> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:b90ecb4be97f8a5352ebdc8baf58d801 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_214> ;
+    void:entities 13633 .
+
+:b97169fc6ceed2bc7d0855fab0326330 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:b9eed0a2d33d8de3ab75146d983bce29 a sbm:ClassRelation ;
+    void:triples 1593 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_28> .
+
+:ba12ebb954c7c9beccd6a617e80611d6 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1002037> ;
+    void:entities 598 .
+
+:ba801529767952c45a8b4add2ff43568 a sbm:ClassRelation ;
+    void:triples 1021677 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:ba86632e2a336c400cd562b4a663848b a sbm:ClassRelation ;
+    void:triples 3299739 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> .
+
+:bad2ddb2bb74085dc819b64427498943 a sbm:ClassRelation ;
+    void:triples 26677 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_730> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:bafa904042e7040e1c24dbe60e860678 a void:Dataset ;
+    void:property dc:creator ;
+    void:triples 1 ;
+    sbm:classRelation :efbeb5c931e5a6c5a9985681f66e1ec6 .
+
+:bb0211dc8a47a0e9cc6e18dc4084cc8c a void:Dataset ;
+    void:property dcterms:date ;
+    void:triples 598 ;
+    sbm:classRelation :4f06071ce562337abed600879876a44e .
+
+:bbd62bf98c505eb5ac1b231b1dc67557 a sbm:ClassRelation ;
+    void:triples 1957020 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> .
+
+:bc049d9a6440ccf97d3aa19190ccdd80 a sbm:ClassRelation ;
+    void:triples 538454 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002401> .
+
+:bddfd9c8554a996de6ba5ebea71c4fa8 a sbm:ClassRelation ;
+    void:triples 64272 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001599> .
+
+:be4b09065aa6e7dcb2f5be18fd650cb3 a sbm:ClassRelation ;
+    void:triples 2639 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_897> .
+
+:be793a3c526cd919bf017999b5635aff a sbm:ClassRelation ;
+    void:triples 6379 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001599> .
+
+:be813acd523f1bb71ca42cc1f96af19f a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasModification> ;
+    void:triples 12661088 ;
+    sbm:classRelation :071e25fb282a159250da2ef8e1e278f5,
+        :11fd9802ad7e8e297c37faefb8a1b9a2,
+        :17252b042ddd450dcc792d1520583087,
+        :1d58a1969bada0b59eba04669e08506d,
+        :2ac19268ab00e230fbe93ac5f0f84851,
+        :2d7340e4006418b8c40a33cc26ad2c86,
+        :31e10db595ce94bd8d9282bc3f7fb0d9,
+        :364790abe5c7d99c82c8dfb39532609e,
+        :459d3745357ce637b492c6e43d6d99b5,
+        :4ad073721208c86cb498c3341b393aa4,
+        :5a06d58db662f6f1b4d667b184555eb9,
+        :69e547f5a0553070840251996ade933f,
+        :7beda86239f2bb36a001c15301ddadff,
+        :9977032f005f2fcd3916c1770e8caa9b,
+        :a096a13545cc0daf58439a18e28fcbaa,
+        :a6156c309ad0f42bb05a49337a40c742,
+        :a8db523e17e6557c932c8820aa6cf0aa,
+        :afd6be11877df29dbbca76f8565a30a6,
+        :b48833bc6ad97d18b2fb4c185fd336b8,
+        :bad2ddb2bb74085dc819b64427498943,
+        :d257edfe19b38861f5ce2bd0774c0058,
+        :d6141601c34134cdb1083d6e441fe995,
+        :e93125e82cb257cf225a4400ab97df53 .
+
+:bed6fdfababad55ad0d09d234397696f a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_214> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:bf4248ec3ff8f8a5aa265545c14dd1ac a sbm:ClassRelation ;
+    void:triples 197876 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001097> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:bff92396a3975772bb30500934f874d4 a sbm:ClassRelation ;
+    void:triples 157324 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_7> .
+
+:c07652f7c23e8f4e62a26511f670e5b0 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_739> ;
+    void:entities 54389 .
+
+:c07b050a0cc787445daabd38e88da604 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> .
+
+:c08d25ab27227cd986a088a420d7bfec a sbm:ClassRelation ;
+    void:triples 6244066 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001901> .
+
+:c097fd7e9b96f2770b9c5e811f04d07a a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfMatchedProteins> ;
+    void:entities 853 .
+
+:c10d51e60b7b948e9a04b578e5305e14 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_1> ;
+    void:entities 274 .
+
+:c126f031352de8b571de22a0cba29f1e a sbm:ClassRelation ;
+    void:triples 1196 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass foaf:Person .
+
+:c17ad427bd7867133269d8de96be5145 a sbm:ClassRelation ;
+    void:triples 8015515 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:c3033810ecb5c1288eb1f642b915cf17 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:c33f4442dd300520380c3eccb29ed04b a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#inProteinGroup> ;
+    void:triples 1021677 ;
+    sbm:classRelation :13ef1d4d444c6754b3f510797d4146e6,
+        :8c75be7ce59bd9efa85b6bbd26958415,
+        :a769c49c63239278262cbe9e87d2c77c,
+        :a9b88d9f9a0173b09a4b317ad27867f7,
+        :ac22c86b4127f9987fb7eeb6c842885e,
+        :b6750fda95b4ec57e1d2bd2b2d002cef,
+        :c37963b96b836fc1cce42e12e57d8382 .
+
+:c37963b96b836fc1cce42e12e57d8382 a sbm:ClassRelation ;
+    void:triples 669511 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinGroup> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002401> .
+
+:c394afff4e00570cb619d1ff5f6043e2 a sbm:ClassRelation ;
+    void:triples 8012069 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> .
+
+:c4e35907b2a0df9fd0fb741eb83031bd a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentMode> .
+
+:c5339ee7395453f1c3546632bdc7f3ed a sbm:ClassRelation ;
+    void:triples 3050038 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniScore> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> .
+
+:c53ed4a014425562ba1423fb47b10b80 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_188> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:c7341e74ef1c7f82369ade3dace823a4 a sbm:ClassRelation ;
+    void:triples 408 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_5> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:c7bbc08d29042b0993253ddb850d3b7d a void:Dataset ;
+    void:class foaf:Person ;
+    void:entities 1196 .
+
+:c7c8416800f30d776e38d81964280889 a sbm:ClassRelation ;
+    void:triples 1196 ;
+    sbm:objectClass foaf:Person ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:c7fd55381dbfbba173e9cdb06dd84782 a sbm:ClassRelation ;
+    void:triples 142514 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#AmbiguousModification> .
+
+:c80d6337cc2d5c240940160d0f1c7f20 a sbm:ClassRelation ;
+    void:triples 3706694 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniScore> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:c874d270bcc91c63c8f4757789a1c990 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_1031> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:c963e304e91b19a4637d1d616d72e50b a sbm:ClassRelation ;
+    void:triples 699291 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_35> .
+
+:ca57c42d1550ce25da108622942492e6 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasCorrespondingConfirmedSite> ;
+    void:triples 142514 ;
+    sbm:classRelation :294969973bdadf8447eeffbc5eac26dd,
+        :c7fd55381dbfbba173e9cdb06dd84782 .
+
+:ca9b4fc6529543c02d4436b864b04b32 a sbm:ClassRelation ;
+    void:triples 40 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:cbe9e17963d70db3acca004fce5aa3e8 a sbm:ClassRelation ;
+    void:triples 428983 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:cc52543cc4fb86e9c6c27954aeff6c28 a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 40 ;
+    sbm:classRelation :60eccb3472cdb1f23c59372f4bcf2980 .
+
+:ccf76e17a69be354a0358e9314da03a8 a sbm:ClassRelation ;
+    void:triples 7304 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_39> .
+
+:cd14219373aa20ac541d4952dcdaae2a a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:cda2a0f8f7c850b71fc12b2dac5cb087 a sbm:ClassRelation ;
+    void:triples 147537 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001595> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:cf822b31ba2a77662003547a973c16f3 a sbm:ClassRelation ;
+    void:triples 12557 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_121> .
+
+:cfcf4e891d2b3b572df09ce90812cba1 a sbm:ClassRelation ;
+    void:triples 3706694 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:cffb842590ee6999081c2b0ffb3bb912 a sbm:ClassRelation ;
+    void:triples 571 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_510> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d102843e1821db8ca0aa6648c4464ef1 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentMode> .
+
+:d1275eb715ca7495cfcf7261f5683d2d a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_5> ;
+    void:entities 32798 .
+
+:d15692039672b12b595c3222e2b5c468 a sbm:ClassRelation ;
+    void:triples 396810 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001331> .
+
+:d17933e1f00a6da6488bf95f55260d6c a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#fractions> ;
+    void:triples 289 ;
+    sbm:classRelation :73df988c67fa0146eee1f1487ead8ee6,
+        :7896c110407bca2f0ae052ab020e6943 .
+
+:d257edfe19b38861f5ce2bd0774c0058 a sbm:ClassRelation ;
+    void:triples 13630 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_214> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:d39fbc5fd8a823f51eb4c8ceb0a9e131 a sbm:ClassRelation ;
+    void:triples 9351476 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RawData> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Spectrum> .
+
+:d3a2cd5da8f88dcb3d5581ad1138dec6 a sbm:ClassRelation ;
+    void:triples 10032289 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1000041> .
+
+:d40cc3b81b4ce522b83e374404d5c3b0 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasIsoform> ;
+    void:triples 608137 ;
+    sbm:classRelation :1e0760677ba49234c9b1f230fcdd7e30,
+        :3d20ece537a4aa6b6d71b509258ea766,
+        :40295c98307ca26225d3d85e16c4a596,
+        :58d13181e89a9d043276529e55c4cf11,
+        :6137faf13322e1ece51b7e3c59e2dcea,
+        :9ce0ff08e581c4b91ba601ee661f11ca,
+        :ac0c2e2338d1ac372b0b3065b971128a,
+        :b5de44761c696226021395263bb7c3f6,
+        :bc049d9a6440ccf97d3aa19190ccdd80,
+        :ecd14c2df43c4a81809afad61577b159,
+        :f921e49ee8d987c89a6750ef28a2f08e .
+
+:d47423ef269725f44141592098a1e6f1 a sbm:ClassRelation ;
+    void:triples 2633 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_897> .
+
+:d486175b3e04835ff770023c658713a8 a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000216> ;
+    void:triples 84588088 ;
+    sbm:classRelation :04276d3df224cde9949435410a9c1cbf,
+        :118e7d397b2127c8ee7f8ef617a3072f,
+        :11ade6612833d9ca63cc4362ebbdb654,
+        :13c3456d10fe5cc987d71f9657f61e63,
+        :14892f8ea5fba38c740ca8c5dda60a59,
+        :193868394c08d5b7256bcb373bfccea5,
+        :1d15890eece4c2d1701accb9a938e2ae,
+        :2be798ce283f23969ab6a15e68e4d3d6,
+        :2d141b5db80b6c93723126b8489f5128,
+        :2ec381968f2b2b6c2685712afcd9e4df,
+        :2f8cf0d946da1199052875ffe646c21f,
+        :309d0795fdb12a2f03930721b6c83a9d,
+        :3275c70169d500744fba2264dc08587e,
+        :3573f71e25f36293333f6793b4110bf5,
+        :379b0ee69109589e5ea47b7fd408e991,
+        :3baa59bacb9dd860398a4d9e6f27b2ef,
+        :3c892744c86387b315835b06c312a9c0,
+        :4ef0f7ad47828ec6070047262479fb98,
+        :5201bf1495084a1bbd6880b8710a70d9,
+        :5ba93f593ab29087e33fe596ff3c5383,
+        :65474ed4e5f9ef9a82f7172297badd0c,
+        :6705675befe1e9f05394b7c0584a1883,
+        :6dd0fe0a7072f3afe778298fdc46dfcb,
+        :76d4a781b7d4814b11119808e109aee5,
+        :7d9c352cb9da73c6ff38cc16f846f21b,
+        :89e1c793a385856b60ab45cf79b09acc,
+        :8c2454d3b996f49c7f35541304949641,
+        :8d596156bfdaff084b116f9c13a85683,
+        :91c1185b68cf0d696de0571a6e2a4ac8,
+        :9a7e93cdf77970848e6b8737a63f0275,
+        :a4810df61d237e07dd37101ae92ddd88,
+        :b3aba0378eb0047d13f80d952d2a5be3,
+        :b5b079952812e118aeb8d71257858769,
+        :b70900d195de8a3863bdff5e7b554833,
+        :b904f45696257b94d8a8e9ba15245153,
+        :bf4248ec3ff8f8a5aa265545c14dd1ac,
+        :c5339ee7395453f1c3546632bdc7f3ed,
+        :c80d6337cc2d5c240940160d0f1c7f20,
+        :d491ee1ac3f7deeef6d888c136e26d67,
+        :d4b2c7034e76da908f7caecb3e6945ad,
+        :d52828a9f465d4938f23b7d25af0e540,
+        :d7fe15b40c87b78f5916b2ebaa4c786f,
+        :e505dea3bf92e9df1c43afb2b71e715b,
+        :ea7f59ecebf78ed2dc2eb36b96b092b1,
+        :ed10b651e3205ea939fe498d854ea1a6,
+        :f0f9aabf2fc322cf198156196bfc01bd,
+        :f1479844c36fbcc4319c7d13a786521b,
+        :f26822fb5e6817107334f66c4b393f64,
+        :fa9e65adf75781dfd93c7a2f078cfb75,
+        :fdac78c58bfec8f4191bde8bb99496ef,
+        :fedcd4033f329d925ee3859d42bb1537 .
+
+:d491ee1ac3f7deeef6d888c136e26d67 a sbm:ClassRelation ;
+    void:triples 667778 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002153> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002401> .
+
+:d4b2c7034e76da908f7caecb3e6945ad a sbm:ClassRelation ;
+    void:triples 10032289 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1000041> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:d4ffbc009bd26b9eabaaa8b82ad23953 a void:Dataset ;
+    void:property rdf:value ;
+    void:triples 3706694 ;
+    sbm:classRelation :4403fe3d888d7be68bf88dfc175c94bd .
+
+:d50e76fe841a1245f04eb93635ee149c a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#SubcellularFractionation> ;
+    void:entities 533 .
+
+:d52828a9f465d4938f23b7d25af0e540 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfLeadingProteins> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:d540adfb98b41a5f2b9cc0f0c030da8a a sbm:ClassRelation ;
+    void:triples 30 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:d5ad6043a5f6c38b7807bdc169c6d24b a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasRawData> ;
+    void:triples 1962 ;
+    sbm:classRelation :b4f84b5d75396f61e9fd8a655e26c38d .
+
+:d6141601c34134cdb1083d6e441fe995 a sbm:ClassRelation ;
+    void:triples 367 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_27> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:d614edd0780607a5a8c2d51aee52049c a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfSpectra> .
+
+:d628bad9740874d3e21a88f2e3ef4068 a sbm:ClassRelation ;
+    void:triples 425 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_36> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:d7d7775d87997c09bbc2b088a5f8e21e a sbm:ClassRelation ;
+    void:triples 6244066 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002338> .
+
+:d7fe15b40c87b78f5916b2ebaa4c786f a sbm:ClassRelation ;
+    void:triples 2441600 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002257> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:d8b22b8f12b5dcced7bdb1dac3ef5110 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#RawData> ;
+    void:entities 1962 .
+
+:d91986109c8f0549a0f150bdab563e33 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1000894> ;
+    void:entities 10032289 .
+
+:db88401a2dcaf15f99eb0a2fc060ff95 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasSample> ;
+    void:triples 853 ;
+    sbm:classRelation :67981fe326db77984cc3850e27a1d710 .
+
+:dc108d92a5bb7467b3b1ddcc5e2be7ac a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_481> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:dcbebf26cb903c5506d384b644f8cfee a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_510> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:dd23709dc507349b5409e58ad2e62111 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfRawData> ;
+    void:entities 853 .
+
+:dd464d97fcb76028773b3a3113f5dd38 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 40 ;
+    sbm:classRelation :33c3f418212bc5d6fb6431d142ba176d,
+        :92b72a65a67aa7fb38616852d859b934,
+        :97b4e233a7f3df22aba63e23609dd06a,
+        :ca9b4fc6529543c02d4436b864b04b32,
+        :e29d5b434c2f279e1745d9da6bccdd2e,
+        :f96aa5af202b2204cec9ea0d5db713a8 .
+
+:de3683c8b4c2cc3585dcf12ad3c8d673 a sbm:ClassRelation ;
+    void:triples 588565 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:e001d05f41b6c1c887c0a56f48618aac a sbm:ClassRelation ;
+    void:triples 673263 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> .
+
+:e03c92359be17fbf87858f266c0e20fa a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_214> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:e155d3711804b63b9267e6287eed8c3a a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:NamedIndividual .
+
+:e1a63ea3fe9f738f04f5f81b28266203 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> ;
+    void:entities 853 .
+
+:e22c061493e6151171ba9c4a03ca1696 a sbm:ClassRelation ;
+    void:triples 2441600 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002257> .
+
+:e28e38a0a1ae968c712afab114d3be28 a sbm:ClassRelation ;
+    void:triples 103 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:e29d5b434c2f279e1745d9da6bccdd2e a sbm:ClassRelation ;
+    void:triples 18 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ModificationClass> .
+
+:e2c87c8237ab99ae1542c1ec4c830410 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#CalculatedMassToCharge> ;
+    void:entities 10032289 .
+
+:e38e82c62bf21b969de71004cfd70356 a void:Dataset ;
+    void:property skos:prefLabel ;
+    void:triples 1 ;
+    sbm:classRelation :4c4c8eca71f43eeaf6f171d5203cd009 .
+
+:e49785332c1493f811e4361e619e9952 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfRawData> .
+
+:e505dea3bf92e9df1c43afb2b71e715b a sbm:ClassRelation ;
+    void:triples 76311 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1002153> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001591> .
+
+:e6d4eed97da924c76143c7ff190e2d62 a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_21> ;
+    void:entities 1728710 .
+
+:e6f942432d99c0a5b3c6106b267eb7af a sbm:ClassRelation ;
+    void:triples 12563 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_121> .
+
+:e875a49b3c94f596a38d229506afaced a sbm:ClassRelation ;
+    void:triples 264268 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_2016> .
+
+:e888447e2bdeffed31f99e8414480cd2 a sbm:ClassRelation ;
+    void:triples 8613992 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideEvidence> .
+
+:e93125e82cb257cf225a4400ab97df53 a sbm:ClassRelation ;
+    void:triples 54379 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_739> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:e9aa4b4d1646a2ba2bdba166f30fe512 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:ea7f59ecebf78ed2dc2eb36b96b092b1 a sbm:ClassRelation ;
+    void:triples 621 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniScore> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptideAtMsLevel> .
+
+:ead85c1d208d9a02cf9ce7e64348f3d3 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasPsm> ;
+    void:triples 9972535 ;
+    sbm:classRelation :13185a99859f5ef9c779f03fa8721cd5,
+        :a4949f00d87c3f81955de98c77a851d5,
+        :bbd62bf98c505eb5ac1b231b1dc67557,
+        :c17ad427bd7867133269d8de96be5145,
+        :c394afff4e00570cb619d1ff5f6043e2 .
+
+:eb6cfa947309be90f82b66fb55341c4b a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:eba07005f2a57687509ec01a0ccc950f a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 598 ;
+    sbm:classRelation :f36112ffa77807c2c3cf498c10eee4d8 .
+
+:eba56c779742f9913c2a48d2277a787c a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#Region> ;
+    void:entities 8613992 .
+
+:ec3c328875ea0455d786faa175ada104 a void:Dataset ;
+    void:class <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> ;
+    void:entities 3706694 .
+
+:ec91f7d142f15ffa7918024af970f193 a sbm:ClassRelation ;
+    void:triples 531 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideFractionation> .
+
+:eccd350294de755ef3e0882a807ae306 a sbm:ClassRelation ;
+    void:triples 8613992 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:ecd14c2df43c4a81809afad61577b159 a sbm:ClassRelation ;
+    void:triples 1743 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ProteinIsoform> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001599> .
+
+:ed10b651e3205ea939fe498d854ea1a6 a sbm:ClassRelation ;
+    void:triples 10032289 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#ExperimentalMassToCharge> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:ed374f3f4804c76559d73d646d8126b3 a sbm:ClassRelation ;
+    void:triples 3050659 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> .
+
+:ed6b3f45a6310b1bf7f45da1548cbd26 a sbm:ClassRelation ;
+    void:triples 238107 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Protein> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:eda2353e5177412008ab620fc31464d9 a sbm:ClassRelation ;
+    void:triples 32390 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_5> .
+
+:ee5d8f990e0f91e6662b80fd9a04502b a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentPurpose> .
+
+:efbeb5c931e5a6c5a9985681f66e1ec6 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:f067e489e1b28eab47537be92657fa5e a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/MS_1001597> ;
+    void:entities 198250 .
+
+:f0c7f2d654b02a0c0916ab2c278ba5fd a sbm:ClassRelation ;
+    void:triples 3050659 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:f0f9aabf2fc322cf198156196bfc01bd a sbm:ClassRelation ;
+    void:triples 10032289 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniScore> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:f1479844c36fbcc4319c7d13a786521b a sbm:ClassRelation ;
+    void:triples 656035 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniScore> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> .
+
+:f232e99db17c3b6841f1c5815717f380 a void:Dataset ;
+    void:class owl:NamedIndividual ;
+    void:entities 30 .
+
+:f25628df4c7cbee2763500012219bd26 a void:Dataset ;
+    void:property dcterms:contributor ;
+    void:triples 1196 ;
+    sbm:classRelation :2e8fe8ecaa74fc3b9e0acb9806b0bd2b,
+        :59c7db876c74e7bf94aae79531d95588,
+        :c7c8416800f30d776e38d81964280889 .
+
+:f2597ee388142e1f9d5bf917c71bc337 a sbm:ClassRelation ;
+    void:triples 137348 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:f26822fb5e6817107334f66c4b393f64 a sbm:ClassRelation ;
+    void:triples 940553 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001171> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:f36112ffa77807c2c3cf498c10eee4d8 a sbm:ClassRelation ;
+    void:triples 598 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Project> .
+
+:f3793152d4bb188b69e91146546ef7ba a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfProteinsWithUniquePeptide> .
+
+:f4a5bc9a2ee2d629cc38db9042183195 a sbm:ClassRelation ;
+    void:triples 669511 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002401> .
+
+:f558b75c636e0eb83ac35be8cedaaf40 a void:Dataset ;
+    void:property dc:description ;
+    void:triples 91 ;
+    sbm:classRelation :1cacb206dffade76cf22348f5dcf3c29,
+        :501dee69bd62838b7c8d43d9ff821732,
+        :d102843e1821db8ca0aa6648c4464ef1,
+        :e155d3711804b63b9267e6287eed8c3a,
+        :fb0b6e317844b186a81fb96d68c58a44,
+        :ffeb1546522c24f458a8f7009da1cab8 .
+
+:f582992550cfc8066250602d85538899 a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    void:entities 23528439 .
+
+:f6a07fac4f1a6486f352f6decaee303d a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_36> ;
+    void:entities 425 .
+
+:f6d2807547b957aba48682812015c12c a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_39> ;
+    void:entities 7305 .
+
+:f6ecb57e777e7d7313e1e9a303d8182e a sbm:ClassRelation ;
+    void:triples 30 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:NamedIndividual .
+
+:f7f14d1344413c3416b5eb26c9d10dd7 a sbm:ClassRelation ;
+    void:triples 360695 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:f86aa98ef2918b575333a5b714a992dd a sbm:ClassRelation ;
+    void:triples 26679 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_730> .
+
+:f921e49ee8d987c89a6750ef28a2f08e a sbm:ClassRelation ;
+    void:triples 84698 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#RepresentativeIsoform> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002401> .
+
+:f9299d92f290902a2c5058cce2623d24 a sbm:ClassRelation ;
+    void:triples 43444 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_267> .
+
+:f93144be65dbee4097726e1e8625b944 a sbm:ClassRelation ;
+    void:triples 3706694 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001344> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Peptide> .
+
+:f96aa5af202b2204cec9ea0d5db713a8 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#InstrumentMode> .
+
+:f973a817417c5d457f4f98e20c1943cf a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasProfile> ;
+    void:triples 853 ;
+    sbm:classRelation :0f551eeeea8054eed2b859b16e19bfb9 .
+
+:f9b81b09c614c74c4dc85eaf10c839ec a sbm:ClassRelation ;
+    void:triples 2441600 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1002252> .
+
+:fa7f11de0812f419ab02ec751d41290f a sbm:ClassRelation ;
+    void:triples 13630 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_214> .
+
+:fa9e65adf75781dfd93c7a2f078cfb75 a sbm:ClassRelation ;
+    void:triples 10032289 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1000894> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#PeptideSpectrumMatch> .
+
+:faa4d6ce120aceb7e9c152a159e5de90 a sbm:ClassRelation ;
+    void:triples 656035 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#SharedPeptide> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:fabdd17abc4601cbe716cd04ac372e79 a sbm:ClassRelation ;
+    void:triples 31 ;
+    sbm:objectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_7> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#EnzymeAndModification> .
+
+:fb0b6e317844b186a81fb96d68c58a44 a sbm:ClassRelation ;
+    void:triples 19 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:fb5cca2d28babeaed436cd4387844a52 a sbm:ClassRelation ;
+    void:triples 1809451 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_4> .
+
+:fbc08c1874aac88a304c52595783ac88 a sbm:ClassRelation ;
+    void:triples 30 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:NamedIndividual .
+
+:fc6b6a30eaaa85d6a90da54fbb5b943b a sbm:ClassRelation ;
+    void:triples 198250 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001597> .
+
+:fc914f1500056a7e3d31218043c5d621 a sbm:ClassRelation ;
+    void:triples 147537 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001591> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/MS_1001595> .
+
+:fd2472f1919f9552e65351e863b19e56 a sbm:ClassRelation ;
+    void:triples 128544 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001599> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:fd27449fc67d1cc6e3b7626b17ab7a08 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass owl:Ontology .
+
+:fd7d51ea9fc7f4add1028309e17a3a4f a void:Dataset ;
+    void:class <http://www.unimod.org/obo/unimod.obo#UNIMOD_35> ;
+    void:entities 699291 .
+
+:fd97b3ae4573e45e481f0e5431fa8f37 a void:Dataset ;
+    void:property <http://rdf.jpostdb.org/ontology/jpost.owl#hasSpectrum> ;
+    void:triples 10032289 ;
+    sbm:classRelation :050cdbbd42b0f5dc2bc7f5eda3ce306b .
+
+:fdac78c58bfec8f4191bde8bb99496ef a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectClass <http://rdf.jpostdb.org/ontology/jpost.owl#NumOfPsms> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:fdd42d71a782e981882c1611e2d29db5 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:fdf18eaf2b35d4b4dde9168a8962ffcb a void:Dataset ;
+    void:property <http://www.w3.org/2006/vcard/ns#organization-name> ;
+    void:triples 598 ;
+    sbm:classRelation :52735483ba65f974b80d7c44d8a99dbf,
+        :7b815c2b0102f63fb0756c6cf95a0bf7 .
+
+:fdfb5b9d8b90c4d686efa2b65dbd2a27 a sbm:ClassRelation ;
+    void:triples 13633 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_214> .
+
+:fe404598bab0a0ad1a254568367256e4 a sbm:ClassRelation ;
+    void:triples 4493 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.unimod.org/obo/unimod.obo#UNIMOD_481> .
+
+:fedcd4033f329d925ee3859d42bb1537 a sbm:ClassRelation ;
+    void:triples 3050038 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/MS_1001364> ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#UniquePeptideAtMsLevel> .
+
+:ff8a1c51f319a3da92055329bc109037 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#end> ;
+    void:triples 8613992 ;
+    sbm:classRelation :eccd350294de755ef3e0882a807ae306 .
+
+:ffb25346d865ace95f9770a95280c637 a sbm:ClassRelation ;
+    void:triples 853 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rdf.jpostdb.org/ontology/jpost.owl#Dataset> .
+
+:ffeb1546522c24f458a8f7009da1cab8 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :2897134d841ed8a395463f21ac3274aa,
+        :71315d815613a080fc4b5d410c880017 .
+
+:sparql-default-graph a sd:Graph .
+
+:2897134d841ed8a395463f21ac3274aa a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :1fc4b71fae5732bf7ffe5cbdc93f913d,
+        :2a6449e0a6d4088f334c3cd2368d2903,
+        :38ad672de7bbe5582209a5669c1e19dd,
+        :3d4cc224d8d5adc789c3bbef54d0bd75,
+        :4104aec8f668666414d12a1c4b23d34c,
+        :a03b94bae0eb46d7849ea09fd3bbbdad,
+        :a7b64f6fd6a7f98afe546671ba9ba370,
+        :f232e99db17c3b6841f1c5815717f380,
+        :fdd42d71a782e981882c1611e2d29db5 ;
+    void:classes 9 ;
+    void:distinctObjects 378 ;
+    void:distinctSubjects 165 ;
+    void:properties 12 ;
+    void:propertyPartition :07b88c515af3efcc0e416025dae2a00b,
+        :14b47eb0bdc16c33f6b67977c3664dc1,
+        :1938cb0d169f3a24f94c1f7929666938,
+        :2e77de1fe14fcf04eef51fe7441862ac,
+        :6f64f7ee815b5b139bb63ec6c5b58763,
+        :748d1594005cade7e6e787eae147c6cc,
+        :b4d7d0b8f1a754965ad78999bb59c1db,
+        :bafa904042e7040e1c24dbe60e860678,
+        :cc52543cc4fb86e9c6c27954aeff6c28,
+        :dd464d97fcb76028773b3a3113f5dd38,
+        :e38e82c62bf21b969de71004cfd70356,
+        :f558b75c636e0eb83ac35be8cedaaf40 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 728 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :2897134d841ed8a395463f21ac3274aa ;
+    sd:name <http://rdf.jpostdb.org/ontology/jpost.owl> .
+
+:71315d815613a080fc4b5d410c880017 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :0891188ae10bf4e45f81eb0ff05035d8,
+        :09c6925a715ee70490f4527e503ce79e,
+        :0d16793fe5a74319565f1acf6259dc90,
+        :0e25cc261f19d91ba5ef768ea8cf231e,
+        :0e8c5e3738e4d43bcf1376e3e483413f,
+        :0ef658b8f594e96867559e03150f69ef,
+        :1901c2acbdf24a5caa61df066d1ec12f,
+        :1cc8ef8954bd419bce00cf55e0036fdf,
+        :1e2f243f6b4a251b89bf42947eb7501d,
+        :1e7eab30e7fcbbb9fe36dff9a55e6ccb,
+        :270fc73b017080342b7dfacaa221663b,
+        :286898515d59cba19ec5e627644fa8a0,
+        :293404ab93002827b0d101fcc64c7eaf,
+        :2e9a8c56ac41ac7e78ceacb09279e0e9,
+        :3ac11f0210b4469fccdd917df0657a20,
+        :3ad51ca11cae538b14909e3d8624fd9f,
+        :3e68e9639477046ccb902668646b9576,
+        :3fecde02411e9ef814875ff7695e1a1b,
+        :48f83a941a64c5db76e0690c21439bb7,
+        :5227cf919aed4938854b104ac87f4791,
+        :53b59fa7c7ac9d235110b6611af12faa,
+        :54e14c3cd1b93e84aa753b469ed89050,
+        :59b7d080428dc3dd4578c90dfa176448,
+        :5c56fc9b543a9ac86389cf39bd3dc526,
+        :5c964f2cf3665615f286154429b228b8,
+        :5db2bcdc182d05122a6e000fb7ee670c,
+        :5e3e7e05a1f8b8321f7f3d1da4ee2b5e,
+        :5e9fc3a006879dedd154e9077306ac87,
+        :5efb214c247a4a1fc3a58a52cb1153ee,
+        :5f1d36e8691b5b428e69a4ec07a51a50,
+        :60432a44d82a0a4cd74e6fa855ee8bff,
+        :65eee9ac5a746e7658bb97b764acbe8e,
+        :68b4bc75a7faad8d283fca89fa1f25f2,
+        :69bfa0328f6c4725683edd12c1aeea73,
+        :6a0c7b28eb6cfc0590dc6fbbdfe7c94e,
+        :6b35ac2304bacfba6b1ffc65900ac1b1,
+        :6dc0e23225a3f97654082f5a2d610460,
+        :6e8254f897e88aee24b4851b6bef4e6c,
+        :7026b63c68ed968c4ddd4767cc1254ab,
+        :704752896117119034fdb1d0d6b797ce,
+        :79fbe34dd6be836ae4540ff23a9b405c,
+        :7f0e202d5e155514e057d1a336e3f072,
+        :81114f48a3c3ec663ecf0891f03662fc,
+        :88a2e96e6eb9c2e2cb7927b54b6ad216,
+        :8a81e04ac72c34843fd869fa23cd43d7,
+        :8bbf03ea186d61f64c1eed89fb6b8e53,
+        :8dc1a55d2c1575490e03d5185e6b43b4,
+        :919d3807b4b22a799d066844c51d2272,
+        :91e05d46b1efebe77fa9ec393e817ba0,
+        :927400022d40877742f3a6bb5def2069,
+        :9581d9a930b7e05a6b9c14601c3cb29a,
+        :a20675b831a0cc0cbc5632781756009c,
+        :abe346b3a80a94b68df13933df815daa,
+        :ae02ddd6db2560597a35674026a315d5,
+        :b3e8c482ac0dbe75008c66390e4aa827,
+        :b5beca526b6a0d1b71823f73b57c329f,
+        :b770d4f37ac1b7f0f0c6d3a3988e7198,
+        :b8e81a25ee0f220b6acdc498bbd23e29,
+        :b90ecb4be97f8a5352ebdc8baf58d801,
+        :ba12ebb954c7c9beccd6a617e80611d6,
+        :c07652f7c23e8f4e62a26511f670e5b0,
+        :c097fd7e9b96f2770b9c5e811f04d07a,
+        :c10d51e60b7b948e9a04b578e5305e14,
+        :c7bbc08d29042b0993253ddb850d3b7d,
+        :d1275eb715ca7495cfcf7261f5683d2d,
+        :d50e76fe841a1245f04eb93635ee149c,
+        :d8b22b8f12b5dcced7bdb1dac3ef5110,
+        :d91986109c8f0549a0f150bdab563e33,
+        :dd23709dc507349b5409e58ad2e62111,
+        :e1a63ea3fe9f738f04f5f81b28266203,
+        :e2c87c8237ab99ae1542c1ec4c830410,
+        :e6d4eed97da924c76143c7ff190e2d62,
+        :eba56c779742f9913c2a48d2277a787c,
+        :ec3c328875ea0455d786faa175ada104,
+        :f067e489e1b28eab47537be92657fa5e,
+        :f582992550cfc8066250602d85538899,
+        :f6a07fac4f1a6486f352f6decaee303d,
+        :f6d2807547b957aba48682812015c12c,
+        :fd7d51ea9fc7f4add1028309e17a3a4f ;
+    void:classes 79 ;
+    void:distinctObjects 190910018 ;
+    void:distinctSubjects 167382237 ;
+    void:properties 42 ;
+    void:propertyPartition :0334287bd01be396dbc69bb1a671eb6b,
+        :06379e879ae1e6d181a1fb1442fd5e39,
+        :0642a6a2a81f8ad5d8cfc337db8286cf,
+        :09df86d9e5c7a652817d8f2ea7532790,
+        :0fb0d3580f3ec157d79f26844fc01634,
+        :16f250b73622b3936001ffedd4855156,
+        :1739a4ac5190678c97e423cd40d4557c,
+        :1896a9aaac61f902333728ae276bc18a,
+        :1ab090de38f24a1ee46a5f2ba2a05c4f,
+        :1c385dfbe4dddb6d0a409e0172f077e5,
+        :2a5e73544a517be22b2333c5712d1d1d,
+        :2b1b80cf2f72d10799af4159642cb8cb,
+        :35e1cbe2926cfc444b8883855c3109e0,
+        :3839917b7a7ae222403cbcd946bbd0eb,
+        :3fb3f51056a6644c5303c814f8a54eb5,
+        :416596a78c2206163c61981261af348c,
+        :51c1890a897a4a3f2ee7695510f75983,
+        :67da9fb2412a08f2e00f80bede3db4a5,
+        :7240666b0bd63e44578f877a556cab21,
+        :7bc1585f8dfb7e89f4319b2e73037adf,
+        :83f2bccbefaf583a154055a3d7c30686,
+        :95882384ca4d6ab2b0391d2acbb04c71,
+        :9a8d1eaa45c213537a3bff36e1d61d75,
+        :a2794d323b498462e8246d4d0cb7296f,
+        :b0cece75224a529177ef9034c5191dab,
+        :bb0211dc8a47a0e9cc6e18dc4084cc8c,
+        :be813acd523f1bb71ca42cc1f96af19f,
+        :c33f4442dd300520380c3eccb29ed04b,
+        :ca57c42d1550ce25da108622942492e6,
+        :d17933e1f00a6da6488bf95f55260d6c,
+        :d40cc3b81b4ce522b83e374404d5c3b0,
+        :d486175b3e04835ff770023c658713a8,
+        :d4ffbc009bd26b9eabaaa8b82ad23953,
+        :d5ad6043a5f6c38b7807bdc169c6d24b,
+        :db88401a2dcaf15f99eb0a2fc060ff95,
+        :ead85c1d208d9a02cf9ce7e64348f3d3,
+        :eba07005f2a57687509ec01a0ccc950f,
+        :f25628df4c7cbee2763500012219bd26,
+        :f973a817417c5d457f4f98e20c1943cf,
+        :fd97b3ae4573e45e481f0e5431fa8f37,
+        :fdf18eaf2b35d4b4dde9168a8962ffcb,
+        :ff8a1c51f319a3da92055329bc109037 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 577713405 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :71315d815613a080fc4b5d410c880017 ;
+    sd:name <http://jpost.org/graph/database> .
+

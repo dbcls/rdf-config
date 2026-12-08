@@ -1,0 +1,766 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:000ea6f005c7b26075747cf4a6accbdc a sbm:ClassRelation ;
+    void:triples 253 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:018b6dc46138c9b17e25336d20bee845 a sbm:ClassRelation ;
+    void:triples 35592 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:018cbd694d4e62cf173827046ab00ebd a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/classyfireDirectParent> ;
+    void:triples 188984 ;
+    sbm:classRelation :519b33690458c958ce7af366b278fcb9 .
+
+:047d5caab28582d14bfb4b65fced5be1 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:0aea31f7307c3d1c89ff22388a2be421 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/npclassifierPathway> ;
+    void:triples 234246 ;
+    sbm:classRelation :708344aaff73bfaeeb6b3de68c140442 .
+
+:0d33cc87e2615c2a34dd2f819664d65a a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/classyfireClass> ;
+    void:triples 222590 ;
+    sbm:classRelation :5d065fc08e7d720ec40226f13459ef7d .
+
+:0e481cfbc1766f81aee4e8445132caf9 a sbm:ClassRelation ;
+    void:triples 34760 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:11200fda4085c11bc646806fccf6d7fe a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:11edd811e2bd15cce4c4d8503e4cd79d a void:Dataset ;
+    void:property dcterms:creator ;
+    void:triples 1 ;
+    sbm:classRelation :86690e7931883197b1e7524d0d007a7a .
+
+:12500ad1db3abe2bc8510f73cd4fc3ae a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/npclassifierSuperclass> ;
+    void:triples 214026 ;
+    sbm:classRelation :da0fb1213761f48c02e11572986522f4 .
+
+:13314c401245a00529bf5a90aedcf938 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass dcterms:BibliographicResource ;
+    sbm:subjectClass <http://purl.jp/bio/lotus/ontology/Occurrence> .
+
+:178d4a08cf2343cb5fcbc94c59dd744e a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:17b2568319edb33efb0070eafcd2084d a sbm:ClassRelation ;
+    void:triples 91166 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:187ab93f0e18063caf6b6a53f35353fa a sbm:ClassRelation ;
+    void:triples 178 ;
+    sbm:objectDatatype xsd:boolean ;
+    sbm:subjectClass <http://purl.jp/bio/lotus/ontology/Occurrence> .
+
+:19199cfa063cd56a5cf1c095ec3d0c02 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:dateTime ;
+    sbm:subjectClass void:Dataset .
+
+:1ae666b9100227e0b8206a9736d02f42 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/taxonSpecies> ;
+    void:triples 34435 ;
+    sbm:classRelation :6325beeafa55195f3a0c9dc99015d878,
+        :9477987a36418c0a62e2705cd5520856 .
+
+:1cd3b080b3cc7788b210a3a2bae4238f a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 1028604 ;
+    sbm:classRelation :8ffb5055a2136f6bf9e6d28b2b01ed6b .
+
+:1e68d7cad97a09b927d16fac0ff934ff a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:1eabf4ff4be88e3002a1cf45c33950a9 a sbm:ClassRelation ;
+    void:triples 672413 ;
+    sbm:objectClass schema:MolecularEntity ;
+    sbm:subjectClass <http://purl.jp/bio/lotus/ontology/Occurrence> .
+
+:239926b326785241077ccda0ec64a630 a void:Dataset ;
+    void:property <http://rs.tdwg.org/dwc/terms/tribe> ;
+    void:triples 16751 ;
+    sbm:classRelation :2bca0c811a741720032b17ce07960963 .
+
+:239bcaadbc525ae6f809a57e73cbac73 a sbm:ClassRelation ;
+    void:triples 43077 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:26474853992d4ddb7f4b3ff3152c0d50 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/chemontId> ;
+    void:triples 224151 ;
+    sbm:classRelation :db7b4ccdc7b8bfa7bd4cb1b616ab0fd4 .
+
+:28b3cb3466997bf97f70d04766f9e38d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:2b4444c1471586dcf77b937456e984cb a sbm:ClassRelation ;
+    void:triples 35678 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:2bca0c811a741720032b17ce07960963 a sbm:ClassRelation ;
+    void:triples 16751 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:2e6d26195c925f7fd3a3f6d63b49dc04 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 2 .
+
+:34a3724a2193637df3c30998cea13191 a sbm:ClassRelation ;
+    void:triples 115 ;
+    sbm:objectClass <http://rs.tdwg.org/dwc/terms/Taxon> ;
+    sbm:subjectClass <http://purl.jp/bio/lotus/ontology/Occurrence> .
+
+:374375a0cae438590c0c0efc325ef51f a sbm:ClassRelation ;
+    void:triples 92728 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:3bd28d94efc8e4bbaa721510bf5402c6 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:3d722ea092a79b5a21943a9d73f38307 a void:Dataset ;
+    void:property <http://purl.org/ontology/bibo/doi> ;
+    void:triples 91419 ;
+    sbm:classRelation :42ed3174467f661f0cf1e7668645454c,
+        :460d74116bab049fb46f16b297a8c9c8 .
+
+:42ed3174467f661f0cf1e7668645454c a sbm:ClassRelation ;
+    void:triples 91419 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:431dfb1c236ff87eacfc4bb2eec1eab4 a void:Dataset ;
+    void:property schema:molecularFormula ;
+    void:triples 227252 ;
+    sbm:classRelation :aa17e54b04394c1af9cf42c93f1f548f .
+
+:456d86c7d660a0cdab206976e01b96ba a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/classyfireKingdom> ;
+    void:triples 224147 ;
+    sbm:classRelation :54bdd9f9d4e4d3da521dd3ed65544baa .
+
+:460d74116bab049fb46f16b297a8c9c8 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:463ad619d4fd2d2d1068614d91fc4c8d a sbm:ClassRelation ;
+    void:triples 227339 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:494ea87bef9e9fd28d7166718cd5675f a sbm:ClassRelation ;
+    void:triples 37482 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:4b4a45e0724b4cc35643e3e4f0eb3a92 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/unspecifiedStereocenterCount> ;
+    void:triples 227298 ;
+    sbm:classRelation :756c5135ee1e54896003e391601809ea .
+
+:4beee23a37275902456c0f7ffaacc6c9 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:4c34f2284be6073bdd983557fe49f9e2 a sbm:ClassRelation ;
+    void:triples 91166 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:4c66e742c8da2ebeab8f373af8b87aaf a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass void:Dataset .
+
+:4edf4df61a0f0f29e2a63ec6c4c3d3e7 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:50316a0331a6fc9566598146fb852ac0 a sbm:ClassRelation ;
+    void:triples 224149 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:510b1f1102eedd991a46d283e01b4644 a sbm:ClassRelation ;
+    void:triples 227252 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:519b33690458c958ce7af366b278fcb9 a sbm:ClassRelation ;
+    void:triples 188984 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:519c72ea7c7d1bb97048d8feab5dbd6e a void:Dataset ;
+    void:class owl:FunctionalProperty ;
+    void:entities 2 .
+
+:542184b51371993f2317189dee07e551 a sbm:ClassRelation ;
+    void:triples 36206 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:54bdd9f9d4e4d3da521dd3ed65544baa a sbm:ClassRelation ;
+    void:triples 224147 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:5535a81ff8169a0d1f96cdc514a7f6e1 a sbm:ClassRelation ;
+    void:triples 34417 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:5c09586324d9d521f6e190a7ce8a045b a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:5c8e17db0a660d62fcaf4eae7a9c2ffd a void:Dataset ;
+    void:property schema:inChI ;
+    void:triples 227335 ;
+    sbm:classRelation :b2edcf30cfd98a30be7b18796114897c .
+
+:5d065fc08e7d720ec40226f13459ef7d a sbm:ClassRelation ;
+    void:triples 222590 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:5e6c58a85d4552d8e8d0031d0b5560e0 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:62ae61314fccc0889e4c027af9af3a12 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:6325beeafa55195f3a0c9dc99015d878 a sbm:ClassRelation ;
+    void:triples 34435 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:6485c44ff98d6ff843d9200fa8de6676 a void:Dataset ;
+    void:property <http://rs.tdwg.org/dwc/terms/class> ;
+    void:triples 34760 ;
+    sbm:classRelation :0e481cfbc1766f81aee4e8445132caf9,
+        :ed42df770e5811576c36c6e68769012d .
+
+:66c1c06ea8c4a7641766d72075b5ddd2 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/taxonDomain> ;
+    void:triples 36448 ;
+    sbm:classRelation :047d5caab28582d14bfb4b65fced5be1,
+        :956edbeb59aa5688af9d1ffe34f9b7ba .
+
+:6ca68a3dfeca11aa3080967970792a28 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 1 .
+
+:6d12f7e2993dea76c936703e7b5ae2ba a sbm:ClassRelation ;
+    void:triples 219720 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:6d853964f2bc0db40cb9291fb0c26130 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:6f98bb7b4b3d7ccc1fa100be0c9d64a6 a void:Dataset ;
+    void:property dcterms:issued ;
+    void:triples 92729 ;
+    sbm:classRelation :374375a0cae438590c0c0efc325ef51f,
+        :4c66e742c8da2ebeab8f373af8b87aaf,
+        :741159a63508759770649eca7435e946 .
+
+:708344aaff73bfaeeb6b3de68c140442 a sbm:ClassRelation ;
+    void:triples 234246 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:720787e55b7133e02e0f11a0a73686b6 a void:Dataset ;
+    void:property dcterms:publisher ;
+    void:triples 1 ;
+    sbm:classRelation :d52b4a9e20c16753b6495d32f653212f .
+
+:734d89713e574d282cb890daad8b1b7e a void:Dataset ;
+    void:property dcterms:references ;
+    void:triples 672413 ;
+    sbm:classRelation :34a3724a2193637df3c30998cea13191,
+        :91d96a018e59136c733c5e745e49ad8a .
+
+:741159a63508759770649eca7435e946 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:74c5cba55ceba06cef20623946ae0ecc a void:Dataset ;
+    void:property <http://rs.tdwg.org/dwc/terms/scientificName> ;
+    void:triples 37480 ;
+    sbm:classRelation :28b3cb3466997bf97f70d04766f9e38d,
+        :e44251dce8c5f1212bac8794065f285f .
+
+:756c5135ee1e54896003e391601809ea a sbm:ClassRelation ;
+    void:triples 227298 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:762f7d763ae1116e9f36b3f9841a2290 a sbm:ClassRelation ;
+    void:triples 17 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:771d5e3baee49064e30632aa1ea1306f a void:Dataset ;
+    void:property <http://purl.org/ontology/bibo/pmid> ;
+    void:triples 43077 ;
+    sbm:classRelation :239bcaadbc525ae6f809a57e73cbac73,
+        :4beee23a37275902456c0f7ffaacc6c9 .
+
+:77d26a8684e0fb9086e436bb6a1d71d5 a void:Dataset ;
+    void:property <http://rs.tdwg.org/dwc/terms/phylum> ;
+    void:triples 36024 ;
+    sbm:classRelation :beb1c0712575b8e676ac64c7da315dc7,
+        :e4e1a087ee3821371e5faf1b4e684403 .
+
+:78a2f06305d54ee30b5ac47b78b2683d a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/classyfireSuperclass> ;
+    void:triples 224149 ;
+    sbm:classRelation :50316a0331a6fc9566598146fb852ac0 .
+
+:7985ca7176adc843fa4567d93dd0464a a sbm:ClassRelation ;
+    void:triples 17 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:7cb6f4fd3af42b0082d887e4a0a130e5 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/stereocenterCount> ;
+    void:triples 227252 ;
+    sbm:classRelation :510b1f1102eedd991a46d283e01b4644 .
+
+:7dce915326635c7f6f436ec591bc4ab5 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:806086a69bdfa778d7c00187a7106c2b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:8428962c5b5ff8beebd13354b44fd8d1 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/taxonVarietas> ;
+    void:triples 253 ;
+    sbm:classRelation :000ea6f005c7b26075747cf4a6accbdc .
+
+:86690e7931883197b1e7524d0d007a7a a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:8cd7ecb6b840b500edd00ee3dfc7698d a sbm:ClassRelation ;
+    void:triples 226557 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:8ffb5055a2136f6bf9e6d28b2b01ed6b a sbm:ClassRelation ;
+    void:triples 672413 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/lotus/ontology/Occurrence> .
+
+:91d96a018e59136c733c5e745e49ad8a a sbm:ClassRelation ;
+    void:triples 672413 ;
+    sbm:objectClass dcterms:BibliographicResource ;
+    sbm:subjectClass <http://purl.jp/bio/lotus/ontology/Occurrence> .
+
+:9477987a36418c0a62e2705cd5520856 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:955c3acd91f9b64161db5ca7aa137409 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:956edbeb59aa5688af9d1ffe34f9b7ba a sbm:ClassRelation ;
+    void:triples 36448 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:99d69e77a0e40133e9da5982cc8ccdae a void:Dataset ;
+    void:property schema:smiles ;
+    void:triples 227339 ;
+    sbm:classRelation :463ad619d4fd2d2d1068614d91fc4c8d .
+
+:9aaca9507e5ac379755f3d5be76ab6ee a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:9c9b02d66b3084797cdd3074a583dea7 a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :e390e23973e7eb807dea37b033d3f51e .
+
+:a540af623facf3294ca39ee5b6fef652 a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 17 .
+
+:a5f53831514627062def271b73eca2d9 a void:Dataset ;
+    void:property <http://rs.tdwg.org/dwc/terms/kingdom> ;
+    void:triples 34417 ;
+    sbm:classRelation :5535a81ff8169a0d1f96cdc514a7f6e1,
+        :806086a69bdfa778d7c00187a7106c2b .
+
+:a8c59f3bf3f24bbf214529cbd1a48049 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1 ;
+    sbm:classRelation :178d4a08cf2343cb5fcbc94c59dd744e .
+
+:a8f1b5122a568b8434b99eedaa699f31 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/xlogp> ;
+    void:triples 226557 ;
+    sbm:classRelation :8cd7ecb6b840b500edd00ee3dfc7698d .
+
+:aa17e54b04394c1af9cf42c93f1f548f a sbm:ClassRelation ;
+    void:triples 227252 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:aa2f73f0b3e467778bfa200dad7e5892 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/smiles2D> ;
+    void:triples 227270 ;
+    sbm:classRelation :cf540b564ff6136cb08f6353335b6d3a .
+
+:ab48ccef8cb2aa0ee0c1abdc18008b42 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:ab89982ccdedbfd6270f56fafe0d96b7 a void:Dataset ;
+    void:property <http://rs.tdwg.org/dwc/terms/order> ;
+    void:triples 35678 ;
+    sbm:classRelation :2b4444c1471586dcf77b937456e984cb,
+        :62ae61314fccc0889e4c027af9af3a12 .
+
+:b2edcf30cfd98a30be7b18796114897c a sbm:ClassRelation ;
+    void:triples 227335 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:b47e3bfc5f5a9291c26c34d108ef3870 a void:Dataset ;
+    void:class <http://rs.tdwg.org/dwc/terms/Taxon> ;
+    void:entities 37486 .
+
+:b5445c458b82abeab8d4ba092fa8cf1e a void:Dataset ;
+    void:property <http://purl.org/pav/createdOn> ;
+    void:triples 1 ;
+    sbm:classRelation :19199cfa063cd56a5cf1c095ec3d0c02 .
+
+:b5fdcc6072f26e4053020d77a0b5b7e2 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/organism> ;
+    void:triples 672413 ;
+    sbm:classRelation :13314c401245a00529bf5a90aedcf938,
+        :c0a5b5f86f6a24d4737ae5b47d674fbb .
+
+:b9a9a6b36e602aadb463500c25d9eece a sbm:ClassRelation ;
+    void:triples 227253 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:be5dc6c4891b3cab8384e282b498c50f a void:Dataset ;
+    void:property <http://rs.tdwg.org/dwc/terms/family> ;
+    void:triples 35592 ;
+    sbm:classRelation :018b6dc46138c9b17e25336d20bee845,
+        :7dce915326635c7f6f436ec591bc4ab5 .
+
+:beb1c0712575b8e676ac64c7da315dc7 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:c0a5b5f86f6a24d4737ae5b47d674fbb a sbm:ClassRelation ;
+    void:triples 672413 ;
+    sbm:objectClass <http://rs.tdwg.org/dwc/terms/Taxon> ;
+    sbm:subjectClass <http://purl.jp/bio/lotus/ontology/Occurrence> .
+
+:cbabe8d8e4bf5d8b2f9786c14f334c10 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/npclassifierClass> ;
+    void:triples 224329 ;
+    sbm:classRelation :e0b7f83ac27728add563b6083661637c .
+
+:cc2bc06be2a3377527090f2a05bfd662 a sbm:ClassRelation ;
+    void:triples 220355 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:ce67640e0f1fbb3ca410d0cc4ab666d1 a void:Dataset ;
+    void:class dcterms:BibliographicResource ;
+    void:entities 91426 .
+
+:cf4da1e880cc828135d924d55a220957 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 19 ;
+    sbm:classRelation :1e68d7cad97a09b927d16fac0ff934ff,
+        :955c3acd91f9b64161db5ca7aa137409,
+        :e310984d488c447550b2541e4e90661d .
+
+:cf540b564ff6136cb08f6353335b6d3a a sbm:ClassRelation ;
+    void:triples 227270 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d52b4a9e20c16753b6495d32f653212f a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:d61f9e4f5805309d7e773b59514b36d2 a void:Dataset ;
+    void:class <http://purl.jp/bio/lotus/ontology/Occurrence> ;
+    void:entities 672413 .
+
+:d667b46e2bf2a44b80b601f549119192 a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 20 ;
+    sbm:classRelation :4edf4df61a0f0f29e2a63ec6c4c3d3e7,
+        :5c09586324d9d521f6e190a7ce8a045b,
+        :7985ca7176adc843fa4567d93dd0464a,
+        :ab48ccef8cb2aa0ee0c1abdc18008b42 .
+
+:da0fb1213761f48c02e11572986522f4 a sbm:ClassRelation ;
+    void:triples 214026 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:db7b4ccdc7b8bfa7bd4cb1b616ab0fd4 a sbm:ClassRelation ;
+    void:triples 224151 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:df505058de7eacbd92cfa5c1b7ac8dec a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 349020 ;
+    sbm:classRelation :17b2568319edb33efb0070eafcd2084d,
+        :494ea87bef9e9fd28d7166718cd5675f,
+        :6d853964f2bc0db40cb9291fb0c26130,
+        :762f7d763ae1116e9f36b3f9841a2290,
+        :9aaca9507e5ac379755f3d5be76ab6ee,
+        :cc2bc06be2a3377527090f2a05bfd662,
+        :e07d6f9d37dd3f00138faf4959c523fa .
+
+:e07d6f9d37dd3f00138faf4959c523fa a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:e0b7f83ac27728add563b6083661637c a sbm:ClassRelation ;
+    void:triples 224329 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:e310984d488c447550b2541e4e90661d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:e390e23973e7eb807dea37b033d3f51e a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:e44251dce8c5f1212bac8794065f285f a sbm:ClassRelation ;
+    void:triples 37480 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:e4e1a087ee3821371e5faf1b4e684403 a sbm:ClassRelation ;
+    void:triples 36024 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://rs.tdwg.org/dwc/terms/Taxon> .
+
+:e808b46da1228c4fb6464cc4b7ab15b5 a sbm:ClassRelation ;
+    void:triples 227345 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass schema:MolecularEntity .
+
+:ec0f3855dcacb5d4bdfc1e2b42c29280 a void:Dataset ;
+    void:property schema:iupacName ;
+    void:triples 219720 ;
+    sbm:classRelation :6d12f7e2993dea76c936703e7b5ae2ba .
+
+:ed42df770e5811576c36c6e68769012d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass dcterms:BibliographicResource .
+
+:f099e07fff5328597cb1289672a83b95 a void:Dataset ;
+    void:property <http://rs.tdwg.org/dwc/terms/genus> ;
+    void:triples 36206 ;
+    sbm:classRelation :11200fda4085c11bc646806fccf6d7fe,
+        :542184b51371993f2317189dee07e551 .
+
+:f1de6fecb376fb7bd2878c4329456521 a void:Dataset ;
+    void:class schema:MolecularEntity ;
+    void:entities 227256 .
+
+:f4f5f3a2f2c1fac0564f144b865cf83b a void:Dataset ;
+    void:property schema:inChIKey ;
+    void:triples 227345 ;
+    sbm:classRelation :e808b46da1228c4fb6464cc4b7ab15b5 .
+
+:f60e12ba7c1a13c0a8f80eda511637bb a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/structure> ;
+    void:triples 672413 ;
+    sbm:classRelation :1eabf4ff4be88e3002a1cf45c33950a9 .
+
+:fb017e466b79a42eff29c557e9babc6a a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 91167 ;
+    sbm:classRelation :3bd28d94efc8e4bbaa721510bf5402c6,
+        :4c34f2284be6073bdd983557fe49f9e2,
+        :5e6c58a85d4552d8e8d0031d0b5560e0 .
+
+:fc1d770600b9a4a22a97a21356ea9ca3 a void:Dataset ;
+    void:class void:Dataset ;
+    void:entities 1 .
+
+:fc9be4e752186db81fddef005b11c5b9 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/manuallyValidated> ;
+    void:triples 178 ;
+    sbm:classRelation :187ab93f0e18063caf6b6a53f35353fa .
+
+:fe7c6b773c28a619aafe22f7eb091287 a void:Dataset ;
+    void:property <http://purl.jp/bio/lotus/ontology/exactMass> ;
+    void:triples 227253 ;
+    sbm:classRelation :b9a9a6b36e602aadb463500c25d9eece .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :cfa3965875b15f8dbc41fc689ca25182 .
+
+:sparql-default-graph a sd:Graph .
+
+:cfa3965875b15f8dbc41fc689ca25182 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :2e6d26195c925f7fd3a3f6d63b49dc04,
+        :519c72ea7c7d1bb97048d8feab5dbd6e,
+        :6ca68a3dfeca11aa3080967970792a28,
+        :a540af623facf3294ca39ee5b6fef652,
+        :b47e3bfc5f5a9291c26c34d108ef3870,
+        :ce67640e0f1fbb3ca410d0cc4ab666d1,
+        :d61f9e4f5805309d7e773b59514b36d2,
+        :f1de6fecb376fb7bd2878c4329456521,
+        :fc1d770600b9a4a22a97a21356ea9ca3 ;
+    void:classes 9 ;
+    void:distinctObjects 2294285 ;
+    void:distinctSubjects 1028599 ;
+    void:properties 46 ;
+    void:propertyPartition :018cbd694d4e62cf173827046ab00ebd,
+        :0aea31f7307c3d1c89ff22388a2be421,
+        :0d33cc87e2615c2a34dd2f819664d65a,
+        :11edd811e2bd15cce4c4d8503e4cd79d,
+        :12500ad1db3abe2bc8510f73cd4fc3ae,
+        :1ae666b9100227e0b8206a9736d02f42,
+        :1cd3b080b3cc7788b210a3a2bae4238f,
+        :239926b326785241077ccda0ec64a630,
+        :26474853992d4ddb7f4b3ff3152c0d50,
+        :3d722ea092a79b5a21943a9d73f38307,
+        :431dfb1c236ff87eacfc4bb2eec1eab4,
+        :456d86c7d660a0cdab206976e01b96ba,
+        :4b4a45e0724b4cc35643e3e4f0eb3a92,
+        :5c8e17db0a660d62fcaf4eae7a9c2ffd,
+        :6485c44ff98d6ff843d9200fa8de6676,
+        :66c1c06ea8c4a7641766d72075b5ddd2,
+        :6f98bb7b4b3d7ccc1fa100be0c9d64a6,
+        :720787e55b7133e02e0f11a0a73686b6,
+        :734d89713e574d282cb890daad8b1b7e,
+        :74c5cba55ceba06cef20623946ae0ecc,
+        :771d5e3baee49064e30632aa1ea1306f,
+        :77d26a8684e0fb9086e436bb6a1d71d5,
+        :78a2f06305d54ee30b5ac47b78b2683d,
+        :7cb6f4fd3af42b0082d887e4a0a130e5,
+        :8428962c5b5ff8beebd13354b44fd8d1,
+        :99d69e77a0e40133e9da5982cc8ccdae,
+        :9c9b02d66b3084797cdd3074a583dea7,
+        :a5f53831514627062def271b73eca2d9,
+        :a8c59f3bf3f24bbf214529cbd1a48049,
+        :a8f1b5122a568b8434b99eedaa699f31,
+        :aa2f73f0b3e467778bfa200dad7e5892,
+        :ab89982ccdedbfd6270f56fafe0d96b7,
+        :b5445c458b82abeab8d4ba092fa8cf1e,
+        :b5fdcc6072f26e4053020d77a0b5b7e2,
+        :be5dc6c4891b3cab8384e282b498c50f,
+        :cbabe8d8e4bf5d8b2f9786c14f334c10,
+        :cf4da1e880cc828135d924d55a220957,
+        :d667b46e2bf2a44b80b601f549119192,
+        :df505058de7eacbd92cfa5c1b7ac8dec,
+        :ec0f3855dcacb5d4bdfc1e2b42c29280,
+        :f099e07fff5328597cb1289672a83b95,
+        :f4f5f3a2f2c1fac0564f144b865cf83b,
+        :f60e12ba7c1a13c0a8f80eda511637bb,
+        :fb017e466b79a42eff29c557e9babc6a,
+        :fc9be4e752186db81fddef005b11c5b9,
+        :fe7c6b773c28a619aafe22f7eb091287 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 8628438 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :cfa3965875b15f8dbc41fc689ca25182 ;
+    sd:name <http://rdfportal.org/dataset/lotus> .
+

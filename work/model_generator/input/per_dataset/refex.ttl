@@ -1,0 +1,598 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:028dbc5a42578198341a4075898da31d a void:Dataset ;
+    void:property <http://purl.jp/bio/01/refexo#refexAlphabeticalUniqOrder> ;
+    void:triples 842 ;
+    sbm:classRelation :eec7b36f27536352764e2cb17d02faea .
+
+:0c7254f87a09a00a05d4cae631636ea9 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:Restriction .
+
+:0d146ae6892bbd46330b99ec966f7c48 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 126 ;
+    sbm:classRelation :33a3da4393d016e22abeb604eac7bbd0,
+        :56b47fc399f0099aca4dab3e38022997,
+        :84022a996420d6a18f1af2e4962cc2cb,
+        :92595e2788b5326117cf23d6032fdb0a,
+        :a80d0f9323ba93a913d0926b3451fe82,
+        :e6e57dd6d557091fd9702ca402d5a0e3 .
+
+:10dc9cd0136dc462d1380b16dcae3909 a sbm:ClassRelation ;
+    void:triples 40 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification40> .
+
+:1c5e40453540087b7b292a60f48b4e0a a sbm:ClassRelation ;
+    void:triples 6 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:1d96a0d6e08ef166914deeb557750b2e a sbm:ClassRelation ;
+    void:triples 40 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification40> .
+
+:21576e9dc01826e8ca6561ff5f0d01b5 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:21c2680b5e8f11e8d6a72fbe58217cec a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:23ac0ee866883ae1a525a57c67245a15 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:29858a8a7fd6840bcb075c5413ab4597 a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 6 ;
+    sbm:classRelation :33b26d21bece67e0a8f0abe6767c6d97 .
+
+:2b1ae10595ad5cf81e5743ac0058a9ce a void:Dataset ;
+    void:property <http://purl.jp/bio/01/refexo#expValue> ;
+    void:triples 15396788 ;
+    sbm:classRelation :37f2842050201c30afd07532055172fe .
+
+:2ca3f1bf3ca972dec8fe2ba2b5eafb57 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass owl:Ontology .
+
+:2d98e9a22652ddaa562515cb5510e3ed a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:2f639bc8c5b627fed70374619cd384d2 a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 5 ;
+    sbm:classRelation :7b31cec80733ee5f9f38b6975808fc32,
+        :ef897c9e5ffbf54a38034fe96db4e1f1 .
+
+:31812cbd770afb9c5ced5a66f9908a4c a void:Dataset ;
+    void:class <http://purl.jp/bio/01/refexo#RefExSample> ;
+    void:entities 105 .
+
+:33a3da4393d016e22abeb604eac7bbd0 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:33b26d21bece67e0a8f0abe6767c6d97 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:36f781c5cc339f17b6e145448c8f8326 a sbm:ClassRelation ;
+    void:triples 842 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:37f2842050201c30afd07532055172fe a sbm:ClassRelation ;
+    void:triples 15396788 ;
+    sbm:objectDatatype <http://purl.jp/bio/01/refexo#TPM> ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExEntry> .
+
+:3aa0a3482777cb7c68e4a3450b69e10c a sbm:ClassRelation ;
+    void:triples 842 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:3c1f5b47fde7560a47b56b1808f827cb a sbm:ClassRelation ;
+    void:triples 4430821 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExEntry> .
+
+:3de7ad1dfc422bb24f83cc0e6906af93 a void:Dataset ;
+    void:property owl:onProperty ;
+    void:triples 3 ;
+    sbm:classRelation :0c7254f87a09a00a05d4cae631636ea9,
+        :a8525aeb74622b79b8fbfdf9e18c5759 .
+
+:3e79f793ac99c3b1905bfaab85b187e1 a void:Dataset ;
+    void:class owl:Restriction ;
+    void:entities 3 .
+
+:3eb87119f0146afc1d2b231547b0f519 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 3 ;
+    sbm:classRelation :ac54242bbe5a5c652e42a20f6ad13abb,
+        :b8eab43665b254409eea3016a11bf905 .
+
+:505e9e4b7b8bfd1a0c2896ac14269ada a void:Dataset ;
+    void:class <http://purl.jp/bio/01/refexo#AnatomicalClassification10> ;
+    void:entities 10 .
+
+:519b5ca63c4a8c57aed5896d25201056 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 16 ;
+    sbm:classRelation :21c2680b5e8f11e8d6a72fbe58217cec,
+        :2d98e9a22652ddaa562515cb5510e3ed .
+
+:54a10f925e2a9d1f57c07cd5ce88ba32 a sbm:ClassRelation ;
+    void:triples 210 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:550b0ed6b6ea227310bf3dd69c469c3c a sbm:ClassRelation ;
+    void:triples 40 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification40> .
+
+:56b47fc399f0099aca4dab3e38022997 a sbm:ClassRelation ;
+    void:triples 80 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification40> .
+
+:57ff791de1686c4825ec45bcfb802339 a void:Dataset ;
+    void:class <http://purl.jp/bio/01/refexo#RefExEntry> ;
+    void:entities 4430821 .
+
+:5c60345df177db8ce14390087f43b220 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/refexo#age> ;
+    void:triples 446 ;
+    sbm:classRelation :6331cd51397b40f62776901642b5c332,
+        :b13a0f77fda4358f3e460150d44f4ed3,
+        :bc72f949964230f3558987012bb3301f .
+
+:5cb96b278e3667e23bc4c7d52f3bde70 a void:Dataset ;
+    void:property dc:creator ;
+    void:triples 1 ;
+    sbm:classRelation :fb1f12f644e6d88b9249f366112e838d .
+
+:5e9675a8207510a7517e9f6e47c8ce84 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:nonNegativeInteger ;
+    sbm:subjectClass owl:Restriction .
+
+:6124c33a49cf39288bd675348958da4d a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 79 ;
+    sbm:classRelation :1d96a0d6e08ef166914deeb557750b2e,
+        :fcdef0b50710449c89a4306a03fdff09 .
+
+:6331cd51397b40f62776901642b5c332 a sbm:ClassRelation ;
+    void:triples 7 ;
+    sbm:objectDatatype <http://purl.obolibrary.org/obo/UO_0000035> ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:6811e7c076c3ac89bb048aaecaae5e69 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification10> .
+
+:6e3c0f1f64373641b42f08dd99f89e1a a sbm:ClassRelation ;
+    void:triples 842 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:706e12f4dd1bae01a1d8978497485acd a void:Dataset ;
+    void:property <http://purl.jp/bio/01/refexo#refexRefinedDescription> ;
+    void:triples 842 ;
+    sbm:classRelation :9fda9b00a1118f1b9b2f8d1e2c541cf0 .
+
+:72b87d0f57c3e42b6199c7f6f3653c30 a sbm:ClassRelation ;
+    void:triples 264 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:76a378f64e9e1ea09d0e02dc3992d1ec a sbm:ClassRelation ;
+    void:triples 105 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_001050> .
+
+:7b31cec80733ee5f9f38b6975808fc32 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:84022a996420d6a18f1af2e4962cc2cb a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:87b6c3ff52dbe2d396cbcce0af076688 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Restriction .
+
+:887708aa3fc8b01da8831780fdbbd0a6 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 50 ;
+    sbm:classRelation :6811e7c076c3ac89bb048aaecaae5e69,
+        :a79bb759fc76746d4af0f4f93a6dd966 .
+
+:92595e2788b5326117cf23d6032fdb0a a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:98947d0ca9d289fffa53ac6d5426881c a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:9d5c3f80b8b52620b17be6957c785aec a void:Dataset ;
+    void:property <http://purl.jp/bio/01/refexo#refexSampleCategory> ;
+    void:triples 842 ;
+    sbm:classRelation :6e3c0f1f64373641b42f08dd99f89e1a .
+
+:9e0abfd46cb4abb0fdd64ab460e3ddff a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 13 .
+
+:9e2d1a2d33fdaa67c5b93b9ce09b0758 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 4430926 ;
+    sbm:classRelation :3c1f5b47fde7560a47b56b1808f827cb,
+        :76a378f64e9e1ea09d0e02dc3992d1ec,
+        :aa61f53d5de56470d4d773736b595234 .
+
+:9fda9b00a1118f1b9b2f8d1e2c541cf0 a sbm:ClassRelation ;
+    void:triples 842 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:a26ac1028b5c9f71686758de20914164 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:a30027f8fbd4e56ccb0da67ca10a2d88 a sbm:ClassRelation ;
+    void:triples 4430821 ;
+    sbm:objectClass <http://semanticscience.org/resource/SIO_001050> ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExEntry> .
+
+:a53eb5578687b1b99b638044d3bfc607 a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :23ac0ee866883ae1a525a57c67245a15 .
+
+:a79bb759fc76746d4af0f4f93a6dd966 a sbm:ClassRelation ;
+    void:triples 40 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification40> .
+
+:a80d0f9323ba93a913d0926b3451fe82 a sbm:ClassRelation ;
+    void:triples 7 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:a8525aeb74622b79b8fbfdf9e18c5759 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:DatatypeProperty ;
+    sbm:subjectClass owl:Restriction .
+
+:aa61f53d5de56470d4d773736b595234 a sbm:ClassRelation ;
+    void:triples 105 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:ab0e7c9eae563cbdd771f496e3499e31 a void:Dataset ;
+    void:property owl:allValuesFrom ;
+    void:triples 1 ;
+    sbm:classRelation :87b6c3ff52dbe2d396cbcce0af076688 .
+
+:ac54242bbe5a5c652e42a20f6ad13abb a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:add204333c78893a4e41f4bae37714c8 a void:Dataset ;
+    void:class <http://purl.jp/bio/01/refexo#RefExEntry> ;
+    void:entities 15396788 .
+
+:ae917b8edf727c273eee9737bca62e89 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/refexo#refexSample> ;
+    void:triples 4430821 ;
+    sbm:classRelation :a30027f8fbd4e56ccb0da67ca10a2d88,
+        :d2dad1c43455a5de40e6f1d6ff1ac2b2 .
+
+:b13a0f77fda4358f3e460150d44f4ed3 a sbm:ClassRelation ;
+    void:triples 438 ;
+    sbm:objectDatatype <http://purl.obolibrary.org/obo/UO_0000036> ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:b371bb2be0442251e6870a1abe7dc1f5 a void:Dataset ;
+    void:property dcterms:date ;
+    void:triples 1 ;
+    sbm:classRelation :2ca3f1bf3ca972dec8fe2ba2b5eafb57 .
+
+:b6f4aea14ae7aee3f01a6c88becce6a6 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/refexo#developmentalStage> ;
+    void:triples 264 ;
+    sbm:classRelation :72b87d0f57c3e42b6199c7f6f3653c30 .
+
+:b8eab43665b254409eea3016a11bf905 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:bc72f949964230f3558987012bb3301f a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype <http://purl.obolibrary.org/obo/UO_0000034> ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:c250861570cf84a51473e6073c0747c9 a void:Dataset ;
+    void:class <http://purl.jp/bio/01/refexo#AnatomicalClassification40> ;
+    void:entities 40 .
+
+:c3c305037ad92c57be566749ede63a93 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:c7779d5d347e688c1b6c6adf6ddf617c a void:Dataset ;
+    void:property skos:definition ;
+    void:triples 52 ;
+    sbm:classRelation :550b0ed6b6ea227310bf3dd69c469c3c,
+        :a26ac1028b5c9f71686758de20914164,
+        :f6ff68a709a296acbd9e3cda14cc09d6 .
+
+:c8e2d3bb7bacc1936df62edcbd1e8b26 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 15397630 ;
+    sbm:classRelation :3aa0a3482777cb7c68e4a3450b69e10c,
+        :efbb4882f952ef2f6b9f6d7ca433ccf2 .
+
+:c950266f15a016dd5b15ff7fb413312a a void:Dataset ;
+    void:class <http://purl.jp/bio/01/refexo#RefExSample> ;
+    void:entities 842 .
+
+:cd573303f15757c26913e6e053f0a802 a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 5 .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d2dad1c43455a5de40e6f1d6ff1ac2b2 a sbm:ClassRelation ;
+    void:triples 4430821 ;
+    sbm:objectClass <http://purl.jp/bio/01/refexo#RefExSample> ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExEntry> .
+
+:d493e5e0afcc00e37ce3ee42b737dac1 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:d50f638e8f5fee078733a48aad07256f a void:Dataset ;
+    void:property rdfs:comments ;
+    void:triples 210 ;
+    sbm:classRelation :54a10f925e2a9d1f57c07cd5ce88ba32,
+        :f5fd3e01d85bba3981c7800e111c6ef6 .
+
+:d778391f040646c7a89295d3a420a297 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/refexo#originalDescription> ;
+    void:triples 842 ;
+    sbm:classRelation :36f781c5cc339f17b6e145448c8f8326 .
+
+:de49844da8a397111ce1d60b4f153369 a void:Dataset ;
+    void:property dcterms:references ;
+    void:triples 1 ;
+    sbm:classRelation :c3c305037ad92c57be566749ede63a93 .
+
+:df934bf4fed80f00d972045ca600d0b4 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 7 .
+
+:e37639cff4d763db3554fecb6e83dc2e a void:Dataset ;
+    void:property skos:prefLabel ;
+    void:triples 73 ;
+    sbm:classRelation :10dc9cd0136dc462d1380b16dcae3909,
+        :1c5e40453540087b7b292a60f48b4e0a,
+        :98947d0ca9d289fffa53ac6d5426881c,
+        :d493e5e0afcc00e37ce3ee42b737dac1,
+        :fe3112996fdfaa3f8a2e38611bf9dc49 .
+
+:e3be4382b11fb04a50d3a25ee8724156 a void:Dataset ;
+    void:class <http://semanticscience.org/resource/SIO_001050> ;
+    void:entities 105 .
+
+:e623eedb26ba085a4f36c45bdf437b5c a void:Dataset ;
+    void:property <http://purl.jp/bio/01/refexo#refexSample> ;
+    void:triples 15396788 ;
+    sbm:classRelation :fc54aa181353852ab8d34b3dc23c6239 .
+
+:e6e57dd6d557091fd9702ca402d5a0e3 a sbm:ClassRelation ;
+    void:triples 20 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification10> .
+
+:eb97cd7c54ff9b65c90dd36e14854bc2 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:eec7b36f27536352764e2cb17d02faea a sbm:ClassRelation ;
+    void:triples 842 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExSample> .
+
+:ef897c9e5ffbf54a38034fe96db4e1f1 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Restriction ;
+    sbm:subjectClass owl:Class .
+
+:efbb4882f952ef2f6b9f6d7ca433ccf2 a sbm:ClassRelation ;
+    void:triples 15396788 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExEntry> .
+
+:f5fd3e01d85bba3981c7800e111c6ef6 a sbm:ClassRelation ;
+    void:triples 210 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_001050> .
+
+:f6ff68a709a296acbd9e3cda14cc09d6 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification10> .
+
+:f75a0b33a4c7c21971ddb3c10e2c5690 a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 1 ;
+    sbm:classRelation :eb97cd7c54ff9b65c90dd36e14854bc2 .
+
+:fb0100689728511a4fafa2acf5c0e614 a void:Dataset ;
+    void:property owl:cardinality ;
+    void:triples 2 ;
+    sbm:classRelation :5e9675a8207510a7517e9f6e47c8ce84 .
+
+:fb1f12f644e6d88b9249f366112e838d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:fc54aa181353852ab8d34b3dc23c6239 a sbm:ClassRelation ;
+    void:triples 15396788 ;
+    sbm:objectClass <http://purl.jp/bio/01/refexo#RefExSample> ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#RefExEntry> .
+
+:fcdef0b50710449c89a4306a03fdff09 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification10> .
+
+:fe3112996fdfaa3f8a2e38611bf9dc49 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/refexo#AnatomicalClassification10> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :01dd220f8b0acc06cf76106b18daaa21,
+        :cba9bc69182f54f59d7a6042abe069c2,
+        :d1566cb9c23b0843d72a8c26b577987c .
+
+:sparql-default-graph a sd:Graph .
+
+:01dd220f8b0acc06cf76106b18daaa21 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :31812cbd770afb9c5ced5a66f9908a4c,
+        :57ff791de1686c4825ec45bcfb802339,
+        :e3be4382b11fb04a50d3a25ee8724156 ;
+    void:classes 3 ;
+    void:distinctObjects 8972513 ;
+    void:distinctSubjects 8861747 ;
+    void:properties 3 ;
+    void:propertyPartition :9e2d1a2d33fdaa67c5b93b9ce09b0758,
+        :ae917b8edf727c273eee9737bca62e89,
+        :d50f638e8f5fee078733a48aad07256f ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 31017746 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :01dd220f8b0acc06cf76106b18daaa21 ;
+    sd:name <http://refex.dbcls.jp/rdf/genechip> .
+
+:cba9bc69182f54f59d7a6042abe069c2 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :21576e9dc01826e8ca6561ff5f0d01b5,
+        :3e79f793ac99c3b1905bfaab85b187e1,
+        :505e9e4b7b8bfd1a0c2896ac14269ada,
+        :9e0abfd46cb4abb0fdd64ab460e3ddff,
+        :c250861570cf84a51473e6073c0747c9,
+        :cd573303f15757c26913e6e053f0a802,
+        :df934bf4fed80f00d972045ca600d0b4 ;
+    void:classes 7 ;
+    void:distinctObjects 227 ;
+    void:distinctSubjects 79 ;
+    void:properties 17 ;
+    void:propertyPartition :0d146ae6892bbd46330b99ec966f7c48,
+        :29858a8a7fd6840bcb075c5413ab4597,
+        :2f639bc8c5b627fed70374619cd384d2,
+        :3de7ad1dfc422bb24f83cc0e6906af93,
+        :3eb87119f0146afc1d2b231547b0f519,
+        :519b5ca63c4a8c57aed5896d25201056,
+        :5cb96b278e3667e23bc4c7d52f3bde70,
+        :6124c33a49cf39288bd675348958da4d,
+        :887708aa3fc8b01da8831780fdbbd0a6,
+        :a53eb5578687b1b99b638044d3bfc607,
+        :ab0e7c9eae563cbdd771f496e3499e31,
+        :b371bb2be0442251e6870a1abe7dc1f5,
+        :c7779d5d347e688c1b6c6adf6ddf617c,
+        :de49844da8a397111ce1d60b4f153369,
+        :e37639cff4d763db3554fecb6e83dc2e,
+        :f75a0b33a4c7c21971ddb3c10e2c5690,
+        :fb0100689728511a4fafa2acf5c0e614 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 450 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :cba9bc69182f54f59d7a6042abe069c2 ;
+    sd:name <http://purl.jp/bio/01/refexo> .
+
+:d1566cb9c23b0843d72a8c26b577987c a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :add204333c78893a4e41f4bae37714c8,
+        :c950266f15a016dd5b15ff7fb413312a ;
+    void:classes 2 ;
+    void:distinctObjects 18466347 ;
+    void:distinctSubjects 15398910 ;
+    void:properties 9 ;
+    void:propertyPartition :028dbc5a42578198341a4075898da31d,
+        :2b1ae10595ad5cf81e5743ac0058a9ce,
+        :5c60345df177db8ce14390087f43b220,
+        :706e12f4dd1bae01a1d8978497485acd,
+        :9d5c3f80b8b52620b17be6957c785aec,
+        :b6f4aea14ae7aee3f01a6c88becce6a6,
+        :c8e2d3bb7bacc1936df62edcbd1e8b26,
+        :d778391f040646c7a89295d3a420a297,
+        :e623eedb26ba085a4f36c45bdf437b5c ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 92429308 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :d1566cb9c23b0843d72a8c26b577987c ;
+    sd:name <http://refex.dbcls.jp/rdf/fantom5> .
+

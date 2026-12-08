@@ -1,0 +1,167 @@
+- BioFormat:
+  - a: ns1:BioFormat
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - bio_format_rdfs_sub_class_of: Class
+  - rdfs:label:
+    - bio_format_rdfs_label: string # xsd:string
+- XYZTImageCollection:
+  - a: ns1:XYZTImageCollection
+  - ns1:pixelsSizeZOfMember:
+    - xyzt_image_collection_ns1_pixels_size_z_of_member: PixelsQuantity
+  - dcterms:references:
+    - xyzt_image_collection_dcterms_references: rdfs:Resource
+  - dcterms:contributor:
+    - xyzt_image_collection_dcterms_contributor: Depositor
+  - ns1:hasBioFormat:
+    - xyzt_image_collection_ns1_has_bio_format:
+      - BioFormat
+      - Class
+  - ns1:partOfCellularComponent:
+    - xyzt_image_collection_ns1_part_of_cellular_component: Class
+  - dcterms:license:
+    - xyzt_image_collection_dcterms_license: rdfs:Resource
+  - ns1:pixelsSizeTOfMember:
+    - xyzt_image_collection_ns1_pixels_size_t_of_member: TimeslicesQuantity
+  - ns1:pixelsSizeXOfMember:
+    - xyzt_image_collection_ns1_pixels_size_x_of_member: PixelsQuantity
+  - ns1:inBiologicalProcess:
+    - xyzt_image_collection_ns1_in_biological_process: Class
+  - a: owl:Class
+  - ns1:correspondingAuthor:
+    - xyzt_image_collection_ns1_corresponding_author: Depositor
+  - obo:RO_0002162:
+    - xyzt_image_collection_obo_ro_0002162: Class
+  - ns1:pixelsSizeYOfMember:
+    - xyzt_image_collection_ns1_pixels_size_y_of_member: PixelsQuantity
+  - dcterms:identifier:
+    - xyzt_image_collection_dcterms_identifier: string # xsd:string
+  - ns1:pixelsType:
+    - xyzt_image_collection_ns1_pixels_type: string # xsd:string
+  - dcterms:description:
+    - xyzt_image_collection_dcterms_description: string # xsd:string
+  - rdfs:label:
+    - xyzt_image_collection_rdfs_label: string # xsd:string
+  - dcterms:hasFormat:
+    - xyzt_image_collection_dcterms_has_format: string # xsd:string
+- QuantitativeData:
+  - a: ns1:QuantitativeData
+  - a: owl:Class
+  - dcterms:license:
+    - quantitative_data_dcterms_license: rdfs:Resource
+  - dcterms:source:
+    - quantitative_data_dcterms_source: rdfs:Resource
+  - dcterms:references:
+    - quantitative_data_dcterms_references: rdfs:Resource
+  - ns1:correspondingAuthor:
+    - quantitative_data_ns1_corresponding_author: Depositor
+  - ns1:inBiologicalProcess:
+    - quantitative_data_ns1_in_biological_process: Class
+  - dcterms:contributor:
+    - quantitative_data_dcterms_contributor: Depositor
+  - ns1:partOfCellularComponent:
+    - quantitative_data_ns1_part_of_cellular_component: Class
+  - obo:RO_0002162:
+    - quantitative_data_obo_ro_0002162: Class
+  - dcterms:description:
+    - quantitative_data_dcterms_description: string # xsd:string
+  - ns1:basedOn:
+    - quantitative_data_ns1_based_on: string # xsd:string
+  - ns1:localID:
+    - quantitative_data_ns1_local_id: string # xsd:string
+  - dcterms:identifier:
+    - quantitative_data_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - quantitative_data_rdfs_label: string # xsd:string
+  - dcterms:created:
+    - quantitative_data_dcterms_created: 2000-01-01 # xsd:date
+- PixelsQuantity:
+  - a: ns1:PixelsQuantity
+  - ns2:SIO_000221:
+    - pixels_quantity_ns2_sio_000221:
+      - PixelUnit
+      - Class
+  - a: owl:Class
+  - ns1:lengthPerPixel:
+    - pixels_quantity_ns1_length_per_pixel: LengthQuantity
+  - ns2:SIO_000300:
+    - pixels_quantity_ns2_sio_000300: 12345  # xsd:integer
+- PixelUnit:
+  - a: ns1:PixelUnit
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - pixel_unit_rdfs_sub_class_of: Class
+  - rdfs:description:
+    - pixel_unit_rdfs_description: string # xsd:string
+  - rdfs:label:
+    - pixel_unit_rdfs_label: string # xsd:string
+- TimeintervalQuantity:
+  - a: ns1:TimeintervalQuantity
+  - a: owl:Class
+  - ns2:SIO_000221:
+    - timeinterval_quantity_ns2_sio_000221: obo:UO_0000003
+  - ns2:SIO_000300:
+    - timeinterval_quantity_ns2_sio_000300:
+      - 12345  # xsd:integer
+      - 123.45  # xsd:decimal
+- TimeslicesQuantity:
+  - a: ns1:TimeslicesQuantity
+  - ns1:intervalPerSlice:
+    - timeslices_quantity_ns1_interval_per_slice: TimeintervalQuantity
+  - a: owl:Class
+  - ns2:SIO_000300:
+    - timeslices_quantity_ns2_sio_000300: 12345  # xsd:integer
+- Class:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of: Class
+  - a: owl:Class
+  - rdfs:description:
+    - class_rdfs_description: string # xsd:string
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+- LengthQuantity:
+  - a: ns1:LengthQuantity
+  - a: owl:Class
+  - ns2:SIO_000221:
+    - length_quantity_ns2_sio_000221: obo:UO_0000001
+  - ns2:SIO_000300:
+    - length_quantity_ns2_sio_000300:
+      - 123.45  # xsd:decimal
+      - 12345  # xsd:integer
+- Ontology:
+  - a: owl:Ontology
+  - rdfs:label:
+    - ontology_rdfs_label: string # xsd:string
+  - owl:versionInfo:
+    - ontology_owl_version_info: string # xsd:string
+  - owl:versionInfo:
+    - ontology_owl_version_info: string # xsd:string
+  - rdfs:label:
+    - ontology_rdfs_label: string # xsd:string
+- Property:
+  - a: rdfs:Property
+  - rdfs:label:
+    - property_rdfs_label: string # xsd:string
+- Db:
+  - a: ns3:db
+  - rdfs:label:
+    - db_rdfs_label: string # xsd:string
+  - dc:description:
+    - db_dc_description: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+- Depositor:
+  - a: ns1:Depositor
+  - ns4:organization-name:
+    - depositor_ns4_organization_name: string # xsd:string
+  - dcterms:identifier:
+    - depositor_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - depositor_rdfs_label: string # xsd:string
+  - ns4:given-name:
+    - depositor_ns4_given_name: string # xsd:string
+  - ns4:family-name:
+    - depositor_ns4_family_name: string # xsd:string

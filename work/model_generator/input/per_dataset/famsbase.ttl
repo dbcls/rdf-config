@@ -1,0 +1,520 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0176c363cfef40c626ccf07fc383961e a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <http://edamontology.org/data_0863> .
+
+:0240afa9af4eb70ea0e1380cb388df1f a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectClass <http://edamontology.org/data_1460> ;
+    sbm:subjectClass <http://purl.jp/bio/01/famsbase/ontology/Protein3DModel> .
+
+:0702ea1fc1067ef99748231ba9951082 a void:Dataset ;
+    void:property skos:prefLabel ;
+    void:triples 11 ;
+    sbm:classRelation :0f96ab08c4dc99459a919a6f0e2bc0bd,
+        :31231c4d4f101a0fdc21921c43c5c32b,
+        :7230bc2f5ce53a2a4c37538d83366efb,
+        :74a2dc326b4c9ede338051b0f01740ba,
+        :8019aac1f9d8900ffbea3da3e7471c2a .
+
+:07cbcdd392f210c7a9a3a66872e30f10 a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 573 ;
+    sbm:classRelation :eb025dd2834633a4d83eee61e43d309a .
+
+:0899f7fb92cf48395a623612373e34c9 a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 2 .
+
+:09fc221f5b1bdb6eb74c935dbf080cd4 a void:Dataset ;
+    void:class <http://purl.jp/bio/01/famsbase/ontology/TemplateType> ;
+    void:entities 2 .
+
+:0edfd6f1d4fff8fae9cedcf33b0d91a1 a void:Dataset ;
+    void:class <http://edamontology.org/data_1460> ;
+    void:entities 486617 .
+
+:0f0f4732168cbaa0f3801821fa5e6c55 a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://edamontology.org/data_0863> .
+
+:0f96ab08c4dc99459a919a6f0e2bc0bd a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:12efee956bd72f429c2fd0ddb60d258d a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#Region> ;
+    void:entities 973176 .
+
+:130b92c21d9e9000d16a5bdb380d823c a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:13b7b7980213cd6a5df28fdc76f5b8fc a sbm:ClassRelation ;
+    void:triples 1946352 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:15783d56d400fdf638037866c8f56f05 a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://identifiers.org/pdb/> .
+
+:16669fb2890db0f248959b0e22f5ce50 a sbm:ClassRelation ;
+    void:triples 973176 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Position> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:18e65c3ba6d501c4a6eed92a49f0079c a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectClass <http://edamontology.org/data_1460> ;
+    sbm:subjectClass <http://edamontology.org/operation_0477> .
+
+:1f889e6f928c349efbdba7340d722b4d a void:Dataset ;
+    void:property <http://edamontology.org/hasInput> ;
+    void:triples 1946352 ;
+    sbm:classRelation :18e65c3ba6d501c4a6eed92a49f0079c,
+        :8911e4466789af8433540d90ab442280,
+        :d8fb2ab1bba56fd4f49bde8ad9abcef5,
+        :e42b0d29e50ecbf392c679fa52597942 .
+
+:27dee94c0c9ae7d25368b3c89767a046 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/famsbase/ontology/hasRegion> ;
+    void:triples 973176 ;
+    sbm:classRelation :60027e11cdee08aac76db46a2174540e .
+
+:2c39877276e7545737e4dead87cb0aa6 a void:Dataset ;
+    void:property skos:definition ;
+    void:triples 1 ;
+    sbm:classRelation :8a8af68b9453b2058529c624c5cc9e96 .
+
+:2d5da962e4eab4edb033428e872a2506 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:2e768e56144fd2f0612fdf033b63d832 a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectClass <http://identifiers.org/pdb/> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Position> .
+
+:31231c4d4f101a0fdc21921c43c5c32b a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/famsbase/ontology/TemplateType> .
+
+:33eb8dd72b9591ff2e0cadd2c4947e9f a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 1328293 ;
+    sbm:classRelation :2e768e56144fd2f0612fdf033b63d832,
+        :7665f96b33dccbdbf4c25ead80c76d62,
+        :8e6881c7a18f58c858026ba1f573d019,
+        :f9771b30a0c6ccc4fd67db4612ac0fef .
+
+:34fb4536f765c71f080c89517ce8f748 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/famsbase/ontology/chain> ;
+    void:triples 29 ;
+    sbm:classRelation :f7bc5403b37f80668a193200e9b4dea5 .
+
+:35e53e41bc37b11331f40f4bc67a0227 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:41a3736fd94f3bf77cb4cd5a4949b965 a void:Dataset ;
+    void:class <http://purl.jp/bio/01/famsbase/ontology/Protein3DModel> ;
+    void:entities 486588 .
+
+:4b3cecd44bb129ce5bbedea6b51885f4 a sbm:ClassRelation ;
+    void:triples 1946352 ;
+    sbm:objectDatatype xsd:int ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Position> .
+
+:4ee434c7f058ed547048c73839338d9c a void:Dataset ;
+    void:class <http://edamontology.org/operation_0477> ;
+    void:entities 486588 .
+
+:576352aa00a9505535b1897ee31ec0d1 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#position> ;
+    void:triples 1946352 ;
+    sbm:classRelation :13b7b7980213cd6a5df28fdc76f5b8fc,
+        :4b3cecd44bb129ce5bbedea6b51885f4 .
+
+:5c7dcf90e99a647c93da7388f6b39ba5 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:5d61ebac975b62ee7257335f2a741fb7 a sbm:ClassRelation ;
+    void:triples 973176 ;
+    sbm:objectClass <http://edamontology.org/data_1460> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Position> .
+
+:60027e11cdee08aac76db46a2174540e a sbm:ClassRelation ;
+    void:triples 973176 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://edamontology.org/data_0863> .
+
+:614450faedc40edd321f2d3e8d35307b a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 1 ;
+    sbm:classRelation :35e53e41bc37b11331f40f4bc67a0227 .
+
+:61c5aa8c8114deed5852787657274d48 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/famsbase/ontology/TemplateType> .
+
+:6392669ec1a4be1acd64a6ccab8c21fc a void:Dataset ;
+    void:property <http://purl.jp/bio/01/famsbase/ontology/hasModel> ;
+    void:triples 486588 ;
+    sbm:classRelation :0240afa9af4eb70ea0e1380cb388df1f .
+
+:65dab43979f6ca46a08b2d4f72f131e6 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#end> ;
+    void:triples 973176 ;
+    sbm:classRelation :16669fb2890db0f248959b0e22f5ce50,
+        :906aadf2ce76ef056574610632988cab .
+
+:69a78889e4a664bf360e715f22cc5f8f a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#reference> ;
+    void:triples 1945206 ;
+    sbm:classRelation :5d61ebac975b62ee7257335f2a741fb7,
+        :8d9b23acad0109fa0eb457abfc216167 .
+
+:6e7d2fe911d6e3224469975cc695d598 a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :955fdb939c9f813fdc2021f8bf46a988 .
+
+:6e97e7be9ce86e4cd8637db2a6b34dc2 a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    void:entities 1946352 .
+
+:71a733e4aea6261df98d8fdf3b66c334 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 11 ;
+    sbm:classRelation :2d5da962e4eab4edb033428e872a2506,
+        :5c7dcf90e99a647c93da7388f6b39ba5,
+        :61c5aa8c8114deed5852787657274d48,
+        :9e826e97078164c08129d747380afe7a,
+        :d950547763793908b182dee8accbc9d8 .
+
+:7230bc2f5ce53a2a4c37538d83366efb a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:74a2dc326b4c9ede338051b0f01740ba a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:7665f96b33dccbdbf4c25ead80c76d62 a sbm:ClassRelation ;
+    void:triples 355661 ;
+    sbm:objectClass <http://identifiers.org/uniprot/> ;
+    sbm:subjectClass <http://edamontology.org/data_2976> .
+
+:7cba7340f68919aaef7d9ff1ccc36c89 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:8019aac1f9d8900ffbea3da3e7471c2a a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:83cae7f4f356b90cd153bc6f526ac522 a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectClass <http://edamontology.org/operation_0477> ;
+    sbm:subjectClass <http://edamontology.org/data_1460> .
+
+:8520c2a05ce72962406f75e82bc5b023 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 486599 ;
+    sbm:classRelation :15783d56d400fdf638037866c8f56f05,
+        :ca0388f16ec3a599414cbbd232ac122a .
+
+:863f3bff538d8d4695aacac70fb64d8c a void:Dataset ;
+    void:property <http://edamontology.org/is_output_of> ;
+    void:triples 973176 ;
+    sbm:classRelation :83cae7f4f356b90cd153bc6f526ac522,
+        :bc4465fe839625b48e71b914c987b701 .
+
+:8911e4466789af8433540d90ab442280 a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectClass <http://edamontology.org/data_0863> ;
+    sbm:subjectClass <http://edamontology.org/operation_0477> .
+
+:8a8af68b9453b2058529c624c5cc9e96 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:8d9b23acad0109fa0eb457abfc216167 a sbm:ClassRelation ;
+    void:triples 973176 ;
+    sbm:objectClass <http://edamontology.org/data_1460> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:8e6881c7a18f58c858026ba1f573d019 a sbm:ClassRelation ;
+    void:triples 29 ;
+    sbm:objectClass <http://identifiers.org/pdb/> ;
+    sbm:subjectClass <http://edamontology.org/data_1460> .
+
+:906aadf2ce76ef056574610632988cab a sbm:ClassRelation ;
+    void:triples 973176 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:9263963e818f41a22571856f992cf301 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:955fdb939c9f813fdc2021f8bf46a988 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:98caf667df9f50e1385cf0ededabcdb0 a void:Dataset ;
+    void:class <http://edamontology.org/data_0863> ;
+    void:entities 486588 .
+
+:9e826e97078164c08129d747380afe7a a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:a8ca40411348303396c06b9bdf4c73b1 a void:Dataset ;
+    void:class <http://edamontology.org/data_2976> ;
+    void:entities 486588 .
+
+:b538c80c6a2c2236757d5a55a43eac94 a void:Dataset ;
+    void:property dc:description ;
+    void:triples 1 ;
+    sbm:classRelation :c7cb1db7ad3288f6f75e5895ea58c0ee .
+
+:b665866932ae0426199679f47468113f a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#begin> ;
+    void:triples 973176 ;
+    sbm:classRelation :d05e746c1e0637250db27b04ea6e3b70,
+        :efd14867b3465a8a84d89e3298158ed3 .
+
+:b8bb472a4299fdd55806a4b0487f44ff a void:Dataset ;
+    void:class <http://identifiers.org/pdb/> ;
+    void:entities 11 .
+
+:bc4465fe839625b48e71b914c987b701 a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectClass <http://edamontology.org/operation_0495> ;
+    sbm:subjectClass <http://edamontology.org/data_0863> .
+
+:c390dc34c8c295997322d68d66145a40 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 5 .
+
+:c40c0cf391f9af488569e28f4df52bf7 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/01/famsbase/ontology/TemplateType> .
+
+:c7cb1db7ad3288f6f75e5895ea58c0ee a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:c93b17600cd876789313b159d7b06f04 a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1 ;
+    sbm:classRelation :130b92c21d9e9000d16a5bdb380d823c .
+
+:c97fb5667e6364face3ffa27c0f581cc a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 12 ;
+    sbm:classRelation :c40c0cf391f9af488569e28f4df52bf7 .
+
+:ca0388f16ec3a599414cbbd232ac122a a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/01/famsbase/ontology/Protein3DModel> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d05e746c1e0637250db27b04ea6e3b70 a sbm:ClassRelation ;
+    void:triples 973176 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Position> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:d0d460335b03eef69c6bfbf71ea48c7e a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 2 .
+
+:d5e7d24e4339a3c8ba5699f1da32da7f a void:Dataset ;
+    void:property <http://purl.jp/bio/01/famsbase/ontology/identity> ;
+    void:triples 486588 ;
+    sbm:classRelation :0176c363cfef40c626ccf07fc383961e .
+
+:d833eb15991069a3f3389ee5a9606fbb a void:Dataset ;
+    void:property dc:contributor ;
+    void:triples 2 ;
+    sbm:classRelation :9263963e818f41a22571856f992cf301 .
+
+:d8997538eadf560e562580b03c1a3905 a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#Position> ;
+    void:entities 1946352 .
+
+:d8fb2ab1bba56fd4f49bde8ad9abcef5 a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectClass <http://edamontology.org/data_2976> ;
+    sbm:subjectClass <http://edamontology.org/operation_0495> .
+
+:d950547763793908b182dee8accbc9d8 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:e42b0d29e50ecbf392c679fa52597942 a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectClass <http://edamontology.org/data_1460> ;
+    sbm:subjectClass <http://edamontology.org/operation_0495> .
+
+:e8411b87ed00327550ea62950c3c4ac6 a void:Dataset ;
+    void:property <http://purl.jp/bio/01/famsbase/ontology/evalue> ;
+    void:triples 486588 ;
+    sbm:classRelation :0f0f4732168cbaa0f3801821fa5e6c55 .
+
+:eb025dd2834633a4d83eee61e43d309a a sbm:ClassRelation ;
+    void:triples 573 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://edamontology.org/data_2976> .
+
+:ee57017f3d45e21a3b6551d6725fd4c8 a void:Dataset ;
+    void:class <http://edamontology.org/operation_0495> ;
+    void:entities 486588 .
+
+:efd14867b3465a8a84d89e3298158ed3 a sbm:ClassRelation ;
+    void:triples 973176 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:f3224981b47311eb94c457c06c662126 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:f586eef4e2ceee2649d18bd73843d2b8 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 1 ;
+    sbm:classRelation :7cba7340f68919aaef7d9ff1ccc36c89 .
+
+:f7bc5403b37f80668a193200e9b4dea5 a sbm:ClassRelation ;
+    void:triples 29 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://edamontology.org/data_1460> .
+
+:f9771b30a0c6ccc4fd67db4612ac0fef a sbm:ClassRelation ;
+    void:triples 486588 ;
+    sbm:objectClass <http://identifiers.org/pdb/> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :987d4e36bbe7dedeccd280d34e93d61a,
+        :fd4d432b523c1a5c8eee5fef2d0b02c7 .
+
+:sparql-default-graph a sd:Graph .
+
+:987d4e36bbe7dedeccd280d34e93d61a a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :0edfd6f1d4fff8fae9cedcf33b0d91a1,
+        :12efee956bd72f429c2fd0ddb60d258d,
+        :41a3736fd94f3bf77cb4cd5a4949b965,
+        :4ee434c7f058ed547048c73839338d9c,
+        :6e97e7be9ce86e4cd8637db2a6b34dc2,
+        :98caf667df9f50e1385cf0ededabcdb0,
+        :a8ca40411348303396c06b9bdf4c73b1,
+        :b8bb472a4299fdd55806a4b0487f44ff,
+        :d8997538eadf560e562580b03c1a3905,
+        :ee57017f3d45e21a3b6551d6725fd4c8 ;
+    void:classes 10 ;
+    void:distinctObjects 6378230 ;
+    void:distinctSubjects 5858897 ;
+    void:properties 14 ;
+    void:propertyPartition :07cbcdd392f210c7a9a3a66872e30f10,
+        :1f889e6f928c349efbdba7340d722b4d,
+        :27dee94c0c9ae7d25368b3c89767a046,
+        :33eb8dd72b9591ff2e0cadd2c4947e9f,
+        :34fb4536f765c71f080c89517ce8f748,
+        :576352aa00a9505535b1897ee31ec0d1,
+        :6392669ec1a4be1acd64a6ccab8c21fc,
+        :65dab43979f6ca46a08b2d4f72f131e6,
+        :69a78889e4a664bf360e715f22cc5f8f,
+        :8520c2a05ce72962406f75e82bc5b023,
+        :863f3bff538d8d4695aacac70fb64d8c,
+        :b665866932ae0426199679f47468113f,
+        :d5e7d24e4339a3c8ba5699f1da32da7f,
+        :e8411b87ed00327550ea62950c3c4ac6 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 21297744 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :987d4e36bbe7dedeccd280d34e93d61a ;
+    sd:name <http://fams.bio.chuo-u.ac.jp/GPCR/rdf/> .
+
+:fd4d432b523c1a5c8eee5fef2d0b02c7 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :0899f7fb92cf48395a623612373e34c9,
+        :09fc221f5b1bdb6eb74c935dbf080cd4,
+        :c390dc34c8c295997322d68d66145a40,
+        :d0d460335b03eef69c6bfbf71ea48c7e,
+        :f3224981b47311eb94c457c06c662126 ;
+    void:classes 5 ;
+    void:distinctObjects 22 ;
+    void:distinctSubjects 12 ;
+    void:properties 10 ;
+    void:propertyPartition :0702ea1fc1067ef99748231ba9951082,
+        :2c39877276e7545737e4dead87cb0aa6,
+        :614450faedc40edd321f2d3e8d35307b,
+        :6e7d2fe911d6e3224469975cc695d598,
+        :71a733e4aea6261df98d8fdf3b66c334,
+        :b538c80c6a2c2236757d5a55a43eac94,
+        :c93b17600cd876789313b159d7b06f04,
+        :c97fb5667e6364face3ffa27c0f581cc,
+        :d833eb15991069a3f3389ee5a9606fbb,
+        :f586eef4e2ceee2649d18bd73843d2b8 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 42 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :fd4d432b523c1a5c8eee5fef2d0b02c7 ;
+    sd:name <http://fams.bio.chuo-u.ac.jp/ontology/> .
+

@@ -1,0 +1,28 @@
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - owl:inverseOf:
+    - object_property_owl_inverse_of: ObjectProperty
+  - rdfs:subPropertyOf:
+    - object_property_rdfs_sub_property_of: ObjectProperty
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - object_property_rdfs_comment: string # xsd:string
+  - ns1:display_label:
+    - object_property_ns1_display_label: string # xsd:string
+- Class:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of: Class
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - class_dcterms_identifier: string # xsd:string
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - rdfs:comment:
+    - datatype_property_rdfs_comment: string # xsd:string

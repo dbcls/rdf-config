@@ -1,0 +1,322 @@
+- Indel:
+  - a: ns1:Indel
+  - ns2:hasGeneVariant:
+    - indel_ns2_has_gene_variant: Variant
+  - ns3:location:
+    - indel_ns3_location: ExactPosition
+  - dcterms:identifier:
+    - indel_dcterms_identifier: string # xsd:string
+  - ns1:alt:
+    - indel_ns1_alt: string # xsd:string
+  - ns1:ref:
+    - indel_ns1_ref: string # xsd:string
+- ACTHaplotype:
+  - a: ns2:ACTHaplotype
+  - a: owl:Class
+  - ns2:hasSampleHaplotype:
+    - act_haplotype_ns2_has_sample_haplotype: SampleHaplotype
+  - ns2:cHaplotype:
+    - act_haplotype_ns2_c_haplotype: CHaplotype
+  - ns2:aHaplotype:
+    - act_haplotype_ns2_a_haplotype: AHaplotype
+  - ns2:frequency:
+    - act_haplotype_ns2_frequency: PopulationFrequency
+  - ns2:tHaplotype:
+    - act_haplotype_ns2_t_haplotype: THaplotype
+  - ns2:sequenceLength:
+    - act_haplotype_ns2_sequence_length: 12345  # xsd:integer
+  - ns2:totalCount:
+    - act_haplotype_ns2_total_count: 12345  # xsd:integer
+  - dcterms:identifier:
+    - act_haplotype_dcterms_identifier: string # xsd:string
+  - skos:altLabel:
+    - act_haplotype_skos_alt_label: string # xsd:string
+- ACTGHaplotype:
+  - a: ns2:ACTGHaplotype
+  - ns2:gHaplotype:
+    - actg_haplotype_ns2_g_haplotype: GHaplotype
+  - ns2:frequency:
+    - actg_haplotype_ns2_frequency: PopulationFrequency
+  - ns2:aHaplotype:
+    - actg_haplotype_ns2_a_haplotype: AHaplotype
+  - ns2:tHaplotype:
+    - actg_haplotype_ns2_t_haplotype: THaplotype
+  - a: owl:Class
+  - ns2:cHaplotype:
+    - actg_haplotype_ns2_c_haplotype: CHaplotype
+  - ns2:hasSampleHaplotype:
+    - actg_haplotype_ns2_has_sample_haplotype: SampleHaplotype
+  - dcterms:identifier:
+    - actg_haplotype_dcterms_identifier: string # xsd:string
+  - ns2:totalCount:
+    - actg_haplotype_ns2_total_count: 12345  # xsd:integer
+  - ns2:sequenceLength:
+    - actg_haplotype_ns2_sequence_length: 12345  # xsd:integer
+  - skos:altLabel:
+    - actg_haplotype_skos_alt_label: string # xsd:string
+- AHaplotype:
+  - a: ns2:AHaplotype
+  - ns2:frequency:
+    - a_haplotype_ns2_frequency: PopulationFrequency
+  - ns2:hasVariant:
+    - a_haplotype_ns2_has_variant: Variant
+  - a: owl:Class
+  - ns2:hasSampleHaplotype:
+    - a_haplotype_ns2_has_sample_haplotype: SampleHaplotype
+  - ns2:totalCount:
+    - a_haplotype_ns2_total_count: 12345  # xsd:integer
+  - dcterms:identifier:
+    - a_haplotype_dcterms_identifier: string # xsd:string
+  - ns2:sequenceLength:
+    - a_haplotype_ns2_sequence_length: 12345  # xsd:integer
+  - skos:altLabel:
+    - a_haplotype_skos_alt_label: string # xsd:string
+- SuperPopulation:
+  - a: ns2:SuperPopulation
+  - a: owl:Class
+  - dcterms:identifier:
+    - super_population_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - super_population_rdfs_label: string # xsd:string
+- Population:
+  - a: ns2:Population
+  - ns2:superPopulation:
+    - population_ns2_super_population: SuperPopulation
+  - a: owl:Class
+  - rdfs:label:
+    - population_rdfs_label: string # xsd:string
+  - ns2:sampleSize:
+    - population_ns2_sample_size: 12345  # xsd:integer
+  - dcterms:identifier:
+    - population_dcterms_identifier: string # xsd:string
+- Variant:
+  - a: ns2:Variant
+  - ns2:genomicVariant:
+    - variant_ns2_genomic_variant:
+      - Ins
+      - Del
+      - Indel
+      - SNV
+  - a: owl:Class
+  - ns2:annotationImpact:
+    - variant_ns2_annotation_impact: string # xsd:string
+  - ns2:annotation:
+    - variant_ns2_annotation: string # xsd:string
+  - ns2:alleleFrequency:
+    - variant_ns2_allele_frequency: 123.45  # xsd:decimal
+  - ns2:hgvsC:
+    - variant_ns2_hgvs_c: string # xsd:string
+  - ns2:alleleCount:
+    - variant_ns2_allele_count: 12345  # xsd:integer
+  - ns2:alleleNumber:
+    - variant_ns2_allele_number: 12345  # xsd:integer
+  - ns2:hgvsP:
+    - variant_ns2_hgvs_p: string # xsd:string
+- GeneRegion:
+  - a: ns2:GeneRegion
+  - ns2:aHaplotype:
+    - gene_region_ns2_a_haplotype: AHaplotype
+  - ns2:tHaplotype:
+    - gene_region_ns2_t_haplotype: THaplotype
+  - rdfs:seeAlso:
+    - gene_region_rdfs_see_also: GeneRegion
+  - ns2:cHaplotype:
+    - gene_region_ns2_c_haplotype: CHaplotype
+  - ns3:location:
+    - gene_region_ns3_location: Region
+  - ns2:acHaplotype:
+    - gene_region_ns2_ac_haplotype: ACHaplotype
+  - ns2:actgHaplotype:
+    - gene_region_ns2_actg_haplotype: ACTGHaplotype
+  - a: owl:Class
+  - ns2:actHaplotype:
+    - gene_region_ns2_act_haplotype: ACTHaplotype
+  - ns2:gHaplotype:
+    - gene_region_ns2_g_haplotype: GHaplotype
+  - ns2:regionName:
+    - gene_region_ns2_region_name: string # xsd:string
+  - dcterms:description:
+    - gene_region_dcterms_description: string # xsd:string
+  - ns2:maneStatus:
+    - gene_region_ns2_mane_status: string # xsd:string
+  - rdfs:label:
+    - gene_region_rdfs_label: string # xsd:string
+  - ns2:maneVersion:
+    - gene_region_ns2_mane_version: string # xsd:string
+- SampleHaplotype:
+  - a: ns2:SampleHaplotype
+  - a: owl:Class
+  - ns2:sample:
+    - sample_haplotype_ns2_sample: Sample
+  - dcterms:identifier:
+    - sample_haplotype_dcterms_identifier: string # xsd:string
+- GHaplotype:
+  - a: ns2:GHaplotype
+  - ns2:hasVariant:
+    - g_haplotype_ns2_has_variant: Variant
+  - ns2:frequency:
+    - g_haplotype_ns2_frequency: PopulationFrequency
+  - ns2:hasSampleHaplotype:
+    - g_haplotype_ns2_has_sample_haplotype: SampleHaplotype
+  - a: owl:Class
+  - skos:altLabel:
+    - g_haplotype_skos_alt_label: string # xsd:string
+  - dcterms:identifier:
+    - g_haplotype_dcterms_identifier: string # xsd:string
+  - ns2:totalCount:
+    - g_haplotype_ns2_total_count: 12345  # xsd:integer
+  - ns2:sequenceLength:
+    - g_haplotype_ns2_sequence_length: 12345  # xsd:integer
+- PopulationFrequency:
+  - a: ns2:PopulationFrequency
+  - a: owl:Class
+  - ns2:population:
+    - population_frequency_ns2_population: Population
+  - ns2:alleleCount:
+    - population_frequency_ns2_allele_count: 12345  # xsd:integer
+- THaplotype:
+  - a: ns2:THaplotype
+  - ns2:hasSampleHaplotype:
+    - t_haplotype_ns2_has_sample_haplotype: SampleHaplotype
+  - ns2:frequency:
+    - t_haplotype_ns2_frequency: PopulationFrequency
+  - ns2:hasVariant:
+    - t_haplotype_ns2_has_variant: Variant
+  - a: owl:Class
+  - dcterms:identifier:
+    - t_haplotype_dcterms_identifier: string # xsd:string
+  - ns2:totalCount:
+    - t_haplotype_ns2_total_count: 12345  # xsd:integer
+  - ns2:sequenceLength:
+    - t_haplotype_ns2_sequence_length: 12345  # xsd:integer
+  - skos:altLabel:
+    - t_haplotype_skos_alt_label: string # xsd:string
+- Del:
+  - a: ns1:Del
+  - ns2:hasGeneVariant:
+    - del_ns2_has_gene_variant: Variant
+  - ns3:location:
+    - del_ns3_location: ExactPosition
+  - ns1:alt:
+    - del_ns1_alt: string # xsd:string
+  - dcterms:identifier:
+    - del_dcterms_identifier: string # xsd:string
+  - ns1:ref:
+    - del_ns1_ref: string # xsd:string
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - rdfs:domain:
+    - datatype_property_rdfs_domain: Class
+  - rdfs:label:
+    - datatype_property_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - datatype_property_rdfs_comment: string # xsd:string
+- CHaplotype:
+  - a: ns2:CHaplotype
+  - ns2:hasVariant:
+    - c_haplotype_ns2_has_variant: Variant
+  - a: owl:Class
+  - ns2:frequency:
+    - c_haplotype_ns2_frequency: PopulationFrequency
+  - ns2:hasSampleHaplotype:
+    - c_haplotype_ns2_has_sample_haplotype: SampleHaplotype
+  - ns2:sequenceLength:
+    - c_haplotype_ns2_sequence_length: 12345  # xsd:integer
+  - dcterms:identifier:
+    - c_haplotype_dcterms_identifier: string # xsd:string
+  - ns2:totalCount:
+    - c_haplotype_ns2_total_count: 12345  # xsd:integer
+  - skos:altLabel:
+    - c_haplotype_skos_alt_label: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - owl:inverseOf:
+    - object_property_owl_inverse_of: ObjectProperty
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - rdfs:comment:
+    - object_property_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+- Region:
+  - a: ns3:Region
+  - ns3:begin:
+    - region_ns3_begin: ExactPosition
+  - ns3:end:
+    - region_ns3_end: ExactPosition
+- ACHaplotype:
+  - a: ns2:ACHaplotype
+  - a: owl:Class
+  - ns2:aHaplotype:
+    - ac_haplotype_ns2_a_haplotype: AHaplotype
+  - ns2:frequency:
+    - ac_haplotype_ns2_frequency: PopulationFrequency
+  - ns2:cHaplotype:
+    - ac_haplotype_ns2_c_haplotype: CHaplotype
+  - ns2:hasSampleHaplotype:
+    - ac_haplotype_ns2_has_sample_haplotype: SampleHaplotype
+  - dcterms:identifier:
+    - ac_haplotype_dcterms_identifier: string # xsd:string
+  - ns2:totalCount:
+    - ac_haplotype_ns2_total_count: 12345  # xsd:integer
+  - ns2:sequenceLength:
+    - ac_haplotype_ns2_sequence_length: 12345  # xsd:integer
+  - skos:altLabel:
+    - ac_haplotype_skos_alt_label: string # xsd:string
+- Class:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of: Class
+  - skos:altLabel:
+    - class_skos_alt_label: string # xsd:string
+  - rdfs:comment:
+    - class_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+- Sample:
+  - a: ns2:Sample
+  - ns2:population:
+    - sample_ns2_population: Population
+  - a: owl:Class
+  - dcterms:identifier:
+    - sample_dcterms_identifier: string # xsd:string
+  - ns2:group:
+    - sample_ns2_group: string # xsd:string
+- SNV:
+  - a: ns1:SNV
+  - ns3:location:
+    - snv_ns3_location: ExactPosition
+  - ns2:hasGeneVariant:
+    - snv_ns2_has_gene_variant: Variant
+  - ns1:alt:
+    - snv_ns1_alt: string # xsd:string
+  - ns1:ref:
+    - snv_ns1_ref: string # xsd:string
+  - dcterms:identifier:
+    - snv_dcterms_identifier: string # xsd:string
+- Ins:
+  - a: ns1:Ins
+  - ns3:location:
+    - ins_ns3_location: ExactPosition
+  - ns2:hasGeneVariant:
+    - ins_ns2_has_gene_variant: Variant
+  - ns1:ref:
+    - ins_ns1_ref: string # xsd:string
+  - ns1:alt:
+    - ins_ns1_alt: string # xsd:string
+  - dcterms:identifier:
+    - ins_dcterms_identifier: string # xsd:string
+- Ontology:
+  - a: owl:Ontology
+  - dcterms:description:
+    - ontology_dcterms_description: string # xsd:string
+  - owl:versionInfo:
+    - ontology_owl_version_info: string # xsd:string
+  - rdfs:label:
+    - ontology_rdfs_label: string # xsd:string
+- ExactPosition:
+  - a: ns3:ExactPosition
+  - ns3:position:
+    - exact_position_ns3_position: 12345  # xsd:integer

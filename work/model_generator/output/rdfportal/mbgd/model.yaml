@@ -1,0 +1,436 @@
+- HomologGroup:
+  - a: ns1:HomologGroup
+  - ns1:inDataset:
+    - homolog_group_ns1_in_dataset: Ns1Dataset
+  - ns1:member:
+    - homolog_group_ns1_member: OrthologGroup
+  - dcterms:identifier:
+    - homolog_group_dcterms_identifier: string # xsd:string
+  - ns3:memberCount:
+    - homolog_group_ns3_member_count: 12345  # xsd:integer
+- Region:
+  - a: ns2:Region
+  - ns2:begin:
+    - region_ns2_begin:
+      - ExactPosition
+      - ForwardStrandPosition
+      - ReverseStrandPosition
+  - ns2:end:
+    - region_ns2_end:
+      - ExactPosition
+      - ReverseStrandPosition
+      - ForwardStrandPosition
+  - ns3:domainBegin:
+    - region_ns3_domain_begin: 12345  # xsd:integer
+  - rdfs:label:
+    - region_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - region_dcterms_identifier: string # xsd:string
+  - ns3:domainEnd:
+    - region_ns3_domain_end: 12345  # xsd:integer
+- OrthologGroup:
+  - a: ns1:OrthologGroup
+  - ns1:member:
+    - ortholog_group_ns1_member:
+      - Domain
+      - Region
+  - ns1:inDataset:
+    - ortholog_group_ns1_in_dataset: Ns1Dataset
+  - dcterms:identifier:
+    - ortholog_group_dcterms_identifier: string # xsd:string
+  - ns3:dist:
+    - ortholog_group_ns3_dist: 123.45  # xsd:decimal
+  - ns3:score:
+    - ortholog_group_ns3_score: 123.45  # xsd:decimal
+  - dcterms:description:
+    - ortholog_group_dcterms_description: string # xsd:string
+  - ns3:funcKegg:
+    - ortholog_group_ns3_func_kegg: string # xsd:string
+  - ns3:funcMbgd:
+    - ortholog_group_ns3_func_mbgd: string # xsd:string
+  - ns3:funcCog:
+    - ortholog_group_ns3_func_cog: string # xsd:string
+  - ns3:memberCount:
+    - ortholog_group_ns3_member_count: 12345  # xsd:integer
+  - rdfs:label:
+    - ortholog_group_rdfs_label: string # xsd:string
+  - ns3:funcTigr:
+    - ortholog_group_ns3_func_tigr: string # xsd:string
+- Domain:
+  - a: ns3:Domain
+  - ns2:begin:
+    - domain_ns2_begin: ExactPosition
+  - ns2:end:
+    - domain_ns2_end: ExactPosition
+  - rdfs:label:
+    - domain_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - domain_dcterms_identifier: string # xsd:string
+  - ns3:domainBegin:
+    - domain_ns3_domain_begin: 12345  # xsd:integer
+  - ns3:domainEnd:
+    - domain_ns3_domain_end: 12345  # xsd:integer
+- Ns1Dataset:
+  - a: ns1:Dataset
+  - dcterms:description:
+    - ns1_dataset_dcterms_description: string # xsd:string
+  - dcterms:created:
+    - ns1_dataset_dcterms_created: 2000-01-01 12:00:00 # xsd:dateTime
+  - ns3:organismCount:
+    - ns1_dataset_ns3_organism_count: 12345  # xsd:integer
+  - ns4:version:
+    - ns1_dataset_ns4_version: string # xsd:string
+  - dcterms:title:
+    - ns1_dataset_dcterms_title: string # xsd:string
+- ExactPosition:
+  - a: ns2:ExactPosition
+  - ns2:position:
+    - exact_position_ns2_position: 12345  # xsd:integer
+- Precursor:
+  - a: ns3:precursor_
+  - ns2:location:
+    - precursor_ns2_location: Region
+  - rdfs:label:
+    - precursor_rdfs_label: string # xsd:string
+  - ns3:aaLength:
+    - precursor_ns3_aa_length: 12345  # xsd:integer
+  - dcterms:description:
+    - precursor_dcterms_description: string # xsd:string
+  - dcterms:identifier:
+    - precursor_dcterms_identifier: string # xsd:string
+- TRNA:
+  - a: ns3:tRNA
+  - ns2:location:
+    - trna_ns2_location: Region
+  - rdfs:label:
+    - trna_rdfs_label: string # xsd:string
+  - ns3:aaLength:
+    - trna_ns3_aa_length: 12345  # xsd:integer
+  - dcterms:identifier:
+    - trna_dcterms_identifier: string # xsd:string
+  - dcterms:description:
+    - trna_dcterms_description: string # xsd:string
+- NcRNA:
+  - a: ns3:ncRNA
+  - ns2:location:
+    - nc_rna_ns2_location: Region
+  - ns3:aaLength:
+    - nc_rna_ns3_aa_length: 12345  # xsd:integer
+  - rdfs:label:
+    - nc_rna_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - nc_rna_dcterms_description: string # xsd:string
+  - dcterms:identifier:
+    - nc_rna_dcterms_identifier: string # xsd:string
+- CDS:
+  - a: ns3:CDS
+  - ns2:location:
+    - cds_ns2_location: Region
+  - ns5:grade:
+    - cds_ns5_grade: string # xsd:string
+  - ns3:aaLength:
+    - cds_ns3_aa_length: 12345  # xsd:integer
+  - dcterms:description:
+    - cds_dcterms_description: string # xsd:string
+  - dcterms:identifier:
+    - cds_dcterms_identifier: string # xsd:string
+  - rdfs:label:
+    - cds_rdfs_label: string # xsd:string
+- SnoRNA:
+  - a: ns3:snoRNA
+  - ns2:location:
+    - sno_rna_ns2_location: Region
+  - ns3:aaLength:
+    - sno_rna_ns3_aa_length: 12345  # xsd:integer
+  - rdfs:label:
+    - sno_rna_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - sno_rna_dcterms_description: string # xsd:string
+  - dcterms:identifier:
+    - sno_rna_dcterms_identifier: string # xsd:string
+- MiscRNA:
+  - a: ns3:misc_RNA
+  - ns2:location:
+    - misc_rna_ns2_location: Region
+  - dcterms:identifier:
+    - misc_rna_dcterms_identifier: string # xsd:string
+  - ns3:aaLength:
+    - misc_rna_ns3_aa_length: 12345  # xsd:integer
+  - rdfs:label:
+    - misc_rna_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - misc_rna_dcterms_description: string # xsd:string
+- TmRNA:
+  - a: ns3:tmRNA
+  - ns2:location:
+    - tm_rna_ns2_location: Region
+  - rdfs:label:
+    - tm_rna_rdfs_label: string # xsd:string
+  - dcterms:identifier:
+    - tm_rna_dcterms_identifier: string # xsd:string
+  - dcterms:description:
+    - tm_rna_dcterms_description: string # xsd:string
+  - ns3:aaLength:
+    - tm_rna_ns3_aa_length: 12345  # xsd:integer
+- RRNA:
+  - a: ns3:rRNA
+  - ns2:location:
+    - rrna_ns2_location: Region
+  - dcterms:description:
+    - rrna_dcterms_description: string # xsd:string
+  - rdfs:label:
+    - rrna_rdfs_label: string # xsd:string
+  - ns3:aaLength:
+    - rrna_ns3_aa_length: 12345  # xsd:integer
+  - dcterms:identifier:
+    - rrna_dcterms_identifier: string # xsd:string
+- VoidDataset:
+  - a: void:Dataset
+  - dcterms:created:
+    - void_dataset_dcterms_created: 2000-01-01 12:00:00 # xsd:dateTime
+  - dcterms:title:
+    - void_dataset_dcterms_title: string # xsd:string
+  - ns4:version:
+    - void_dataset_ns4_version: string # xsd:string
+  - dcterms:description:
+    - void_dataset_dcterms_description: string # xsd:string
+- ForwardStrandPosition:
+  - a: ns2:ForwardStrandPosition
+  - ns2:position:
+    - forward_strand_position_ns2_position: 12345  # xsd:integer
+- ReverseStrandPosition:
+  - a: ns2:ReverseStrandPosition
+  - ns2:position:
+    - reverse_strand_position_ns2_position: 12345  # xsd:integer
+- Contig:
+  - a: ns3:Contig
+  - ns3:geneCount:
+    - contig_ns3_gene_count: 12345  # xsd:integer
+  - ns3:nucLength:
+    - contig_ns3_nuc_length: 12345  # xsd:integer
+  - dcterms:identifier:
+    - contig_dcterms_identifier: 12345  # xsd:integer
+  - rdfs:label:
+    - contig_rdfs_label: string # xsd:string
+- Linear:
+  - a: ns3:Linear
+  - ns3:nucLength:
+    - linear_ns3_nuc_length: 12345  # xsd:integer
+  - rdfs:label:
+    - linear_rdfs_label: string # xsd:string
+  - ns3:geneCount:
+    - linear_ns3_gene_count: 12345  # xsd:integer
+  - dcterms:identifier:
+    - linear_dcterms_identifier: 12345  # xsd:integer
+- Plasmid:
+  - a: ns3:Plasmid
+  - ns3:nucLength:
+    - plasmid_ns3_nuc_length: 12345  # xsd:integer
+  - rdfs:label:
+    - plasmid_rdfs_label: string # xsd:string
+  - ns3:geneCount:
+    - plasmid_ns3_gene_count: 12345  # xsd:integer
+  - dcterms:identifier:
+    - plasmid_dcterms_identifier: 12345  # xsd:integer
+- Chromosome:
+  - a: ns3:Chromosome
+  - ns3:nucLength:
+    - chromosome_ns3_nuc_length: 12345  # xsd:integer
+  - ns3:geneCount:
+    - chromosome_ns3_gene_count: 12345  # xsd:integer
+  - dcterms:identifier:
+    - chromosome_dcterms_identifier: 12345  # xsd:integer
+  - rdfs:label:
+    - chromosome_rdfs_label: string # xsd:string
+- Mitochondrion:
+  - a: ns3:Mitochondrion
+  - ns3:nucLength:
+    - mitochondrion_ns3_nuc_length: 12345  # xsd:integer
+  - rdfs:label:
+    - mitochondrion_rdfs_label: string # xsd:string
+  - ns3:geneCount:
+    - mitochondrion_ns3_gene_count: 12345  # xsd:integer
+  - dcterms:identifier:
+    - mitochondrion_dcterms_identifier: 12345  # xsd:integer
+- Circular:
+  - a: ns3:Circular
+  - ns3:geneCount:
+    - circular_ns3_gene_count: 12345  # xsd:integer
+  - ns3:nucLength:
+    - circular_ns3_nuc_length: 12345  # xsd:integer
+  - dcterms:identifier:
+    - circular_dcterms_identifier: 12345  # xsd:integer
+  - rdfs:label:
+    - circular_rdfs_label: string # xsd:string
+- DraftGenome:
+  - a: ns3:DraftGenome
+  - ns3:assemblyTopLevelCount:
+    - draft_genome_ns3_assembly_top_level_count: 12345  # xsd:integer
+  - ns3:assemblyLevel:
+    - draft_genome_ns3_assembly_level: string # xsd:string
+  - ns3:strain:
+    - draft_genome_ns3_strain: string # xsd:string
+  - dcterms:description:
+    - draft_genome_dcterms_description: string # xsd:string
+  - ns3:assemblyContigN50:
+    - draft_genome_ns3_assembly_contig_n50: 12345  # xsd:integer
+  - ns3:assemblyContigCount:
+    - draft_genome_ns3_assembly_contig_count: 12345  # xsd:integer
+  - ns3:species:
+    - draft_genome_ns3_species: string # xsd:string
+  - dcterms:issued:
+    - draft_genome_dcterms_issued: 2000-01-01 # xsd:date
+  - ns3:assemblyTotalLength:
+    - draft_genome_ns3_assembly_total_length: 12345  # xsd:integer
+  - ns3:family:
+    - draft_genome_ns3_family: string # xsd:string
+  - ns3:assemblyMoleculeCount:
+    - draft_genome_ns3_assembly_molecule_count: 12345  # xsd:integer
+  - ns3:assemblyTotalGapLength:
+    - draft_genome_ns3_assembly_total_gap_length: 12345  # xsd:integer
+  - ns3:genus:
+    - draft_genome_ns3_genus: string # xsd:string
+  - ns3:unlocalizedTotalLength:
+    - draft_genome_ns3_unlocalized_total_length: 12345  # xsd:integer
+  - rdfs:label:
+    - draft_genome_rdfs_label: string # xsd:string
+  - ns3:unlocalizedUngappedLength:
+    - draft_genome_ns3_unlocalized_ungapped_length: 12345  # xsd:integer
+  - ns3:spid:
+    - draft_genome_ns3_spid: string # xsd:string
+- CompleteGenome:
+  - a: ns3:CompleteGenome
+  - ns3:assemblyContigN50:
+    - complete_genome_ns3_assembly_contig_n50: 12345  # xsd:integer
+  - dcterms:issued:
+    - complete_genome_dcterms_issued: 2000-01-01 # xsd:date
+  - ns3:strain:
+    - complete_genome_ns3_strain: string # xsd:string
+  - ns3:assemblyTotalLength:
+    - complete_genome_ns3_assembly_total_length: 12345  # xsd:integer
+  - ns3:assemblyMoleculeCount:
+    - complete_genome_ns3_assembly_molecule_count: 12345  # xsd:integer
+  - ns3:species:
+    - complete_genome_ns3_species: string # xsd:string
+  - ns3:assemblyTotalGapLength:
+    - complete_genome_ns3_assembly_total_gap_length: 12345  # xsd:integer
+  - ns3:spid:
+    - complete_genome_ns3_spid: string # xsd:string
+  - ns3:assemblyLevel:
+    - complete_genome_ns3_assembly_level: string # xsd:string
+  - ns3:unlocalizedUngappedLength:
+    - complete_genome_ns3_unlocalized_ungapped_length: 12345  # xsd:integer
+  - ns3:genus:
+    - complete_genome_ns3_genus: string # xsd:string
+  - rdfs:label:
+    - complete_genome_rdfs_label: string # xsd:string
+  - ns3:assemblyTopLevelCount:
+    - complete_genome_ns3_assembly_top_level_count: 12345  # xsd:integer
+  - ns3:assemblyContigCount:
+    - complete_genome_ns3_assembly_contig_count: 12345  # xsd:integer
+  - ns3:unlocalizedTotalLength:
+    - complete_genome_ns3_unlocalized_total_length: 12345  # xsd:integer
+  - ns3:family:
+    - complete_genome_ns3_family: string # xsd:string
+  - dcterms:description:
+    - complete_genome_dcterms_description: string # xsd:string
+- Organism:
+  - a: ns1:Organism
+  - ns3:assemblyMoleculeCount:
+    - organism_ns3_assembly_molecule_count: 12345  # xsd:integer
+  - ns3:assemblyContigN50:
+    - organism_ns3_assembly_contig_n50: 12345  # xsd:integer
+  - dcterms:description:
+    - organism_dcterms_description: string # xsd:string
+  - dcterms:issued:
+    - organism_dcterms_issued: 2000-01-01 # xsd:date
+  - ns3:assemblyTopLevelCount:
+    - organism_ns3_assembly_top_level_count: 12345  # xsd:integer
+  - ns3:spid:
+    - organism_ns3_spid: string # xsd:string
+  - ns3:assemblyLevel:
+    - organism_ns3_assembly_level: string # xsd:string
+  - ns3:assemblyTotalGapLength:
+    - organism_ns3_assembly_total_gap_length: 12345  # xsd:integer
+  - ns3:genus:
+    - organism_ns3_genus: string # xsd:string
+  - ns3:assemblyTotalLength:
+    - organism_ns3_assembly_total_length: 12345  # xsd:integer
+  - ns3:species:
+    - organism_ns3_species: string # xsd:string
+  - ns3:strain:
+    - organism_ns3_strain: string # xsd:string
+  - ns3:unlocalizedTotalLength:
+    - organism_ns3_unlocalized_total_length: 12345  # xsd:integer
+  - ns3:unlocalizedUngappedLength:
+    - organism_ns3_unlocalized_ungapped_length: 12345  # xsd:integer
+  - ns3:assemblyContigCount:
+    - organism_ns3_assembly_contig_count: 12345  # xsd:integer
+  - ns3:family:
+    - organism_ns3_family: string # xsd:string
+  - rdfs:label:
+    - organism_rdfs_label: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - rdfs:isDefinedBy:
+    - object_property_rdfs_is_defined_by: Ontology
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+  - rdfs:subPropertyOf:
+    - object_property_rdfs_sub_property_of:
+      - SymmetricProperty
+      - ObjectProperty
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - rdfs:comment:
+    - object_property_rdfs_comment: string # xsd:string
+- Class:
+  - a: owl:Class
+  - rdfs:isDefinedBy:
+    - class_rdfs_is_defined_by: Ontology
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of:
+      - Class
+      - Restriction
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - rdfs:isDefinedBy:
+    - datatype_property_rdfs_is_defined_by: Ontology
+  - rdfs:domain:
+    - datatype_property_rdfs_domain: Class
+  - rdfs:subPropertyOf:
+    - datatype_property_rdfs_sub_property_of: DatatypeProperty
+  - rdfs:label:
+    - datatype_property_rdfs_label: string # xsd:string
+- Ontology:
+  - a: owl:Ontology
+  - owl:versionInfo:
+    - ontology_owl_version_info: string # xsd:string
+  - dcterms:title:
+    - ontology_dcterms_title: string # xsd:string
+  - dcterms:description:
+    - ontology_dcterms_description: string # xsd:string
+- Restriction:
+  - a: owl:Restriction
+  - owl:allValuesFrom:
+    - restriction_owl_all_values_from: Class
+  - owl:onProperty:
+    - restriction_owl_on_property: ObjectProperty
+- SymmetricProperty:
+  - a: owl:SymmetricProperty
+  - rdfs:domain:
+    - symmetric_property_rdfs_domain: Class
+  - rdfs:range:
+    - symmetric_property_rdfs_range: Class
+  - rdfs:isDefinedBy:
+    - symmetric_property_rdfs_is_defined_by: Ontology
+  - rdfs:subPropertyOf:
+    - symmetric_property_rdfs_sub_property_of:
+      - ObjectProperty
+      - SymmetricProperty
+  - rdfs:label:
+    - symmetric_property_rdfs_label: string # xsd:string

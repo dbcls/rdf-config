@@ -1,0 +1,102 @@
+- MCCV000006:
+  - a: ns1:MCCV_000006
+  - ns1:MCCV_000072:
+    - mccv000006_ns1_mccv_000072:
+      - MCCV000007
+      - MCCV000008
+- MCCV000001:
+  - a: ns1:MCCV_000001
+  - ns1:MCCV_000028:
+    - mccv000001_ns1_mccv_000028:
+      - MCCV000006
+      - SIO001050
+  - ns1:MCCV_000073:
+    - mccv000001_ns1_mccv_000073: ns1:MCCV_000005
+  - ns2:SIO_000216:
+    - mccv000001_ns2_sio_000216:
+      - MPO00103
+      - MPO00104
+      - MPO00102
+  - ns1:MCCV_000024:
+    - mccv000001_ns1_mccv_000024: MCCV000001
+  - ns3:organism:
+    - mccv000001_ns3_organism: ns2:SIO_010000
+  - ns1:MCCV_000017:
+    - mccv000001_ns1_mccv_000017: 12345  # xsd:integer
+  - ns1:MCCV_000010:
+    - mccv000001_ns1_mccv_000010: string # xsd:string
+  - dcterms:identifier:
+    - mccv000001_dcterms_identifier: string # xsd:string
+  - ns1:MCCV_000034:
+    - mccv000001_ns1_mccv_000034: string # xsd:string
+  - ns1:MCCV_000027:
+    - mccv000001_ns1_mccv_000027: string # xsd:string
+  - skos:prefLabel:
+    - mccv000001_skos_pref_label: string # xsd:string
+  - ns1:MCCV_000046:
+    - mccv000001_ns1_mccv_000046: 12345  # xsd:integer
+  - ns1:MCCV_000033:
+    - mccv000001_ns1_mccv_000033: string # xsd:string
+  - ns1:MCCV_000012:
+    - mccv000001_ns1_mccv_000012: string # xsd:string
+- BiologicalResource:
+  - a: ns3:BiologicalResource
+  - ns2:SIO_000216:
+    - biological_resource_ns2_sio_000216:
+      - MPO00103
+      - MPO00102
+      - MPO00104
+  - ns1:MCCV_000028:
+    - biological_resource_ns1_mccv_000028:
+      - SIO001050
+      - MCCV000006
+  - ns1:MCCV_000073:
+    - biological_resource_ns1_mccv_000073: ns1:MCCV_000005
+  - ns3:organism:
+    - biological_resource_ns3_organism: ns2:SIO_010000
+  - ns1:MCCV_000024:
+    - biological_resource_ns1_mccv_000024: MCCV000001
+  - ns1:MCCV_000010:
+    - biological_resource_ns1_mccv_000010: string # xsd:string
+  - ns1:MCCV_000027:
+    - biological_resource_ns1_mccv_000027: string # xsd:string
+  - ns1:MCCV_000017:
+    - biological_resource_ns1_mccv_000017: 12345  # xsd:integer
+  - ns1:MCCV_000033:
+    - biological_resource_ns1_mccv_000033: string # xsd:string
+  - dcterms:identifier:
+    - biological_resource_dcterms_identifier: string # xsd:string
+  - ns1:MCCV_000012:
+    - biological_resource_ns1_mccv_000012: string # xsd:string
+  - ns1:MCCV_000046:
+    - biological_resource_ns1_mccv_000046: 12345  # xsd:integer
+  - ns1:MCCV_000034:
+    - biological_resource_ns1_mccv_000034: string # xsd:string
+  - skos:prefLabel:
+    - biological_resource_skos_pref_label: string # xsd:string
+- SIO001050:
+  - a: ns2:SIO_001050
+  - ns1:MCCV_000072:
+    - sio001050_ns1_mccv_000072:
+      - MCCV000007
+      - MCCV000008
+- MCCV000008:
+  - a: ns1:MCCV_000008
+  - rdfs:label:
+    - mccv000008_rdfs_label: string # xsd:string
+- MPO00102:
+  - a: ns4:MPO_00102
+  - ns2:SIO_000300:
+    - mpo00102_ns2_sio_000300: 123.45  # xsd:decimal
+- MPO00104:
+  - a: ns4:MPO_00104
+  - ns2:SIO_000300:
+    - mpo00104_ns2_sio_000300: 123.45  # xsd:decimal
+- MCCV000007:
+  - a: ns1:MCCV_000007
+  - ns1:MCCV_000030:
+    - mccv000007_ns1_mccv_000030: string # xsd:string
+- MPO00103:
+  - a: ns4:MPO_00103
+  - ns2:SIO_000300:
+    - mpo00103_ns2_sio_000300: 123.45  # xsd:decimal

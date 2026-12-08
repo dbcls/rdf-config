@@ -1,0 +1,731 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0005ed7c39f36817f40849ed8bab7085 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:003b4f489dc75d3623ab610f6d8a5bd3 a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology/SSBD/PixelUnit> ;
+    void:entities 1 .
+
+:01f5abb780a79d890c24ca4d135704ac a void:Dataset ;
+    void:property dcterms:source ;
+    void:triples 335 ;
+    sbm:classRelation :4764bde5787ed11952634582b88829d1 .
+
+:099e94d6a0ff1df9755c53686a8796a3 a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology> ;
+    void:entities 1 .
+
+:0ab42c1134dfbb74ba713a87497b1624 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1115 ;
+    sbm:classRelation :1b5e1ee6dd2f5a03d4b0ca3cff2c4de2,
+        :854cb0fae263903d6afe864ad6e0dcad .
+
+:0c3ddaf44d5de6503f815629a50c1b41 a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/BioFormat> .
+
+:0cab1feca7f52eb4662a0140c588df10 a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/PixelsQuantity> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:0d085c0aceda6f6d31278331ce2040ce a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:0df31fd181791330aa12878160e15df5 a sbm:ClassRelation ;
+    void:triples 1578 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/LengthQuantity> .
+
+:103e2c6f104a02b7fcdd692d3b481883 a sbm:ClassRelation ;
+    void:triples 627 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:1133e2935795315edae52769de16f714 a sbm:ClassRelation ;
+    void:triples 482 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:144d0bb310ee353625faac840df97d42 a void:Dataset ;
+    void:property dc:description ;
+    void:triples 2 ;
+    sbm:classRelation :cbcc745f090de46abd392e4ef3347712 .
+
+:15fd1136a28ff272c4ddb157accd2fe9 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology> .
+
+:1a14b508e2ff747dd825b16120405115 a sbm:ClassRelation ;
+    void:triples 482 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:1a31b97439c03f94932e57f420c7c3a6 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/hasBioFormat> ;
+    void:triples 632 ;
+    sbm:classRelation :30d8b5bee08af5cd2eceef62d28d38da,
+        :4460767d9984915487ac48147765d5bf .
+
+:1a81a7d6e7548ebd9986ebf87dd5000d a sbm:ClassRelation ;
+    void:triples 3743 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/Depositor> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:1b5e1ee6dd2f5a03d4b0ca3cff2c4de2 a sbm:ClassRelation ;
+    void:triples 482 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:1b9b03a6654b3c27115c7126cdb9d522 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/pixelsType> ;
+    void:triples 632 ;
+    sbm:classRelation :66ac18cfed7a742ab2cf800f2402134d .
+
+:1dc2a11b44d0f9cd1be0744f5a9a0c32 a sbm:ClassRelation ;
+    void:triples 1896 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/PixelUnit> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/PixelsQuantity> .
+
+:2005477ac8da7fe9b40ff1c181ccc143 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/PixelUnit> .
+
+:27e094947d3bb691e4cdd7565d7ef420 a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 482 ;
+    sbm:classRelation :c1476d00df63cdc71b5051a8b10b0ddb .
+
+:28239c72bff9e3d511088721a0d137df a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/correspondingAuthor> ;
+    void:triples 1120 ;
+    sbm:classRelation :9f202abe5d4746fe12599594fed526e9,
+        :ba608e3a770f57e34aed0979bcf962af .
+
+:29d999ec8558788ef26020e22d572467 a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000300> ;
+    void:triples 4578 ;
+    sbm:classRelation :0df31fd181791330aa12878160e15df5,
+        :6d654fb01af3ed7d3af82f8c3672548f,
+        :9322317ebd51ce72cee549187abbecd0,
+        :98bf1c0b4b7bd27ec1524d9a1b36a31e,
+        :b235f452638b64fc3044eb30be17ecee,
+        :fca6e460cf6a981719ac9241cf6369d9 .
+
+:2a263f8a95e8ae8d88e6298ddaa32e5b a void:Dataset ;
+    void:property dcterms:hasFormat ;
+    void:triples 632 ;
+    sbm:classRelation :df77851b117c9305f4c19033e928a2f4 .
+
+:2b8d4c92b08e7720ee43e0d59f3488a9 a sbm:ClassRelation ;
+    void:triples 482 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:30981098691d1366e814ed211ed1f412 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:30d8b5bee08af5cd2eceef62d28d38da a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/BioFormat> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:3172e0e8eb838a02076cd2433263757b a sbm:ClassRelation ;
+    void:triples 383 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:32b637a588c93fbd238de7d871a4568f a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:334933db84df6cd781ac4c27e43056b4 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 13 .
+
+:4460767d9984915487ac48147765d5bf a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:4468a22fca6c173b8c955ecef4dafa61 a sbm:ClassRelation ;
+    void:triples 1896 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/PixelsQuantity> .
+
+:456c1a73d683f74fdbfb578fab70264e a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass rdfs:Property .
+
+:459c1879ddbfc7a2adf9ca3e16fe3d3b a sbm:ClassRelation ;
+    void:triples 1896 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/LengthQuantity> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/PixelsQuantity> .
+
+:4764bde5787ed11952634582b88829d1 a sbm:ClassRelation ;
+    void:triples 335 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:4a0f409c5c587208d1e9ab987fc08bcf a void:Dataset ;
+    void:property <http://www.w3.org/2006/vcard/ns#organization-name> ;
+    void:triples 37 ;
+    sbm:classRelation :9899850c155554a04c3265e63e4d9368 .
+
+:4fabe7b62652612351147dcac0890934 a void:Dataset ;
+    void:property rdfs:description ;
+    void:triples 2 ;
+    sbm:classRelation :6800c8fbffe8ae330711e449b5123383,
+        :9ad7faa367222539d390d02238474aec .
+
+:5576a500616c6463ebc0ec262eaa7619 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/partOfCellularComponent> ;
+    void:triples 818 ;
+    sbm:classRelation :3172e0e8eb838a02076cd2433263757b,
+        :dd16e3b6b28aecdaed2e98b75be3c575 .
+
+:57f2f5f37c85099bd88f918a77ac297c a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/TimeslicesQuantity> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:5e2c43269793b4cf24cbea2636dbdc83 a sbm:ClassRelation ;
+    void:triples 414 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/TimeintervalQuantity> .
+
+:5e93f586b31ee58b249a01bdf8ff8100 a void:Dataset ;
+    void:class <http://metadb.riken.jp/db> ;
+    void:entities 1 .
+
+:61e3c6aeef3be4720395aa4c64ef26b5 a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology/SSBD/LengthQuantity> ;
+    void:entities 1896 .
+
+:62af54e45c676ba5a83610c9f73d8475 a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology/SSBD/BioFormat> ;
+    void:entities 12 .
+
+:644f99268f4c714919d99ccc12d34812 a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/PixelsQuantity> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:64800be398d9b47970ff637694039841 a void:Dataset ;
+    void:property <http://purl.obolibrary.org/obo/RO_0002162> ;
+    void:triples 1019 ;
+    sbm:classRelation :c9199ea80fcd53a73e32feaa48d01fb6,
+        :e9bfb19eec7f750f7176db4391e34b36 .
+
+:65a2718230be735753c07fe63927a278 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/pixelsSizeYOfMember> ;
+    void:triples 632 ;
+    sbm:classRelation :e33dbcf763ad21913adc4dec3b05260d .
+
+:66ac18cfed7a742ab2cf800f2402134d a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:6800c8fbffe8ae330711e449b5123383 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:6d654fb01af3ed7d3af82f8c3672548f a sbm:ClassRelation ;
+    void:triples 1896 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/PixelsQuantity> .
+
+:6ff9408735404f99e86f120340f61923 a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> ;
+    void:entities 482 .
+
+:7045805c00ec941c598ece2d7505a1e5 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology> .
+
+:710efc007514b20ba0a374691612aa14 a sbm:ClassRelation ;
+    void:triples 480 ;
+    sbm:objectClass rdfs:Resource ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:7218a03a776f6ddefb26d7221b38fbbf a sbm:ClassRelation ;
+    void:triples 482 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:72984f1287860421d1aa0d1bb2039517 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/db> .
+
+:72df34423b7f52924e4b55b4cf0f82e3 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:74bcefd9d748139ff7f66fd637f42e96 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/PixelUnit> .
+
+:771a238c9ec44259262bee41e29d2b91 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 1386 ;
+    sbm:classRelation :0005ed7c39f36817f40849ed8bab7085,
+        :456c1a73d683f74fdbfb578fab70264e,
+        :7045805c00ec941c598ece2d7505a1e5,
+        :72984f1287860421d1aa0d1bb2039517,
+        :72df34423b7f52924e4b55b4cf0f82e3,
+        :801ca7b99cc4fe9b9bec9f6b239bdc6a,
+        :9b7f252796a6ad71ada0eea39a5ecb49,
+        :b5e101738f000dffa779016022f575b3,
+        :b606bdec2f97492202241a871ae22c5d,
+        :cb02d1251814124ac18e84926c96a361,
+        :cfd3dbcabbf1ab00f0d30482d252a62d .
+
+:77d19e36e6aa0e8ae4ef84f9d2dfe521 a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology/SSBD/TimeintervalQuantity> ;
+    void:entities 414 .
+
+:7c6e67b40724e836dcd3ceb654cc53e7 a void:Dataset ;
+    void:property <http://www.w3.org/2006/vcard/ns#given-name> ;
+    void:triples 229 ;
+    sbm:classRelation :fd9afb136df9ec4103526637f9e2fbbf .
+
+:7d17da4c435d576aafc98aa5fd47da3b a sbm:ClassRelation ;
+    void:triples 414 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/TimeintervalQuantity> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/TimeslicesQuantity> .
+
+:7e8526fd8998a3d7791ebdc84aa5910e a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/BioFormat> .
+
+:801ca7b99cc4fe9b9bec9f6b239bdc6a a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/BioFormat> .
+
+:83f089854c76a206f2dde578eafd7b49 a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 6658 ;
+    sbm:classRelation :0c3ddaf44d5de6503f815629a50c1b41,
+        :1133e2935795315edae52769de16f714,
+        :2005477ac8da7fe9b40ff1c181ccc143,
+        :4468a22fca6c173b8c955ecef4dafa61,
+        :5e2c43269793b4cf24cbea2636dbdc83,
+        :9aaad8011ddcc3c5ab2acb85ef21f303,
+        :ae47d16487e47a04268213ce8ed3598a,
+        :b3b7620a43f3824c103258587dae11a4,
+        :bbec1d2e8aba42ac16342a28445d1159 .
+
+:854cb0fae263903d6afe864ad6e0dcad a sbm:ClassRelation ;
+    void:triples 633 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:85bbb677a5faead838aac92a257ce290 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/pixelsSizeZOfMember> ;
+    void:triples 632 ;
+    sbm:classRelation :0cab1feca7f52eb4662a0140c588df10 .
+
+:874bd7de3ea13f329f45f0f338b7e5d0 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/pixelsSizeTOfMember> ;
+    void:triples 632 ;
+    sbm:classRelation :57f2f5f37c85099bd88f918a77ac297c .
+
+:8c45855cc796556e15dc511bbc752ccd a sbm:ClassRelation ;
+    void:triples 482 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:8c6691cb23c21b48383b036df7b16b4d a sbm:ClassRelation ;
+    void:triples 1896 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/PixelsQuantity> .
+
+:8cddc55133e34b073fa8db8b96ca98ee a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/inBiologicalProcess> ;
+    void:triples 803 ;
+    sbm:classRelation :9f73c12a2b7c8ddf7854162cedca1cac,
+        :a04967515993e41abe47f29c09866c4b .
+
+:8db022d2f46c0fd891198d287efd0082 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/localID> ;
+    void:triples 482 ;
+    sbm:classRelation :7218a03a776f6ddefb26d7221b38fbbf .
+
+:910c3382056858352d114ca6dd3a11de a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/basedOn> ;
+    void:triples 482 ;
+    sbm:classRelation :2b8d4c92b08e7720ee43e0d59f3488a9 .
+
+:9132ae9264bd43c7d5bd359a028bb01f a void:Dataset ;
+    void:property <http://www.w3.org/2006/vcard/ns#family-name> ;
+    void:triples 229 ;
+    sbm:classRelation :ffe75d0c0a04437a36b92ea391aae041 .
+
+:9322317ebd51ce72cee549187abbecd0 a sbm:ClassRelation ;
+    void:triples 280 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/TimeintervalQuantity> .
+
+:947b47cd7f10656454ca8b687c121178 a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology/SSBD/TimeslicesQuantity> ;
+    void:entities 632 .
+
+:9658d12a0409fde0a524193a81c9f388 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/intervalPerSlice> ;
+    void:triples 414 ;
+    sbm:classRelation :7d17da4c435d576aafc98aa5fd47da3b .
+
+:9899850c155554a04c3265e63e4d9368 a sbm:ClassRelation ;
+    void:triples 37 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/Depositor> .
+
+:98bf1c0b4b7bd27ec1524d9a1b36a31e a sbm:ClassRelation ;
+    void:triples 276 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/LengthQuantity> .
+
+:9aaad8011ddcc3c5ab2acb85ef21f303 a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/TimeslicesQuantity> .
+
+:9ad7faa367222539d390d02238474aec a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/PixelUnit> .
+
+:9b7f252796a6ad71ada0eea39a5ecb49 a sbm:ClassRelation ;
+    void:triples 482 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:9d917df9223ec8144fd842dc314eb30c a sbm:ClassRelation ;
+    void:triples 20 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:9dbd0e4e66ef222ffd68e106c87bb3b7 a sbm:ClassRelation ;
+    void:triples 414 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/UO_0000003> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/TimeintervalQuantity> .
+
+:9f202abe5d4746fe12599594fed526e9 a sbm:ClassRelation ;
+    void:triples 485 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/Depositor> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:9f73c12a2b7c8ddf7854162cedca1cac a sbm:ClassRelation ;
+    void:triples 442 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:a04967515993e41abe47f29c09866c4b a sbm:ClassRelation ;
+    void:triples 361 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:a19ac3ced66cd741eda2ea9587ae01a3 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/lengthPerPixel> ;
+    void:triples 1896 ;
+    sbm:classRelation :459c1879ddbfc7a2adf9ca3e16fe3d3b .
+
+:a4c3e8dac3796ef66ef4134bf0459a7f a sbm:ClassRelation ;
+    void:triples 229 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/Depositor> .
+
+:a8582454764cd30f3945ad26876ea50a a void:Dataset ;
+    void:property dcterms:contributor ;
+    void:triples 6040 ;
+    sbm:classRelation :1a81a7d6e7548ebd9986ebf87dd5000d,
+        :c3b7292e02db4edb9eab0e0fc46f302d .
+
+:ac02ef0fcea1fda73c5c4b4d40b0a0c9 a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> ;
+    void:entities 632 .
+
+:ae47d16487e47a04268213ce8ed3598a a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:b235f452638b64fc3044eb30be17ecee a sbm:ClassRelation ;
+    void:triples 134 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/TimeintervalQuantity> .
+
+:b3b7620a43f3824c103258587dae11a4 a sbm:ClassRelation ;
+    void:triples 1896 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/LengthQuantity> .
+
+:b5e101738f000dffa779016022f575b3 a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:b606bdec2f97492202241a871ae22c5d a sbm:ClassRelation ;
+    void:triples 24 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:b651f87ea4c198fc05bc9e8ecc324d44 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 54 .
+
+:b84496069ea5877584a4279c74a98660 a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology/SSBD/Depositor> ;
+    void:entities 229 .
+
+:ba608e3a770f57e34aed0979bcf962af a sbm:ClassRelation ;
+    void:triples 635 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/Depositor> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:bb677833673bee7bea6a18c74c7ea24d a void:Dataset ;
+    void:property dcterms:references ;
+    void:triples 1107 ;
+    sbm:classRelation :103e2c6f104a02b7fcdd692d3b481883,
+        :710efc007514b20ba0a374691612aa14 .
+
+:bb87c745e386a4251e1626f0dd7da5c8 a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000221> ;
+    void:triples 4164 ;
+    sbm:classRelation :1dc2a11b44d0f9cd1be0744f5a9a0c32,
+        :8c6691cb23c21b48383b036df7b16b4d,
+        :9dbd0e4e66ef222ffd68e106c87bb3b7,
+        :faec443aad9f5b2e2dbdf970e4f6d2e4 .
+
+:bbec1d2e8aba42ac16342a28445d1159 a sbm:ClassRelation ;
+    void:triples 13 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:bc4d2ddc4f3a79e2e3adef53b9814b3e a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 20 ;
+    sbm:classRelation :74bcefd9d748139ff7f66fd637f42e96,
+        :7e8526fd8998a3d7791ebdc84aa5910e,
+        :9d917df9223ec8144fd842dc314eb30c .
+
+:c1476d00df63cdc71b5051a8b10b0ddb a sbm:ClassRelation ;
+    void:triples 482 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:c3b7292e02db4edb9eab0e0fc46f302d a sbm:ClassRelation ;
+    void:triples 2297 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/Depositor> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:c4decea19a60bec58803c50cd8124d20 a void:Dataset ;
+    void:class rdfs:Property ;
+    void:entities 1 .
+
+:c520afabd366cf1c02222b421a72e167 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:c9199ea80fcd53a73e32feaa48d01fb6 a sbm:ClassRelation ;
+    void:triples 542 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:cb02d1251814124ac18e84926c96a361 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/PixelUnit> .
+
+:cbcc745f090de46abd392e4ef3347712 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/db> .
+
+:cfd3dbcabbf1ab00f0d30482d252a62d a sbm:ClassRelation ;
+    void:triples 229 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/Depositor> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d2ce1e45123c8820ae3182fbb7e4af74 a void:Dataset ;
+    void:property dcterms:license ;
+    void:triples 1114 ;
+    sbm:classRelation :1a14b508e2ff747dd825b16120405115,
+        :32b637a588c93fbd238de7d871a4568f .
+
+:dd16e3b6b28aecdaed2e98b75be3c575 a sbm:ClassRelation ;
+    void:triples 435 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:df77851b117c9305f4c19033e928a2f4 a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:e258583ee57bba292c14c778e4930c05 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 1343 ;
+    sbm:classRelation :0d085c0aceda6f6d31278331ce2040ce,
+        :8c45855cc796556e15dc511bbc752ccd,
+        :a4c3e8dac3796ef66ef4134bf0459a7f .
+
+:e33dbcf763ad21913adc4dec3b05260d a sbm:ClassRelation ;
+    void:triples 632 ;
+    sbm:objectClass <http://metadb.riken.jp/ontology/SSBD/PixelsQuantity> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/XYZTImageCollection> .
+
+:e5df1c4aee17a828e8ea64e0002229f9 a void:Dataset ;
+    void:property <http://metadb.riken.jp/ontology/SSBD/pixelsSizeXOfMember> ;
+    void:triples 632 ;
+    sbm:classRelation :644f99268f4c714919d99ccc12d34812 .
+
+:e9bfb19eec7f750f7176db4391e34b36 a sbm:ClassRelation ;
+    void:triples 477 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/QuantitativeData> .
+
+:ed1c21a198830d3399f9a1724d639d55 a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :15fd1136a28ff272c4ddb157accd2fe9,
+        :30981098691d1366e814ed211ed1f412 .
+
+:f945fda55c5239157356e38ddf3f935f a void:Dataset ;
+    void:class <http://metadb.riken.jp/ontology/SSBD/PixelsQuantity> ;
+    void:entities 1896 .
+
+:faec443aad9f5b2e2dbdf970e4f6d2e4 a sbm:ClassRelation ;
+    void:triples 1854 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/UO_0000001> ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/LengthQuantity> .
+
+:fca6e460cf6a981719ac9241cf6369d9 a sbm:ClassRelation ;
+    void:triples 414 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/TimeslicesQuantity> .
+
+:fd9afb136df9ec4103526637f9e2fbbf a sbm:ClassRelation ;
+    void:triples 229 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/Depositor> .
+
+:ffe75d0c0a04437a36b92ea391aae041 a sbm:ClassRelation ;
+    void:triples 229 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://metadb.riken.jp/ontology/SSBD/Depositor> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :94b8104294b56ecdd9dc5fefc8cb7d45 .
+
+:sparql-default-graph a sd:Graph .
+
+:94b8104294b56ecdd9dc5fefc8cb7d45 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :003b4f489dc75d3623ab610f6d8a5bd3,
+        :099e94d6a0ff1df9755c53686a8796a3,
+        :334933db84df6cd781ac4c27e43056b4,
+        :5e93f586b31ee58b249a01bdf8ff8100,
+        :61e3c6aeef3be4720395aa4c64ef26b5,
+        :62af54e45c676ba5a83610c9f73d8475,
+        :6ff9408735404f99e86f120340f61923,
+        :77d19e36e6aa0e8ae4ef84f9d2dfe521,
+        :947b47cd7f10656454ca8b687c121178,
+        :ac02ef0fcea1fda73c5c4b4d40b0a0c9,
+        :b651f87ea4c198fc05bc9e8ecc324d44,
+        :b84496069ea5877584a4279c74a98660,
+        :c4decea19a60bec58803c50cd8124d20,
+        :c520afabd366cf1c02222b421a72e167,
+        :f945fda55c5239157356e38ddf3f935f ;
+    void:classes 15 ;
+    void:distinctObjects 9329 ;
+    void:distinctSubjects 6644 ;
+    void:properties 33 ;
+    void:propertyPartition :01f5abb780a79d890c24ca4d135704ac,
+        :0ab42c1134dfbb74ba713a87497b1624,
+        :144d0bb310ee353625faac840df97d42,
+        :1a31b97439c03f94932e57f420c7c3a6,
+        :1b9b03a6654b3c27115c7126cdb9d522,
+        :27e094947d3bb691e4cdd7565d7ef420,
+        :28239c72bff9e3d511088721a0d137df,
+        :29d999ec8558788ef26020e22d572467,
+        :2a263f8a95e8ae8d88e6298ddaa32e5b,
+        :4a0f409c5c587208d1e9ab987fc08bcf,
+        :4fabe7b62652612351147dcac0890934,
+        :5576a500616c6463ebc0ec262eaa7619,
+        :64800be398d9b47970ff637694039841,
+        :65a2718230be735753c07fe63927a278,
+        :771a238c9ec44259262bee41e29d2b91,
+        :7c6e67b40724e836dcd3ceb654cc53e7,
+        :83f089854c76a206f2dde578eafd7b49,
+        :85bbb677a5faead838aac92a257ce290,
+        :874bd7de3ea13f329f45f0f338b7e5d0,
+        :8cddc55133e34b073fa8db8b96ca98ee,
+        :8db022d2f46c0fd891198d287efd0082,
+        :910c3382056858352d114ca6dd3a11de,
+        :9132ae9264bd43c7d5bd359a028bb01f,
+        :9658d12a0409fde0a524193a81c9f388,
+        :a19ac3ced66cd741eda2ea9587ae01a3,
+        :a8582454764cd30f3945ad26876ea50a,
+        :bb677833673bee7bea6a18c74c7ea24d,
+        :bb87c745e386a4251e1626f0dd7da5c8,
+        :bc4d2ddc4f3a79e2e3adef53b9814b3e,
+        :d2ce1e45123c8820ae3182fbb7e4af74,
+        :e258583ee57bba292c14c778e4930c05,
+        :e5df1c4aee17a828e8ea64e0002229f9,
+        :ed1c21a198830d3399f9a1724d639d55 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 40300 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :94b8104294b56ecdd9dc5fefc8cb7d45 ;
+    sd:name <http://metadb.riken.jp/db/SSBD> .
+

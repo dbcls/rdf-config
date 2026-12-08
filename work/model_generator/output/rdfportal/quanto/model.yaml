@@ -1,0 +1,86 @@
+- DatatypeProperty <http://purl.jp/bio/01/quanto/sos#encoding>:
+  - a: owl:DatatypeProperty
+  - rdfs:domain:
+    - datatype_property_rdfs_domain: Class
+  - rdfs:label:
+    - datatype_property_rdfs_label: encoding # xsd:string
+  - dcterms:description:
+    - datatype_property_dcterms_description: "A relation between a SequenceStatisticsReport and a string value representing quality encoding format of FASTQ data." # xsd:string
+- Class <http://purl.jp/bio/01/quanto/sos#meanSequenceLength>:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of: Class
+  - dcterms:description:
+    - class_dcterms_description: "A meanSequenceLength is a sequence statistic that represents the mean length of sequence reads in a sequencing data." # xsd:string
+  - rdfs:label:
+    - class_rdfs_label: "Mean Sequence Length" # xsd:string
+- Ontology <http://purl.jp/bio/01/quanto/sos>:
+  - a: owl:Ontology
+  - dcterms:title:
+    - ontology_dcterms_title: "Sequence Statistics Ontology (SOS)" # xsd:string
+  - rdfs:comment:
+    - ontology_rdfs_comment: "Currently defined terms are suitable for statistics calculated by FastQC, will be expanded to other methods and softwares in future." # xsd:string
+  - dcterms:modified:
+    - ontology_dcterms_modified: "2017-03-13" # xsd:string
+  - owl:versionInfo:
+    - ontology_owl_version_info: "0.4.0" # xsd:string
+  - dcterms:creator:
+    - ontology_dcterms_creator: "Tazro Ohta" # xsd:string
+  - dcterms:description:
+    - ontology_dcterms_description: "The sequence statistics ontology (SOS) provides terms for statistics of high-throughput DNA sequencing data, including number of sequence reads, length of sequence reads, and base call accuracy." # xsd:string
+  - dcterms:license:
+    - ontology_dcterms_license: http://creativecommons.org/licenses/by/4.0/ # xsd:anyURI
+- SequenceStatisticsReport <http://purl.jp/bio/01/quanto/resource/SRR828001_fastqc>:
+  - a: ns1:SequenceStatisticsReport
+  - ns1:filteredSequences:
+    - sequence_statistics_report_ns1_filtered_sequences: SequenceReadAmount
+  - ns1:percentGC:
+    - sequence_statistics_report_ns1_percent_gc: BaseRatio
+  - ns1:overallMedianBaseCallQuality:
+    - sequence_statistics_report_ns1_overall_median_base_call_quality: PhredQualityScore
+  - ns1:meanSequenceLength:
+    - sequence_statistics_report_ns1_mean_sequence_length: SequenceReadLength
+  - ns1:medianSequenceLength:
+    - sequence_statistics_report_ns1_median_sequence_length: SequenceReadLength
+  - ns1:totalSequences:
+    - sequence_statistics_report_ns1_total_sequences: SequenceReadAmount
+  - ns1:overallNContent:
+    - sequence_statistics_report_ns1_overall_n_content: BaseRatio
+  - ns1:minSequenceLength:
+    - sequence_statistics_report_ns1_min_sequence_length: SequenceReadLength
+  - ns1:maxSequenceLength:
+    - sequence_statistics_report_ns1_max_sequence_length: SequenceReadLength
+  - ns1:overallMeanBaseCallQuality:
+    - sequence_statistics_report_ns1_overall_mean_base_call_quality: PhredQualityScore
+  - dcterms:contributor:
+    - sequence_statistics_report_dcterms_contributor: "Shuichi Kawashima" # xsd:string
+  - ns1:fileType:
+    - sequence_statistics_report_ns1_file_type: "Conventional base calls" # xsd:string
+  - ns1:fastqcVersion:
+    - sequence_statistics_report_ns1_fastqc_version: "0.10.1" # xsd:string
+  - dcterms:identifier:
+    - sequence_statistics_report_dcterms_identifier: SRR828001_fastqc # xsd:string
+  - ns1:encoding:
+    - sequence_statistics_report_ns1_encoding: "Sanger / Illumina 1.9" # xsd:string
+  - ns2:version:
+    - sequence_statistics_report_ns2_version: "0.1.2" # xsd:string
+  - dcterms:created:
+    - sequence_statistics_report_dcterms_created: "2016-07-08" # xsd:string
+  - ns1:filename:
+    - sequence_statistics_report_ns1_filename: SRR828001.fastq # xsd:string
+- PhredQualityScore _:nodeID://b1552672871:
+  - a: ns1:PhredQualityScore
+  - rdf:value:
+    - phred_quality_score_rdf_value: 37.285  # xsd:double
+- SequenceReadLength _:nodeID://b1552672867:
+  - a: ns1:SequenceReadLength
+  - rdf:value:
+    - sequence_read_length_rdf_value: 38
+- SequenceReadAmount _:nodeID://b1552672866:
+  - a: ns1:SequenceReadAmount
+  - rdf:value:
+    - sequence_read_amount_rdf_value: 0  # xsd:integer
+- BaseRatio _:nodeID://b1552672873:
+  - a: ns1:BaseRatio
+  - rdf:value:
+    - base_ratio_rdf_value: 0.0163591  # xsd:double

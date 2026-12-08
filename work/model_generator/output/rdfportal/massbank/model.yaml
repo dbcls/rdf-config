@@ -1,0 +1,86 @@
+- MassSpectrum <https://identifiers.org/massbank/MSBNK-HBM4EU-HB000330>:
+  - a: ns1:MassSpectrum
+  - ns1:compound:
+    - mass_spectrum_ns1_compound: _:nodeID://b2207304936
+  - ns1:analytical_methods_and_conditions:
+    - mass_spectrum_ns1_analytical_methods_and_conditions: AnalyticalMethods
+  - dcterms:references:
+    - mass_spectrum_dcterms_references: Article
+  - ns1:mass_spectram_meta_data:
+    - mass_spectrum_ns1_mass_spectram_meta_data: MassSpectramMetaData
+  - rdfs:comment:
+    - mass_spectrum_rdfs_comment: "HBM4EU - science and policy for a healthy future (https://www.hbm4eu.eu)" # xsd:string
+  - dcterms:rights:
+    - mass_spectrum_dcterms_rights: "Copyright (C) 2018 under CC0" # xsd:string
+  - dcterms:date:
+    - mass_spectrum_dcterms_date: 2018-09-08 # xsd:date
+  - ns1:pk_splash:
+    - mass_spectrum_ns1_pk_splash: splash10-014i-0900000000-728b54719a03b6ab9183 # xsd:string
+  - dcterms:identifier:
+    - mass_spectrum_dcterms_identifier: MSBNK-HBM4EU-HB000330 # xsd:string
+  - ns1:pk_num_peak:
+    - mass_spectrum_ns1_pk_num_peak: 31  # xsd:integer
+  - dcterms:creator:
+    - mass_spectrum_dcterms_creator: "Tobias Schulze, Carolin Huber, Martin Krauss, Department of Effect-Directed Analysis, Helmholtz Centre for Environmental Research GmbH - UFZ, Leipzig, Germany" # xsd:string
+  - ns1:data_processing_deprofile:
+    - mass_spectrum_ns1_data_processing_deprofile: Spline # xsd:string
+  - skos:definition:
+    - mass_spectrum_skos_definition: "Dibucaine; LC-ESI-ITFT; MS2; CE: 95%; R=15000; [M+H]+" # xsd:string
+- AnalyticalMethods _:nodeID://b2207296611:
+  - a: ns1:AnalyticalMethods
+  - ns1:flow_rate:
+    - analytical_methods_ns1_flow_rate: "300 uL/min" # xsd:string
+  - ns1:ms_type:
+    - analytical_methods_ns1_ms_type: MS2 # xsd:string
+  - ns1:ionization:
+    - analytical_methods_ns1_ionization: ESI # xsd:string
+  - ns1:collision_energy:
+    - analytical_methods_ns1_collision_energy: "10% (nominal)" # xsd:string
+  - ns1:flow_gradient:
+    - analytical_methods_ns1_flow_gradient: "95/5 at 0 min, 95/5 at 1 min, 0/100 at 13 min, 0/100 at 24 min, 95/5 at 24.3 min, 95/5 at 32 min" # xsd:string
+  - ns1:resolution:
+    - analytical_methods_ns1_resolution: "15000" # xsd:string
+  - ns1:retention_time:
+    - analytical_methods_ns1_retention_time: "0.876 min" # xsd:string
+  - ns1:instrument_type:
+    - analytical_methods_ns1_instrument_type: LC-ESI-ITFT # xsd:string
+  - ns1:fragmentation_mode:
+    - analytical_methods_ns1_fragmentation_mode: HCD # xsd:string
+  - ns1:ac_instrument:
+    - analytical_methods_ns1_ac_instrument: "LTQ Orbitrap XL Thermo Scientific" # xsd:string
+  - ns1:ionization_voltage:
+    - analytical_methods_ns1_ionization_voltage: "3.9 kV" # xsd:string
+  - ns1:column_name:
+    - analytical_methods_ns1_column_name: "Kinetex Evo C18 2.6 um 50 x 2.1 mm" # xsd:string
+  - ns1:solvent:
+    - analytical_methods_ns1_solvent: "A water with 0.1% formic acid" # xsd:string
+  - ns1:ion_mode:
+    - analytical_methods_ns1_ion_mode: POSITIVE # xsd:string
+- Chemicalsubstance _:nodeID://b2207296612:
+  - a: ns2:chemicalsubstance
+  - ns2:molecularFormula:
+    - chemicalsubstance_ns2_molecular_formula: C6H8ClN7O # xsd:string
+  - ns1:ch_exact_mass:
+    - chemicalsubstance_ns1_ch_exact_mass: 229.048  # xsd:double
+  - ns1:ch_compound_class:
+    - chemicalsubstance_ns1_ch_compound_class: "N/A; Environmental Standard" # xsd:string
+  - ns2:name:
+    - chemicalsubstance_ns2_name: Amiloride # xsd:string
+  - ns2:smiles:
+    - chemicalsubstance_ns2_smiles: "C1(=C(N=C(C(=N1)Cl)N)N)C(=O)N=C(N)N" # xsd:string
+  - ns2:inChI:
+    - chemicalsubstance_ns2_in_ch_i: "InChI=1S/C6H8ClN7O/c7-2-4(9)13-3(8)1(12-2)5(15)14-6(10)11/h(H4,8,9,13)(H4,10,11,14,15)" # xsd:string
+  - rdfs:label:
+    - chemicalsubstance_rdfs_label: Amiloride # xsd:string
+- Article _:nodeID://b2207296610:
+  - a: ns3:Article
+  - rdfs:label:
+    - article_rdfs_label: "Oberacher H, Sasse M, Antignac J-P, Guitton Y, Debrauwer L, Jamin E L, Schulze T, Krauss M, Covaci A, Caballero-Casero N, Rosseau K, Damont A, Fenaille F, Lamoree M, Schymanski E, A European proposal for quality control and quality assurance of tandem mass spectral libraries, Environmental Sciences Europe, https://doi.org/10.1186/s12302-020-00314-9" # xsd:string
+- MassSpectramMetaData _:nodeID://b2207296619:
+  - a: ns1:MassSpectramMetaData
+  - ns1:base_peak:
+    - mass_spectram_meta_data_ns1_base_peak: 230.055  # xsd:double
+  - ns1:precursor_mz_value:
+    - mass_spectram_meta_data_ns1_precursor_mz_value: 230.055  # xsd:float
+  - ns1:precursor_type_value:
+    - mass_spectram_meta_data_ns1_precursor_type_value: "[M+H]+" # xsd:string

@@ -1,0 +1,5275 @@
+- Concept:
+  - a: ns1:Concept
+  - ns1:relatedConcept:
+    - concept_ns1_related_concept: Concept
+  - ns1:Concept:
+    - concept_ns1_concept: Concept
+  - ns1:broaderConcept:
+    - concept_ns1_broader_concept: Concept
+  - ns1:term:
+    - concept_ns1_term: Term
+  - ns1:narrowerConcept:
+    - concept_ns1_narrower_concept: Concept
+  - ns1:preferredTerm:
+    - concept_ns1_preferred_term: Term
+  - ns1:active:
+    - concept_ns1_active: true # xsd:boolean
+  - ns1:identifier:
+    - concept_ns1_identifier: string # xsd:string
+  - ns1:relatedRegistryNumber:
+    - concept_ns1_related_registry_number: string # xsd:string
+  - ns1:lastActiveYear:
+    - concept_ns1_last_active_year: string # xsd:string
+  - ns1:scopeNote:
+    - concept_ns1_scope_note: string # xsd:string
+  - ns1:casn1_label:
+    - concept_ns1_casn1_label: string # xsd:string
+  - ns1:registryNumber:
+    - concept_ns1_registry_number: string # xsd:string
+  - rdfs:label:
+    - concept_rdfs_label: string # xsd:string
+- DisallowedDescriptorQualifierPair:
+  - a: ns1:DisallowedDescriptorQualifierPair
+  - ns1:hasQualifier:
+    - disallowed_descriptor_qualifier_pair_ns1_has_qualifier: Qualifier
+  - ns1:useInstead:
+    - disallowed_descriptor_qualifier_pair_ns1_use_instead:
+      - AllowedDescriptorQualifierPair
+      - TopicalDescriptor
+      - DisallowedDescriptorQualifierPair
+  - ns1:hasDescriptor:
+    - disallowed_descriptor_qualifier_pair_ns1_has_descriptor: TopicalDescriptor
+  - ns1:lastActiveYear:
+    - disallowed_descriptor_qualifier_pair_ns1_last_active_year: string # xsd:string
+  - ns1:active:
+    - disallowed_descriptor_qualifier_pair_ns1_active: true # xsd:boolean
+  - rdfs:label:
+    - disallowed_descriptor_qualifier_pair_rdfs_label: string # xsd:string
+- SCRAnatomy:
+  - a: ns1:SCR_Anatomy
+  - ns1:preferredTerm:
+    - scr_anatomy_ns1_preferred_term: Term
+  - ns1:preferredMappedTo:
+    - scr_anatomy_ns1_preferred_mapped_to:
+      - AllowedDescriptorQualifierPair
+      - TopicalDescriptor
+  - ns1:indexerConsiderAlso:
+    - scr_anatomy_ns1_indexer_consider_also: TopicalDescriptor
+  - ns1:concept:
+    - scr_anatomy_ns1_concept: Concept
+  - ns1:preferredConcept:
+    - scr_anatomy_ns1_preferred_concept: Concept
+  - ns1:lastActiveYear:
+    - scr_anatomy_ns1_last_active_year: string # xsd:string
+  - ns1:active:
+    - scr_anatomy_ns1_active: true # xsd:boolean
+  - ns1:note:
+    - scr_anatomy_ns1_note: string # xsd:string
+  - ns1:dateRevised:
+    - scr_anatomy_ns1_date_revised: 2000-01-01 # xsd:date
+  - rdfs:label:
+    - scr_anatomy_rdfs_label: string # xsd:string
+  - ns1:dateCreated:
+    - scr_anatomy_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:identifier:
+    - scr_anatomy_ns1_identifier: string # xsd:string
+- PublicationType:
+  - a: ns1:PublicationType
+  - ns1:concept:
+    - publication_type_ns1_concept: Concept
+  - ns1:treeNumber:
+    - publication_type_ns1_tree_number: TreeNumber
+  - ns1:preferredConcept:
+    - publication_type_ns1_preferred_concept: Concept
+  - ns1:broaderDescriptor:
+    - publication_type_ns1_broader_descriptor: PublicationType
+  - ns1:seeAlso:
+    - publication_type_ns1_see_also: PublicationType
+  - ns1:preferredTerm:
+    - publication_type_ns1_preferred_term: Term
+  - ns1:dateEstablished:
+    - publication_type_ns1_date_established: 2000-01-01 # xsd:date
+  - ns1:historyNote:
+    - publication_type_ns1_history_note: string # xsd:string
+  - ns1:dateCreated:
+    - publication_type_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:nlmClassificationNumber:
+    - publication_type_ns1_nlm_classification_number: string # xsd:string
+  - ns1:active:
+    - publication_type_ns1_active: true # xsd:boolean
+  - ns1:dateRevised:
+    - publication_type_ns1_date_revised: 2000-01-01 # xsd:date
+  - ns1:identifier:
+    - publication_type_ns1_identifier: string # xsd:string
+  - rdfs:label:
+    - publication_type_rdfs_label: string # xsd:string
+  - ns1:previousIndexing:
+    - publication_type_ns1_previous_indexing: string # xsd:string
+  - ns1:annotation:
+    - publication_type_ns1_annotation: string # xsd:string
+- TreeNumber:
+  - a: ns1:TreeNumber
+  - ns1:parentTreeNumber:
+    - tree_number_ns1_parent_tree_number: TreeNumber
+  - ns1:active:
+    - tree_number_ns1_active: true # xsd:boolean
+  - ns1:lastActiveYear:
+    - tree_number_ns1_last_active_year: string # xsd:string
+  - rdfs:label:
+    - tree_number_rdfs_label: string # xsd:string
+- SCRProtocol:
+  - a: ns1:SCR_Protocol
+  - ns1:mappedTo:
+    - scr_protocol_ns1_mapped_to:
+      - TopicalDescriptor
+      - AllowedDescriptorQualifierPair
+  - ns1:preferredConcept:
+    - scr_protocol_ns1_preferred_concept: Concept
+  - ns1:concept:
+    - scr_protocol_ns1_concept: Concept
+  - ns1:preferredMappedTo:
+    - scr_protocol_ns1_preferred_mapped_to:
+      - TopicalDescriptor
+      - AllowedDescriptorQualifierPair
+      - DisallowedDescriptorQualifierPair
+  - ns1:indexerConsiderAlso:
+    - scr_protocol_ns1_indexer_consider_also: TopicalDescriptor
+  - ns1:pharmacologicalAction:
+    - scr_protocol_ns1_pharmacological_action: TopicalDescriptor
+  - ns1:preferredTerm:
+    - scr_protocol_ns1_preferred_term: Term
+  - ns1:note:
+    - scr_protocol_ns1_note: string # xsd:string
+  - ns1:source:
+    - scr_protocol_ns1_source: string # xsd:string
+  - ns1:active:
+    - scr_protocol_ns1_active: true # xsd:boolean
+  - ns1:frequency:
+    - scr_protocol_ns1_frequency: 12345  # xsd:int
+  - ns1:lastActiveYear:
+    - scr_protocol_ns1_last_active_year: string # xsd:string
+  - rdfs:label:
+    - scr_protocol_rdfs_label: string # xsd:string
+  - ns1:dateCreated:
+    - scr_protocol_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:dateRevised:
+    - scr_protocol_ns1_date_revised: 2000-01-01 # xsd:date
+  - ns1:previousIndexing:
+    - scr_protocol_ns1_previous_indexing: string # xsd:string
+  - ns1:identifier:
+    - scr_protocol_ns1_identifier: string # xsd:string
+- Qualifier:
+  - a: ns1:Qualifier
+  - ns1:preferredConcept:
+    - qualifier_ns1_preferred_concept: Concept
+  - ns1:concept:
+    - qualifier_ns1_concept: Concept
+  - ns1:treeNumber:
+    - qualifier_ns1_tree_number: TreeNumber
+  - ns1:broaderQualifier:
+    - qualifier_ns1_broader_qualifier: Qualifier
+  - ns1:preferredTerm:
+    - qualifier_ns1_preferred_term: Term
+  - ns1:active:
+    - qualifier_ns1_active: true # xsd:boolean
+  - ns1:onlineNote:
+    - qualifier_ns1_online_note: string # xsd:string
+  - ns1:dateRevised:
+    - qualifier_ns1_date_revised: 2000-01-01 # xsd:date
+  - rdfs:label:
+    - qualifier_rdfs_label: string # xsd:string
+  - ns1:dateEstablished:
+    - qualifier_ns1_date_established: 2000-01-01 # xsd:date
+  - ns1:annotation:
+    - qualifier_ns1_annotation: string # xsd:string
+  - ns1:dateCreated:
+    - qualifier_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:historyNote:
+    - qualifier_ns1_history_note: string # xsd:string
+  - ns1:identifier:
+    - qualifier_ns1_identifier: string # xsd:string
+  - ns1:lastActiveYear:
+    - qualifier_ns1_last_active_year: string # xsd:string
+- AllowedDescriptorQualifierPair:
+  - a: ns1:AllowedDescriptorQualifierPair
+  - ns1:hasQualifier:
+    - allowed_descriptor_qualifier_pair_ns1_has_qualifier: Qualifier
+  - ns1:hasDescriptor:
+    - allowed_descriptor_qualifier_pair_ns1_has_descriptor:
+      - TopicalDescriptor
+      - GeographicalDescriptor
+  - rdfs:label:
+    - allowed_descriptor_qualifier_pair_rdfs_label: string # xsd:string
+  - ns1:active:
+    - allowed_descriptor_qualifier_pair_ns1_active: true # xsd:boolean
+  - ns1:lastActiveYear:
+    - allowed_descriptor_qualifier_pair_ns1_last_active_year: string # xsd:string
+- SCRDisease:
+  - a: ns1:SCR_Disease
+  - ns1:preferredMappedTo:
+    - scr_disease_ns1_preferred_mapped_to:
+      - DisallowedDescriptorQualifierPair
+      - AllowedDescriptorQualifierPair
+      - TopicalDescriptor
+  - ns1:preferredTerm:
+    - scr_disease_ns1_preferred_term: Term
+  - ns1:indexerConsiderAlso:
+    - scr_disease_ns1_indexer_consider_also:
+      - AllowedDescriptorQualifierPair
+      - TopicalDescriptor
+  - ns1:mappedTo:
+    - scr_disease_ns1_mapped_to:
+      - TopicalDescriptor
+      - AllowedDescriptorQualifierPair
+  - ns1:preferredConcept:
+    - scr_disease_ns1_preferred_concept: Concept
+  - ns1:concept:
+    - scr_disease_ns1_concept: Concept
+  - rdfs:label:
+    - scr_disease_rdfs_label: string # xsd:string
+  - ns1:active:
+    - scr_disease_ns1_active: true # xsd:boolean
+  - ns1:dateCreated:
+    - scr_disease_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:dateRevised:
+    - scr_disease_ns1_date_revised: 2000-01-01 # xsd:date
+  - ns1:source:
+    - scr_disease_ns1_source: string # xsd:string
+  - ns1:note:
+    - scr_disease_ns1_note: string # xsd:string
+  - ns1:previousIndexing:
+    - scr_disease_ns1_previous_indexing: string # xsd:string
+  - ns1:lastActiveYear:
+    - scr_disease_ns1_last_active_year: string # xsd:string
+  - ns1:identifier:
+    - scr_disease_ns1_identifier: string # xsd:string
+  - ns1:frequency:
+    - scr_disease_ns1_frequency: 12345  # xsd:int
+- CheckTag:
+  - a: ns1:CheckTag
+  - ns1:preferredConcept:
+    - check_tag_ns1_preferred_concept: Concept
+  - ns1:preferredTerm:
+    - check_tag_ns1_preferred_term: Term
+  - ns1:dateEstablished:
+    - check_tag_ns1_date_established: 2000-01-01 # xsd:date
+  - ns1:identifier:
+    - check_tag_ns1_identifier: string # xsd:string
+  - ns1:historyNote:
+    - check_tag_ns1_history_note: string # xsd:string
+  - ns1:annotation:
+    - check_tag_ns1_annotation: string # xsd:string
+  - rdfs:label:
+    - check_tag_rdfs_label: string # xsd:string
+  - ns1:dateCreated:
+    - check_tag_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:dateRevised:
+    - check_tag_ns1_date_revised: 2000-01-01 # xsd:date
+  - ns1:active:
+    - check_tag_ns1_active: true # xsd:boolean
+- SCROrganism:
+  - a: ns1:SCR_Organism
+  - ns1:preferredMappedTo:
+    - scr_organism_ns1_preferred_mapped_to: TopicalDescriptor
+  - ns1:mappedTo:
+    - scr_organism_ns1_mapped_to: TopicalDescriptor
+  - ns1:preferredConcept:
+    - scr_organism_ns1_preferred_concept: Concept
+  - ns1:concept:
+    - scr_organism_ns1_concept: Concept
+  - ns1:indexerConsiderAlso:
+    - scr_organism_ns1_indexer_consider_also: TopicalDescriptor
+  - ns1:preferredTerm:
+    - scr_organism_ns1_preferred_term: Term
+  - ns1:source:
+    - scr_organism_ns1_source: string # xsd:string
+  - ns1:previousIndexing:
+    - scr_organism_ns1_previous_indexing: string # xsd:string
+  - ns1:dateRevised:
+    - scr_organism_ns1_date_revised: 2000-01-01 # xsd:date
+  - ns1:dateCreated:
+    - scr_organism_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:identifier:
+    - scr_organism_ns1_identifier: string # xsd:string
+  - ns1:active:
+    - scr_organism_ns1_active: true # xsd:boolean
+  - ns1:frequency:
+    - scr_organism_ns1_frequency: 12345  # xsd:int
+  - ns1:lastActiveYear:
+    - scr_organism_ns1_last_active_year: string # xsd:string
+  - rdfs:label:
+    - scr_organism_rdfs_label: string # xsd:string
+  - ns1:note:
+    - scr_organism_ns1_note: string # xsd:string
+- SCRChemical:
+  - a: ns1:SCR_Chemical
+  - ns1:indexerConsiderAlso:
+    - scr_chemical_ns1_indexer_consider_also:
+      - DisallowedDescriptorQualifierPair
+      - AllowedDescriptorQualifierPair
+      - TopicalDescriptor
+  - ns1:concept:
+    - scr_chemical_ns1_concept: Concept
+  - ns1:mappedTo:
+    - scr_chemical_ns1_mapped_to:
+      - AllowedDescriptorQualifierPair
+      - TopicalDescriptor
+  - ns1:pharmacologicalAction:
+    - scr_chemical_ns1_pharmacological_action: TopicalDescriptor
+  - ns1:preferredMappedTo:
+    - scr_chemical_ns1_preferred_mapped_to:
+      - AllowedDescriptorQualifierPair
+      - TopicalDescriptor
+  - ns1:preferredTerm:
+    - scr_chemical_ns1_preferred_term: Term
+  - ns1:preferredConcept:
+    - scr_chemical_ns1_preferred_concept: Concept
+  - rdfs:label:
+    - scr_chemical_rdfs_label: string # xsd:string
+  - ns1:note:
+    - scr_chemical_ns1_note: string # xsd:string
+  - ns1:identifier:
+    - scr_chemical_ns1_identifier: string # xsd:string
+  - ns1:source:
+    - scr_chemical_ns1_source: string # xsd:string
+  - ns1:active:
+    - scr_chemical_ns1_active: true # xsd:boolean
+  - ns1:previousIndexing:
+    - scr_chemical_ns1_previous_indexing: string # xsd:string
+  - ns1:lastActiveYear:
+    - scr_chemical_ns1_last_active_year: string # xsd:string
+  - ns1:dateRevised:
+    - scr_chemical_ns1_date_revised: 2000-01-01 # xsd:date
+  - ns1:frequency:
+    - scr_chemical_ns1_frequency: 12345  # xsd:int
+  - ns1:dateCreated:
+    - scr_chemical_ns1_date_created: 2000-01-01 # xsd:date
+- TopicalDescriptor:
+  - a: ns1:TopicalDescriptor
+  - ns1:concept:
+    - topical_descriptor_ns1_concept: Concept
+  - ns1:preferredTerm:
+    - topical_descriptor_ns1_preferred_term: Term
+  - ns1:pharmacologicalAction:
+    - topical_descriptor_ns1_pharmacological_action: TopicalDescriptor
+  - ns1:preferredConcept:
+    - topical_descriptor_ns1_preferred_concept: Concept
+  - ns1:treeNumber:
+    - topical_descriptor_ns1_tree_number: TreeNumber
+  - ns1:broaderDescriptor:
+    - topical_descriptor_ns1_broader_descriptor:
+      - TopicalDescriptor
+      - GeographicalDescriptor
+  - ns1:seeAlso:
+    - topical_descriptor_ns1_see_also:
+      - PublicationType
+      - TopicalDescriptor
+  - ns1:allowableQualifier:
+    - topical_descriptor_ns1_allowable_qualifier: Qualifier
+  - ns1:considerAlso:
+    - topical_descriptor_ns1_consider_also: string # xsd:string
+  - ns1:previousIndexing:
+    - topical_descriptor_ns1_previous_indexing: string # xsd:string
+  - ns1:lastActiveYear:
+    - topical_descriptor_ns1_last_active_year: string # xsd:string
+  - ns1:annotation:
+    - topical_descriptor_ns1_annotation: string # xsd:string
+  - ns1:historyNote:
+    - topical_descriptor_ns1_history_note: string # xsd:string
+  - ns1:onlineNote:
+    - topical_descriptor_ns1_online_note: string # xsd:string
+  - ns1:dateRevised:
+    - topical_descriptor_ns1_date_revised: 2000-01-01 # xsd:date
+  - ns1:identifier:
+    - topical_descriptor_ns1_identifier: string # xsd:string
+  - rdfs:label:
+    - topical_descriptor_rdfs_label: string # xsd:string
+  - ns1:dateCreated:
+    - topical_descriptor_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:dateEstablished:
+    - topical_descriptor_ns1_date_established: 2000-01-01 # xsd:date
+  - ns1:active:
+    - topical_descriptor_ns1_active: true # xsd:boolean
+  - ns1:publicMeSHNote:
+    - topical_descriptor_ns1_public_me_sh_note: string # xsd:string
+  - ns1:nlmClassificationNumber:
+    - topical_descriptor_ns1_nlm_classification_number: string # xsd:string
+- GeographicalDescriptor:
+  - a: ns1:GeographicalDescriptor
+  - ns1:preferredConcept:
+    - geographical_descriptor_ns1_preferred_concept: Concept
+  - ns1:broaderDescriptor:
+    - geographical_descriptor_ns1_broader_descriptor:
+      - GeographicalDescriptor
+      - TopicalDescriptor
+  - ns1:concept:
+    - geographical_descriptor_ns1_concept: Concept
+  - ns1:allowableQualifier:
+    - geographical_descriptor_ns1_allowable_qualifier: Qualifier
+  - ns1:preferredTerm:
+    - geographical_descriptor_ns1_preferred_term: Term
+  - ns1:treeNumber:
+    - geographical_descriptor_ns1_tree_number: TreeNumber
+  - ns1:dateCreated:
+    - geographical_descriptor_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:dateRevised:
+    - geographical_descriptor_ns1_date_revised: 2000-01-01 # xsd:date
+  - ns1:dateEstablished:
+    - geographical_descriptor_ns1_date_established: 2000-01-01 # xsd:date
+  - ns1:annotation:
+    - geographical_descriptor_ns1_annotation: string # xsd:string
+  - ns1:active:
+    - geographical_descriptor_ns1_active: true # xsd:boolean
+  - ns1:identifier:
+    - geographical_descriptor_ns1_identifier: string # xsd:string
+  - ns1:previousIndexing:
+    - geographical_descriptor_ns1_previous_indexing: string # xsd:string
+  - rdfs:label:
+    - geographical_descriptor_rdfs_label: string # xsd:string
+  - ns1:onlineNote:
+    - geographical_descriptor_ns1_online_note: string # xsd:string
+  - ns1:historyNote:
+    - geographical_descriptor_ns1_history_note: string # xsd:string
+- SCRPopulation:
+  - a: ns1:SCR_Population
+  - ns1:preferredMappedTo:
+    - scr_population_ns1_preferred_mapped_to: TopicalDescriptor
+  - ns1:preferredTerm:
+    - scr_population_ns1_preferred_term: Term
+  - ns1:preferredConcept:
+    - scr_population_ns1_preferred_concept: Concept
+  - ns1:concept:
+    - scr_population_ns1_concept: Concept
+  - ns1:mappedTo:
+    - scr_population_ns1_mapped_to: TopicalDescriptor
+  - ns1:active:
+    - scr_population_ns1_active: true # xsd:boolean
+  - ns1:dateCreated:
+    - scr_population_ns1_date_created: 2000-01-01 # xsd:date
+  - rdfs:label:
+    - scr_population_rdfs_label: string # xsd:string
+  - ns1:frequency:
+    - scr_population_ns1_frequency: 12345  # xsd:int
+  - ns1:dateRevised:
+    - scr_population_ns1_date_revised: 2000-01-01 # xsd:date
+  - ns1:identifier:
+    - scr_population_ns1_identifier: string # xsd:string
+- Term:
+  - a: ns1:Term
+  - ns1:dateCreated:
+    - term_ns1_date_created: 2000-01-01 # xsd:date
+  - ns1:abbreviation:
+    - term_ns1_abbreviation: string # xsd:string
+  - ns1:active:
+    - term_ns1_active: true # xsd:boolean
+  - ns1:identifier:
+    - term_ns1_identifier: string # xsd:string
+  - ns1:prefLabel:
+    - term_ns1_pref_label: string # xsd:string
+  - ns1:lastActiveYear:
+    - term_ns1_last_active_year: string # xsd:string
+  - ns1:thesaurusID:
+    - term_ns1_thesaurus_id: string # xsd:string
+  - ns1:sortVersion:
+    - term_ns1_sort_version: string # xsd:string
+  - ns1:entryVersion:
+    - term_ns1_entry_version: string # xsd:string
+  - ns1:altLabel:
+    - term_ns1_alt_label: string # xsd:string
+  - ns1:lexicalTag:
+    - term_ns1_lexical_tag: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:domain:
+    - object_property_rdfs_domain:
+      - OwlClass
+      - Restriction
+      - RdfsClass
+  - rdfs:range:
+    - object_property_rdfs_range:
+      - OwlClass
+      - Restriction
+      - RdfsClass
+      - NamedIndividual
+      - Datatype
+  - rdfs:subPropertyOf:
+    - object_property_rdfs_sub_property_of:
+      - ObjectProperty
+      - TransitiveProperty
+      - InverseFunctionalProperty
+      - FunctionalProperty
+      - SymmetricProperty
+      - Property
+      - IrreflexiveProperty
+      - ReflexiveProperty
+      - AsymmetricProperty
+      - AnnotationProperty
+  - rdfs:comment:
+    - object_property_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - object_property_dcterms_description:
+      - string # xsd:string
+      - rdf:HTML
+      - ns2:LatexString
+  - rdfs:isDefinedBy:
+    - object_property_rdfs_is_defined_by:
+      - Ontology
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+      - NamedIndividual
+  - ns4:inSubset:
+    - object_property_ns4_in_subset: AnnotationProperty
+  - owl:inverseOf:
+    - object_property_owl_inverse_of:
+      - TransitiveProperty
+      - InverseFunctionalProperty
+      - ObjectProperty
+      - IrreflexiveProperty
+      - FunctionalProperty
+      - SymmetricProperty
+      - Property
+      - AsymmetricProperty
+      - ReflexiveProperty
+  - obo:RO_0004050:
+    - object_property_obo_ro_0004050:
+      - TransitiveProperty
+      - ObjectProperty
+  - obo:IAO_0100001:
+    - object_property_obo_iao_0100001: ObjectProperty
+  - owl:deprecated:
+    - object_property_owl_deprecated: true # xsd:boolean
+  - ns4:creation_date:
+    - object_property_ns4_creation_date:
+      - 2000-01-01 12:00:00 # xsd:dateTime
+      - string # xsd:string
+  - obo:IAO_0000116:
+    - object_property_obo_iao_0000116:
+      - string # xsd:string
+      - true # xsd:boolean
+  - ns4:hasNarrowSynonym:
+    - object_property_ns4_has_narrow_synonym: string # xsd:string
+  - ns4:id:
+    - object_property_ns4_id: string # xsd:string
+  - obo:IAO_0000424:
+    - object_property_obo_iao_0000424: string # xsd:string
+  - ns4:hasDbXref:
+    - object_property_ns4_has_db_xref: string # xsd:string
+  - obo:IAO_0000115:
+    - object_property_obo_iao_0000115: string # xsd:string
+  - rdfs:seeAlso:
+    - object_property_rdfs_see_also:
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+      - ObjectProperty
+      - OwlDatatypeProperty
+      - AnnotationProperty
+  - ns4:hasRelatedSynonym:
+    - object_property_ns4_has_related_synonym: string # xsd:string
+  - ns4:hasOBONamespace:
+    - object_property_ns4_has_obo_namespace: string # xsd:string
+  - ns4:hasExactSynonym:
+    - object_property_ns4_has_exact_synonym: string # xsd:string
+  - ns4:shorthand:
+    - object_property_ns4_shorthand: string # xsd:string
+  - ns4:hasBroadSynonym:
+    - object_property_ns4_has_broad_synonym: string # xsd:string
+  - dcterms:date:
+    - object_property_dcterms_date: 2000-01-01 12:00:00 # xsd:dateTime
+  - obo:IAO_0000114:
+    - object_property_obo_iao_0000114:
+      - IAO0000078
+      - NamedIndividual
+  - obo:IAO_0000231:
+    - object_property_obo_iao_0000231:
+      - IAO0000225
+      - NamedIndividual
+  - obo:RO_0001900:
+    - object_property_obo_ro_0001900: NamedIndividual
+  - obo:RO_0040042:
+    - object_property_obo_ro_0040042: OwlClass
+  - dcterms:source:
+    - object_property_dcterms_source:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - obo:IAO_0000117:
+    - object_property_obo_iao_0000117: string # xsd:string
+  - obo:IAO_0000119:
+    - object_property_obo_iao_0000119: string # xsd:string
+  - obo:IAO_0000112:
+    - object_property_obo_iao_0000112:
+      - string # xsd:string
+      - true # xsd:boolean
+  - obo:IAO_0000600:
+    - object_property_obo_iao_0000600: string # xsd:string
+  - obo:IAO_0000118:
+    - object_property_obo_iao_0000118: string # xsd:string
+  - obo:IAO_0000111:
+    - object_property_obo_iao_0000111: string # xsd:string
+  - obo:IAO_0000232:
+    - object_property_obo_iao_0000232:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - ns4:created_by:
+    - object_property_ns4_created_by:
+      - string # xsd:string
+      - NCBITaxon9606
+      - NamedIndividual
+  - obo:transitive_over:
+    - object_property_obo_transitive_over: string # xsd:string
+  - ns4:isCyclic:
+    - object_property_ns4_is_cyclic:
+      - string # xsd:string
+      - true # xsd:boolean
+  - obo:is_anti_symmetric:
+    - object_property_obo_is_anti_symmetric: string # xsd:string
+  - ns4:hasDefinition:
+    - object_property_ns4_has_definition: string # xsd:string
+  - obo:is_reflexive:
+    - object_property_obo_is_reflexive: string # xsd:string
+  - obo:is_symmetric:
+    - object_property_obo_is_symmetric: string # xsd:string
+  - owl:propertyDisjointWith:
+    - object_property_owl_property_disjoint_with: ObjectProperty
+  - ns4:is_transitive:
+    - object_property_ns4_is_transitive: true # xsd:boolean
+  - obo:IAO_0000426:
+    - object_property_obo_iao_0000426: string # xsd:string
+  - ns18:EFO_URI:
+    - object_property_ns18_efo_uri: string # xsd:string
+  - ns22:FMAID:
+    - object_property_ns22_fmaid: string # xsd:string
+  - ns22:synonym:
+    - object_property_ns22_synonym: string # xsd:string
+  - ns22:definition:
+    - object_property_ns22_definition: string # xsd:string
+  - ns22:slot_synonym:
+    - object_property_ns22_slot_synonym: string # xsd:string
+  - ns22:RO_ID:
+    - object_property_ns22_ro_id: string # xsd:string
+  - ns23:term_status:
+    - object_property_ns23_term_status: string # xsd:string
+  - skos:altLabel:
+    - object_property_skos_alt_label: string # xsd:string
+  - ns28:example:
+    - object_property_ns28_example: string # xsd:string
+  - a: ["rdfs:Class", "owl:Class"]
+  - ns31:unqualifiedForm:
+    - object_property_ns31_unqualified_form:
+      - AnnotationProperty
+      - ObjectProperty
+  - ns31:qualifiedForm:
+    - object_property_ns31_qualified_form:
+      - OwlClass
+      - ObjectProperty
+  - ns31:sharesDefinitionWith:
+    - object_property_ns31_shares_definition_with: OwlClass
+  - ns31:category:
+    - object_property_ns31_category: string # xsd:string
+  - ns31:dm:
+    - object_property_ns31_dm: http://example.com/ # xsd:anyURI
+  - ns31:inverse:
+    - object_property_ns31_inverse: string # xsd:string
+  - ns31:constraints:
+    - object_property_ns31_constraints: http://example.com/ # xsd:anyURI
+  - ns31:definition:
+    - object_property_ns31_definition: string # xsd:string
+  - ns31:editorsDefinition:
+    - object_property_ns31_editors_definition: string # xsd:string
+  - ns31:editorialNote:
+    - object_property_ns31_editorial_note: string # xsd:string
+  - ns31:n:
+    - object_property_ns31_n: http://example.com/ # xsd:anyURI
+  - ns31:component:
+    - object_property_ns31_component: string # xsd:string
+  - skos:definition:
+    - object_property_skos_definition: string # xsd:string
+  - skos:scopeNote:
+    - object_property_skos_scope_note: string # xsd:string
+  - ns2:informativeReference:
+    - object_property_ns2_informative_reference: http://example.com/ # xsd:anyURI
+  - ns25:subset:
+    - object_property_ns25_subset: string # xsd:string
+  - skos:example:
+    - object_property_skos_example: string # xsd:string
+  - dcterms:alternative:
+    - object_property_dcterms_alternative: string # xsd:string
+  - dc:identifier:
+    - object_property_dc_identifier: string # xsd:string
+  - ns25:equivalentTo:
+    - object_property_ns25_equivalent_to:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - dc:description:
+    - object_property_dc_description: string # xsd:string
+  - ns29:comment:
+    - object_property_ns29_comment: string # xsd:string
+  - dcterms:contributor:
+    - object_property_dcterms_contributor:
+      - NamedIndividual
+      - NCBITaxon9606
+- OwlDatatypeProperty:
+  - a: owl:DatatypeProperty
+  - owl:propertyDisjointWith:
+    - owl_datatype_property_owl_property_disjoint_with:
+      - OwlDatatypeProperty
+      - FunctionalProperty
+  - rdfs:subPropertyOf:
+    - owl_datatype_property_rdfs_sub_property_of:
+      - OwlDatatypeProperty
+      - Property
+      - AnnotationProperty
+  - rdfs:comment:
+    - owl_datatype_property_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - owl_datatype_property_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - owl_datatype_property_dcterms_description:
+      - string # xsd:string
+      - ns2:LatexString
+      - rdf:HTML
+  - rdfs:domain:
+    - owl_datatype_property_rdfs_domain:
+      - OwlClass
+      - RdfsClass
+  - obo:IAO_0000115:
+    - owl_datatype_property_obo_iao_0000115: string # xsd:string
+  - rdfs:range:
+    - owl_datatype_property_rdfs_range:
+      - Datatype
+      - OwlClass
+  - ns22:FMAID:
+    - owl_datatype_property_ns22_fmaid: string # xsd:string
+  - rdfs:isDefinedBy:
+    - owl_datatype_property_rdfs_is_defined_by:
+      - Ontology
+      - string # xsd:string
+      - NamedIndividual
+  - ns23:term_status:
+    - owl_datatype_property_ns23_term_status: string # xsd:string
+  - rdfs:seeAlso:
+    - owl_datatype_property_rdfs_see_also:
+      - string # xsd:string
+      - ObjectProperty
+      - OwlDatatypeProperty
+      - AnnotationProperty
+  - skos:altLabel:
+    - owl_datatype_property_skos_alt_label: string # xsd:string
+  - a: rdfs:Class
+  - ns31:sharesDefinitionWith:
+    - owl_datatype_property_ns31_shares_definition_with: OwlClass
+  - ns31:qualifiedForm:
+    - owl_datatype_property_ns31_qualified_form:
+      - OwlClass
+      - OwlDatatypeProperty
+  - ns31:unqualifiedForm:
+    - owl_datatype_property_ns31_unqualified_form: OwlDatatypeProperty
+  - ns31:editorialNote:
+    - owl_datatype_property_ns31_editorial_note: string # xsd:string
+  - ns31:dm:
+    - owl_datatype_property_ns31_dm: http://example.com/ # xsd:anyURI
+  - ns31:category:
+    - owl_datatype_property_ns31_category: string # xsd:string
+  - ns31:definition:
+    - owl_datatype_property_ns31_definition: string # xsd:string
+  - ns31:component:
+    - owl_datatype_property_ns31_component: string # xsd:string
+  - skos:scopeNote:
+    - owl_datatype_property_skos_scope_note: string # xsd:string
+  - dcterms:source:
+    - owl_datatype_property_dcterms_source: http://example.com/ # xsd:anyURI
+  - skos:definition:
+    - owl_datatype_property_skos_definition: string # xsd:string
+  - ns25:subset:
+    - owl_datatype_property_ns25_subset: string # xsd:string
+  - dc:identifier:
+    - owl_datatype_property_dc_identifier: string # xsd:string
+- TransitiveProperty:
+  - a: owl:TransitiveProperty
+  - rdfs:domain:
+    - transitive_property_rdfs_domain: OwlClass
+  - rdfs:range:
+    - transitive_property_rdfs_range: OwlClass
+  - rdfs:label:
+    - transitive_property_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - transitive_property_dcterms_description: string # xsd:string
+  - rdfs:comment:
+    - transitive_property_rdfs_comment: string # xsd:string
+  - ns4:inSubset:
+    - transitive_property_ns4_in_subset: AnnotationProperty
+  - owl:inverseOf:
+    - transitive_property_owl_inverse_of:
+      - TransitiveProperty
+      - ObjectProperty
+      - AsymmetricProperty
+      - ReflexiveProperty
+      - Property
+  - rdfs:subPropertyOf:
+    - transitive_property_rdfs_sub_property_of:
+      - ObjectProperty
+      - SymmetricProperty
+      - TransitiveProperty
+      - Property
+  - rdfs:seeAlso:
+    - transitive_property_rdfs_see_also:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - obo:IAO_0000116:
+    - transitive_property_obo_iao_0000116: string # xsd:string
+  - obo:IAO_0000115:
+    - transitive_property_obo_iao_0000115: string # xsd:string
+  - ns4:hasRelatedSynonym:
+    - transitive_property_ns4_has_related_synonym: string # xsd:string
+  - ns4:id:
+    - transitive_property_ns4_id: string # xsd:string
+  - obo:RO_0001900:
+    - transitive_property_obo_ro_0001900: NamedIndividual
+  - obo:IAO_0000112:
+    - transitive_property_obo_iao_0000112: string # xsd:string
+  - obo:IAO_0000118:
+    - transitive_property_obo_iao_0000118: string # xsd:string
+  - dcterms:source:
+    - transitive_property_dcterms_source: string # xsd:string
+  - obo:IAO_0000111:
+    - transitive_property_obo_iao_0000111: string # xsd:string
+  - ns4:hasOBONamespace:
+    - transitive_property_ns4_has_obo_namespace: string # xsd:string
+  - obo:RO_0040042:
+    - transitive_property_obo_ro_0040042: OwlClass
+  - ns4:hasDbXref:
+    - transitive_property_ns4_has_db_xref: string # xsd:string
+  - ns4:hasExactSynonym:
+    - transitive_property_ns4_has_exact_synonym: string # xsd:string
+  - ns4:shorthand:
+    - transitive_property_ns4_shorthand: string # xsd:string
+  - ns18:EFO_URI:
+    - transitive_property_ns18_efo_uri: string # xsd:string
+  - ns22:FMAID:
+    - transitive_property_ns22_fmaid: string # xsd:string
+  - ns22:slot_synonym:
+    - transitive_property_ns22_slot_synonym: string # xsd:string
+  - ns22:definition:
+    - transitive_property_ns22_definition: string # xsd:string
+  - rdfs:isDefinedBy:
+    - transitive_property_rdfs_is_defined_by:
+      - string # xsd:string
+      - Ontology
+  - ns4:creation_date:
+    - transitive_property_ns4_creation_date: string # xsd:string
+  - ns4:created_by:
+    - transitive_property_ns4_created_by: string # xsd:string
+  - skos:scopeNote:
+    - transitive_property_skos_scope_note: string # xsd:string
+  - skos:definition:
+    - transitive_property_skos_definition: string # xsd:string
+  - dcterms:alternative:
+    - transitive_property_dcterms_alternative: string # xsd:string
+  - ns29:comment:
+    - transitive_property_ns29_comment: string # xsd:string
+  - ns25:subset:
+    - transitive_property_ns25_subset: string # xsd:string
+  - skos:example:
+    - transitive_property_skos_example: string # xsd:string
+  - dc:identifier:
+    - transitive_property_dc_identifier: string # xsd:string
+  - ns25:equivalentTo:
+    - transitive_property_ns25_equivalent_to: string # xsd:string
+  - ns4:hasNarrowSynonym:
+    - transitive_property_ns4_has_narrow_synonym: string # xsd:string
+  - obo:IAO_0000232:
+    - transitive_property_obo_iao_0000232: string # xsd:string
+- OwlClass:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - owl_class_rdfs_sub_class_of:
+      - OwlClass
+      - Restriction
+      - RdfsClass
+      - DeprecatedClass
+      - AspectClass
+      - NamedIndividual
+  - owl:disjointWith:
+    - owl_class_owl_disjoint_with:
+      - OwlClass
+      - Restriction
+      - RdfsClass
+  - dcterms:description:
+    - owl_class_dcterms_description:
+      - string # xsd:string
+      - rdf:HTML
+      - ns2:LatexString
+  - rdfs:comment:
+    - owl_class_rdfs_comment:
+      - string # xsd:string
+      - true # xsd:boolean
+      - OwlClass
+  - rdfs:label:
+    - owl_class_rdfs_label: string # xsd:string
+  - obo:RO_0002161:
+    - owl_class_obo_ro_0002161: OwlClass
+  - ns4:inSubset:
+    - owl_class_ns4_in_subset:
+      - AnnotationProperty
+      - string # xsd:string
+  - obo:CLM_0010001:
+    - owl_class_obo_clm_0010001: OwlClass
+  - obo:IAO_0000231:
+    - owl_class_obo_iao_0000231:
+      - NamedIndividual
+      - IAO0000225
+      - IAO0000078
+  - ns4:consider:
+    - owl_class_ns4_consider:
+      - OwlClass
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+      - true # xsd:boolean
+  - obo:CLM_0010003:
+    - owl_class_obo_clm_0010003: OwlClass
+  - obo:RO_0002175:
+    - owl_class_obo_ro_0002175: OwlClass
+  - owl:equivalentClass:
+    - owl_class_owl_equivalent_class:
+      - Restriction
+      - OwlClass
+      - Datatype
+  - obo:IAO_0100001:
+    - owl_class_obo_iao_0100001:
+      - OwlClass
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+      - NamedIndividual
+  - owl:complementOf:
+    - owl_class_owl_complement_of:
+      - Restriction
+      - OwlClass
+  - rdfs:seeAlso:
+    - owl_class_rdfs_see_also:
+      - OwlClass
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+      - ObjectProperty
+  - dc:creator:
+    - owl_class_dc_creator: string # xsd:string
+  - ns4:hasDbXref:
+    - owl_class_ns4_has_db_xref:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - obo:IAO_0000233:
+    - owl_class_obo_iao_0000233:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - obo:IAO_0000115:
+    - owl_class_obo_iao_0000115:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - ns4:hasBroadSynonym:
+    - owl_class_ns4_has_broad_synonym: string # xsd:string
+  - dcterms:contributor:
+    - owl_class_dcterms_contributor:
+      - string # xsd:string
+      - NCBITaxon9606
+      - NamedIndividual
+  - ns4:creation_date:
+    - owl_class_ns4_creation_date:
+      - string # xsd:string
+      - 2000-01-01 12:00:00 # xsd:dateTime
+  - obo:RO_0004050:
+    - owl_class_obo_ro_0004050: string # xsd:string
+  - obo:STATO_0000663:
+    - owl_class_obo_stato_0000663:
+      - 123.45  # xsd:float
+      - string # xsd:string
+  - dcterms:date:
+    - owl_class_dcterms_date:
+      - 2000-01-01 12:00:00 # xsd:dateTime
+      - string # xsd:string
+  - obo:IAO_0000064:
+    - owl_class_obo_iao_0000064: string # xsd:string
+  - ns4:hasRelatedSynonym:
+    - owl_class_ns4_has_related_synonym: string # xsd:string
+  - obo:STATO_0000416:
+    - owl_class_obo_stato_0000416: 123.45  # xsd:float
+  - dcterms:creator:
+    - owl_class_dcterms_creator: string # xsd:string
+  - ns4:hasNarrowSynonym:
+    - owl_class_ns4_has_narrow_synonym: string # xsd:string
+  - obo:IAO_0000028:
+    - owl_class_obo_iao_0000028: string # xsd:string
+  - obo:CLM_0010004:
+    - owl_class_obo_clm_0010004: string # xsd:string
+  - skos:prefLabel:
+    - owl_class_skos_pref_label: string # xsd:string
+  - obo:IAO_0000116:
+    - owl_class_obo_iao_0000116: string # xsd:string
+  - foaf:depiction:
+    - owl_class_foaf_depiction:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - owl:deprecated:
+    - owl_class_owl_deprecated: true # xsd:boolean
+  - ns4:hasExactSynonym:
+    - owl_class_ns4_has_exact_synonym:
+      - string # xsd:string
+      - 123.45  # xsd:decimal
+  - ns4:hasOBONamespace:
+    - owl_class_ns4_has_obo_namespace: string # xsd:string
+  - ns4:id:
+    - owl_class_ns4_id: string # xsd:string
+  - obo:IAO_0000114:
+    - owl_class_obo_iao_0000114:
+      - NamedIndividual
+      - IAO0000078
+      - string # xsd:string
+  - obo:RO_0002171:
+    - owl_class_obo_ro_0002171: OwlClass
+  - obo:UBPROP_0000010:
+    - owl_class_obo_ubprop_0000010: string # xsd:string
+  - obo:IAO_0000118:
+    - owl_class_obo_iao_0000118: string # xsd:string
+  - skos:closeMatch:
+    - owl_class_skos_close_match: string # xsd:string
+  - obo:IAO_0000112:
+    - owl_class_obo_iao_0000112: string # xsd:string
+  - skos:narrowMatch:
+    - owl_class_skos_narrow_match: string # xsd:string
+  - ns4:hasDefinition:
+    - owl_class_ns4_has_definition: string # xsd:string
+  - obo:UBPROP_0000005:
+    - owl_class_obo_ubprop_0000005: string # xsd:string
+  - obo:CLO_0000178:
+    - owl_class_obo_clo_0000178: string # xsd:string
+  - skos:broadMatch:
+    - owl_class_skos_broad_match:
+      - string # xsd:string
+      - AnnotationProperty
+  - obo:CLO_0037192:
+    - owl_class_obo_clo_0037192: string # xsd:string
+  - obo:IAO_0000111:
+    - owl_class_obo_iao_0000111: string # xsd:string
+  - obo:IAO_0000117:
+    - owl_class_obo_iao_0000117: string # xsd:string
+  - obo:UBPROP_0000001:
+    - owl_class_obo_ubprop_0000001: string # xsd:string
+  - obo:UBPROP_0000006:
+    - owl_class_obo_ubprop_0000006: http://example.com/ # xsd:anyURI
+  - skos:exactMatch:
+    - owl_class_skos_exact_match:
+      - string # xsd:string
+      - OwlClass
+      - NamedIndividual
+  - obo:UBPROP_0000009:
+    - owl_class_obo_ubprop_0000009: string # xsd:string
+  - obo:UBPROP_0000002:
+    - owl_class_obo_ubprop_0000002: string # xsd:string
+  - obo:CLO_0037333:
+    - owl_class_obo_clo_0037333: string # xsd:string
+  - obo:UBPROP_0000008:
+    - owl_class_obo_ubprop_0000008: string # xsd:string
+  - obo:UBPROP_0000012:
+    - owl_class_obo_ubprop_0000012: string # xsd:string
+  - obo:UBPROP_0000007:
+    - owl_class_obo_ubprop_0000007: string # xsd:string
+  - obo:IAO_0000119:
+    - owl_class_obo_iao_0000119: string # xsd:string
+  - obo:IAO_0000232:
+    - owl_class_obo_iao_0000232: string # xsd:string
+  - obo:CLO_0037334:
+    - owl_class_obo_clo_0037334: string # xsd:string
+  - obo:UBPROP_0000013:
+    - owl_class_obo_ubprop_0000013: string # xsd:string
+  - ns4:hasAlternativeId:
+    - owl_class_ns4_has_alternative_id: string # xsd:string
+  - obo:UBPROP_0000011:
+    - owl_class_obo_ubprop_0000011: string # xsd:string
+  - skos:relatedMatch:
+    - owl_class_skos_related_match: string # xsd:string
+  - obo:CLO_0037244:
+    - owl_class_obo_clo_0037244: 12345  # xsd:integer
+  - obo:OBI_9991118:
+    - owl_class_obo_obi_9991118: string # xsd:string
+  - obo:CLO_0037294:
+    - owl_class_obo_clo_0037294: string # xsd:string
+  - ns4:created_by:
+    - owl_class_ns4_created_by: string # xsd:string
+  - obo:UBPROP_0000003:
+    - owl_class_obo_ubprop_0000003: string # xsd:string
+  - obo:CLO_0037275:
+    - owl_class_obo_clo_0037275: string # xsd:string
+  - obo:CLO_0037290:
+    - owl_class_obo_clo_0037290: string # xsd:string
+  - ns7:part_of:
+    - owl_class_ns7_part_of: OwlClass
+  - ns8:has_component:
+    - owl_class_ns8_has_component: OwlClass
+  - ns9:treeView:
+    - owl_class_ns9_tree_view: OwlClass
+  - skos:notation:
+    - owl_class_skos_notation: string # xsd:string
+  - obo:OBI_0000312:
+    - owl_class_obo_obi_0000312: OwlClass
+  - obo:ECO_9000000:
+    - owl_class_obo_eco_9000000: OwlClass
+  - obo:ECO_9000002:
+    - owl_class_obo_eco_9000002: string # xsd:string
+  - ns11:seeAlso:
+    - owl_class_ns11_see_also: string # xsd:string
+  - obo:IAO_0000234:
+    - owl_class_obo_iao_0000234: string # xsd:string
+  - ns12:ontology_used:
+    - owl_class_ns12_ontology_used:
+      - OwlClass
+      - string # xsd:string
+  - ns12:oldParent:
+    - owl_class_ns12_old_parent: OwlClass
+  - skos:related:
+    - owl_class_skos_related: OwlClass
+  - ns12:comment_handle:
+    - owl_class_ns12_comment_handle: AnnotationProperty
+  - ns4:replacedBy:
+    - owl_class_ns4_replaced_by: OwlClass
+  - ns4:hasHumanReadableId:
+    - owl_class_ns4_has_human_readable_id: string # xsd:string
+  - ns12:deprecation_comment:
+    - owl_class_ns12_deprecation_comment: string # xsd:string
+  - skos:editorialNote:
+    - owl_class_skos_editorial_note: string # xsd:string
+  - ns12:created_in:
+    - owl_class_ns12_created_in:
+      - string # xsd:string
+      - 123.45  # xsd:decimal
+  - ns12:created_by:
+    - owl_class_ns12_created_by: string # xsd:string
+  - ns12:is_deprecation_candidate:
+    - owl_class_ns12_is_deprecation_candidate: true # xsd:boolean
+  - ns12:notRecommendedForAnnotation:
+    - owl_class_ns12_not_recommended_for_annotation: true # xsd:boolean
+  - ns12:regex:
+    - owl_class_ns12_regex: string # xsd:string
+  - ns12:isdebtag:
+    - owl_class_ns12_isdebtag: true # xsd:boolean
+  - ns12:media_type:
+    - owl_class_ns12_media_type: string # xsd:string
+  - ns12:obsolete_since:
+    - owl_class_ns12_obsolete_since: string # xsd:string
+  - ns12:is_refactor_candidate:
+    - owl_class_ns12_is_refactor_candidate: true # xsd:boolean
+  - ns12:documentation:
+    - owl_class_ns12_documentation: string # xsd:string
+  - ns12:refactor_comment:
+    - owl_class_ns12_refactor_comment: string # xsd:string
+  - ns12:hasHumanReadableId:
+    - owl_class_ns12_has_human_readable_id: string # xsd:string
+  - ns12:file_extension:
+    - owl_class_ns12_file_extension: string # xsd:string
+  - ns12:obsolete:
+    - owl_class_ns12_obsolete: true # xsd:boolean
+  - ns12:related_term:
+    - owl_class_ns12_related_term: string # xsd:string
+  - ns12:example:
+    - owl_class_ns12_example: string # xsd:string
+  - obo:RO_0002174:
+    - owl_class_obo_ro_0002174: OwlClass
+  - ns14:Property:P5191:
+    - owl_class_ns14_property_p5191:
+      - OwlClass
+      - string # xsd:string
+  - ns15:crossSpeciesExactMatch:
+    - owl_class_ns15_cross_species_exact_match: OwlClass
+  - ns16:excluded_subClassOf:
+    - owl_class_ns16_excluded_sub_class_of: OwlClass
+  - ns4:hasSynonym:
+    - owl_class_ns4_has_synonym: string # xsd:string
+  - obo:AfPO_0000226:
+    - owl_class_obo_af_po_0000226: string # xsd:string
+  - obo:AfPO_0000459:
+    - owl_class_obo_af_po_0000459:
+      - 123.45  # xsd:decimal
+      - 12345  # xsd:integer
+      - string # xsd:string
+  - obo:UBPROP_0000111:
+    - owl_class_obo_ubprop_0000111: 12345  # xsd:nonNegativeInteger
+  - obo:AfPO_0000223:
+    - owl_class_obo_af_po_0000223:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - ns18:gwas_trait:
+    - owl_class_ns18_gwas_trait: true # xsd:boolean
+  - ns14:Property:P1813:
+    - owl_class_ns14_property_p1813: string # xsd:string
+  - obo:AfPO_0000439:
+    - owl_class_obo_af_po_0000439: string # xsd:string
+  - obo:AfPO_0000152:
+    - owl_class_obo_af_po_0000152:
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+  - ns18:reason_for_obsolescence:
+    - owl_class_ns18_reason_for_obsolescence: string # xsd:string
+  - ns14:Property:P3938:
+    - owl_class_ns14_property_p3938: string # xsd:string
+  - ns19:mass:
+    - owl_class_ns19_mass: 123.45  # xsd:decimal
+  - obo:AfPO_0000565:
+    - owl_class_obo_af_po_0000565: string # xsd:string
+  - obo:NCIT_P106:
+    - owl_class_obo_ncit_p106: string # xsd:string
+  - dcterms:replaces:
+    - owl_class_dcterms_replaces: string # xsd:string
+  - obo:BFO_0000179:
+    - owl_class_obo_bfo_0000179: string # xsd:string
+  - obo:AfPO_0000453:
+    - owl_class_obo_af_po_0000453: string # xsd:string
+  - obo:AfPO_0000455:
+    - owl_class_obo_af_po_0000455: string # xsd:string
+  - obo:AfPO_0000458:
+    - owl_class_obo_af_po_0000458: string # xsd:string
+  - obo:AfPO_0000235:
+    - owl_class_obo_af_po_0000235: string # xsd:string
+  - obo:AfPO_0000567:
+    - owl_class_obo_af_po_0000567: string # xsd:string
+  - obo:IAO_0006012:
+    - owl_class_obo_iao_0006012: string # xsd:string
+  - obo:UBPROP_0000108:
+    - owl_class_obo_ubprop_0000108: 12345  # xsd:nonNegativeInteger
+  - obo:AfPO_0000454:
+    - owl_class_obo_af_po_0000454: string # xsd:string
+  - ns18:obsoleted_in_version:
+    - owl_class_ns18_obsoleted_in_version: string # xsd:string
+  - ns19:charge:
+    - owl_class_ns19_charge: 12345  # xsd:integer
+  - obo:AfPO_0000568:
+    - owl_class_obo_af_po_0000568: string # xsd:string
+  - ns18:organizational_class:
+    - owl_class_ns18_organizational_class:
+      - string # xsd:string
+      - true # xsd:boolean
+  - dc:identifier:
+    - owl_class_dc_identifier:
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+  - obo:OBI_0001886:
+    - owl_class_obo_obi_0001886: string # xsd:string
+  - ns18:branch_class:
+    - owl_class_ns18_branch_class: string # xsd:string
+  - dc:date:
+    - owl_class_dc_date: 2000-01-01 12:00:00 # xsd:dateTime
+  - ns14:Property:P3201:
+    - owl_class_ns14_property_p3201: http://example.com/ # xsd:anyURI
+  - ns18:SRA_label:
+    - owl_class_ns18_sra_label: string # xsd:string
+  - obo:IAO_0000589:
+    - owl_class_obo_iao_0000589: string # xsd:string
+  - ns16:curated_content_resource:
+    - owl_class_ns16_curated_content_resource:
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+  - obo:NCIT_P207:
+    - owl_class_obo_ncit_p207: string # xsd:string
+  - ns20:createdBy:
+    - owl_class_ns20_created_by: string # xsd:string
+  - ns14:Property:P1748:
+    - owl_class_ns14_property_p1748: http://example.com/ # xsd:anyURI
+  - ns19:inchi_key_string:
+    - owl_class_ns19_inchi_key_string: string # xsd:string
+  - owl:incompatibleWith:
+    - owl_class_owl_incompatible_with: string # xsd:string
+  - ns19:inchi_string:
+    - owl_class_ns19_inchi_string: string # xsd:string
+  - ns18:source_definition:
+    - owl_class_ns18_source_definition: string # xsd:string
+  - obo:AfPO_0000450:
+    - owl_class_obo_af_po_0000450: string # xsd:string
+  - ns19:monoisotopic_mass:
+    - owl_class_ns19_monoisotopic_mass: 123.45  # xsd:decimal
+  - obo:AfPO_0000566:
+    - owl_class_obo_af_po_0000566: string # xsd:string
+  - obo:NCIT_P108:
+    - owl_class_obo_ncit_p108: string # xsd:string
+  - ns18:primary_source:
+    - owl_class_ns18_primary_source: string # xsd:string
+  - obo:AfPO_0000230:
+    - owl_class_obo_af_po_0000230: string # xsd:string
+  - obo:BFO_0000180:
+    - owl_class_obo_bfo_0000180: string # xsd:string
+  - obo:AfPO_0000232:
+    - owl_class_obo_af_po_0000232: string # xsd:string
+  - obo:AfPO_0000233:
+    - owl_class_obo_af_po_0000233:
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+  - obo:UBPROP_0000112:
+    - owl_class_obo_ubprop_0000112: 12345  # xsd:int
+  - ns17:alternateName:
+    - owl_class_ns17_alternate_name: string # xsd:string
+  - obo:terms_contributor:
+    - owl_class_obo_terms_contributor: string # xsd:string
+  - obo:AfPO_0000452:
+    - owl_class_obo_af_po_0000452: string # xsd:string
+  - obo:namespace:
+    - owl_class_obo_namespace: string # xsd:string
+  - ns19:wurcs_representation:
+    - owl_class_ns19_wurcs_representation: string # xsd:string
+  - ns18:EFO_URI:
+    - owl_class_ns18_efo_uri: string # xsd:string
+  - obo:NCIT_P366:
+    - owl_class_obo_ncit_p366: string # xsd:string
+  - ns19:generalized_empirical_formula:
+    - owl_class_ns19_generalized_empirical_formula: string # xsd:string
+  - dc:source:
+    - owl_class_dc_source: string # xsd:string
+  - obo:NCIT_NHC0:
+    - owl_class_obo_ncit_nhc0: string # xsd:string
+  - obo:AfPO_0000222:
+    - owl_class_obo_af_po_0000222: string # xsd:string
+  - obo:AfPO_0000272:
+    - owl_class_obo_af_po_0000272: string # xsd:string
+  - ns17:bookEdition:
+    - owl_class_ns17_book_edition: 123.45  # xsd:decimal
+  - ns21:has_rank:
+    - owl_class_ns21_has_rank: string # xsd:string
+  - obo:IAO_0000602:
+    - owl_class_obo_iao_0000602: string # xsd:string
+  - obo:AfPO_0000457:
+    - owl_class_obo_af_po_0000457: string # xsd:string
+  - obo:NCIT_P325:
+    - owl_class_obo_ncit_p325: string # xsd:string
+  - obo:AfPO_0000456:
+    - owl_class_obo_af_po_0000456: string # xsd:string
+  - obo:IAO_0000600:
+    - owl_class_obo_iao_0000600: string # xsd:string
+  - obo:UBPROP_0000004:
+    - owl_class_obo_ubprop_0000004: string # xsd:string
+  - obo:AfPO_0000234:
+    - owl_class_obo_af_po_0000234: string # xsd:string
+  - obo:OBI_0001847:
+    - owl_class_obo_obi_0001847: string # xsd:string
+  - obo:AfPO_0000089:
+    - owl_class_obo_af_po_0000089: string # xsd:string
+  - ns18:definition_citation:
+    - owl_class_ns18_definition_citation: string # xsd:string
+  - ns14:Property:P1036:
+    - owl_class_ns14_property_p1036: 123.45  # xsd:decimal
+  - ns19:smiles_string:
+    - owl_class_ns19_smiles_string: string # xsd:string
+  - ns18:ArrayExpress_label:
+    - owl_class_ns18_array_express_label: string # xsd:string
+  - obo:AfPO_0000221:
+    - owl_class_obo_af_po_0000221: string # xsd:string
+  - ns17:identifier:
+    - owl_class_ns17_identifier: http://example.com/ # xsd:anyURI
+  - obo:AfPO_0000267:
+    - owl_class_obo_af_po_0000267: string # xsd:string
+  - obo:IAO_0000601:
+    - owl_class_obo_iao_0000601: string # xsd:string
+  - obo:NCIT_P322:
+    - owl_class_obo_ncit_p322: string # xsd:string
+  - ns22:homonym_of:
+    - owl_class_ns22_homonym_of: OwlClass
+  - ns22:homonym_for:
+    - owl_class_ns22_homonym_for: OwlClass
+  - ns22:reference:
+    - owl_class_ns22_reference: string # xsd:string
+  - ns22:JHU_DTI-81:
+    - owl_class_ns22_jhu_dti_81: string # xsd:string
+  - ns22:FMAID:
+    - owl_class_ns22_fmaid:
+      - string # xsd:string
+      - 12345  # xsd:integer
+  - ns22:CMA_label:
+    - owl_class_ns22_cma_label: string # xsd:string
+  - ns22:DK__Freesurfer_:
+    - owl_class_ns22_dk__freesurfer_: string # xsd:string
+  - ns22:Neurolex:
+    - owl_class_ns22_neurolex: string # xsd:string
+  - ns22:RadLex_ID:
+    - owl_class_ns22_rad_lex_id: string # xsd:string
+  - dc:description:
+    - owl_class_dc_description: string # xsd:string
+  - ns22:EuProstate27:
+    - owl_class_ns22_eu_prostate27: string # xsd:string
+  - ns22:AAL:
+    - owl_class_ns22_aal: string # xsd:string
+  - ns22:Eponym:
+    - owl_class_ns22_eponym: string # xsd:string
+  - ns22:preferred_name:
+    - owl_class_ns22_preferred_name: string # xsd:string
+  - ns22:non-English_equivalent:
+    - owl_class_ns22_non_english_equivalent: string # xsd:string
+  - ns22:Talairach:
+    - owl_class_ns22_talairach: string # xsd:string
+  - ns22:JHU_White-Matter_Tractography_Atlas:
+    - owl_class_ns22_jhu_white_matter_tractography_atlas: string # xsd:string
+  - ns22:fma0329122:
+    - owl_class_ns22_fma0329122: string # xsd:string
+  - ns22:PIRADSv2:
+    - owl_class_ns22_pirad_sv2: string # xsd:string
+  - ns22:slot_synonym:
+    - owl_class_ns22_slot_synonym: string # xsd:string
+  - ns22:synonym:
+    - owl_class_ns22_synonym: string # xsd:string
+  - ns22:definition:
+    - owl_class_ns22_definition: string # xsd:string
+  - ns22:EuProstate16:
+    - owl_class_ns22_eu_prostate16: string # xsd:string
+  - a: ["owl:Class", "rdfs:Class"]
+  - rdfs:isDefinedBy:
+    - owl_class_rdfs_is_defined_by:
+      - Ontology
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+      - NamedIndividual
+  - ns23:term_status:
+    - owl_class_ns23_term_status: string # xsd:string
+  - ns9:prefixIRI:
+    - owl_class_ns9_prefix_iri: string # xsd:string
+  - obo:BFO_0000051:
+    - owl_class_obo_bfo_0000051: OwlClass
+  - obo:RO_0002212:
+    - owl_class_obo_ro_0002212: OwlClass
+  - obo:RO_0002213:
+    - owl_class_obo_ro_0002213: OwlClass
+  - obo:RO_0002093:
+    - owl_class_obo_ro_0002093: OwlClass
+  - obo:RO_0002092:
+    - owl_class_obo_ro_0002092: OwlClass
+  - obo:RO_0002211:
+    - owl_class_obo_ro_0002211: OwlClass
+  - obo:BFO_0000066:
+    - owl_class_obo_bfo_0000066: OwlClass
+  - obo:terms_date:
+    - owl_class_obo_terms_date:
+      - string # xsd:string
+      - 2000-01-01 12:00:00 # xsd:dateTime
+  - obo:terms_creator:
+    - owl_class_obo_terms_creator: string # xsd:string
+  - ns25:SIO_000365:
+    - owl_class_ns25_sio_000365: OwlClass
+  - ns25:SIO_000096:
+    - owl_class_ns25_sio_000096: OwlClass
+  - ns25:SIO_000008:
+    - owl_class_ns25_sio_000008:
+      - DeprecatedClass
+      - OwlClass
+  - ns25:SIO_000061:
+    - owl_class_ns25_sio_000061:
+      - OwlClass
+      - DeprecatedClass
+  - ns25:SIO_000244:
+    - owl_class_ns25_sio_000244: OwlClass
+  - ns25:SIO_000145:
+    - owl_class_ns25_sio_000145: OwlClass
+  - ns25:SIO_000068:
+    - owl_class_ns25_sio_000068: OwlClass
+  - ns25:SIO_001157:
+    - owl_class_ns25_sio_001157: OwlClass
+  - ns25:SIO_000028:
+    - owl_class_ns25_sio_000028: OwlClass
+  - ns25:SIO_000325:
+    - owl_class_ns25_sio_000325: OwlClass
+  - ns25:SIO_000204:
+    - owl_class_ns25_sio_000204: OwlClass
+  - ns25:SIO_000668:
+    - owl_class_ns25_sio_000668: OwlClass
+  - ns25:SIO_000128:
+    - owl_class_ns25_sio_000128: OwlClass
+  - ns25:SIO_000203:
+    - owl_class_ns25_sio_000203: OwlClass
+  - ns26:hasNarrowSynonym:
+    - owl_class_ns26_has_narrow_synonym: string # xsd:string
+  - ns26:hasBroadSynonym:
+    - owl_class_ns26_has_broad_synonym: string # xsd:string
+  - ns26:hasExactSynonym:
+    - owl_class_ns26_has_exact_synonym: string # xsd:string
+  - ns26:hasRelatedSynonym:
+    - owl_class_ns26_has_related_synonym: string # xsd:string
+  - ns28:example:
+    - owl_class_ns28_example: string # xsd:string
+  - skos:altLabel:
+    - owl_class_skos_alt_label: string # xsd:string
+  - obo:RO_0002160:
+    - owl_class_obo_ro_0002160: OwlClass
+  - obo:RO_0002220:
+    - owl_class_obo_ro_0002220: OwlClass
+  - obo:PO_0040001:
+    - owl_class_obo_po_0040001: OwlClass
+  - obo:RO_0001025:
+    - owl_class_obo_ro_0001025: OwlClass
+  - obo:RO_0000057:
+    - owl_class_obo_ro_0000057: OwlClass
+  - ns7:develops_from:
+    - owl_class_ns7_develops_from: OwlClass
+  - obo:BFO_0000062:
+    - owl_class_obo_bfo_0000062: OwlClass
+  - obo:RO_0000056:
+    - owl_class_obo_ro_0000056: OwlClass
+  - obo:BFO_0000063:
+    - owl_class_obo_bfo_0000063: OwlClass
+  - ns31:unqualifiedForm:
+    - owl_class_ns31_unqualified_form:
+      - AnnotationProperty
+      - ObjectProperty
+  - ns31:constraints:
+    - owl_class_ns31_constraints: http://example.com/ # xsd:anyURI
+  - ns31:category:
+    - owl_class_ns31_category: string # xsd:string
+  - ns31:n:
+    - owl_class_ns31_n: http://example.com/ # xsd:anyURI
+  - ns31:definition:
+    - owl_class_ns31_definition: string # xsd:string
+  - ns31:editorsDefinition:
+    - owl_class_ns31_editors_definition: string # xsd:string
+  - ns31:dm:
+    - owl_class_ns31_dm: http://example.com/ # xsd:anyURI
+  - ns31:component:
+    - owl_class_ns31_component: string # xsd:string
+  - ns2:informativeReference:
+    - owl_class_ns2_informative_reference: http://example.com/ # xsd:anyURI
+  - skos:example:
+    - owl_class_skos_example: string # xsd:string
+  - skos:scopeNote:
+    - owl_class_skos_scope_note: string # xsd:string
+  - skos:definition:
+    - owl_class_skos_definition: string # xsd:string
+  - ns2:plainTextDescription:
+    - owl_class_ns2_plain_text_description: string # xsd:string
+  - ns2:dbpediaMatch:
+    - owl_class_ns2_dbpedia_match: http://example.com/ # xsd:anyURI
+  - ns25:broaderThan:
+    - owl_class_ns25_broader_than: string # xsd:string
+  - ns25:equivalentTo:
+    - owl_class_ns25_equivalent_to:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - ns25:similarTo:
+    - owl_class_ns25_similar_to:
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+  - dcterms:alternative:
+    - owl_class_dcterms_alternative: string # xsd:string
+  - ns29:comment:
+    - owl_class_ns29_comment: string # xsd:string
+  - ns25:subset:
+    - owl_class_ns25_subset: string # xsd:string
+  - ns25:example:
+    - owl_class_ns25_example: string # xsd:string
+  - dcterms:title:
+    - owl_class_dcterms_title: string # xsd:string
+  - obo:RO_0002173:
+    - owl_class_obo_ro_0002173: OwlClass
+  - obo:RO_0002475:
+    - owl_class_obo_ro_0002475: OwlClass
+  - obo:UBPROP_0000107:
+    - owl_class_obo_ubprop_0000107: 12345  # xsd:nonNegativeInteger
+  - obo:UBPROP_0000014:
+    - owl_class_obo_ubprop_0000014: string # xsd:string
+  - obo:UBPROP_0000106:
+    - owl_class_obo_ubprop_0000106: 12345  # xsd:nonNegativeInteger
+  - obo:UBPROP_0000103:
+    - owl_class_obo_ubprop_0000103: 12345  # xsd:nonNegativeInteger
+  - obo:UBPROP_0000015:
+    - owl_class_obo_ubprop_0000015: string # xsd:string
+  - obo:UBPROP_0000104:
+    - owl_class_obo_ubprop_0000104: 12345  # xsd:nonNegativeInteger
+  - obo:UBPROP_0000105:
+    - owl_class_obo_ubprop_0000105: 12345  # xsd:nonNegativeInteger
+  - obo:RO_0002180:
+    - owl_class_obo_ro_0002180: OwlClass
+- Ontology:
+  - a: owl:Ontology
+  - owl:versionInfo:
+    - ontology_owl_version_info:
+      - string # xsd:string
+      - 2000-01-01 # xsd:date
+  - dcterms:description:
+    - ontology_dcterms_description: string # xsd:string
+  - dcterms:title:
+    - ontology_dcterms_title: string # xsd:string
+  - obo:IAO_0000700:
+    - ontology_obo_iao_0000700: OwlClass
+  - dc:description:
+    - ontology_dc_description: string # xsd:string
+  - rdfs:comment:
+    - ontology_rdfs_comment: string # xsd:string
+  - dc:title:
+    - ontology_dc_title: string # xsd:string
+  - dc:date:
+    - ontology_dc_date:
+      - string # xsd:string
+      - 2000-01-01 12:00:00 # xsd:dateTime
+  - dc:format:
+    - ontology_dc_format: string # xsd:string
+  - dc:creator:
+    - ontology_dc_creator:
+      - string # xsd:string
+      - NCBITaxon9606
+      - NamedIndividual
+  - dcterms:license:
+    - ontology_dcterms_license: string # xsd:string
+  - dc:contributor:
+    - ontology_dc_contributor: string # xsd:string
+  - dc:subject:
+    - ontology_dc_subject: string # xsd:string
+  - ns4:auto-generated-by:
+    - ontology_ns4_auto_generated_by: string # xsd:string
+  - obo:dc_creator:
+    - ontology_obo_dc_creator: string # xsd:string
+  - ns4:hasOBOFormatVersion:
+    - ontology_ns4_has_obo_format_version: string # xsd:string
+  - ns4:saved-by:
+    - ontology_ns4_saved_by: string # xsd:string
+  - ns4:default-namespace:
+    - ontology_ns4_default_namespace: string # xsd:string
+  - ns4:date:
+    - ontology_ns4_date: string # xsd:string
+  - obo:dc_title:
+    - ontology_obo_dc_title: string # xsd:string
+  - obo:dc_description:
+    - ontology_obo_dc_description: string # xsd:string
+  - ns12:has_format:
+    - ontology_ns12_has_format: OwlClass
+  - ns4:hasSubset:
+    - ontology_ns4_has_subset: AnnotationProperty
+  - ns13:Version:
+    - ontology_ns13_version: string # xsd:string
+  - obo:idspace:
+    - ontology_obo_idspace: string # xsd:string
+  - obo:date:
+    - ontology_obo_date: string # xsd:string
+  - ns12:next_id:
+    - ontology_ns12_next_id: string # xsd:string
+  - obo:remark:
+    - ontology_obo_remark: string # xsd:string
+  - dc:rights:
+    - ontology_dc_rights: string # xsd:string
+  - obo:format-version:
+    - ontology_obo_format_version: string # xsd:string
+  - ns22:contributing_author:
+    - ontology_ns22_contributing_author: string # xsd:string
+  - ns22:primary_author_and_curator:
+    - ontology_ns22_primary_author_and_curator: string # xsd:string
+  - ns22:technical_support:
+    - ontology_ns22_technical_support: string # xsd:string
+  - ns22:creator:
+    - ontology_ns22_creator: string # xsd:string
+  - obo:dc_rights:
+    - ontology_obo_dc_rights: string # xsd:string
+  - obo:dc_subject:
+    - ontology_obo_dc_subject: string # xsd:string
+  - ns4:logical-definition-view-relation:
+    - ontology_ns4_logical_definition_view_relation: string # xsd:string
+  - dcterms:modified:
+    - ontology_dcterms_modified:
+      - '"example value"^^xsd:gYear'
+      - 2000-01-01 # xsd:date
+      - 2000-01-01 12:00:00 # xsd:dateTime
+  - foaf:homepage:
+    - ontology_foaf_homepage: http://example.com/ # xsd:anyURI
+  - rdfs:label:
+    - ontology_rdfs_label: string # xsd:string
+  - ns28:preferredNamespacePrefix:
+    - ontology_ns28_preferred_namespace_prefix: string # xsd:string
+  - ns29:codeRepository:
+    - ontology_ns29_code_repository: http://example.com/ # xsd:anyURI
+  - ns30:introduction:
+    - ontology_ns30_introduction: string # xsd:string
+  - dcterms:abstract:
+    - ontology_dcterms_abstract: string # xsd:string
+  - dcterms:created:
+    - ontology_dcterms_created: 2000-01-01 # xsd:date
+  - dcterms:bibliographicCitation:
+    - ontology_dcterms_bibliographic_citation: string # xsd:string
+  - dcterms:issue:
+    - ontology_dcterms_issue: 2000-01-01 # xsd:date
+  - a: rdfs:Class
+  - owl:versionIRI:
+    - ontology_owl_version_iri: Ontology
+  - dcterms:creator:
+    - ontology_dcterms_creator:
+      - NamedIndividual
+      - FoafPerson
+      - Ns31Person
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+      - Ns17Person
+  - dcterms:contributor:
+    - ontology_dcterms_contributor:
+      - Ns31Person
+      - NamedIndividual
+      - FoafPerson
+      - string # xsd:string
+      - NCBITaxon9606
+  - dcterms:issued:
+    - ontology_dcterms_issued:
+      - 2000-01-01 12:00:00 # xsd:dateTime
+      - 2000-01-01 # xsd:date
+  - dcterms:format:
+    - ontology_dcterms_format: string # xsd:string
+  - dcterms:language:
+    - ontology_dcterms_language: '"example value"^^xsd:language'
+  - ns4:treat-xrefs-as-is_a:
+    - ontology_ns4_treat_xrefs_as_is_a: string # xsd:string
+  - ns4:treat-xrefs-as-genus-differentia:
+    - ontology_ns4_treat_xrefs_as_genus_differentia: string # xsd:string
+  - ns34:useImports:
+    - ontology_ns34_use_imports:
+      - NamedIndividual
+      - Ontology
+  - ns33:hasGraphMetadata:
+    - ontology_ns33_has_graph_metadata:
+      - NamedIndividual
+      - GraphMetaData
+  - rdfs:isDefinedBy:
+    - ontology_rdfs_is_defined_by: Ontology
+  - ns29:comment:
+    - ontology_ns29_comment: string # xsd:string
+  - ns35:defaultLanguage:
+    - ontology_ns35_default_language: string # xsd:string
+  - dc:identifier:
+    - ontology_dc_identifier: string # xsd:string
+  - dcterms:rights:
+    - ontology_dcterms_rights: string # xsd:string
+  - ns36:citesAsAuthority:
+    - ontology_ns36_cites_as_authority: http://example.com/ # xsd:anyURI
+  - rdfs:seeAlso:
+    - ontology_rdfs_see_also: http://example.com/ # xsd:anyURI
+  - ns28:preferredNamespaceUri:
+    - ontology_ns28_preferred_namespace_uri: string # xsd:string
+  - dc:source:
+    - ontology_dc_source:
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+  - ns4:treat-xrefs-as-has-subclass:
+    - ontology_ns4_treat_xrefs_as_has_subclass: string # xsd:string
+  - ns13:GitRepository:
+    - ontology_ns13_git_repository: http://example.com/ # xsd:anyURI
+  - ns13:mailing-list:
+    - ontology_ns13_mailing_list: http://example.com/ # xsd:anyURI
+  - ns4:treat-xrefs-as-equivalent:
+    - ontology_ns4_treat_xrefs_as_equivalent: string # xsd:string
+  - ns4:treat-xrefs-as-reverse-genus-differentia:
+    - ontology_ns4_treat_xrefs_as_reverse_genus_differentia: string # xsd:string
+  - dc:publisher:
+    - ontology_dc_publisher: http://example.com/ # xsd:anyURI
+  - ns13:SVNRepository:
+    - ontology_ns13_svn_repository: http://example.com/ # xsd:anyURI
+  - dcterms:isReferencedBy:
+    - ontology_dcterms_is_referenced_by: http://example.com/ # xsd:anyURI
+  - ns13:bug-database:
+    - ontology_ns13_bug_database: http://example.com/ # xsd:anyURI
+- DatasetDescription:
+  - a: void:DatasetDescription
+  - foaf:primaryTopic:
+    - dataset_description_foaf_primary_topic: Dataset
+  - dcterms:title:
+    - dataset_description_dcterms_title: string # xsd:string
+  - owl:versionInfo:
+    - dataset_description_owl_version_info: string # xsd:string
+  - dcterms:description:
+    - dataset_description_dcterms_description: string # xsd:string
+  - dcterms:date:
+    - dataset_description_dcterms_date: 2000-01-01 # xsd:date
+  - dcterms:creator:
+    - dataset_description_dcterms_creator: string # xsd:string
+- Dataset:
+  - a: void:Dataset
+  - dcterms:title:
+    - dataset_dcterms_title: string # xsd:string
+  - dcterms:created:
+    - dataset_dcterms_created: 2000-01-01 # xsd:date
+  - rdfs:comment:
+    - dataset_rdfs_comment: string # xsd:string
+  - dcterms:publisher:
+    - dataset_dcterms_publisher: string # xsd:string
+  - dcterms:description:
+    - dataset_dcterms_description: string # xsd:string
+  - void:uriSpace:
+    - dataset_void_uri_space: string # xsd:string
+  - void:dataDump:
+    - dataset_void_data_dump: string # xsd:string
+  - dcterms:creator:
+    - dataset_dcterms_creator: string # xsd:string
+- B2245045695:
+  - a: ns3:b2245045695
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245045695_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245045580
+      - NamedIndividual
+- B2245044955:
+  - a: ns3:b2245044955
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245044955_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245045813
+      - PCL0010001
+- B2245045912:
+  - a: ns3:b2245045912
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245045912_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046113
+      - NamedIndividual
+- Restriction:
+  - a: owl:Restriction
+  - owl:hasValue:
+    - restriction_owl_has_value:
+      - ns3:b2245046876
+      - ns3:b2245044244
+      - ns3:b2245046527
+      - ns3:b2245046554
+      - ns3:b2245045464
+      - ns3:b2245046633
+      - ns3:b2245046553
+      - ns3:b2245046165
+      - ns3:b2245046249
+      - ns3:b2245045695
+      - ns3:b2245046978
+      - ns3:b2245046532
+      - ns3:b2245046373
+      - ns3:b2245044455
+      - ns3:b2245045895
+      - ns3:b2245045057
+      - ns3:b2245046270
+      - ns3:b2245046589
+      - ns3:b2245046908
+      - ns3:b2245046705
+      - ns3:b2245046317
+      - ns3:b2245044326
+      - ns3:b2245045912
+      - ns3:b2245044533
+      - ns3:b2245047067
+      - ns3:b2245045025
+      - ns3:b2245044940
+      - ns3:b2245044489
+      - ns3:b2245045760
+      - ns3:b2245044355
+      - ns3:b2245043938
+      - ns3:b2245044882
+      - ns3:b2245046121
+      - ns3:b2245046975
+      - ns3:b2245046064
+      - B2245044904
+      - ns3:b2245045580
+      - ns3:b2245045877
+      - ns3:b2245045732
+      - ns3:b2245043969
+      - ns3:b2245044444
+      - ns3:b2245045925
+      - ns3:b2245046537
+      - ns3:b2245045947
+      - ns3:b2245044737
+      - ns3:b2245045632
+      - ns3:b2245043867
+      - ns3:b2245046293
+      - ns3:b2245045728
+      - ns3:b2245045221
+      - ns3:b2245045754
+      - ns3:b2245046015
+      - ns3:b2245046872
+      - ns3:b2245046357
+      - ns3:b2245045735
+      - ns3:b2245043900
+      - ns3:b2245043852
+      - ns3:b2245047138
+      - ns3:b2245046101
+      - ns3:b2245046550
+      - ns3:b2245046346
+      - ns3:b2245046973
+      - ns3:b2245046250
+      - ns3:b2245044119
+      - ns3:b2245046113
+      - ns3:b2245045274
+      - ns3:b2245045711
+      - ns3:b2245046429
+      - ns3:b2245046421
+      - ns3:b2245044794
+      - ns3:b2245044693
+      - ns3:b2245046485
+      - ns3:b2245045074
+      - ns3:b2245046859
+      - ns3:b2245046096
+      - PCL0010001
+      - ns3:b2245045636
+      - ns3:b2245046803
+      - ns3:b2245046183
+      - ns3:b2245046277
+      - ns3:b2245044649
+      - ns3:b2245045785
+      - ns3:b2245045581
+      - ns3:b2245044955
+      - ns3:b2245044097
+      - ns3:b2245045805
+      - ns3:b2245046217
+      - ns3:b2245046105
+      - ns3:b2245046914
+      - ns3:b2245045684
+      - ns3:b2245045063
+      - ns3:b2245045928
+      - ns3:b2245045639
+      - ns3:b2245047030
+      - ns3:b2245045813
+      - ns3:b2245046739
+      - ns3:b2245046608
+      - ns3:b2245046334
+      - ns3:b2245046600
+      - ns3:b2245044493
+      - ns3:b2245045680
+      - ns3:b2245044724
+      - ns3:b2245045932
+      - ns3:b2245046240
+      - ns3:b2245046583
+      - ns3:b2245045087
+      - ns3:b2245045741
+      - ns3:b2245046014
+      - ns3:b2245046528
+      - NamedIndividual
+      - ns3:b2245045774
+      - ns3:b2245046542
+      - ns3:b2245047032
+      - ns3:b2245044885
+      - ns3:b2245046822
+      - ns3:b2245043847
+      - ns3:b2245046546
+      - ns3:b2245046115
+      - ns3:b2245045740
+      - ns3:b2245045914
+      - ns3:b2245046704
+      - ns3:b2245044848
+      - ns3:b2245046956
+      - ns3:b2245046061
+      - ns3:b2245046222
+      - ns3:b2245045986
+      - ns3:b2245046095
+      - ns3:b2245046723
+      - ns3:b2245045784
+      - ns3:b2245046989
+      - ns3:b2245044257
+      - ns3:b2245045818
+      - CLO0000008
+      - CLO0037340
+      - OBI0000835
+      - string # xsd:string
+      - 12345  # xsd:integer
+      - true # xsd:boolean
+  - owl:onProperty:
+    - restriction_owl_on_property:
+      - InverseFunctionalProperty
+      - TransitiveProperty
+      - SymmetricProperty
+      - ObjectProperty
+      - IrreflexiveProperty
+      - AsymmetricProperty
+      - FunctionalProperty
+      - OwlDatatypeProperty
+      - AnnotationProperty
+      - NamedIndividual
+      - SymmetricRelation
+      - ReflexiveProperty
+  - owl:disjointWith:
+    - restriction_owl_disjoint_with: Restriction
+  - owl:onClass:
+    - restriction_owl_on_class: OwlClass
+  - rdfs:subClassOf:
+    - restriction_rdfs_sub_class_of:
+      - Restriction
+      - OwlClass
+  - owl:allValuesFrom:
+    - restriction_owl_all_values_from:
+      - OwlClass
+      - NamedIndividual
+      - Restriction
+  - owl:someValuesFrom:
+    - restriction_owl_some_values_from:
+      - OwlClass
+      - Restriction
+      - Datatype
+  - owl:qualifiedCardinality:
+    - restriction_owl_qualified_cardinality: 12345  # xsd:nonNegativeInteger
+  - owl:hasSelf:
+    - restriction_owl_has_self: true # xsd:boolean
+  - owl:minQualifiedCardinality:
+    - restriction_owl_min_qualified_cardinality: 12345  # xsd:nonNegativeInteger
+  - owl:maxQualifiedCardinality:
+    - restriction_owl_max_qualified_cardinality: 12345  # xsd:nonNegativeInteger
+  - owl:cardinality:
+    - restriction_owl_cardinality: 12345  # xsd:nonNegativeInteger
+  - owl:maxCardinality:
+    - restriction_owl_max_cardinality: 12345  # xsd:nonNegativeInteger
+  - owl:minCardinality:
+    - restriction_owl_min_cardinality: 12345  # xsd:nonNegativeInteger
+- B2245046162:
+  - a: ns3:b2245046162
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046896:
+  - a: ns3:b2245046896
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046896_obo_ro_0015003:
+      - ns3:b2245046403
+      - NamedIndividual
+      - PCL0010001
+- B2245046373:
+  - a: ns3:b2245046373
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245046373_obo_ro_0015003:
+      - ns3:b2245046105
+      - NamedIndividual
+      - PCL0010001
+- NamedIndividual:
+  - a: owl:NamedIndividual
+  - obo:RO_0015003:
+    - named_individual_obo_ro_0015003:
+      - ns3:b2245046403
+      - ns3:b2245045947
+      - ns3:b2245045990
+      - ns3:b2245046222
+      - ns3:b2245046096
+      - ns3:b2245046908
+      - ns3:b2245046015
+      - ns3:b2245046240
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046546
+      - ns3:b2245046429
+      - ns3:b2245046589
+      - B2245044904
+      - ns3:b2245045680
+      - ns3:b2245045580
+      - ns3:b2245047032
+      - ns3:b2245046113
+      - ns3:b2245045057
+      - ns3:b2245046357
+      - ns3:b2245045813
+      - ns3:b2245046542
+      - ns3:b2245046121
+      - ns3:b2245046583
+      - ns3:b2245046250
+      - ns3:b2245043900
+      - ns3:b2245046859
+      - ns3:b2245046532
+      - ns3:b2245046095
+      - ns3:b2245046723
+      - ns3:b2245046183
+      - ns3:b2245046537
+      - ns3:b2245045632
+      - ns3:b2245046105
+      - ns3:b2245045695
+      - ns3:b2245045785
+      - ns3:b2245046993
+  - a: ["owl:Class", "owl:Restriction"]
+  - ns5:cluster_TF_markers_combo:
+    - named_individual_ns5_cluster_tf_markers_combo: string # xsd:string
+  - ns5:CTX_subclass_label:
+    - named_individual_ns5_ctx_subclass_label: string # xsd:string
+  - ns4:hasExactSynonym:
+    - named_individual_ns4_has_exact_synonym: string # xsd:string
+  - ns5:accession_class:
+    - named_individual_ns5_accession_class: string # xsd:string
+  - ns5:anatomical_annotation:
+    - named_individual_ns5_anatomical_annotation: string # xsd:string
+  - rdfs:label:
+    - named_individual_rdfs_label: string # xsd:string
+  - ns5:v3_size:
+    - named_individual_ns5_v3_size: string # xsd:string
+  - ns5:Glial:
+    - named_individual_ns5_glial: string # xsd:string
+  - ns5:nt_type_combo_label:
+    - named_individual_ns5_nt_type_combo_label: string # xsd:string
+  - ns5:nt_markers:
+    - named_individual_ns5_nt_markers: string # xsd:string
+  - ns5:supertype_markers_combo:
+    - named_individual_ns5_supertype_markers_combo: string # xsd:string
+  - ns5:neighborhood:
+    - named_individual_ns5_neighborhood: string # xsd:string
+  - ns5:tokens_class:
+    - named_individual_ns5_tokens_class: string # xsd:string
+  - ns5:display_order_neighborhood:
+    - named_individual_ns5_display_order_neighborhood: string # xsd:string
+  - obo:IAO_0000116:
+    - named_individual_obo_iao_0000116: string # xsd:string
+  - obo:IAO_0000233:
+    - named_individual_obo_iao_0000233: string # xsd:string
+  - ns5:color_hex_group:
+    - named_individual_ns5_color_hex_group: string # xsd:string
+  - ns5:CCF_broad_freq:
+    - named_individual_ns5_ccf_broad_freq: string # xsd:string
+  - ns5:Light:
+    - named_individual_ns5_light: string # xsd:string
+  - ns5:accession_subclass:
+    - named_individual_ns5_accession_subclass: string # xsd:string
+  - ns5:Dark:
+    - named_individual_ns5_dark: string # xsd:string
+  - ns5:CTX_size:
+    - named_individual_ns5_ctx_size: string # xsd:string
+  - ns5:CTX_supertype_label:
+    - named_individual_ns5_ctx_supertype_label: string # xsd:string
+  - ns5:tokens_group:
+    - named_individual_ns5_tokens_group: string # xsd:string
+  - obo:IAO_0000115:
+    - named_individual_obo_iao_0000115: string # xsd:string
+  - ns5:CTX_neighborhood_id:
+    - named_individual_ns5_ctx_neighborhood_id: string # xsd:string
+  - skos:prefLabel:
+    - named_individual_skos_pref_label: string # xsd:string
+  - ns5:color_hex_neighborhood:
+    - named_individual_ns5_color_hex_neighborhood: string # xsd:string
+  - ns5:tokens_neighborhood:
+    - named_individual_ns5_tokens_neighborhood: string # xsd:string
+  - obo:CLM_0010005:
+    - named_individual_obo_clm_0010005: string # xsd:string
+  - ns5:np_markers:
+    - named_individual_ns5_np_markers: string # xsd:string
+  - ns5:CCF_acronym_freq:
+    - named_individual_ns5_ccf_acronym_freq: string # xsd:string
+  - ns5:Neuronal:
+    - named_individual_ns5_neuronal: string # xsd:string
+  - ns5:subclass_markers_combo:
+    - named_individual_ns5_subclass_markers_combo: string # xsd:string
+  - ns5:display_order_class:
+    - named_individual_ns5_display_order_class: string # xsd:string
+  - ns5:multiome_size:
+    - named_individual_ns5_multiome_size: string # xsd:string
+  - ns5:CTX_supertype_id:
+    - named_individual_ns5_ctx_supertype_id: string # xsd:string
+  - ns5:color_hex_subclass:
+    - named_individual_ns5_color_hex_subclass: string # xsd:string
+  - ns5:color_hex_class:
+    - named_individual_ns5_color_hex_class: string # xsd:string
+  - ns5:display_order_subclass:
+    - named_individual_ns5_display_order_subclass: string # xsd:string
+  - ns5:cluster_markers_combo__within_subclass_:
+    - named_individual_ns5_cluster_markers_combo__within_subclass_: string # xsd:string
+  - rdfs:seeAlso:
+    - named_individual_rdfs_see_also:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+  - ns5:embedding_set:
+    - named_individual_ns5_embedding_set: string # xsd:string
+  - ns5:subclass_tf_markers_combo:
+    - named_individual_ns5_subclass_tf_markers_combo: string # xsd:string
+  - ns5:v2_size:
+    - named_individual_ns5_v2_size: string # xsd:string
+  - ns5:accession_neighborhood:
+    - named_individual_ns5_accession_neighborhood: string # xsd:string
+  - ns5:CTX_cluster_id:
+    - named_individual_ns5_ctx_cluster_id: string # xsd:string
+  - ns5:F:
+    - named_individual_ns5_f: string # xsd:string
+  - ns5:nt_type_label:
+    - named_individual_ns5_nt_type_label: string # xsd:string
+  - ns5:supertype_markers_combo__within_subclass_:
+    - named_individual_ns5_supertype_markers_combo__within_subclass_: string # xsd:string
+  - ns5:CTX_neighborhood_label:
+    - named_individual_ns5_ctx_neighborhood_label: string # xsd:string
+  - ns5:display_order_group:
+    - named_individual_ns5_display_order_group: string # xsd:string
+  - ns5:cluster_markers_combo:
+    - named_individual_ns5_cluster_markers_combo: string # xsd:string
+  - ns5:literature_name_long:
+    - named_individual_ns5_literature_name_long: string # xsd:string
+  - ns5:CTX_cluster_label:
+    - named_individual_ns5_ctx_cluster_label: string # xsd:string
+  - ns5:tokens_subclass:
+    - named_individual_ns5_tokens_subclass: string # xsd:string
+  - ns5:M:
+    - named_individual_ns5_m: string # xsd:string
+  - ns5:merfish_markers_combo:
+    - named_individual_ns5_merfish_markers_combo: string # xsd:string
+  - ns5:CTX_subclass_id:
+    - named_individual_ns5_ctx_subclass_id: string # xsd:string
+  - obo:IAO_0000231:
+    - named_individual_obo_iao_0000231:
+      - IAO0000225
+      - NamedIndividual
+  - obo:IAO_0000114:
+    - named_individual_obo_iao_0000114:
+      - NamedIndividual
+      - IAO0000078
+  - obo:IAO_0000117:
+    - named_individual_obo_iao_0000117: string # xsd:string
+  - owl:deprecated:
+    - named_individual_owl_deprecated: true # xsd:boolean
+  - obo:IAO_0000111:
+    - named_individual_obo_iao_0000111: string # xsd:string
+  - obo:IAO_0000119:
+    - named_individual_obo_iao_0000119: string # xsd:string
+  - obo:IAO_0000234:
+    - named_individual_obo_iao_0000234: string # xsd:string
+  - rdfs:comment:
+    - named_individual_rdfs_comment: string # xsd:string
+  - obo:IAO_0000118:
+    - named_individual_obo_iao_0000118: string # xsd:string
+  - dc:description:
+    - named_individual_dc_description: string # xsd:string
+  - ns24:has_category:
+    - named_individual_ns24_has_category:
+      - NamedIndividual
+      - GlycanDatabaseCategory
+  - ns24:has_absolute_configuration:
+    - named_individual_ns24_has_absolute_configuration:
+      - NamedIndividual
+      - AbsoluteConfiguration
+  - ns24:has_abbreviation:
+    - named_individual_ns24_has_abbreviation: string # xsd:string
+  - ns24:has_url_template:
+    - named_individual_ns24_has_url_template: string # xsd:string
+  - foaf:name:
+    - named_individual_foaf_name: string # xsd:string
+  - foaf:homepage:
+    - named_individual_foaf_homepage: string # xsd:string
+  - rdfs:subClassOf:
+    - named_individual_rdfs_sub_class_of:
+      - OwlClass
+      - NamedIndividual
+      - AspectClass
+      - Restriction
+  - rdfs:isDefinedBy:
+    - named_individual_rdfs_is_defined_by:
+      - Ontology
+      - NamedIndividual
+  - ns31:component:
+    - named_individual_ns31_component: string # xsd:string
+  - ns31:category:
+    - named_individual_ns31_category: string # xsd:string
+  - ns31:definition:
+    - named_individual_ns31_definition: string # xsd:string
+  - ns33:usesNonImportedResource:
+    - named_individual_ns33_uses_non_imported_resource:
+      - NamedIndividual
+      - OwlDatatypeProperty
+      - AnnotationProperty
+      - OwlClass
+  - ns33:hasSteward:
+    - named_individual_ns33_has_steward:
+      - NamedIndividual
+      - Party
+  - ns33:hasOwner:
+    - named_individual_ns33_has_owner:
+      - Party
+      - NamedIndividual
+  - ns33:hasLicenseType:
+    - named_individual_ns33_has_license_type: NamedIndividual
+  - ns33:hasGraphRole:
+    - named_individual_ns33_has_graph_role:
+      - NamedIndividual
+      - GraphRole
+  - rdfs:range:
+    - named_individual_rdfs_range: OwlClass
+  - ns33:hasGraphMetadata:
+    - named_individual_ns33_has_graph_metadata:
+      - NamedIndividual
+      - GraphMetaData
+  - skos:exactMatch:
+    - named_individual_skos_exact_match: NamedIndividual
+  - dcterms:rights:
+    - named_individual_dcterms_rights: string # xsd:string
+  - ns33:description:
+    - named_individual_ns33_description: string # xsd:string
+  - ns33:name:
+    - named_individual_ns33_name: string # xsd:string
+  - ns2:dbpediaMatch:
+    - named_individual_ns2_dbpedia_match: http://example.com/ # xsd:anyURI
+  - ns33:graphName:
+    - named_individual_ns33_graph_name: string # xsd:string
+  - dcterms:abstract:
+    - named_individual_dcterms_abstract: string # xsd:string
+  - ns33:website:
+    - named_individual_ns33_website: http://example.com/ # xsd:anyURI
+  - ns33:url:
+    - named_individual_ns33_url: http://example.com/ # xsd:anyURI
+  - dcterms:created:
+    - named_individual_dcterms_created: 2000-01-01 # xsd:date
+  - ns33:turtleFileURL:
+    - named_individual_ns33_turtle_file_url: http://example.com/ # xsd:anyURI
+  - dcterms:modified:
+    - named_individual_dcterms_modified:
+      - 2000-01-01 12:00:00 # xsd:dateTime
+      - 2000-01-01 # xsd:date
+  - ns33:revision:
+    - named_individual_ns33_revision: string # xsd:string
+  - ns33:owner:
+    - named_individual_ns33_owner: string # xsd:string
+  - ns33:latestPublishedVersion:
+    - named_individual_ns33_latest_published_version: http://example.com/ # xsd:anyURI
+  - ns33:releaseDate:
+    - named_individual_ns33_release_date: 2000-01-01 # xsd:date
+  - ns33:namespace:
+    - named_individual_ns33_namespace: http://example.com/ # xsd:anyURI
+  - ns33:title:
+    - named_individual_ns33_title: string # xsd:string
+  - ns33:withAttributionTo:
+    - named_individual_ns33_with_attribution_to: string # xsd:string
+  - dcterms:author:
+    - named_individual_dcterms_author: string # xsd:string
+  - ns9:prefixIRI:
+    - named_individual_ns9_prefix_iri: string # xsd:string
+  - ns2:informativeReference:
+    - named_individual_ns2_informative_reference: http://example.com/ # xsd:anyURI
+  - dcterms:description:
+    - named_individual_dcterms_description:
+      - string # xsd:string
+      - rdf:HTML
+  - dcterms:subject:
+    - named_individual_dcterms_subject: string # xsd:string
+  - ns33:previousPublishedVersion:
+    - named_individual_ns33_previous_published_version: http://example.com/ # xsd:anyURI
+  - ns33:rdfxmlFileURL:
+    - named_individual_ns33_rdfxml_file_url: http://example.com/ # xsd:anyURI
+  - ns33:namespacePrefix:
+    - named_individual_ns33_namespace_prefix: string # xsd:string
+  - dcterms:title:
+    - named_individual_dcterms_title: string # xsd:string
+  - ns33:graphTitle:
+    - named_individual_ns33_graph_title: string # xsd:string
+  - ns33:logo:
+    - named_individual_ns33_logo: http://example.com/ # xsd:anyURI
+  - ns33:intent:
+    - named_individual_ns33_intent: string # xsd:string
+  - dcterms:contributor:
+    - named_individual_dcterms_contributor: string # xsd:string
+  - ns33:filePrefix:
+    - named_individual_ns33_file_prefix: string # xsd:string
+  - owl:equivalentClass:
+    - named_individual_owl_equivalent_class: OwlClass
+  - ns4:hasRelatedSynonym:
+    - named_individual_ns4_has_related_synonym: string # xsd:string
+- B2245047067:
+  - a: ns3:b2245047067
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245047067_obo_ro_0015003:
+      - ns3:b2245046113
+      - PCL0010001
+      - NamedIndividual
+- Axiom:
+  - a: owl:Axiom
+  - owl:annotatedSource:
+    - axiom_owl_annotated_source:
+      - ns3:b2245047067
+      - ns3:b2245046125
+      - ns3:b2245046908
+      - ns3:b2245046260
+      - ns3:b2245045741
+      - ns3:b2245046357
+      - ns3:b2245046989
+      - ns3:b2245047030
+      - ns3:b2245046248
+      - ns3:b2245044848
+      - ns3:b2245046064
+      - ns3:b2245046854
+      - ns3:b2245046593
+      - ns3:b2245044533
+      - OwlClass
+      - ns3:b2245046317
+      - ns3:b2245046978
+      - ns3:b2245044649
+      - ns3:b2245045914
+      - AsymmetricProperty
+      - ns3:b2245045813
+      - ns3:b2245044444
+      - ns3:b2245045639
+      - ns3:b2245045636
+      - ns3:b2245046588
+      - TransitiveProperty
+      - ns3:b2245046876
+      - ns3:b2245044455
+      - ns3:b2245046309
+      - ns3:b2245046277
+      - ns3:b2245044885
+      - ns3:b2245045755
+      - ns3:b2245046421
+      - ns3:b2245046542
+      - ns3:b2245045778
+      - ObjectProperty
+      - ns3:b2245045801
+      - ns3:b2245046627
+      - ns3:b2245044955
+      - ns3:b2245047032
+      - ns3:b2245043969
+      - ns3:b2245046113
+      - ns3:b2245045754
+      - ns3:b2245045057
+      - SymmetricProperty
+      - ns3:b2245045805
+      - ns3:b2245046299
+      - ns3:b2245044737
+      - ns3:b2245043852
+      - ns3:b2245046886
+      - ns3:b2245045695
+      - ns3:b2245043847
+      - ns3:b2245045464
+      - ns3:b2245043900
+      - ns3:b2245045795
+      - IrreflexiveProperty
+      - ns3:b2245046293
+      - ns3:b2245046393
+      - ns3:b2245045063
+      - ns3:b2245046546
+      - ns3:b2245045788
+      - ns3:b2245045912
+      - ns3:b2245045221
+      - ns3:b2245046589
+      - ns3:b2245045978
+      - ns3:b2245046249
+      - ns3:b2245044097
+      - ns3:b2245046993
+      - ns3:b2245045875
+      - ns3:b2245045740
+      - ns3:b2245045947
+      - ns3:b2245044940
+      - ns3:b2245046527
+      - ns3:b2245046550
+      - ns3:b2245046270
+      - ns3:b2245046115
+      - ns3:b2245047138
+      - ns3:b2245046101
+      - ns3:b2245044882
+      - ns3:b2245046872
+      - ns3:b2245046808
+      - ns3:b2245045774
+      - ns3:b2245045919
+      - ns3:b2245044326
+      - ns3:b2245046096
+      - ns3:b2245045760
+      - ns3:b2245046553
+      - ns3:b2245047197
+      - ns3:b2245045693
+      - ns3:b2245045877
+      - ns3:b2245046938
+      - ns3:b2245045632
+      - ns3:b2245047117
+      - ns3:b2245046183
+      - ns3:b2245044489
+      - ns3:b2245046583
+      - ns3:b2245046608
+      - ns3:b2245046095
+      - ns3:b2245043938
+      - ns3:b2245046240
+      - ns3:b2245046061
+      - ns3:b2245046633
+      - ns3:b2245045932
+      - ns3:b2245045702
+      - ns3:b2245044493
+      - ns3:b2245046896
+      - ns3:b2245046603
+      - ns3:b2245045928
+      - ns3:b2245044244
+      - ns3:b2245046485
+      - ns3:b2245046532
+      - ns3:b2245046704
+      - ns3:b2245046822
+      - ns3:b2245046165
+      - ns3:b2245046914
+      - ns3:b2245045895
+      - ns3:b2245044355
+      - ns3:b2245046403
+      - ns3:b2245046554
+      - ns3:b2245046600
+      - PCL0010001
+      - ns3:b2245046973
+      - ns3:b2245046346
+      - ns3:b2245046134
+      - ns3:b2245045818
+      - ns3:b2245045074
+      - ns3:b2245046640
+      - ns3:b2245045915
+      - ns3:b2245046250
+      - ns3:b2245046016
+      - ns3:b2245045087
+      - ns3:b2245045680
+      - ns3:b2245044257
+      - ns3:b2245046222
+      - ns3:b2245046373
+      - ns3:b2245044724
+      - ns3:b2245046752
+      - ns3:b2245045580
+      - ns3:b2245046580
+      - ns3:b2245045735
+      - ns3:b2245045986
+      - ns3:b2245044693
+      - ns3:b2245046739
+      - ns3:b2245046700
+      - ns3:b2245045784
+      - ns3:b2245046956
+      - ns3:b2245046387
+      - ns3:b2245045728
+      - B2245044904
+      - ns3:b2245047021
+      - ns3:b2245046758
+      - ns3:b2245046192
+      - ns3:b2245043867
+      - ns3:b2245046014
+      - ns3:b2245046537
+      - ns3:b2245045274
+      - ns3:b2245046844
+      - ns3:b2245044119
+      - ns3:b2245046479
+      - ns3:b2245045581
+      - ns3:b2245046105
+      - ns3:b2245046121
+      - ns3:b2245046943
+      - ns3:b2245046429
+      - ns3:b2245045684
+      - ns3:b2245046803
+      - ns3:b2245045892
+      - ns3:b2245046859
+      - ns3:b2245045925
+      - ns3:b2245046723
+      - ns3:b2245045785
+      - ns3:b2245046217
+      - ns3:b2245045025
+      - ns3:b2245045990
+      - ns3:b2245045732
+      - ns3:b2245046705
+      - ns3:b2245046015
+      - ns3:b2245044794
+      - NamedIndividual
+      - ns3:b2245045711
+      - ns3:b2245046528
+      - ns3:b2245046162
+      - ns3:b2245046975
+      - ns3:b2245046345
+      - ns3:b2245046334
+      - AnnotationProperty
+      - Restriction
+      - FunctionalProperty
+      - NCBITaxon9606
+  - ns4:SynonymTypeProperty:
+    - axiom_ns4_synonym_type_property:
+      - AnnotationProperty
+      - string # xsd:string
+  - ns4:evidence:
+    - axiom_ns4_evidence:
+      - OwlClass
+      - string # xsd:string
+  - ns4:hasSynonymType:
+    - axiom_ns4_has_synonym_type: AnnotationProperty
+  - owl:annotatedProperty:
+    - axiom_owl_annotated_property: AnnotationProperty
+  - ns4:hasRelatedSynonym:
+    - axiom_ns4_has_related_synonym:
+      - AnnotationProperty
+      - string # xsd:string
+  - owl:annotatedTarget:
+    - axiom_owl_annotated_target:
+      - OwlClass
+      - Restriction
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+      - AnnotationProperty
+      - true # xsd:boolean
+      - NamedIndividual
+      - 123.45  # xsd:decimal
+      - ObjectProperty
+  - dcterms:license:
+    - axiom_dcterms_license: string # xsd:string
+  - ns4:is_inferred:
+    - axiom_ns4_is_inferred: string # xsd:string
+  - rdfs:seeAlso:
+    - axiom_rdfs_see_also:
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+  - rdfs:label:
+    - axiom_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - axiom_rdfs_comment: string # xsd:string
+  - ns4:hasDbXref:
+    - axiom_ns4_has_db_xref:
+      - string # xsd:string
+      - http://example.com/ # xsd:anyURI
+      - NCBITaxon9606
+      - NamedIndividual
+  - obo:IAO_0000233:
+    - axiom_obo_iao_0000233: string # xsd:string
+  - obo:IAO_0000116:
+    - axiom_obo_iao_0000116: string # xsd:string
+  - obo:STATO_0000663:
+    - axiom_obo_stato_0000663: 123.45  # xsd:float
+  - ns4:source:
+    - axiom_ns4_source: string # xsd:string
+  - obo:CLM_0010002:
+    - axiom_obo_clm_0010002: string # xsd:string
+  - dc:license:
+    - axiom_dc_license: string # xsd:string
+  - ns17:bookEdition:
+    - axiom_ns17_book_edition: 12345  # xsd:integer
+  - ns4:reference:
+    - axiom_ns4_reference: string # xsd:string
+  - skos:closeMatch:
+    - axiom_skos_close_match: string # xsd:string
+  - ns4:hasSynonym:
+    - axiom_ns4_has_synonym: string # xsd:string
+  - ns4:url:
+    - axiom_ns4_url: string # xsd:string
+  - ns4:editor:
+    - axiom_ns4_editor: string # xsd:string
+  - obo:NCIT_P386:
+    - axiom_obo_ncit_p386: string # xsd:string
+  - obo:RO_0002582:
+    - axiom_obo_ro_0002582: true # xsd:boolean
+  - obo:NCIT_P381:
+    - axiom_obo_ncit_p381: string # xsd:string
+  - ns4:exceptions:
+    - axiom_ns4_exceptions: string # xsd:string
+  - ns4:submitter:
+    - axiom_ns4_submitter: string # xsd:string
+  - ns4:exceptions_url:
+    - axiom_ns4_exceptions_url: string # xsd:string
+  - ns4:hasScope:
+    - axiom_ns4_has_scope: string # xsd:string
+  - ns4:status:
+    - axiom_ns4_status: string # xsd:string
+  - ns17:alternateName:
+    - axiom_ns17_alternate_name: string # xsd:string
+  - skos:narrowMatch:
+    - axiom_skos_narrow_match: string # xsd:string
+  - ns4:taxon:
+    - axiom_ns4_taxon: string # xsd:string
+  - dc:date:
+    - axiom_dc_date: 12345  # xsd:integer
+  - ns4:id:
+    - axiom_ns4_id: string # xsd:string
+  - obo:NCIT_P384:
+    - axiom_obo_ncit_p384: string # xsd:string
+  - ns4:external_class_label:
+    - axiom_ns4_external_class_label: string # xsd:string
+  - obo:NCIT_P378:
+    - axiom_obo_ncit_p378: string # xsd:string
+  - ns4:date_retrieved:
+    - axiom_ns4_date_retrieved: string # xsd:string
+  - obo:OMO_0002001:
+    - axiom_obo_omo_0002001: string # xsd:string
+  - obo:IAO_0000115:
+    - axiom_obo_iao_0000115: string # xsd:string
+  - obo:NCIT_P383:
+    - axiom_obo_ncit_p383: string # xsd:string
+  - ns4:external_class:
+    - axiom_ns4_external_class: string # xsd:string
+  - ns4:notes:
+    - axiom_ns4_notes: string # xsd:string
+  - ns4:external_ontology:
+    - axiom_ns4_external_ontology: string # xsd:string
+  - ns4:ontology:
+    - axiom_ns4_ontology: string # xsd:string
+  - ns18:definition_citation:
+    - axiom_ns18_definition_citation: string # xsd:string
+  - dc:contributor:
+    - axiom_dc_contributor:
+      - Agent
+      - NamedIndividual
+  - ns22:English_equivalent:
+    - axiom_ns22_english_equivalent: string # xsd:string
+  - ns22:author:
+    - axiom_ns22_author: string # xsd:string
+  - ns22:outdated_meaning:
+    - axiom_ns22_outdated_meaning: string # xsd:string
+  - ns22:Eponym:
+    - axiom_ns22_eponym: true # xsd:boolean
+  - ns22:TA_ID:
+    - axiom_ns22_ta_id: string # xsd:string
+  - ns22:modified_by:
+    - axiom_ns22_modified_by: string # xsd:string
+  - ns22:authority:
+    - axiom_ns22_authority: string # xsd:string
+  - ns22:modification:
+    - axiom_ns22_modification: string # xsd:string
+  - ns22:abbreviation:
+    - axiom_ns22_abbreviation: string # xsd:string
+  - ns22:contributing_author:
+    - axiom_ns22_contributing_author: string # xsd:string
+  - ns22:name:
+    - axiom_ns22_name: string # xsd:string
+  - ns22:reference:
+    - axiom_ns22_reference: string # xsd:string
+  - ns22:language:
+    - axiom_ns22_language: string # xsd:string
+  - ns22:term_status:
+    - axiom_ns22_term_status: string # xsd:string
+  - ns22:other_Latin_equivalents:
+    - axiom_ns22_other_latin_equivalents: string # xsd:string
+  - ns22:Date_entered_modified:
+    - axiom_ns22_date_entered_modified: string # xsd:string
+  - ns4:created_by:
+    - axiom_ns4_created_by: string # xsd:string
+  - rdfs:isDefinedBy:
+    - axiom_rdfs_is_defined_by: OwlClass
+  - obo:RO_0002581:
+    - axiom_obo_ro_0002581: true # xsd:boolean
+  - ns4:http://purl.obolibrary.org/obo/IAO_0010000:
+    - axiom_ns4_http_//purl_obolibrary_org/obo/iao_0010000: string # xsd:string
+  - ns31:definition:
+    - axiom_ns31_definition: string # xsd:string
+  - ns31:dm:
+    - axiom_ns31_dm: string # xsd:string
+  - ns38:authoredBy:
+    - axiom_ns38_authored_by:
+      - NamedIndividual
+      - NCBITaxon9606
+  - ns4:version:
+    - axiom_ns4_version: string # xsd:string
+  - ns4:conflicts_with:
+    - axiom_ns4_conflicts_with: string # xsd:string
+  - ns4:not_supported_by:
+    - axiom_ns4_not_supported_by: string # xsd:string
+  - ns4:gene:
+    - axiom_ns4_gene: string # xsd:string
+  - ns4:exception:
+    - axiom_ns4_exception: string # xsd:string
+  - ns4:laterality:
+    - axiom_ns4_laterality: string # xsd:string
+  - ns4:inconsistent_with:
+    - axiom_ns4_inconsistent_with: string # xsd:string
+  - ns4:proportion:
+    - axiom_ns4_proportion: string # xsd:string
+  - ns4:possible_exception:
+    - axiom_ns4_possible_exception: string # xsd:string
+  - ns4:cases:
+    - axiom_ns4_cases: string # xsd:string
+  - ns4:different_relation_from:
+    - axiom_ns4_different_relation_from: string # xsd:string
+  - ns4:contradicted_by:
+    - axiom_ns4_contradicted_by: string # xsd:string
+  - ns4:contributor:
+    - axiom_ns4_contributor: string # xsd:string
+  - ns4:todo:
+    - axiom_ns4_todo: string # xsd:string
+  - ns4:min_count:
+    - axiom_ns4_min_count: string # xsd:string
+  - ns4:is_about:
+    - axiom_ns4_is_about: string # xsd:string
+  - ns4:connected_by:
+    - axiom_ns4_connected_by: string # xsd:string
+  - ns4:cardonality:
+    - axiom_ns4_cardonality: string # xsd:string
+  - ns4:isAbout:
+    - axiom_ns4_is_about: string # xsd:string
+  - ns4:exactly:
+    - axiom_ns4_exactly: string # xsd:string
+  - ns4:quote:
+    - axiom_ns4_quote: string # xsd:string
+  - ns4:region:
+    - axiom_ns4_region: string # xsd:string
+  - ns4:specialization_within:
+    - axiom_ns4_specialization_within: string # xsd:string
+  - ns4:is_redundant:
+    - axiom_ns4_is_redundant: string # xsd:string
+  - ns4:consistent_with:
+    - axiom_ns4_consistent_with: string # xsd:string
+  - ns4:inferred_by:
+    - axiom_ns4_inferred_by: string # xsd:string
+  - ns4:component:
+    - axiom_ns4_component: string # xsd:string
+  - ns4:ontology_class:
+    - axiom_ns4_ontology_class: string # xsd:string
+  - ns4:order:
+    - axiom_ns4_order: string # xsd:string
+  - ns4:missing_from:
+    - axiom_ns4_missing_from: string # xsd:string
+  - ns4:is_indirect:
+    - axiom_ns4_is_indirect: string # xsd:string
+  - ns4:note:
+    - axiom_ns4_note: string # xsd:string
+  - ns4:count:
+    - axiom_ns4_count: string # xsd:string
+  - ns4:src:
+    - axiom_ns4_src: string # xsd:string
+  - ns4:composition:
+    - axiom_ns4_composition: string # xsd:string
+  - ns4:is_entailed:
+    - axiom_ns4_is_entailed: string # xsd:string
+  - ns4:modified_from:
+    - axiom_ns4_modified_from: string # xsd:string
+  - ns4:conflicts:
+    - axiom_ns4_conflicts: string # xsd:string
+  - ns4:min_cardinality:
+    - axiom_ns4_min_cardinality: string # xsd:string
+  - ns4:stage:
+    - axiom_ns4_stage: string # xsd:string
+- B2245046334:
+  - a: ns3:b2245046334
+  - obo:RO_0015003:
+    - b2245046334_obo_ro_0015003:
+      - ns3:b2245046537
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045895:
+  - a: ns3:b2245045895
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245045895_obo_ro_0015003:
+      - ns3:b2245046095
+      - PCL0010001
+      - NamedIndividual
+- B2245046165:
+  - a: ns3:b2245046165
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046240:
+  - a: ns3:b2245046240
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046346:
+  - a: ns3:b2245046346
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045735:
+  - a: ns3:b2245045735
+  - obo:RO_0015003:
+    - b2245045735_obo_ro_0015003:
+      - ns3:b2245045680
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044097:
+  - a: ns3:b2245044097
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045741:
+  - a: ns3:b2245045741
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245045741_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046537
+      - NamedIndividual
+- B2245046299:
+  - a: ns3:b2245046299
+  - obo:RO_0015003:
+    - b2245046299_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245045990
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046876:
+  - a: ns3:b2245046876
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046876_obo_ro_0015003:
+      - ns3:b2245045680
+      - NamedIndividual
+      - PCL0010001
+- B2245047030:
+  - a: ns3:b2245047030
+  - obo:RO_0015003:
+    - b2245047030_obo_ro_0015003:
+      - ns3:b2245046723
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046580:
+  - a: ns3:b2245046580
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046105:
+  - a: ns3:b2245046105
+  - obo:RO_0015003:
+    - b2245046105_obo_ro_0015003:
+      - B2245044904
+      - NamedIndividual
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046723:
+  - a: ns3:b2245046723
+  - obo:RO_0015003:
+    - b2245046723_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046542
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045580:
+  - a: ns3:b2245045580
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245043900:
+  - a: ns3:b2245043900
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046101:
+  - a: ns3:b2245046101
+  - obo:RO_0015003:
+    - b2245046101_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046095
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046859:
+  - a: ns3:b2245046859
+  - obo:RO_0015003:
+    - b2245046859_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046542
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- PCL0010001:
+  - a: obo:PCL_0010001
+  - obo:RO_0015003:
+    - pcl0010001_obo_ro_0015003:
+      - ns3:b2245046859
+      - ns3:b2245046240
+      - ns3:b2245046723
+      - ns3:b2245046532
+      - ns3:b2245046250
+      - ns3:b2245046121
+      - ns3:b2245046105
+      - ns3:b2245046095
+      - B2245044904
+      - PCL0010001
+      - ns3:b2245045580
+      - ns3:b2245046183
+      - ns3:b2245046015
+      - NamedIndividual
+      - ns3:b2245046546
+      - ns3:b2245045632
+      - ns3:b2245045680
+      - ns3:b2245046096
+      - ns3:b2245043900
+      - ns3:b2245046403
+      - ns3:b2245047032
+      - ns3:b2245046222
+      - ns3:b2245045695
+      - ns3:b2245045947
+      - ns3:b2245046583
+      - ns3:b2245045990
+      - ns3:b2245046357
+      - ns3:b2245045785
+      - ns3:b2245045057
+      - ns3:b2245046113
+      - ns3:b2245046908
+      - ns3:b2245046993
+      - ns3:b2245045813
+      - ns3:b2245046429
+      - ns3:b2245046542
+      - ns3:b2245046589
+      - ns3:b2245046537
+  - a: ["owl:Class", "owl:Restriction"]
+  - ns5:nt_markers:
+    - pcl0010001_ns5_nt_markers: string # xsd:string
+  - ns5:supertype_markers_combo:
+    - pcl0010001_ns5_supertype_markers_combo: string # xsd:string
+  - rdfs:seeAlso:
+    - pcl0010001_rdfs_see_also: string # xsd:string
+  - ns5:accession_neighborhood:
+    - pcl0010001_ns5_accession_neighborhood: string # xsd:string
+  - ns5:tokens_group:
+    - pcl0010001_ns5_tokens_group: string # xsd:string
+  - ns5:CTX_neighborhood_id:
+    - pcl0010001_ns5_ctx_neighborhood_id: string # xsd:string
+  - ns5:color_hex_subclass:
+    - pcl0010001_ns5_color_hex_subclass: string # xsd:string
+  - ns5:CTX_subclass_id:
+    - pcl0010001_ns5_ctx_subclass_id: string # xsd:string
+  - ns5:supertype_markers_combo__within_subclass_:
+    - pcl0010001_ns5_supertype_markers_combo__within_subclass_: string # xsd:string
+  - ns5:Light:
+    - pcl0010001_ns5_light: string # xsd:string
+  - ns5:CTX_cluster_label:
+    - pcl0010001_ns5_ctx_cluster_label: string # xsd:string
+  - ns5:CCF_acronym_freq:
+    - pcl0010001_ns5_ccf_acronym_freq: string # xsd:string
+  - ns5:display_order_group:
+    - pcl0010001_ns5_display_order_group: string # xsd:string
+  - ns5:neighborhood:
+    - pcl0010001_ns5_neighborhood: string # xsd:string
+  - ns5:CTX_supertype_id:
+    - pcl0010001_ns5_ctx_supertype_id: string # xsd:string
+  - ns5:F:
+    - pcl0010001_ns5_f: string # xsd:string
+  - ns5:tokens_neighborhood:
+    - pcl0010001_ns5_tokens_neighborhood: string # xsd:string
+  - ns5:CTX_cluster_id:
+    - pcl0010001_ns5_ctx_cluster_id: string # xsd:string
+  - ns5:CTX_neighborhood_label:
+    - pcl0010001_ns5_ctx_neighborhood_label: string # xsd:string
+  - ns5:literature_name_long:
+    - pcl0010001_ns5_literature_name_long: string # xsd:string
+  - ns5:Dark:
+    - pcl0010001_ns5_dark: string # xsd:string
+  - ns5:color_hex_neighborhood:
+    - pcl0010001_ns5_color_hex_neighborhood: string # xsd:string
+  - ns5:color_hex_class:
+    - pcl0010001_ns5_color_hex_class: string # xsd:string
+  - ns5:display_order_neighborhood:
+    - pcl0010001_ns5_display_order_neighborhood: string # xsd:string
+  - ns5:merfish_markers_combo:
+    - pcl0010001_ns5_merfish_markers_combo: string # xsd:string
+  - ns5:color_hex_group:
+    - pcl0010001_ns5_color_hex_group: string # xsd:string
+  - ns5:tokens_subclass:
+    - pcl0010001_ns5_tokens_subclass: string # xsd:string
+  - ns5:np_markers:
+    - pcl0010001_ns5_np_markers: string # xsd:string
+  - ns5:cluster_markers_combo__within_subclass_:
+    - pcl0010001_ns5_cluster_markers_combo__within_subclass_: string # xsd:string
+  - ns5:CTX_subclass_label:
+    - pcl0010001_ns5_ctx_subclass_label: string # xsd:string
+  - rdfs:label:
+    - pcl0010001_rdfs_label: string # xsd:string
+  - ns5:Glial:
+    - pcl0010001_ns5_glial: string # xsd:string
+  - ns5:multiome_size:
+    - pcl0010001_ns5_multiome_size: string # xsd:string
+  - ns5:cluster_markers_combo:
+    - pcl0010001_ns5_cluster_markers_combo: string # xsd:string
+  - ns5:embedding_set:
+    - pcl0010001_ns5_embedding_set: string # xsd:string
+  - ns5:nt_type_label:
+    - pcl0010001_ns5_nt_type_label: string # xsd:string
+  - ns5:subclass_tf_markers_combo:
+    - pcl0010001_ns5_subclass_tf_markers_combo: string # xsd:string
+  - ns5:Neuronal:
+    - pcl0010001_ns5_neuronal: string # xsd:string
+  - ns5:CTX_supertype_label:
+    - pcl0010001_ns5_ctx_supertype_label: string # xsd:string
+  - ns5:v2_size:
+    - pcl0010001_ns5_v2_size: string # xsd:string
+  - ns5:accession_subclass:
+    - pcl0010001_ns5_accession_subclass: string # xsd:string
+  - ns5:CCF_broad_freq:
+    - pcl0010001_ns5_ccf_broad_freq: string # xsd:string
+  - ns5:accession_class:
+    - pcl0010001_ns5_accession_class: string # xsd:string
+  - ns4:hasExactSynonym:
+    - pcl0010001_ns4_has_exact_synonym: string # xsd:string
+  - ns5:display_order_subclass:
+    - pcl0010001_ns5_display_order_subclass: string # xsd:string
+  - ns5:tokens_class:
+    - pcl0010001_ns5_tokens_class: string # xsd:string
+  - ns5:v3_size:
+    - pcl0010001_ns5_v3_size: string # xsd:string
+  - obo:CLM_0010005:
+    - pcl0010001_obo_clm_0010005: string # xsd:string
+  - ns5:anatomical_annotation:
+    - pcl0010001_ns5_anatomical_annotation: string # xsd:string
+  - ns5:M:
+    - pcl0010001_ns5_m: string # xsd:string
+  - ns5:nt_type_combo_label:
+    - pcl0010001_ns5_nt_type_combo_label: string # xsd:string
+  - ns5:subclass_markers_combo:
+    - pcl0010001_ns5_subclass_markers_combo: string # xsd:string
+  - ns5:cluster_TF_markers_combo:
+    - pcl0010001_ns5_cluster_tf_markers_combo: string # xsd:string
+  - skos:prefLabel:
+    - pcl0010001_skos_pref_label: string # xsd:string
+  - ns5:display_order_class:
+    - pcl0010001_ns5_display_order_class: string # xsd:string
+  - ns5:CTX_size:
+    - pcl0010001_ns5_ctx_size: string # xsd:string
+- B2245046527:
+  - a: ns3:b2245046527
+  - obo:RO_0015003:
+    - b2245046527_obo_ro_0015003:
+      - ns3:b2245046546
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245043847:
+  - a: ns3:b2245043847
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245043847_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245047032
+      - PCL0010001
+- B2245045693:
+  - a: ns3:b2245045693
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046270:
+  - a: ns3:b2245046270
+  - obo:RO_0015003:
+    - b2245046270_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046723
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245044489:
+  - a: ns3:b2245044489
+  - obo:RO_0015003:
+    - b2245044489_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046589
+      - PCL0010001
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046704:
+  - a: ns3:b2245046704
+  - obo:RO_0015003:
+    - b2245046704_obo_ro_0015003:
+      - ns3:b2245046723
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046387:
+  - a: ns3:b2245046387
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046421:
+  - a: ns3:b2245046421
+  - obo:RO_0015003:
+    - b2245046421_obo_ro_0015003:
+      - ns3:b2245045695
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045986:
+  - a: ns3:b2245045986
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046061:
+  - a: ns3:b2245046061
+  - obo:RO_0015003:
+    - b2245046061_obo_ro_0015003:
+      - ns3:b2245045632
+      - NamedIndividual
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046317:
+  - a: ns3:b2245046317
+  - obo:RO_0015003:
+    - b2245046317_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245045785
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045274:
+  - a: ns3:b2245045274
+  - obo:RO_0015003:
+    - b2245045274_obo_ro_0015003:
+      - ns3:b2245047032
+      - NamedIndividual
+      - PCL0010001
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245044882:
+  - a: ns3:b2245044882
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245044882_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046357
+      - NamedIndividual
+- B2245045914:
+  - a: ns3:b2245045914
+  - obo:RO_0015003:
+    - b2245045914_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245045947
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046854:
+  - a: ns3:b2245046854
+  - obo:RO_0015003:
+    - b2245046854_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245045990
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046608:
+  - a: ns3:b2245046608
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046014:
+  - a: ns3:b2245046014
+  - obo:RO_0015003:
+    - b2245046014_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245045632
+      - PCL0010001
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045875:
+  - a: ns3:b2245045875
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046015:
+  - a: ns3:b2245046015
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046015_obo_ro_0015003:
+      - ns3:b2245046121
+      - PCL0010001
+      - NamedIndividual
+- B2245046250:
+  - a: ns3:b2245046250
+  - obo:RO_0015003:
+    - b2245046250_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245046583
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044848:
+  - a: ns3:b2245044848
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245044848_obo_ro_0015003:
+      - ns3:b2245046096
+      - PCL0010001
+      - NamedIndividual
+- B2245045813:
+  - a: ns3:b2245045813
+  - obo:RO_0015003:
+    - b2245045813_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245046121
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045760:
+  - a: ns3:b2245045760
+  - obo:RO_0015003:
+    - b2245045760_obo_ro_0015003:
+      - ns3:b2245046183
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045755:
+  - a: ns3:b2245045755
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245043852:
+  - a: ns3:b2245043852
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245043852_obo_ro_0015003:
+      - ns3:b2245046015
+      - PCL0010001
+      - NamedIndividual
+- B2245046554:
+  - a: ns3:b2245046554
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245044885:
+  - a: ns3:b2245044885
+  - obo:RO_0015003:
+    - b2245044885_obo_ro_0015003:
+      - ns3:b2245046015
+      - NamedIndividual
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046705:
+  - a: ns3:b2245046705
+  - obo:RO_0015003:
+    - b2245046705_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245046537
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245044493:
+  - a: ns3:b2245044493
+  - obo:RO_0015003:
+    - b2245044493_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046250
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046528:
+  - a: ns3:b2245046528
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245046528_obo_ro_0015003:
+      - ns3:b2245046532
+      - NamedIndividual
+      - PCL0010001
+- B2245046537:
+  - a: ns3:b2245046537
+  - obo:RO_0015003:
+    - b2245046537_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046542
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045818:
+  - a: ns3:b2245045818
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245045818_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046113
+- B2245046357:
+  - a: ns3:b2245046357
+  - obo:RO_0015003:
+    - b2245046357_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046583
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- FunctionalProperty:
+  - a: owl:FunctionalProperty
+  - owl:inverseOf:
+    - functional_property_owl_inverse_of:
+      - InverseFunctionalProperty
+      - ObjectProperty
+      - Property
+      - FunctionalProperty
+  - rdfs:subPropertyOf:
+    - functional_property_rdfs_sub_property_of:
+      - ObjectProperty
+      - OwlDatatypeProperty
+      - AnnotationProperty
+      - SymmetricProperty
+      - FunctionalProperty
+      - TransitiveProperty
+  - rdfs:label:
+    - functional_property_rdfs_label: string # xsd:string
+  - obo:IAO_0000115:
+    - functional_property_obo_iao_0000115: string # xsd:string
+  - rdfs:comment:
+    - functional_property_rdfs_comment: string # xsd:string
+  - obo:RO_0001900:
+    - functional_property_obo_ro_0001900: NamedIndividual
+  - obo:IAO_0000118:
+    - functional_property_obo_iao_0000118: string # xsd:string
+  - obo:IAO_0000112:
+    - functional_property_obo_iao_0000112: string # xsd:string
+  - obo:IAO_0000111:
+    - functional_property_obo_iao_0000111: string # xsd:string
+  - obo:IAO_0000114:
+    - functional_property_obo_iao_0000114: NamedIndividual
+  - ns18:EFO_URI:
+    - functional_property_ns18_efo_uri: string # xsd:string
+  - ns4:id:
+    - functional_property_ns4_id: string # xsd:string
+  - obo:IAO_0000117:
+    - functional_property_obo_iao_0000117: string # xsd:string
+  - ns4:hasDbXref:
+    - functional_property_ns4_has_db_xref: string # xsd:string
+  - ns4:shorthand:
+    - functional_property_ns4_shorthand: string # xsd:string
+  - rdfs:domain:
+    - functional_property_rdfs_domain:
+      - OwlClass
+      - RdfsClass
+  - rdfs:range:
+    - functional_property_rdfs_range:
+      - OwlClass
+      - Datatype
+      - NamedIndividual
+      - RdfsClass
+  - ns22:FMAID:
+    - functional_property_ns22_fmaid: string # xsd:string
+  - rdfs:isDefinedBy:
+    - functional_property_rdfs_is_defined_by: Ontology
+  - ns23:term_status:
+    - functional_property_ns23_term_status: string # xsd:string
+  - owl:propertyDisjointWith:
+    - functional_property_owl_property_disjoint_with:
+      - OwlDatatypeProperty
+      - FunctionalProperty
+  - dcterms:description:
+    - functional_property_dcterms_description:
+      - string # xsd:string
+      - rdf:HTML
+  - skos:definition:
+    - functional_property_skos_definition: string # xsd:string
+  - ns25:subset:
+    - functional_property_ns25_subset: string # xsd:string
+  - dc:identifier:
+    - functional_property_dc_identifier: string # xsd:string
+- B2245046588:
+  - a: ns3:b2245046588
+  - obo:RO_0015003:
+    - b2245046588_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245046403
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045947:
+  - a: ns3:b2245045947
+  - obo:RO_0015003:
+    - b2245045947_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - B2245044904
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046633:
+  - a: ns3:b2245046633
+  - obo:RO_0015003:
+    - b2245046633_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245045947
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044444:
+  - a: ns3:b2245044444
+  - obo:RO_0015003:
+    - b2245044444_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245047032
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046553:
+  - a: ns3:b2245046553
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046553_obo_ro_0015003:
+      - ns3:b2245045680
+      - NamedIndividual
+      - PCL0010001
+- B2245045801:
+  - a: ns3:b2245045801
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245045801_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046403
+- B2245045932:
+  - a: ns3:b2245045932
+  - obo:RO_0015003:
+    - b2245045932_obo_ro_0015003:
+      - ns3:b2245045632
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045785:
+  - a: ns3:b2245045785
+  - obo:RO_0015003:
+    - b2245045785_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - B2245044904
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045632:
+  - a: ns3:b2245045632
+  - obo:RO_0015003:
+    - b2245045632_obo_ro_0015003:
+      - ns3:b2245045580
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046822:
+  - a: ns3:b2245046822
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046700:
+  - a: ns3:b2245046700
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046978:
+  - a: ns3:b2245046978
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046978_obo_ro_0015003:
+      - ns3:b2245045785
+      - PCL0010001
+      - NamedIndividual
+- B2245045805:
+  - a: ns3:b2245045805
+  - obo:RO_0015003:
+    - b2245045805_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046723
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046542:
+  - a: ns3:b2245046542
+  - obo:RO_0015003:
+    - b2245046542_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245043900
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045795:
+  - a: ns3:b2245045795
+  - obo:RO_0015003:
+    - b2245045795_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046993
+      - PCL0010001
+  - a: ["owl:Class", "owl:Restriction"]
+- IrreflexiveProperty:
+  - a: owl:IrreflexiveProperty
+  - rdfs:range:
+    - irreflexive_property_rdfs_range: OwlClass
+  - rdfs:subPropertyOf:
+    - irreflexive_property_rdfs_sub_property_of:
+      - ObjectProperty
+      - TransitiveProperty
+      - ReflexiveProperty
+  - owl:inverseOf:
+    - irreflexive_property_owl_inverse_of:
+      - ObjectProperty
+      - IrreflexiveProperty
+      - AsymmetricProperty
+  - rdfs:domain:
+    - irreflexive_property_rdfs_domain: OwlClass
+  - obo:IAO_0000115:
+    - irreflexive_property_obo_iao_0000115: string # xsd:string
+  - rdfs:label:
+    - irreflexive_property_rdfs_label: string # xsd:string
+  - obo:RO_0001900:
+    - irreflexive_property_obo_ro_0001900: NamedIndividual
+  - obo:IAO_0000119:
+    - irreflexive_property_obo_iao_0000119: string # xsd:string
+  - obo:IAO_0000116:
+    - irreflexive_property_obo_iao_0000116: string # xsd:string
+  - rdfs:isDefinedBy:
+    - irreflexive_property_rdfs_is_defined_by: Ontology
+  - ns25:equivalentTo:
+    - irreflexive_property_ns25_equivalent_to: string # xsd:string
+  - dcterms:description:
+    - irreflexive_property_dcterms_description: string # xsd:string
+  - dc:identifier:
+    - irreflexive_property_dc_identifier: string # xsd:string
+  - ns25:subset:
+    - irreflexive_property_ns25_subset: string # xsd:string
+  - skos:example:
+    - irreflexive_property_skos_example: string # xsd:string
+  - obo:IAO_0000112:
+    - irreflexive_property_obo_iao_0000112: string # xsd:string
+  - ns4:shorthand:
+    - irreflexive_property_ns4_shorthand: string # xsd:string
+  - ns4:hasDbXref:
+    - irreflexive_property_ns4_has_db_xref: string # xsd:string
+  - ns4:id:
+    - irreflexive_property_ns4_id: string # xsd:string
+  - obo:IAO_0000232:
+    - irreflexive_property_obo_iao_0000232: string # xsd:string
+- B2245046095:
+  - a: ns3:b2245046095
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046095_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - B2245044904
+- B2245044693:
+  - a: ns3:b2245044693
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245044693_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245045813
+- B2245045581:
+  - a: ns3:b2245045581
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245045581_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046723
+      - NamedIndividual
+- B2245046293:
+  - a: ns3:b2245046293
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245046293_obo_ro_0015003:
+      - ns3:b2245045785
+      - NamedIndividual
+      - PCL0010001
+- B2245046886:
+  - a: ns3:b2245046886
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046222:
+  - a: ns3:b2245046222
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046222_obo_ro_0015003:
+      - ns3:b2245046908
+      - PCL0010001
+      - NamedIndividual
+- B2245047138:
+  - a: ns3:b2245047138
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245043867:
+  - a: ns3:b2245043867
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245043867_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046015
+- B2245046403:
+  - a: ns3:b2245046403
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045925:
+  - a: ns3:b2245045925
+  - obo:RO_0015003:
+    - b2245045925_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245046240
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044355:
+  - a: ns3:b2245044355
+  - obo:RO_0015003:
+    - b2245044355_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046357
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044904:
+  - a: ns3:b2245044904
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046872:
+  - a: ns3:b2245046872
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046752:
+  - a: ns3:b2245046752
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046546:
+  - a: ns3:b2245046546
+  - obo:RO_0015003:
+    - b2245046546_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245045057
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245044455:
+  - a: ns3:b2245044455
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245044455_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245045813
+- B2245045711:
+  - a: ns3:b2245045711
+  - obo:RO_0015003:
+    - b2245045711_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046183
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044533:
+  - a: ns3:b2245044533
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045754:
+  - a: ns3:b2245045754
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046844:
+  - a: ns3:b2245046844
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046640:
+  - a: ns3:b2245046640
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045063:
+  - a: ns3:b2245045063
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245045063_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046015
+      - PCL0010001
+- B2245044794:
+  - a: ns3:b2245044794
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245044794_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046429
+      - PCL0010001
+- B2245046908:
+  - a: ns3:b2245046908
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046593:
+  - a: ns3:b2245046593
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046863:
+  - a: ns3:b2245046863
+  - a: owl:Restriction
+- B2245045778:
+  - a: ns3:b2245045778
+  - obo:RO_0015003:
+    - b2245045778_obo_ro_0015003:
+      - ns3:b2245045990
+      - NamedIndividual
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045978:
+  - a: ns3:b2245045978
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045740:
+  - a: ns3:b2245045740
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046249:
+  - a: ns3:b2245046249
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045074:
+  - a: ns3:b2245045074
+  - obo:RO_0015003:
+    - b2245045074_obo_ro_0015003:
+      - ns3:b2245046015
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046309:
+  - a: ns3:b2245046309
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046583:
+  - a: ns3:b2245046583
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045591:
+  - a: ns3:b2245045591
+  - a: owl:Restriction
+- B2245047088:
+  - a: ns3:b2245047088
+  - a: owl:Restriction
+- B2245046277:
+  - a: ns3:b2245046277
+  - obo:RO_0015003:
+    - b2245046277_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046113
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046803:
+  - a: ns3:b2245046803
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046485:
+  - a: ns3:b2245046485
+  - obo:RO_0015003:
+    - b2245046485_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245045680
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046125:
+  - a: ns3:b2245046125
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046993:
+  - a: ns3:b2245046993
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245047032:
+  - a: ns3:b2245047032
+  - obo:RO_0015003:
+    - b2245047032_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046583
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044257:
+  - a: ns3:b2245044257
+  - obo:RO_0015003:
+    - b2245044257_obo_ro_0015003:
+      - ns3:b2245046250
+      - NamedIndividual
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245047021:
+  - a: ns3:b2245047021
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046217:
+  - a: ns3:b2245046217
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046217_obo_ro_0015003:
+      - ns3:b2245046537
+      - NamedIndividual
+      - PCL0010001
+- B2245045742:
+  - a: ns3:b2245045742
+  - a: owl:Restriction
+- B2245046808:
+  - a: ns3:b2245046808
+  - obo:RO_0015003:
+    - b2245046808_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046993
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045928:
+  - a: ns3:b2245045928
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046739:
+  - a: ns3:b2245046739
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245046739_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046859
+      - PCL0010001
+- B2245046627:
+  - a: ns3:b2245046627
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045784:
+  - a: ns3:b2245045784
+  - obo:RO_0015003:
+    - b2245045784_obo_ro_0015003:
+      - ns3:b2245046546
+      - NamedIndividual
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046914:
+  - a: ns3:b2245046914
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045025:
+  - a: ns3:b2245045025
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046096:
+  - a: ns3:b2245046096
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245046096_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245046908
+- B2245046248:
+  - a: ns3:b2245046248
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045999:
+  - a: ns3:b2245045999
+  - a: owl:Restriction
+- B2245046973:
+  - a: ns3:b2245046973
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245046973_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046105
+- B2245046057:
+  - a: ns3:b2245046057
+  - a: owl:Restriction
+- B2245046603:
+  - a: ns3:b2245046603
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045684:
+  - a: ns3:b2245045684
+  - obo:RO_0015003:
+    - b2245045684_obo_ro_0015003:
+      - ns3:b2245046222
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245047197:
+  - a: ns3:b2245047197
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044649:
+  - a: ns3:b2245044649
+  - obo:RO_0015003:
+    - b2245044649_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245047032
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045639:
+  - a: ns3:b2245045639
+  - obo:RO_0015003:
+    - b2245045639_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046222
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046758:
+  - a: ns3:b2245046758
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045702:
+  - a: ns3:b2245045702
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046582:
+  - a: ns3:b2245046582
+  - a: owl:Restriction
+- B2245046429:
+  - a: ns3:b2245046429
+  - obo:RO_0015003:
+    - b2245046429_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046908
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045919:
+  - a: ns3:b2245045919
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245045919_obo_ro_0015003:
+      - ns3:b2245046403
+      - PCL0010001
+      - NamedIndividual
+- AnnotationProperty:
+  - a: owl:AnnotationProperty
+  - rdfs:subClassOf:
+    - annotation_property_rdfs_sub_class_of: OwlClass
+  - rdfs:subPropertyOf:
+    - annotation_property_rdfs_sub_property_of:
+      - AnnotationProperty
+      - ObjectProperty
+      - FunctionalProperty
+      - OwlDatatypeProperty
+      - Property
+  - rdfs:seeAlso:
+    - annotation_property_rdfs_see_also:
+      - string # xsd:string
+      - ObjectProperty
+      - http://example.com/ # xsd:anyURI
+      - AnnotationProperty
+  - rdfs:comment:
+    - annotation_property_rdfs_comment: string # xsd:string
+  - dcterms:date:
+    - annotation_property_dcterms_date: 2000-01-01 12:00:00 # xsd:dateTime
+  - ns4:shorthand:
+    - annotation_property_ns4_shorthand: string # xsd:string
+  - ns4:hasDbXref:
+    - annotation_property_ns4_has_db_xref: string # xsd:string
+  - obo:IAO_0000233:
+    - annotation_property_obo_iao_0000233: string # xsd:string
+  - rdfs:label:
+    - annotation_property_rdfs_label: string # xsd:string
+  - obo:OMO_0002000:
+    - annotation_property_obo_omo_0002000: string # xsd:string
+  - obo:IAO_0000115:
+    - annotation_property_obo_iao_0000115: string # xsd:string
+  - obo:IAO_0000116:
+    - annotation_property_obo_iao_0000116: string # xsd:string
+  - ns4:creation_date:
+    - annotation_property_ns4_creation_date: 2000-01-01 12:00:00 # xsd:dateTime
+  - obo:IAO_0000114:
+    - annotation_property_obo_iao_0000114:
+      - NamedIndividual
+      - IAO0000078
+      - string # xsd:string
+  - obo:IAO_0000112:
+    - annotation_property_obo_iao_0000112: string # xsd:string
+  - obo:RO_0002423:
+    - annotation_property_obo_ro_0002423: string # xsd:string
+  - ns4:is_metadata_tag:
+    - annotation_property_ns4_is_metadata_tag: true # xsd:boolean
+  - obo:IAO_0000118:
+    - annotation_property_obo_iao_0000118: string # xsd:string
+  - obo:IAO_0000232:
+    - annotation_property_obo_iao_0000232: string # xsd:string
+  - obo:IAO_0000119:
+    - annotation_property_obo_iao_0000119: string # xsd:string
+  - ns4:hasExactSynonym:
+    - annotation_property_ns4_has_exact_synonym: string # xsd:string
+  - obo:IAO_0000234:
+    - annotation_property_obo_iao_0000234: string # xsd:string
+  - obo:IAO_0000111:
+    - annotation_property_obo_iao_0000111: string # xsd:string
+  - obo:IAO_0000117:
+    - annotation_property_obo_iao_0000117: string # xsd:string
+  - dcterms:created:
+    - annotation_property_dcterms_created: 2000-01-01 # xsd:date
+  - ns4:id:
+    - annotation_property_ns4_id: string # xsd:string
+  - obo:UBPROP_0000012:
+    - annotation_property_obo_ubprop_0000012: string # xsd:string
+  - obo:IAO_0000600:
+    - annotation_property_obo_iao_0000600: string # xsd:string
+  - obo:IAO_0000425:
+    - annotation_property_obo_iao_0000425: string # xsd:string
+  - ns12:created_in:
+    - annotation_property_ns12_created_in: string # xsd:string
+  - obo:is_metadata_tag:
+    - annotation_property_obo_is_metadata_tag: true # xsd:boolean
+  - ns4:hasRelatedSynonym:
+    - annotation_property_ns4_has_related_synonym: string # xsd:string
+  - ns4:hasNarrowSynonym:
+    - annotation_property_ns4_has_narrow_synonym: string # xsd:string
+  - ns4:hasDefinition:
+    - annotation_property_ns4_has_definition: string # xsd:string
+  - ns4:hasBroadSynonym:
+    - annotation_property_ns4_has_broad_synonym: string # xsd:string
+  - obo:UBPROP_0000100:
+    - annotation_property_obo_ubprop_0000100: OwlClass
+  - ns18:reason_for_obsolescence:
+    - annotation_property_ns18_reason_for_obsolescence: string # xsd:string
+  - owl:deprecated:
+    - annotation_property_owl_deprecated: true # xsd:boolean
+  - obo:IAO_0100001:
+    - annotation_property_obo_iao_0100001: string # xsd:string
+  - dc:creator:
+    - annotation_property_dc_creator: string # xsd:string
+  - ns4:hasOBONamespace:
+    - annotation_property_ns4_has_obo_namespace: string # xsd:string
+  - ns4:is_class_level:
+    - annotation_property_ns4_is_class_level: true # xsd:boolean
+  - ns18:obsoleted_in_version:
+    - annotation_property_ns18_obsoleted_in_version: string # xsd:string
+  - rdfs:domain:
+    - annotation_property_rdfs_domain:
+      - OwlClass
+      - RdfsClass
+  - ns22:FMAID:
+    - annotation_property_ns22_fmaid: string # xsd:string
+  - rdfs:isDefinedBy:
+    - annotation_property_rdfs_is_defined_by:
+      - Ontology
+      - NamedIndividual
+  - ns23:term_status:
+    - annotation_property_ns23_term_status: string # xsd:string
+  - ns4:hasScope:
+    - annotation_property_ns4_has_scope: AnnotationProperty
+  - skos:example:
+    - annotation_property_skos_example: string # xsd:string
+  - skos:scopeNote:
+    - annotation_property_skos_scope_note: string # xsd:string
+  - skos:definition:
+    - annotation_property_skos_definition: string # xsd:string
+  - a: rdfs:Class
+  - rdfs:range:
+    - annotation_property_rdfs_range:
+      - RdfsClass
+      - OwlClass
+      - NamedIndividual
+  - ns31:qualifiedForm:
+    - annotation_property_ns31_qualified_form:
+      - OwlClass
+      - ObjectProperty
+  - ns31:n:
+    - annotation_property_ns31_n: http://example.com/ # xsd:anyURI
+  - ns31:component:
+    - annotation_property_ns31_component: string # xsd:string
+  - ns31:inverse:
+    - annotation_property_ns31_inverse: string # xsd:string
+  - ns31:category:
+    - annotation_property_ns31_category: string # xsd:string
+  - ns31:constraints:
+    - annotation_property_ns31_constraints: http://example.com/ # xsd:anyURI
+  - ns31:dm:
+    - annotation_property_ns31_dm: http://example.com/ # xsd:anyURI
+  - ns31:definition:
+    - annotation_property_ns31_definition: string # xsd:string
+  - dcterms:description:
+    - annotation_property_dcterms_description:
+      - string # xsd:string
+      - rdf:HTML
+      - ns2:LatexString
+  - ns2:plainTextDescription:
+    - annotation_property_ns2_plain_text_description: string # xsd:string
+  - ns2:informativeReference:
+    - annotation_property_ns2_informative_reference: http://example.com/ # xsd:anyURI
+  - dc:identifier:
+    - annotation_property_dc_identifier: string # xsd:string
+  - dcterms:contributor:
+    - annotation_property_dcterms_contributor:
+      - NamedIndividual
+      - NCBITaxon9606
+  - obo:UBPROP_0000101:
+    - annotation_property_obo_ubprop_0000101:
+      - TransitiveProperty
+      - ObjectProperty
+  - obo:UBPROP_0000013:
+    - annotation_property_obo_ubprop_0000013: string # xsd:string
+  - obo:UBPROP_0000008:
+    - annotation_property_obo_ubprop_0000008: string # xsd:string
+- B2245046585:
+  - a: ns3:b2245046585
+  - a: owl:Restriction
+- B2245046956:
+  - a: ns3:b2245046956
+  - obo:RO_0015003:
+    - b2245046956_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245046113
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045087:
+  - a: ns3:b2245045087
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245045087_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245045813
+- B2245043969:
+  - a: ns3:b2245043969
+  - obo:RO_0015003:
+    - b2245043969_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046015
+      - PCL0010001
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045728:
+  - a: ns3:b2245045728
+  - obo:RO_0015003:
+    - b2245045728_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245045695
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045788:
+  - a: ns3:b2245045788
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045221:
+  - a: ns3:b2245045221
+  - obo:RO_0015003:
+    - b2245045221_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046429
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046479:
+  - a: ns3:b2245046479
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046064:
+  - a: ns3:b2245046064
+  - obo:RO_0015003:
+    - b2245046064_obo_ro_0015003:
+      - ns3:b2245046532
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245044724:
+  - a: ns3:b2245044724
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046550:
+  - a: ns3:b2245046550
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046550_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245045632
+- B2245045680:
+  - a: ns3:b2245045680
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245043846:
+  - a: ns3:b2245043846
+  - a: owl:Restriction
+- B2245045774:
+  - a: ns3:b2245045774
+  - obo:RO_0015003:
+    - b2245045774_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046240
+      - NamedIndividual
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046260:
+  - a: ns3:b2245046260
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045789:
+  - a: ns3:b2245045789
+  - a: owl:Restriction
+- B2245045732:
+  - a: ns3:b2245045732
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245045732_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046183
+      - PCL0010001
+- B2245046345:
+  - a: ns3:b2245046345
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046600:
+  - a: ns3:b2245046600
+  - a: ["owl:Class", "owl:Restriction"]
+  - obo:RO_0015003:
+    - b2245046600_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046859
+      - PCL0010001
+- B2245046115:
+  - a: ns3:b2245046115
+  - obo:RO_0015003:
+    - b2245046115_obo_ro_0015003:
+      - ns3:b2245043900
+      - NamedIndividual
+      - PCL0010001
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046687:
+  - a: ns3:b2245046687
+  - a: owl:Restriction
+- SymmetricProperty:
+  - a: owl:SymmetricProperty
+  - ns4:inSubset:
+    - symmetric_property_ns4_in_subset: AnnotationProperty
+  - rdfs:range:
+    - symmetric_property_rdfs_range: OwlClass
+  - rdfs:subPropertyOf:
+    - symmetric_property_rdfs_sub_property_of:
+      - ObjectProperty
+      - SymmetricProperty
+      - TransitiveProperty
+      - Property
+  - rdfs:domain:
+    - symmetric_property_rdfs_domain: OwlClass
+  - rdfs:label:
+    - symmetric_property_rdfs_label: string # xsd:string
+  - obo:IAO_0000424:
+    - symmetric_property_obo_iao_0000424: string # xsd:string
+  - ns4:id:
+    - symmetric_property_ns4_id: string # xsd:string
+  - rdfs:comment:
+    - symmetric_property_rdfs_comment: string # xsd:string
+  - obo:IAO_0000115:
+    - symmetric_property_obo_iao_0000115: string # xsd:string
+  - rdfs:seeAlso:
+    - symmetric_property_rdfs_see_also: string # xsd:string
+  - obo:RO_0040042:
+    - symmetric_property_obo_ro_0040042: OwlClass
+  - obo:RO_0001900:
+    - symmetric_property_obo_ro_0001900: NamedIndividual
+  - obo:IAO_0000114:
+    - symmetric_property_obo_iao_0000114:
+      - NamedIndividual
+      - IAO0000078
+  - obo:IAO_0000116:
+    - symmetric_property_obo_iao_0000116: string # xsd:string
+  - ns4:hasRelatedSynonym:
+    - symmetric_property_ns4_has_related_synonym: string # xsd:string
+  - ns4:hasExactSynonym:
+    - symmetric_property_ns4_has_exact_synonym: string # xsd:string
+  - ns4:hasDbXref:
+    - symmetric_property_ns4_has_db_xref: string # xsd:string
+  - ns4:is_transitive:
+    - symmetric_property_ns4_is_transitive: true # xsd:boolean
+  - ns4:shorthand:
+    - symmetric_property_ns4_shorthand: string # xsd:string
+  - ns4:hasOBONamespace:
+    - symmetric_property_ns4_has_obo_namespace: string # xsd:string
+  - owl:inverseOf:
+    - symmetric_property_owl_inverse_of:
+      - ObjectProperty
+      - SymmetricProperty
+      - InverseFunctionalProperty
+  - ns22:definition:
+    - symmetric_property_ns22_definition: string # xsd:string
+  - ns22:FMAID:
+    - symmetric_property_ns22_fmaid: string # xsd:string
+  - ns28:example:
+    - symmetric_property_ns28_example: string # xsd:string
+  - skos:altLabel:
+    - symmetric_property_skos_alt_label: string # xsd:string
+  - rdfs:isDefinedBy:
+    - symmetric_property_rdfs_is_defined_by:
+      - http://example.com/ # xsd:anyURI
+      - Ontology
+  - skos:definition:
+    - symmetric_property_skos_definition: string # xsd:string
+  - ns25:subset:
+    - symmetric_property_ns25_subset: string # xsd:string
+  - dc:identifier:
+    - symmetric_property_dc_identifier: string # xsd:string
+  - dcterms:alternative:
+    - symmetric_property_dcterms_alternative: string # xsd:string
+  - ns29:comment:
+    - symmetric_property_ns29_comment: string # xsd:string
+  - ns25:equivalentTo:
+    - symmetric_property_ns25_equivalent_to:
+      - http://example.com/ # xsd:anyURI
+      - string # xsd:string
+  - dcterms:description:
+    - symmetric_property_dcterms_description: string # xsd:string
+  - skos:example:
+    - symmetric_property_skos_example: string # xsd:string
+  - obo:IAO_0000232:
+    - symmetric_property_obo_iao_0000232: string # xsd:string
+  - obo:IAO_0000112:
+    - symmetric_property_obo_iao_0000112: string # xsd:string
+  - dcterms:date:
+    - symmetric_property_dcterms_date: 2000-01-01 12:00:00 # xsd:dateTime
+- B2245046589:
+  - a: ns3:b2245046589
+  - obo:RO_0015003:
+    - b2245046589_obo_ro_0015003:
+      - NamedIndividual
+      - ns3:b2245046583
+      - PCL0010001
+  - a: ["owl:Restriction", "owl:Class"]
+- AsymmetricProperty:
+  - a: owl:AsymmetricProperty
+  - rdfs:subPropertyOf:
+    - asymmetric_property_rdfs_sub_property_of:
+      - ObjectProperty
+      - TransitiveProperty
+      - SymmetricProperty
+      - ReflexiveProperty
+  - rdfs:range:
+    - asymmetric_property_rdfs_range: OwlClass
+  - owl:inverseOf:
+    - asymmetric_property_owl_inverse_of:
+      - ObjectProperty
+      - AsymmetricProperty
+      - TransitiveProperty
+      - IrreflexiveProperty
+  - rdfs:domain:
+    - asymmetric_property_rdfs_domain: OwlClass
+  - rdfs:label:
+    - asymmetric_property_rdfs_label: string # xsd:string
+  - obo:IAO_0000115:
+    - asymmetric_property_obo_iao_0000115: string # xsd:string
+  - rdfs:isDefinedBy:
+    - asymmetric_property_rdfs_is_defined_by: Ontology
+  - rdfs:comment:
+    - asymmetric_property_rdfs_comment: string # xsd:string
+  - skos:example:
+    - asymmetric_property_skos_example: string # xsd:string
+  - dcterms:description:
+    - asymmetric_property_dcterms_description: string # xsd:string
+  - ns25:equivalentTo:
+    - asymmetric_property_ns25_equivalent_to: string # xsd:string
+  - dc:identifier:
+    - asymmetric_property_dc_identifier: string # xsd:string
+  - ns25:subset:
+    - asymmetric_property_ns25_subset: string # xsd:string
+  - obo:IAO_0000232:
+    - asymmetric_property_obo_iao_0000232: string # xsd:string
+  - ns4:shorthand:
+    - asymmetric_property_ns4_shorthand: string # xsd:string
+  - ns4:hasDbXref:
+    - asymmetric_property_ns4_has_db_xref: string # xsd:string
+  - ns4:id:
+    - asymmetric_property_ns4_id: string # xsd:string
+  - obo:IAO_0000112:
+    - asymmetric_property_obo_iao_0000112: string # xsd:string
+- B2245045915:
+  - a: ns3:b2245045915
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245044244:
+  - a: ns3:b2245044244
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046183:
+  - a: ns3:b2245046183
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045636:
+  - a: ns3:b2245045636
+  - obo:RO_0015003:
+    - b2245045636_obo_ro_0015003:
+      - ns3:b2245046113
+      - PCL0010001
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245047117:
+  - a: ns3:b2245047117
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045464:
+  - a: ns3:b2245045464
+  - obo:RO_0015003:
+    - b2245045464_obo_ro_0015003:
+      - PCL0010001
+      - ns3:b2245046589
+      - NamedIndividual
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045148:
+  - a: ns3:b2245045148
+  - a: owl:Restriction
+- B2245043938:
+  - a: ns3:b2245043938
+  - obo:RO_0015003:
+    - b2245043938_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046589
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046134:
+  - a: ns3:b2245046134
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045779:
+  - a: ns3:b2245045779
+  - a: owl:Restriction
+- B2245046372:
+  - a: ns3:b2245046372
+  - a: owl:Restriction
+- B2245045877:
+  - a: ns3:b2245045877
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245044940:
+  - a: ns3:b2245044940
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046113:
+  - a: ns3:b2245046113
+  - obo:RO_0015003:
+    - b2245046113_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046542
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046192:
+  - a: ns3:b2245046192
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044737:
+  - a: ns3:b2245044737
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046121:
+  - a: ns3:b2245046121
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046989:
+  - a: ns3:b2245046989
+  - a: ["owl:Restriction", "owl:Class"]
+  - obo:RO_0015003:
+    - b2245046989_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245046096
+- B2245045590:
+  - a: ns3:b2245045590
+  - a: owl:Restriction
+- B2245046016:
+  - a: ns3:b2245046016
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245045608:
+  - a: ns3:b2245045608
+  - a: owl:Restriction
+- B2245046425:
+  - a: ns3:b2245046425
+  - a: owl:Restriction
+- B2245044326:
+  - a: ns3:b2245044326
+  - obo:RO_0015003:
+    - b2245044326_obo_ro_0015003:
+      - NamedIndividual
+      - PCL0010001
+      - ns3:b2245046589
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045057:
+  - a: ns3:b2245045057
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046393:
+  - a: ns3:b2245046393
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245044119:
+  - a: ns3:b2245044119
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045792:
+  - a: ns3:b2245045792
+  - a: owl:Restriction
+- B2245045697:
+  - a: ns3:b2245045697
+  - a: owl:Restriction
+- B2245046975:
+  - a: ns3:b2245046975
+  - obo:RO_0015003:
+    - b2245046975_obo_ro_0015003:
+      - PCL0010001
+      - NamedIndividual
+      - ns3:b2245045632
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245045892:
+  - a: ns3:b2245045892
+  - a: ["owl:Restriction", "owl:Class"]
+- B2245046943:
+  - a: ns3:b2245046943
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046938:
+  - a: ns3:b2245046938
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046532:
+  - a: ns3:b2245046532
+  - a: ["owl:Class", "owl:Restriction"]
+- B2245046545:
+  - a: ns3:b2245046545
+  - a: owl:Restriction
+- B2245045990:
+  - a: ns3:b2245045990
+  - a: ["owl:Restriction", "owl:Class"]
+- InverseFunctionalProperty:
+  - a: owl:InverseFunctionalProperty
+  - rdfs:range:
+    - inverse_functional_property_rdfs_range:
+      - OwlClass
+      - RdfsClass
+  - rdfs:label:
+    - inverse_functional_property_rdfs_label: string # xsd:string
+  - obo:IAO_0000116:
+    - inverse_functional_property_obo_iao_0000116: string # xsd:string
+  - obo:IAO_0000115:
+    - inverse_functional_property_obo_iao_0000115: string # xsd:string
+  - obo:RO_0001900:
+    - inverse_functional_property_obo_ro_0001900: NamedIndividual
+  - obo:IAO_0000112:
+    - inverse_functional_property_obo_iao_0000112: string # xsd:string
+  - obo:IAO_0000111:
+    - inverse_functional_property_obo_iao_0000111: string # xsd:string
+  - obo:IAO_0000118:
+    - inverse_functional_property_obo_iao_0000118: string # xsd:string
+  - ns18:EFO_URI:
+    - inverse_functional_property_ns18_efo_uri: string # xsd:string
+  - rdfs:subPropertyOf:
+    - inverse_functional_property_rdfs_sub_property_of:
+      - InverseFunctionalProperty
+      - OwlDatatypeProperty
+      - ObjectProperty
+      - Property
+  - rdfs:domain:
+    - inverse_functional_property_rdfs_domain:
+      - OwlClass
+      - RdfsClass
+  - owl:inverseOf:
+    - inverse_functional_property_owl_inverse_of:
+      - Property
+      - ObjectProperty
+      - FunctionalProperty
+      - InverseFunctionalProperty
+      - SymmetricProperty
+  - rdfs:isDefinedBy:
+    - inverse_functional_property_rdfs_is_defined_by: Ontology
+  - rdfs:comment:
+    - inverse_functional_property_rdfs_comment: string # xsd:string
+  - ns23:term_status:
+    - inverse_functional_property_ns23_term_status: string # xsd:string
+  - ns4:id:
+    - inverse_functional_property_ns4_id: string # xsd:string
+  - ns4:shorthand:
+    - inverse_functional_property_ns4_shorthand: string # xsd:string
+  - ns4:hasDbXref:
+    - inverse_functional_property_ns4_has_db_xref: string # xsd:string
+  - dc:identifier:
+    - inverse_functional_property_dc_identifier: string # xsd:string
+  - skos:example:
+    - inverse_functional_property_skos_example: string # xsd:string
+  - dcterms:description:
+    - inverse_functional_property_dcterms_description: string # xsd:string
+- B2245045763:
+  - a: ns3:b2245045763
+  - a: owl:Restriction
+- B2245044938:
+  - a: ns3:b2245044938
+  - a: owl:Restriction
+- CLO0037340:
+  - a: obo:CLO_0037340
+  - a: owl:Class
+  - rdfs:label:
+    - clo0037340_rdfs_label: string # xsd:string
+  - obo:IAO_0000117:
+    - clo0037340_obo_iao_0000117: string # xsd:string
+  - obo:IAO_0000118:
+    - clo0037340_obo_iao_0000118: string # xsd:string
+  - rdfs:comment:
+    - clo0037340_rdfs_comment: string # xsd:string
+  - obo:IAO_0000119:
+    - clo0037340_obo_iao_0000119: string # xsd:string
+- OBI0000835:
+  - a: obo:OBI_0000835
+  - a: owl:Class
+  - obo:IAO_0000114:
+    - obi0000835_obo_iao_0000114:
+      - IAO0000078
+      - NamedIndividual
+  - obo:IAO_0000117:
+    - obi0000835_obo_iao_0000117: string # xsd:string
+  - obo:IAO_0000111:
+    - obi0000835_obo_iao_0000111: string # xsd:string
+  - rdfs:label:
+    - obi0000835_rdfs_label: string # xsd:string
+- IAO0000225:
+  - a: obo:IAO_0000225
+  - a: owl:Class
+  - obo:IAO_0000234:
+    - iao0000225_obo_iao_0000234: string # xsd:string
+  - obo:IAO_0000111:
+    - iao0000225_obo_iao_0000111: string # xsd:string
+  - rdfs:label:
+    - iao0000225_rdfs_label: string # xsd:string
+  - obo:IAO_0000117:
+    - iao0000225_obo_iao_0000117: string # xsd:string
+  - obo:IAO_0000115:
+    - iao0000225_obo_iao_0000115: string # xsd:string
+  - obo:IAO_0000233:
+    - iao0000225_obo_iao_0000233: string # xsd:string
+  - obo:IAO_0000116:
+    - iao0000225_obo_iao_0000116: string # xsd:string
+- IndividualPropertyAtom:
+  - a: ns6:IndividualPropertyAtom
+  - ns6:propertyPredicate:
+    - individual_property_atom_ns6_property_predicate:
+      - ObjectProperty
+      - InverseFunctionalProperty
+      - SymmetricProperty
+      - FunctionalProperty
+      - TransitiveProperty
+  - ns6:argument1:
+    - individual_property_atom_ns6_argument1: ns6:Variable
+  - ns6:argument2:
+    - individual_property_atom_ns6_argument2: ns6:Variable
+- AtomList:
+  - a: ns6:AtomList
+  - rdf:first:
+    - atom_list_rdf_first:
+      - IndividualPropertyAtom
+      - ClassAtom
+  - rdf:rest:
+    - atom_list_rdf_rest: AtomList
+- ClassAtom:
+  - a: ns6:ClassAtom
+  - ns6:argument1:
+    - class_atom_ns6_argument1: ns6:Variable
+  - ns6:classPredicate:
+    - class_atom_ns6_class_predicate: OwlClass
+- CLO0037343:
+  - a: obo:CLO_0037343
+  - a: owl:Class
+  - rdfs:label:
+    - clo0037343_rdfs_label: string # xsd:string
+  - obo:IAO_0000117:
+    - clo0037343_obo_iao_0000117: string # xsd:string
+  - obo:IAO_0000115:
+    - clo0037343_obo_iao_0000115: string # xsd:string
+  - obo:IAO_0000119:
+    - clo0037343_obo_iao_0000119: string # xsd:string
+- IAO0000409:
+  - a: obo:IAO_0000409
+  - a: owl:Class
+  - obo:IAO_0000117:
+    - iao0000409_obo_iao_0000117: string # xsd:string
+  - obo:IAO_0000111:
+    - iao0000409_obo_iao_0000111: string # xsd:string
+  - rdfs:label:
+    - iao0000409_rdfs_label: string # xsd:string
+  - obo:IAO_0000116:
+    - iao0000409_obo_iao_0000116: string # xsd:string
+  - obo:IAO_0000115:
+    - iao0000409_obo_iao_0000115: string # xsd:string
+  - obo:IAO_0000119:
+    - iao0000409_obo_iao_0000119: string # xsd:string
+- Imp:
+  - a: ns6:Imp
+  - ns6:head:
+    - imp_ns6_head: AtomList
+  - ns6:body:
+    - imp_ns6_body: AtomList
+  - rdfs:label:
+    - imp_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - imp_rdfs_comment: string # xsd:string
+  - ns32:isRuleEnabled:
+    - imp_ns32_is_rule_enabled: true # xsd:boolean
+- CLO0000008:
+  - a: obo:CLO_0000008
+  - a: owl:Class
+  - rdfs:label:
+    - clo0000008_rdfs_label: string # xsd:string
+  - obo:IAO_0000118:
+    - clo0000008_obo_iao_0000118: string # xsd:string
+  - obo:IAO_0000119:
+    - clo0000008_obo_iao_0000119: string # xsd:string
+  - obo:IAO_0000117:
+    - clo0000008_obo_iao_0000117: string # xsd:string
+  - obo:IAO_0000115:
+    - clo0000008_obo_iao_0000115: string # xsd:string
+- IAO0000078:
+  - a: obo:IAO_0000078
+  - a: owl:Class
+  - obo:IAO_0000115:
+    - iao0000078_obo_iao_0000115: string # xsd:string
+  - obo:IAO_0000111:
+    - iao0000078_obo_iao_0000111: string # xsd:string
+  - obo:IAO_0000119:
+    - iao0000078_obo_iao_0000119: string # xsd:string
+  - obo:IAO_0000117:
+    - iao0000078_obo_iao_0000117: string # xsd:string
+  - rdfs:label:
+    - iao0000078_rdfs_label: string # xsd:string
+- Property:
+  - a: rdf:Property
+  - rdfs:comment:
+    - property_rdfs_comment: string # xsd:string
+  - dcterms:description:
+    - property_dcterms_description: string # xsd:string
+  - rdfs:label:
+    - property_rdfs_label: string # xsd:string
+  - skos:note:
+    - property_skos_note: string # xsd:string
+  - dcterms:issued:
+    - property_dcterms_issued: 2000-01-01 # xsd:date
+  - ns10:domainIncludes:
+    - property_ns10_domain_includes: RdfsClass
+  - ns10:rangeIncludes:
+    - property_ns10_range_includes:
+      - Datatype
+      - AgentClass
+      - RdfsClass
+  - rdfs:subPropertyOf:
+    - property_rdfs_sub_property_of:
+      - Property
+      - InverseFunctionalProperty
+      - OwlDatatypeProperty
+      - ObjectProperty
+      - SymmetricProperty
+      - AnnotationProperty
+      - TransitiveProperty
+  - rdfs:domain:
+    - property_rdfs_domain:
+      - RdfsClass
+      - OwlClass
+  - owl:inverseOf:
+    - property_owl_inverse_of:
+      - Property
+      - ObjectProperty
+      - FunctionalProperty
+      - InverseFunctionalProperty
+      - TransitiveProperty
+  - rdfs:range:
+    - property_rdfs_range:
+      - RdfsClass
+      - OwlClass
+  - rdfs:isDefinedBy:
+    - property_rdfs_is_defined_by: Ontology
+  - ns23:term_status:
+    - property_ns23_term_status: string # xsd:string
+  - a: rdfs:Class
+  - skos:scopeNote:
+    - property_skos_scope_note: string # xsd:string
+  - skos:definition:
+    - property_skos_definition: string # xsd:string
+  - skos:example:
+    - property_skos_example: string # xsd:string
+- RdfsClass:
+  - a: rdfs:Class
+  - a: ["rdfs:Class", "owl:Class"]
+  - rdfs:subClassOf:
+    - rdfs_class_rdfs_sub_class_of:
+      - RdfsClass
+      - OwlClass
+  - rdfs:comment:
+    - rdfs_class_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - rdfs_class_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - rdfs_class_dcterms_description: string # xsd:string
+  - dcterms:issued:
+    - rdfs_class_dcterms_issued: 2000-01-01 # xsd:date
+  - owl:disjointWith:
+    - rdfs_class_owl_disjoint_with:
+      - RdfsClass
+      - OwlClass
+  - rdfs:isDefinedBy:
+    - rdfs_class_rdfs_is_defined_by: Ontology
+  - ns23:term_status:
+    - rdfs_class_ns23_term_status: string # xsd:string
+- AgentClass:
+  - a: dcterms:AgentClass
+  - a: rdfs:Class
+  - rdfs:label:
+    - agent_class_rdfs_label: string # xsd:string
+  - dcterms:issued:
+    - agent_class_dcterms_issued: 2000-01-01 # xsd:date
+  - rdfs:comment:
+    - agent_class_rdfs_comment: string # xsd:string
+- Datatype:
+  - a: rdfs:Datatype
+  - rdfs:comment:
+    - datatype_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - datatype_rdfs_label: string # xsd:string
+  - dcterms:issued:
+    - datatype_dcterms_issued: 2000-01-01 # xsd:date
+  - dcterms:description:
+    - datatype_dcterms_description: string # xsd:string
+  - owl:oneOf:
+    - datatype_owl_one_of: List
+  - owl:equivalentClass:
+    - datatype_owl_equivalent_class:
+      - OwlClass
+      - Datatype
+  - rdfs:isDefinedBy:
+    - datatype_rdfs_is_defined_by:
+      - NamedIndividual
+      - Ontology
+  - rdfs:subClassOf:
+    - datatype_rdfs_sub_class_of: OwlClass
+  - ns9:prefixIRI:
+    - datatype_ns9_prefix_iri: string # xsd:string
+  - dc:identifier:
+    - datatype_dc_identifier: string # xsd:string
+- VocabularyEncodingScheme:
+  - a: ns10:VocabularyEncodingScheme
+  - rdfs:comment:
+    - vocabulary_encoding_scheme_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - vocabulary_encoding_scheme_rdfs_label: string # xsd:string
+  - dcterms:issued:
+    - vocabulary_encoding_scheme_dcterms_issued: 2000-01-01 # xsd:date
+- Agent:
+  - a: dcterms:Agent
+  - a: owl:Class
+  - rdfs:label:
+    - agent_rdfs_label: string # xsd:string
+  - dc:description:
+    - agent_dc_description: string # xsd:string
+- List:
+  - a: rdf:List
+  - rdf:rest:
+    - list_rdf_rest: List
+  - rdf:first:
+    - list_rdf_first: string # xsd:string
+  - rdfs:isDefinedBy:
+    - list_rdfs_is_defined_by: Ontology
+  - a: rdfs:Class
+  - rdfs:label:
+    - list_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - list_rdfs_comment: string # xsd:string
+- MsFragmentType:
+  - a: ns24:ms_fragment_type
+  - a: owl:Class
+  - rdfs:label:
+    - ms_fragment_type_rdfs_label: string # xsd:string
+- ChemicalRelease:
+  - a: ns24:chemical_release
+  - a: owl:Class
+  - rdfs:comment:
+    - chemical_release_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - chemical_release_rdfs_label: string # xsd:string
+- CarbohydrateFormat:
+  - a: ns24:CarbohydrateFormat
+  - a: owl:Class
+  - rdfs:label:
+    - carbohydrate_format_rdfs_label: string # xsd:string
+- Configuration:
+  - a: ns24:configuration
+  - a: owl:Class
+  - rdfs:label:
+    - configuration_rdfs_label: string # xsd:string
+- AbsoluteConfiguration:
+  - a: ns24:absolute_configuration
+  - a: owl:Class
+  - rdfs:label:
+    - absolute_configuration_rdfs_label: string # xsd:string
+- GlycanDatabaseCategory:
+  - a: ns24:glycan_database_category
+  - a: owl:Class
+  - rdfs:comment:
+    - glycan_database_category_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - glycan_database_category_rdfs_label: string # xsd:string
+- SyntheticType:
+  - a: ns24:synthetic_type
+  - a: owl:Class
+  - rdfs:label:
+    - synthetic_type_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - synthetic_type_rdfs_comment: string # xsd:string
+- Label:
+  - a: ns24:Label
+  - a: owl:Class
+  - rdfs:label:
+    - label_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - label_rdfs_comment: string # xsd:string
+- AminoAcid:
+  - a: ns24:amino_acid
+  - a: owl:Class
+  - ns24:has_absolute_configuration:
+    - amino_acid_ns24_has_absolute_configuration:
+      - AbsoluteConfiguration
+      - NamedIndividual
+  - rdfs:label:
+    - amino_acid_rdfs_label: string # xsd:string
+- EnzymaticRelease:
+  - a: ns24:enzymatic_release
+  - a: owl:Class
+  - rdfs:label:
+    - enzymatic_release_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - enzymatic_release_rdfs_comment: string # xsd:string
+- MonosaccharideNotationScheme:
+  - a: ns24:monosaccharide_notation_scheme
+  - a: owl:Class
+  - rdfs:label:
+    - monosaccharide_notation_scheme_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - monosaccharide_notation_scheme_rdfs_comment: string # xsd:string
+- LinkageType:
+  - a: ns24:linkage_type
+  - a: owl:Class
+  - rdfs:comment:
+    - linkage_type_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - linkage_type_rdfs_label: string # xsd:string
+- RingType:
+  - a: ns24:ring_type
+  - a: owl:Class
+  - rdfs:comment:
+    - ring_type_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - ring_type_rdfs_label: string # xsd:string
+- Solvent:
+  - a: ns24:solvent
+  - a: owl:Class
+  - rdfs:comment:
+    - solvent_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - solvent_rdfs_label: string # xsd:string
+- SubstituentType:
+  - a: ns24:substituent_type
+  - a: owl:Class
+  - rdfs:comment:
+    - substituent_type_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - substituent_type_rdfs_label: string # xsd:string
+- GlycanDatabase:
+  - a: ns24:glycan_database
+  - ns24:has_category:
+    - glycan_database_ns24_has_category:
+      - NamedIndividual
+      - GlycanDatabaseCategory
+  - a: owl:Class
+  - rdfs:label:
+    - glycan_database_rdfs_label: string # xsd:string
+  - ns24:has_url_template:
+    - glycan_database_ns24_has_url_template: string # xsd:string
+  - rdfs:seeAlso:
+    - glycan_database_rdfs_see_also: http://example.com/ # xsd:anyURI
+  - ns24:has_abbreviation:
+    - glycan_database_ns24_has_abbreviation: string # xsd:string
+  - foaf:name:
+    - glycan_database_foaf_name: string # xsd:string
+- EvidenceType:
+  - a: ns24:evidence_type
+  - a: owl:Class
+  - rdfs:label:
+    - evidence_type_rdfs_label: string # xsd:string
+- RelativeConfiguration:
+  - a: ns24:relative_configuration
+  - a: owl:Class
+  - rdfs:label:
+    - relative_configuration_rdfs_label: string # xsd:string
+- Anomer:
+  - a: ns24:anomer
+  - a: owl:Class
+  - rdfs:label:
+    - anomer_rdfs_label: string # xsd:string
+- SymbolFormat:
+  - a: ns24:symbol_format
+  - a: owl:Class
+  - rdfs:comment:
+    - symbol_format_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - symbol_format_rdfs_label: string # xsd:string
+- RepeatAttribute:
+  - a: ns24:repeat_attribute
+  - a: owl:Class
+  - rdfs:label:
+    - repeat_attribute_rdfs_label: string # xsd:string
+- GlycosidaseTreatment:
+  - a: ns24:Glycosidase_Treatment
+  - a: owl:Class
+  - rdfs:comment:
+    - glycosidase_treatment_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - glycosidase_treatment_rdfs_label: string # xsd:string
+- AdductIon:
+  - a: ns24:adduct_ion
+  - a: owl:Class
+  - rdfs:label:
+    - adduct_ion_rdfs_label: string # xsd:string
+- CoreModificationType:
+  - a: ns24:core_modification_type
+  - a: owl:Class
+  - rdfs:comment:
+    - core_modification_type_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - core_modification_type_rdfs_label: string # xsd:string
+- DeprecatedClass:
+  - a: owl:DeprecatedClass
+  - rdfs:subClassOf:
+    - deprecated_class_rdfs_sub_class_of: DeprecatedClass
+  - owl:equivalentClass:
+    - deprecated_class_owl_equivalent_class: OwlClass
+  - rdfs:isDefinedBy:
+    - deprecated_class_rdfs_is_defined_by: Ontology
+  - rdfs:seeAlso:
+    - deprecated_class_rdfs_see_also: string # xsd:string
+  - rdfs:label:
+    - deprecated_class_rdfs_label: string # xsd:string
+  - ns26:hasRelatedSynonym:
+    - deprecated_class_ns26_has_related_synonym: string # xsd:string
+  - rdfs:comment:
+    - deprecated_class_rdfs_comment: string # xsd:string
+  - ns26:hasExactSynonym:
+    - deprecated_class_ns26_has_exact_synonym: string # xsd:string
+  - owl:deprecated:
+    - deprecated_class_owl_deprecated: true # xsd:boolean
+- DeprecatedProperty:
+  - a: owl:DeprecatedProperty
+  - rdfs:range:
+    - deprecated_property_rdfs_range: OwlClass
+  - owl:equivalentProperty:
+    - deprecated_property_owl_equivalent_property: AnnotationProperty
+  - rdfs:subPropertyOf:
+    - deprecated_property_rdfs_sub_property_of: DeprecatedProperty
+  - rdfs:isDefinedBy:
+    - deprecated_property_rdfs_is_defined_by: Ontology
+  - rdfs:label:
+    - deprecated_property_rdfs_label: string # xsd:string
+  - rdfs:comment:
+    - deprecated_property_rdfs_comment: string # xsd:string
+- MoleculeScope:
+  - a: ns27:MoleculeScope
+  - a: owl:Class
+- Topology:
+  - a: ns27:Topology
+  - a: owl:Class
+- Strand:
+  - a: ns27:Strand
+  - a: owl:Class
+- Molecule:
+  - a: ns27:Molecule
+  - a: owl:Class
+- OrganismScope:
+  - a: ns27:OrganismScope
+  - a: owl:Class
+- FoafOrganization:
+  - a: foaf:Organization
+  - a: owl:Class
+  - foaf:homepage:
+    - foaf_organization_foaf_homepage: string # xsd:string
+  - foaf:name:
+    - foaf_organization_foaf_name: string # xsd:string
+- ReflexiveProperty:
+  - a: owl:ReflexiveProperty
+  - rdfs:label:
+    - reflexive_property_rdfs_label: string # xsd:string
+  - rdfs:isDefinedBy:
+    - reflexive_property_rdfs_is_defined_by:
+      - string # xsd:string
+      - Ontology
+  - rdfs:comment:
+    - reflexive_property_rdfs_comment: string # xsd:string
+  - owl:inverseOf:
+    - reflexive_property_owl_inverse_of:
+      - ReflexiveProperty
+      - TransitiveProperty
+      - ObjectProperty
+  - rdfs:subPropertyOf:
+    - reflexive_property_rdfs_sub_property_of:
+      - ObjectProperty
+      - SymmetricProperty
+      - TransitiveProperty
+  - ns25:equivalentTo:
+    - reflexive_property_ns25_equivalent_to: string # xsd:string
+  - skos:example:
+    - reflexive_property_skos_example: string # xsd:string
+  - dcterms:description:
+    - reflexive_property_dcterms_description: string # xsd:string
+  - dc:identifier:
+    - reflexive_property_dc_identifier: string # xsd:string
+  - ns25:subset:
+    - reflexive_property_ns25_subset: string # xsd:string
+- OntologyProperty:
+  - a: owl:OntologyProperty
+  - rdfs:domain:
+    - ontology_property_rdfs_domain: RdfsClass
+  - rdfs:range:
+    - ontology_property_rdfs_range: RdfsClass
+  - a: rdfs:Class
+  - rdfs:comment:
+    - ontology_property_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - ontology_property_rdfs_label: string # xsd:string
+- FoafPerson:
+  - a: foaf:Person
+  - rdfs:label:
+    - foaf_person_rdfs_label: string # xsd:string
+  - foaf:name:
+    - foaf_person_foaf_name: string # xsd:string
+- Ns31Person:
+  - a: ns31:Person
+  - foaf:name:
+    - ns31_person_foaf_name: string # xsd:string
+  - rdfs:label:
+    - ns31_person_rdfs_label: string # xsd:string
+- AspectClass:
+  - a: ns2:AspectClass
+  - rdfs:subClassOf:
+    - aspect_class_rdfs_sub_class_of:
+      - AspectClass
+      - OwlClass
+      - NamedIndividual
+  - a: owl:Class
+  - dcterms:description:
+    - aspect_class_dcterms_description:
+      - rdf:HTML
+      - string # xsd:string
+  - rdfs:label:
+    - aspect_class_rdfs_label: string # xsd:string
+  - ns9:prefixIRI:
+    - aspect_class_ns9_prefix_iri: string # xsd:string
+- GraphMetaData:
+  - a: ns33:GraphMetaData
+  - a: owl:Class
+  - ns33:hasSteward:
+    - graph_meta_data_ns33_has_steward:
+      - NamedIndividual
+      - Party
+  - ns33:usesNonImportedResource:
+    - graph_meta_data_ns33_uses_non_imported_resource:
+      - OwlDatatypeProperty
+      - AnnotationProperty
+      - OwlClass
+      - NamedIndividual
+  - ns33:hasGraphRole:
+    - graph_meta_data_ns33_has_graph_role:
+      - GraphRole
+      - NamedIndividual
+  - ns33:hasOwner:
+    - graph_meta_data_ns33_has_owner:
+      - Party
+      - NamedIndividual
+  - ns33:hasLicenseType:
+    - graph_meta_data_ns33_has_license_type: NamedIndividual
+  - rdfs:isDefinedBy:
+    - graph_meta_data_rdfs_is_defined_by: NamedIndividual
+  - ns33:graphName:
+    - graph_meta_data_ns33_graph_name: string # xsd:string
+  - ns33:logo:
+    - graph_meta_data_ns33_logo: http://example.com/ # xsd:anyURI
+  - dcterms:modified:
+    - graph_meta_data_dcterms_modified:
+      - 2000-01-01 12:00:00 # xsd:dateTime
+      - 2000-01-01 # xsd:date
+  - rdfs:label:
+    - graph_meta_data_rdfs_label: string # xsd:string
+  - dcterms:created:
+    - graph_meta_data_dcterms_created: 2000-01-01 # xsd:date
+  - dcterms:subject:
+    - graph_meta_data_dcterms_subject: string # xsd:string
+  - dcterms:title:
+    - graph_meta_data_dcterms_title: string # xsd:string
+  - ns2:informativeReference:
+    - graph_meta_data_ns2_informative_reference: http://example.com/ # xsd:anyURI
+  - dcterms:contributor:
+    - graph_meta_data_dcterms_contributor: string # xsd:string
+  - dcterms:description:
+    - graph_meta_data_dcterms_description: rdf:HTML
+  - ns33:previousPublishedVersion:
+    - graph_meta_data_ns33_previous_published_version: http://example.com/ # xsd:anyURI
+  - ns33:description:
+    - graph_meta_data_ns33_description: string # xsd:string
+  - ns33:intent:
+    - graph_meta_data_ns33_intent: string # xsd:string
+  - ns33:rdfxmlFileURL:
+    - graph_meta_data_ns33_rdfxml_file_url: http://example.com/ # xsd:anyURI
+  - ns33:owner:
+    - graph_meta_data_ns33_owner: string # xsd:string
+  - ns33:withAttributionTo:
+    - graph_meta_data_ns33_with_attribution_to: string # xsd:string
+  - ns33:name:
+    - graph_meta_data_ns33_name: string # xsd:string
+  - ns33:namespace:
+    - graph_meta_data_ns33_namespace: http://example.com/ # xsd:anyURI
+  - ns33:title:
+    - graph_meta_data_ns33_title: string # xsd:string
+  - ns33:namespacePrefix:
+    - graph_meta_data_ns33_namespace_prefix: string # xsd:string
+  - ns33:latestPublishedVersion:
+    - graph_meta_data_ns33_latest_published_version: http://example.com/ # xsd:anyURI
+  - dcterms:rights:
+    - graph_meta_data_dcterms_rights: string # xsd:string
+  - ns33:releaseDate:
+    - graph_meta_data_ns33_release_date: 2000-01-01 # xsd:date
+  - ns33:revision:
+    - graph_meta_data_ns33_revision: string # xsd:string
+  - ns33:graphTitle:
+    - graph_meta_data_ns33_graph_title: string # xsd:string
+  - dcterms:abstract:
+    - graph_meta_data_dcterms_abstract: string # xsd:string
+  - ns33:turtleFileURL:
+    - graph_meta_data_ns33_turtle_file_url: http://example.com/ # xsd:anyURI
+- GraphRole:
+  - a: ns33:GraphRole
+  - a: owl:Class
+  - ns33:filePrefix:
+    - graph_role_ns33_file_prefix: string # xsd:string
+  - rdfs:label:
+    - graph_role_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - graph_role_dcterms_description: string # xsd:string
+- SymmetricRelation:
+  - a: ns2:SymmetricRelation
+  - a: owl:Class
+  - rdfs:range:
+    - symmetric_relation_rdfs_range: OwlClass
+  - rdfs:label:
+    - symmetric_relation_rdfs_label: string # xsd:string
+- CatalogEntry:
+  - a: ns33:CatalogEntry
+  - a: owl:Class
+  - rdfs:label:
+    - catalog_entry_rdfs_label: string # xsd:string
+- Party:
+  - a: ns33:Party
+  - a: owl:Class
+  - rdfs:label:
+    - party_rdfs_label: string # xsd:string
+  - ns33:name:
+    - party_ns33_name: string # xsd:string
+  - ns33:url:
+    - party_ns33_url: http://example.com/ # xsd:anyURI
+  - ns33:graphName:
+    - party_ns33_graph_name: string # xsd:string
+  - dcterms:description:
+    - party_dcterms_description: rdf:HTML
+  - ns33:website:
+    - party_ns33_website: http://example.com/ # xsd:anyURI
+- Taxon:
+  - a: ns37:Taxon
+  - ns37:geneticCodeMt:
+    - taxon_ns37_genetic_code_mt: GeneticCode
+  - ns37:rank:
+    - taxon_ns37_rank:
+      - Rank
+      - Ontology
+  - rdfs:subClassOf:
+    - taxon_rdfs_sub_class_of: Taxon
+  - a: owl:Class
+  - ns37:geneticCode:
+    - taxon_ns37_genetic_code: GeneticCode
+  - rdfs:label:
+    - taxon_rdfs_label: string # xsd:string
+  - ns37:commonName:
+    - taxon_ns37_common_name: string # xsd:string
+  - ns37:typeMaterial:
+    - taxon_ns37_type_material: string # xsd:string
+  - ns37:includes:
+    - taxon_ns37_includes: string # xsd:string
+  - ns37:genbankCommonName:
+    - taxon_ns37_genbank_common_name: string # xsd:string
+  - ns37:equivalentName:
+    - taxon_ns37_equivalent_name: string # xsd:string
+  - ns37:authority:
+    - taxon_ns37_authority: string # xsd:string
+  - ns37:scientificName:
+    - taxon_ns37_scientific_name: string # xsd:string
+  - ns37:blastName:
+    - taxon_ns37_blast_name: string # xsd:string
+  - ns37:uniqueName:
+    - taxon_ns37_unique_name: string # xsd:string
+  - dcterms:identifier:
+    - taxon_dcterms_identifier: 12345  # xsd:integer
+  - ns37:inPart:
+    - taxon_ns37_in_part: string # xsd:string
+  - ns37:synonym:
+    - taxon_ns37_synonym: string # xsd:string
+  - ns37:acronym:
+    - taxon_ns37_acronym: string # xsd:string
+- GeneticCode:
+  - a: ns37:GeneticCode
+  - a: owl:Class
+  - rdfs:label:
+    - genetic_code_rdfs_label: string # xsd:string
+- Rank:
+  - a: ns37:Rank
+  - a: owl:Class
+  - rdfs:label:
+    - rank_rdfs_label: string # xsd:string
+- NCBITaxon9606:
+  - a: obo:NCBITaxon_9606
+  - a: owl:Class
+  - dcterms:description:
+    - ncbi_taxon9606_dcterms_description: string # xsd:string
+  - rdfs:label:
+    - ncbi_taxon9606_rdfs_label: string # xsd:string
+- RdfDatatypeProperty:
+  - a: rdf:DatatypeProperty
+  - rdfs:domain:
+    - rdf_datatype_property_rdfs_domain:
+      - RdfsClass
+      - OwlClass
+  - rdfs:comment:
+    - rdf_datatype_property_rdfs_comment: string # xsd:string
+  - rdfs:label:
+    - rdf_datatype_property_rdfs_label: string # xsd:string
+- SemanticAsset:
+  - a: ns39:SemanticAsset
+  - dcterms:creator:
+    - semantic_asset_dcterms_creator: Ns17Person
+  - dcterms:created:
+    - semantic_asset_dcterms_created: 2000-01-01 # xsd:date
+  - ns28:preferredNamespacePrefix:
+    - semantic_asset_ns28_preferred_namespace_prefix: string # xsd:string
+  - dcterms:modified:
+    - semantic_asset_dcterms_modified: 2000-01-01 # xsd:date
+  - dcterms:title:
+    - semantic_asset_dcterms_title: string # xsd:string
+  - ns28:preferredNamespaceUri:
+    - semantic_asset_ns28_preferred_namespace_uri: string # xsd:string
+  - dcterms:description:
+    - semantic_asset_dcterms_description: string # xsd:string
+- Ns17Person:
+  - a: ns17:Person
+  - ns17:affiliation:
+    - ns17_person_ns17_affiliation: Ns17Organization
+  - ns17:name:
+    - ns17_person_ns17_name: string # xsd:string
+- SemanticDistribution:
+  - a: ns39:SemanticDistribution
+  - ns39:accessURL:
+    - semantic_distribution_ns39_access_url: string # xsd:string
+- Ns17Organization:
+  - a: ns17:Organization
+  - foaf:name:
+    - ns17_organization_foaf_name: string # xsd:string
+  - ns17:name:
+    - ns17_organization_ns17_name: string # xsd:string

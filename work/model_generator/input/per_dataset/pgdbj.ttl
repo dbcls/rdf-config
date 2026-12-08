@@ -1,0 +1,497 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:054ac63d53e38f9297d0a6030768e380 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 15 .
+
+:09370935b49e8b445e2dcc35f342011f a sbm:ClassRelation ;
+    void:triples 1275707 ;
+    sbm:objectClass void:Dataset ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:0ca1864570d424ad542053d917581864 a void:Dataset ;
+    void:property dcterms:source ;
+    void:triples 1 ;
+    sbm:classRelation :baa0db4ce62df2255a1ba12cd56ebc9e .
+
+:0ec3a8192a1dba1a720b7dec5321b756 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 32 ;
+    sbm:classRelation :3f8b0bb71c5ab613405cdc4a4cfba93a,
+        :7794b43935819bc9b1a6d0dfd5289ab2,
+        :8539ed5bac86634847811806ed1a94ba,
+        :b8dad250b85d57c8cdcdc1d047271632 .
+
+:1197d01308453c7f73e2001cc79120a7 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:121a152548d868d87ea1ff44793f5459 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Restriction ;
+    sbm:subjectClass owl:Class .
+
+:1522dafe3d81d7a3bde61f320cfddaf7 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:16c5370d62ceb43ab6f4bba56bf278fe a void:Dataset ;
+    void:class <http://purl.jp/bio/11/orth#OrthologGroup> ;
+    void:entities 1275707 .
+
+:172479fe4ae875e808a94c53ae7def5b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:17d118d3cb916d1d0082ce12d5778eaf a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:1fdaa7dfbaf3ddb5054704025b32a37c a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:23d110292ba4e61361a8e6f78a6c253d a void:Dataset ;
+    void:property <http://purl.jp/bio/11/orth#taxon> ;
+    void:triples 1463786 ;
+    sbm:classRelation :34df924ad49978fdb3ce7d9d8cc10469,
+        :4d0944a93387be05a53ccb5f7478f52d,
+        :888a868b4d877dd8db7ffeb950f75788 .
+
+:23f1fb424923cefd81f8d4967c924833 a void:Dataset ;
+    void:class void:Dataset ;
+    void:entities 1 .
+
+:244949a7dd5be1b665af5baa02dafc08 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:252c7c6acb6be8b461aea8b9a829f08d a sbm:ClassRelation ;
+    void:triples 1275707 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:263de54bdf091468f39112a661f317bb a void:Dataset ;
+    void:class <http://purl.jp/bio/11/orth#Protein> ;
+    void:entities 499798 .
+
+:2db76a5ece5db4f70b7f52ebe142b44d a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:2e069e42da8ef633d199337ede3e0e68 a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :172479fe4ae875e808a94c53ae7def5b .
+
+:33c798dacd352d05cd18e5e66dfbdd9e a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:34df924ad49978fdb3ce7d9d8cc10469 a sbm:ClassRelation ;
+    void:triples 188078 ;
+    sbm:objectClass <http://purl.jp/bio/11/orth#Taxon> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#ParalogGroup> .
+
+:360f1144d5b85c2a4c94d63e907d810d a sbm:ClassRelation ;
+    void:triples 188078 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#ParalogGroup> .
+
+:382b45a0e7e223824d7c782d8e9dbee4 a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:3eaf1be19280e0968a1670d36fe710dc a sbm:ClassRelation ;
+    void:triples 1275707 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:3f6c4879eaff4c27d093b3122365ab87 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:SymmetricProperty ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:3f8b0bb71c5ab613405cdc4a4cfba93a a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:42814033e2db2da2e799578eda69c19a a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1 ;
+    sbm:classRelation :b4acbd9daeec3a279bc9f86cc1bedd0f .
+
+:431752d692261fa70f1e5a9a4af58cd8 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 1463785 ;
+    sbm:classRelation :360f1144d5b85c2a4c94d63e907d810d,
+        :3eaf1be19280e0968a1670d36fe710dc .
+
+:4514631e9dac9f0725ad0eaabd3f97ec a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 16 .
+
+:49cc67d6c309c0c0030e5c2530dfe548 a void:Dataset ;
+    void:property rdfs:subPropertyOf ;
+    void:triples 24 ;
+    sbm:classRelation :3f6c4879eaff4c27d093b3122365ab87,
+        :8b6675a627ba634e8a41d3ed8e3c4591,
+        :c543c94671a1008d3bdc06a1b4677508,
+        :dec40ebebb8ddd68c0af24887ad9d356,
+        :e0ae71b726ad08f62c50e4630aa2d58d .
+
+:4b6e24b3fa6abd5bc432ebd3f6ca402d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:4d0944a93387be05a53ccb5f7478f52d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass <http://purl.jp/bio/11/orth#Taxon> ;
+    sbm:subjectClass void:Dataset .
+
+:508df0710a412d006d3a96b4d17f9eba a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :1fdaa7dfbaf3ddb5054704025b32a37c .
+
+:56cea1f1d63a8ee393a23fd95ca343ae a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 1 ;
+    sbm:classRelation :d946f71af337753478a63b44a874a3f9 .
+
+:5c1370926de5a65ff9504a618d81b197 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Restriction .
+
+:5ca67a5f02de4fda9ba1042c8dd459ca a sbm:ClassRelation ;
+    void:triples 499798 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Protein> .
+
+:6446d2282d8c6513b07af1ea747f9e25 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 1463785 ;
+    sbm:classRelation :805bde05f73cd2c47db97afe4d1cf3fe,
+        :ba1ce799142298573b6697bedd6ef247 .
+
+:6a72c6f4a392276cabc1543ccc95ac4a a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:Restriction .
+
+:6c523357a14151922febd6501fbc0d1e a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:7794b43935819bc9b1a6d0dfd5289ab2 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:805bde05f73cd2c47db97afe4d1cf3fe a sbm:ClassRelation ;
+    void:triples 188078 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#ParalogGroup> .
+
+:84bd44518fe30209d58a650e8858aa68 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :4b6e24b3fa6abd5bc432ebd3f6ca402d .
+
+:8539ed5bac86634847811806ed1a94ba a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:878f7b46221529b99acd78fe882c53e4 a void:Dataset ;
+    void:property rdfs:isDefinedBy ;
+    void:triples 32 ;
+    sbm:classRelation :1522dafe3d81d7a3bde61f320cfddaf7,
+        :382b45a0e7e223824d7c782d8e9dbee4,
+        :909e62bfbf143225078de21ee97c66f3,
+        :bd832c6a91262d66520bc8ba5f027f8e .
+
+:888a868b4d877dd8db7ffeb950f75788 a sbm:ClassRelation ;
+    void:triples 1275707 ;
+    sbm:objectClass <http://purl.jp/bio/11/orth#Taxon> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:8b6675a627ba634e8a41d3ed8e3c4591 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:8e0405b24675af1e6f7dccf8a9ca6cf6 a void:Dataset ;
+    void:class owl:Restriction ;
+    void:entities 3 .
+
+:909e62bfbf143225078de21ee97c66f3 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:95c1219c57e5dc7f262411307c5f164b a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:9ca6d8f757a163330706f33109b46b79 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:a220d7ce5d493f67bf8fb07857d8af18 a void:Dataset ;
+    void:property owl:onProperty ;
+    void:triples 3 ;
+    sbm:classRelation :6a72c6f4a392276cabc1543ccc95ac4a .
+
+:a49779c53ce6d55eeac050a75745a6c4 a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:a726bb54fcd66973fc13189e64a10f3b a void:Dataset ;
+    void:class owl:SymmetricProperty ;
+    void:entities 3 .
+
+:b068334529683d8994bcece05a5a622c a sbm:ClassRelation ;
+    void:triples 188078 ;
+    sbm:objectClass void:Dataset ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#ParalogGroup> .
+
+:b3eeef5a96a60c63bf928bcf91c4d3cc a void:Dataset ;
+    void:property <http://purl.jp/bio/11/orth#member> ;
+    void:triples 1905823 ;
+    sbm:classRelation :dcaf9e16bdf5fee1694d5bd2ddcd2664,
+        :eebcde58c69ae20801fa96ebf247eb14,
+        :f2e3545ac479fae9723408e7815f3aab .
+
+:b4acbd9daeec3a279bc9f86cc1bedd0f a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:dateTime ;
+    sbm:subjectClass void:Dataset .
+
+:b7fb31e6ffae09cdc54a8ae4ca2725d0 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:b85dca9b94e349a5b05a50d720b69a40 a sbm:ClassRelation ;
+    void:triples 188078 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#ParalogGroup> .
+
+:b8dad250b85d57c8cdcdc1d047271632 a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:ba1ce799142298573b6697bedd6ef247 a sbm:ClassRelation ;
+    void:triples 1275707 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:baa0db4ce62df2255a1ba12cd56ebc9e a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:bd832c6a91262d66520bc8ba5f027f8e a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:Class .
+
+:bf1a35413322b5904dbd7dc10ec705f4 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :17d118d3cb916d1d0082ce12d5778eaf .
+
+:c543c94671a1008d3bdc06a1b4677508 a sbm:ClassRelation ;
+    void:triples 14 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:c6216b578ad84df1ce4d0289263f9af3 a void:Dataset ;
+    void:property owl:allValuesFrom ;
+    void:triples 3 ;
+    sbm:classRelation :5c1370926de5a65ff9504a618d81b197 .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d1a3452930158fc9b1ccd1adfb7be455 a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 21 ;
+    sbm:classRelation :121a152548d868d87ea1ff44793f5459,
+        :95c1219c57e5dc7f262411307c5f164b .
+
+:d27c3a27dfe4eb7262f44e3775a18831 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1963584 ;
+    sbm:classRelation :252c7c6acb6be8b461aea8b9a829f08d,
+        :5ca67a5f02de4fda9ba1042c8dd459ca,
+        :9ca6d8f757a163330706f33109b46b79,
+        :b85dca9b94e349a5b05a50d720b69a40 .
+
+:d946f71af337753478a63b44a874a3f9 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:dcaf9e16bdf5fee1694d5bd2ddcd2664 a sbm:ClassRelation ;
+    void:triples 1217947 ;
+    sbm:objectClass <http://purl.jp/bio/11/orth#OrthologGroup> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:dec40ebebb8ddd68c0af24887ad9d356 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:DatatypeProperty ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:e0ae71b726ad08f62c50e4630aa2d58d a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:SymmetricProperty ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:e0e3170592b0a9ca97dc73a9f0cb989e a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 5 .
+
+:e5fb1577d2ceb7f05a3837a626b0612c a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 20 ;
+    sbm:classRelation :2db76a5ece5db4f70b7f52ebe142b44d,
+        :6c523357a14151922febd6501fbc0d1e .
+
+:e73e8fdb05bef0ca9beee08a647d1ed8 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1 ;
+    sbm:classRelation :1197d01308453c7f73e2001cc79120a7 .
+
+:eebcde58c69ae20801fa96ebf247eb14 a sbm:ClassRelation ;
+    void:triples 499798 ;
+    sbm:objectClass <http://purl.jp/bio/11/orth#Protein> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#ParalogGroup> .
+
+:f032b1ac72a9e83f219ad2be00c9e70b a void:Dataset ;
+    void:property void:inDataset ;
+    void:triples 1463785 ;
+    sbm:classRelation :09370935b49e8b445e2dcc35f342011f,
+        :b068334529683d8994bcece05a5a622c .
+
+:f222abc2b316a068e76fd5426cb050c6 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/orth#ParalogGroup> ;
+    void:entities 188078 .
+
+:f2e3545ac479fae9723408e7815f3aab a sbm:ClassRelation ;
+    void:triples 188078 ;
+    sbm:objectClass <http://purl.jp/bio/11/orth#ParalogGroup> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:f6ae1981173bb33411d853cd36f1a073 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 20 ;
+    sbm:classRelation :33c798dacd352d05cd18e5e66dfbdd9e,
+        :a49779c53ce6d55eeac050a75745a6c4,
+        :b7fb31e6ffae09cdc54a8ae4ca2725d0 .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :552361d83ae400d7e83ebe9caa7d07a5,
+        :9d98aef34c1de32e067459e1b7a863af .
+
+:sparql-default-graph a sd:Graph .
+
+:552361d83ae400d7e83ebe9caa7d07a5 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :054ac63d53e38f9297d0a6030768e380,
+        :244949a7dd5be1b665af5baa02dafc08,
+        :4514631e9dac9f0725ad0eaabd3f97ec,
+        :8e0405b24675af1e6f7dccf8a9ca6cf6,
+        :a726bb54fcd66973fc13189e64a10f3b,
+        :e0e3170592b0a9ca97dc73a9f0cb989e ;
+    void:classes 6 ;
+    void:distinctObjects 104 ;
+    void:distinctSubjects 48 ;
+    void:properties 12 ;
+    void:propertyPartition :0ec3a8192a1dba1a720b7dec5321b756,
+        :2e069e42da8ef633d199337ede3e0e68,
+        :49cc67d6c309c0c0030e5c2530dfe548,
+        :56cea1f1d63a8ee393a23fd95ca343ae,
+        :878f7b46221529b99acd78fe882c53e4,
+        :a220d7ce5d493f67bf8fb07857d8af18,
+        :bf1a35413322b5904dbd7dc10ec705f4,
+        :c6216b578ad84df1ce4d0289263f9af3,
+        :d1a3452930158fc9b1ccd1adfb7be455,
+        :e5fb1577d2ceb7f05a3837a626b0612c,
+        :e73e8fdb05bef0ca9beee08a647d1ed8,
+        :f6ae1981173bb33411d853cd36f1a073 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 231 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :552361d83ae400d7e83ebe9caa7d07a5 ;
+    sd:name <http://purl.jp/bio/11/orth#> .
+
+:9d98aef34c1de32e067459e1b7a863af a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :16c5370d62ceb43ab6f4bba56bf278fe,
+        :23f1fb424923cefd81f8d4967c924833,
+        :263de54bdf091468f39112a661f317bb,
+        :f222abc2b316a068e76fd5426cb050c6 ;
+    void:classes 4 ;
+    void:distinctObjects 5727972 ;
+    void:distinctSubjects 1963693 ;
+    void:properties 10 ;
+    void:propertyPartition :0ca1864570d424ad542053d917581864,
+        :23d110292ba4e61361a8e6f78a6c253d,
+        :42814033e2db2da2e799578eda69c19a,
+        :431752d692261fa70f1e5a9a4af58cd8,
+        :508df0710a412d006d3a96b4d17f9eba,
+        :6446d2282d8c6513b07af1ea747f9e25,
+        :84bd44518fe30209d58a650e8858aa68,
+        :b3eeef5a96a60c63bf928bcf91c4d3cc,
+        :d27c3a27dfe4eb7262f44e3775a18831,
+        :f032b1ac72a9e83f219ad2be00c9e70b ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 13651944 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :9d98aef34c1de32e067459e1b7a863af ;
+    sd:name <http://pgdbj.jp/od/> .
+

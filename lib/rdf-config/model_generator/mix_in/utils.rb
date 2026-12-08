@@ -3,6 +3,7 @@
 require 'yaml'
 require 'uri'
 require 'rdf/xsd'
+require_relative '../example_value'
 
 class RDFConfig
   class ModelGenerator
@@ -10,7 +11,7 @@ class RDFConfig
       module Utils
         INDENT = ' ' * 4
 
-        def object_example_value(object)
+        def object_example_value(variable_name, object)
           if xsd_datatype_uri?(object)
             object_example_value_for_xsd_datatype(object)
           else
@@ -20,6 +21,11 @@ class RDFConfig
               qname_for(object)
             end
           end
+        end
+
+        def object_example_value_for_xsd_datatype0(variable_name, object)
+          sparql_results = ExampleValue.get(@output_dir, variable_name)
+          sparql_results.first[variable_name]
         end
 
         def object_example_value_for_xsd_datatype(object)
@@ -88,7 +94,7 @@ class RDFConfig
           # words = snake_case_word.split('_')
           # words.first + words[1..-1].map(&:capitalize).join
           # snake_case_word.gsub(/_([A-Za-z0-9])/) { ::Regexp.last_match(1).upcase }
-          snake_case_word.split(/[_\-]/).map(&:capitalize).join
+          snake_case_word.split(/[_\-]/).map { |str| str.sub(/\S/, &:upcase) }.join
         end
 
         def variable_name(subject_name, predicate_uri)
@@ -117,6 +123,11 @@ class RDFConfig
           else
             [value]
           end
+        end
+
+        def uri_to_filename(uri)
+          # uri.to_s.sub(/\Ahttps?:\/\//i, '').tr('/', '^')
+          uri.to_s.sub(/\A[a-zA-Z][a-zA-Z0-9+.-]*:(?:\/\/)?/, '').tr('/', '^')
         end
       end
     end

@@ -1,0 +1,1272 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:00c982e76048f5cf1a51a441caf6c151 a sbm:ClassRelation ;
+    void:triples 784577 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:01e3c7757f3a27d449f7c88c7dc59c23 a void:Dataset ;
+    void:class <http://genome-variation.org/resource/gvo#SNV> ;
+    void:entities 12559048 .
+
+:02b128d082bbc4a1cc6184507fbb84bc a sbm:ClassRelation ;
+    void:triples 968 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Variant> ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Indel> .
+
+:04109e0eeef5165ba6ece03f2f767a19 a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#CHaplotype> .
+
+:050131a99f91953c78cb803fba1acec1 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#sampleSize> ;
+    void:triples 24 ;
+    sbm:classRelation :c154ec9b414c3bf098ab5f2e0e173f32 .
+
+:05065d3af7bec1547859cf9652f34a24 a sbm:ClassRelation ;
+    void:triples 784577 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:05d7428d6a14acaf47f47e5c70234bd5 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#Sample> ;
+    void:entities 258 .
+
+:078acc60d87fe335510eb9becdc42f8d a sbm:ClassRelation ;
+    void:triples 889 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Indel> .
+
+:0a309d1d8d6cc92839fbca3e539f1beb a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#ACTHaplotype> ;
+    void:entities 784577 .
+
+:0a3f1212d7491c4d28dd05fbf0c85184 a sbm:ClassRelation ;
+    void:triples 3695204 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GHaplotype> .
+
+:0a9145e19e746e7d3b2f2610281220e3 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:0aab6ca1f0f71bc90521839ab0abab02 a sbm:ClassRelation ;
+    void:triples 889 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Indel> .
+
+:0d230494389f76027463d5bc8b1d2d8c a sbm:ClassRelation ;
+    void:triples 3832273 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#GHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:12aa2a4cefde61d103302e01b851b99e a sbm:ClassRelation ;
+    void:triples 862677 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#PopulationFrequency> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#AHaplotype> .
+
+:137401ffd0e5047c66ce5439d8cdb65e a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#SuperPopulation> .
+
+:14e7f2a8a9ebe59b6947969a019ae3b1 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#position> ;
+    void:triples 15608168 ;
+    sbm:classRelation :37f6dc280ce4c5041b1e0839c0d8585c .
+
+:15c71b197a9810079e0e543ee9aa4949 a sbm:ClassRelation ;
+    void:triples 27 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#SuperPopulation> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Population> .
+
+:1962b5b2a8053f220e38f065e13a1e69 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 19299 ;
+    sbm:classRelation :51a223884886bacf5bfc968eaac5e68b,
+        :85a668aea40d2de3a55c66491ecbccd1,
+        :8fc15d03b1f8a90915e0b79ec159edb4,
+        :97e3c59b9d99747594263b284b90eb20,
+        :9806043fe58e2d5840aaad9d4be9db5e,
+        :b0c5658e5adc5ba61f720e52292f61fe,
+        :ede3046f5c1ad2122dc6c2778102bf43 .
+
+:19cf9220b13b76c5efc14764d14fa01d a sbm:ClassRelation ;
+    void:triples 4727527 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#PopulationFrequency> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:1a3e1650454c15d8032bc6dff307464e a sbm:ClassRelation ;
+    void:triples 1748293 ;
+    sbm:objectClass <http://genome-variation.org/resource/gvo#Ins> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:1c82af50c4b512848ca2d945397f3630 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#THaplotype> ;
+    void:entities 485997 .
+
+:1d26c9e87c4fba2c33e837d07900d961 a sbm:ClassRelation ;
+    void:triples 258 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Sample> .
+
+:1dd45842f84b63810a4b36508236fc1a a sbm:ClassRelation ;
+    void:triples 174376 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#AHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:1e06ac9a89f83acb7eaa1c70f176a7dc a sbm:ClassRelation ;
+    void:triples 485997 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#THaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:1e28abd583035f623a03251de2439954 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#alleleFrequency> ;
+    void:triples 16299204 ;
+    sbm:classRelation :4c000cad20060f528f0fc30dccef47d4 .
+
+:1f613d68d9bab30b466450706efa12ab a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#annotation> ;
+    void:triples 16299204 ;
+    sbm:classRelation :4649a1ef243b1ac73a2c07fa87cca11b .
+
+:21d56e6dea365106599e864873e8d892 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#GHaplotype> ;
+    void:entities 3695204 .
+
+:253ed2c9624355f1f3b71d3a6fa65e47 a void:Dataset ;
+    void:class <http://genome-variation.org/resource/gvo#Ins> ;
+    void:entities 1659377 .
+
+:274a4be968fb10dc81c53638a9a9f7f6 a sbm:ClassRelation ;
+    void:triples 6791612 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#SampleHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:2828745ca4dfbeaa04c5360283ba50a7 a void:Dataset ;
+    void:class <http://genome-variation.org/resource/gvo#Del> ;
+    void:entities 1240655 .
+
+:288ec98c6fc79b4e4a8c4f1975febf80 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#ACTGHaplotype> ;
+    void:entities 3832273 .
+
+:2b2de5a7cac2719d6cd6b17070b1ba2c a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#superPopulation> ;
+    void:triples 27 ;
+    sbm:classRelation :15c71b197a9810079e0e543ee9aa4949 .
+
+:2c63d083fadc891e5d74bc1f875d9ff0 a sbm:ClassRelation ;
+    void:triples 485997 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#THaplotype> .
+
+:30c2ac17f16b3859c42511c3fcc52a6e a sbm:ClassRelation ;
+    void:triples 1240655 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Del> .
+
+:30d1efe47bcda86d57ad61e353009f11 a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 80010012 ;
+    sbm:classRelation :05065d3af7bec1547859cf9652f34a24,
+        :137401ffd0e5047c66ce5439d8cdb65e,
+        :3e886303aa44c1e1bbbaefaa2344b013,
+        :425fbcae681e2baa29ca4e24c8ae7881,
+        :459a2cbfe065ae06256ac7b45a5c7d9a,
+        :73f8c9dce13767a2a8fd0ea4eec9c86d,
+        :830e5a3890823a956ad371537e4a7193,
+        :912bd584329e558f6cb4c8ccd37ce944,
+        :96de8f7a4e0c734913b8d6f90be05606,
+        :99458d1bb89790312392bd2ca97cd77b,
+        :a13ce0698d6a93beac85c908ae9314ef,
+        :d614122d81b4c9a6df0e0b3a6f71fc19,
+        :d86060c530bb57aba36481d522190def,
+        :e2945becfb2f101648c71164f20d5ed6 .
+
+:32d9be77ae077e1b68f3e16626395858 a sbm:ClassRelation ;
+    void:triples 37572673 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Variant> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#AHaplotype> .
+
+:33657cd3f27336a40358010a83cb5ba4 a sbm:ClassRelation ;
+    void:triples 3695204 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GHaplotype> .
+
+:336f356b5682b4526b1b898e2ebb9878 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:34ea152f25094c2259fe2fbec16590d4 a sbm:ClassRelation ;
+    void:triples 35 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#GeneRegion> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:3676809a4f8d3f363b23a762bd4f10b8 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#alleleNumber> ;
+    void:triples 16299204 ;
+    sbm:classRelation :cc5fb5a3bf201c53e39e0c98d8d5f32b .
+
+:37f6dc280ce4c5041b1e0839c0d8585c a sbm:ClassRelation ;
+    void:triples 15608168 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:39dbead9cda0785858f8547e5f524a91 a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 34 ;
+    sbm:classRelation :a07668305e5ea2f3592b0748d0d1bfd4 .
+
+:3a387af2ebfc79de1d546c8263d1644b a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 42 ;
+    sbm:classRelation :81e78121bb2639833160641cb5252112,
+        :a565a8c048274946848a01fd710a7190,
+        :a608073de82df5fe0048fd91eeef5774 .
+
+:3aeb07a4710a27b77ea6fdd88c1d3076 a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 17 .
+
+:3aff7d7fc093bb98030b62acddbd611c a sbm:ClassRelation ;
+    void:triples 16299204 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:3b4818a0d39927eba24a29e6c88623d4 a sbm:ClassRelation ;
+    void:triples 784577 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#CHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:3e886303aa44c1e1bbbaefaa2344b013 a sbm:ClassRelation ;
+    void:triples 174376 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#AHaplotype> .
+
+:3fee9bf51aebe1b024f35bb100c05c34 a sbm:ClassRelation ;
+    void:triples 1306392 ;
+    sbm:objectClass <http://genome-variation.org/resource/gvo#Del> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:40f6f843b18aa3227e547cc5677819a6 a sbm:ClassRelation ;
+    void:triples 1659377 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Ins> .
+
+:425fbcae681e2baa29ca4e24c8ae7881 a sbm:ClassRelation ;
+    void:triples 6791612 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#SampleHaplotype> .
+
+:43e1b4d58ad95a7bb3868c3128f3ad74 a sbm:ClassRelation ;
+    void:triples 361348227 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Variant> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GHaplotype> .
+
+:459a2cbfe065ae06256ac7b45a5c7d9a a sbm:ClassRelation ;
+    void:triples 16238674 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#PopulationFrequency> .
+
+:4649a1ef243b1ac73a2c07fa87cca11b a sbm:ClassRelation ;
+    void:triples 16299204 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:47ef80837e92a2ec7e5d29ab010fed03 a sbm:ClassRelation ;
+    void:triples 1659377 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Ins> .
+
+:48073e325753d18bf977093f98a954be a sbm:ClassRelation ;
+    void:triples 12559048 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#SNV> .
+
+:493a77973a9ddc828386a4a2c8adf4eb a sbm:ClassRelation ;
+    void:triples 19194 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:49de53879f9e6fcba7aaa0fe4ac92af9 a sbm:ClassRelation ;
+    void:triples 3832273 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#AHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:4a05c90e34e402f6bf403cb59b6ab35d a sbm:ClassRelation ;
+    void:triples 3832273 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:4a383edf9c0d27107967c381e07de1fb a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#SuperPopulation> .
+
+:4aff4618b30fcc5084def6c8fafe7036 a sbm:ClassRelation ;
+    void:triples 6682828 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#SampleHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#THaplotype> .
+
+:4c000cad20060f528f0fc30dccef47d4 a sbm:ClassRelation ;
+    void:triples 16299204 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:4e0fc2df9393e921766446c59c056bbe a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#actHaplotype> ;
+    void:triples 784577 ;
+    sbm:classRelation :dd0aa9266d14dc17f6c45cbe85e3f091 .
+
+:4ee50913893353272734e3fb19cf234b a sbm:ClassRelation ;
+    void:triples 784577 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:4fbea2865d6619ae6003683f9e2b6114 a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACHaplotype> .
+
+:50acf1e1be7293ea44c1a610e7b8c616 a sbm:ClassRelation ;
+    void:triples 174376 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#AHaplotype> .
+
+:51a223884886bacf5bfc968eaac5e68b a sbm:ClassRelation ;
+    void:triples 27 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Population> .
+
+:52322e5f36d2af1a0cc09f87f208d67a a sbm:ClassRelation ;
+    void:triples 1306392 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Variant> ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Del> .
+
+:5305dd5655ce132a5d7827bb4ff76d0f a sbm:ClassRelation ;
+    void:triples 3832273 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:53fb0f8101b015c500fe8627c889b9e3 a sbm:ClassRelation ;
+    void:triples 968 ;
+    sbm:objectClass <http://genome-variation.org/resource/gvo#Indel> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:54fb9b4a854d6b68af0e00f1e03a5b85 a sbm:ClassRelation ;
+    void:triples 3823493 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#THaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:552ac79859914530508f157442adccb7 a sbm:ClassRelation ;
+    void:triples 485997 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#THaplotype> .
+
+:55b3829de221ed6a8089dacb07edc121 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 31825518 ;
+    sbm:classRelation :078acc60d87fe335510eb9becdc42f8d,
+        :1d26c9e87c4fba2c33e837d07900d961,
+        :2c63d083fadc891e5d74bc1f875d9ff0,
+        :33657cd3f27336a40358010a83cb5ba4,
+        :4a05c90e34e402f6bf403cb59b6ab35d,
+        :4a383edf9c0d27107967c381e07de1fb,
+        :4fbea2865d6619ae6003683f9e2b6114,
+        :81d19b6efffba174699e02a06d1e14b0,
+        :82f2a62191c6e403299762c8f358f6e1,
+        :9489bbf4700611a4533819de8876e45d,
+        :99ec2b19c1f4718ffbb299240054e54b,
+        :b5c4fd2f0e8208765e3f2b28d09e158b,
+        :b745c49edd092fb4328f9d74753de4f8,
+        :d092fd6164cf5fad8a95f6841887c83b,
+        :ea28b2279e4125ce19732d3fec101ad1 .
+
+:56e2d1d1f358b7c29af171ee3a94bc91 a sbm:ClassRelation ;
+    void:triples 17 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:5879e1bc8eab0727758ed4f8dc4ebfa1 a sbm:ClassRelation ;
+    void:triples 19194 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:5982f20b7603e269431d43b1ceeb41af a sbm:ClassRelation ;
+    void:triples 1596567 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#PopulationFrequency> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#THaplotype> .
+
+:5d62d40e6b78b251f2855709da834e11 a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 12 ;
+    sbm:classRelation :82526450661a27ffa2d16b227f235f20 .
+
+:5d946fbc26853b7e05535586a4586c68 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#AHaplotype> ;
+    void:entities 174376 .
+
+:5ec363bc699e570731688328c223ab4e a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#sequenceLength> ;
+    void:triples 9573647 ;
+    sbm:classRelation :00c982e76048f5cf1a51a441caf6c151,
+        :04109e0eeef5165ba6ece03f2f767a19,
+        :616caaaab6cbbec276b302713111cf47,
+        :8966ace668bf9b8df0a8d288d47b4036,
+        :97029ca1f330f042c02d666339f69427,
+        :ab30f498d5294b35f9ae734ee0e32919,
+        :ca428d83f7175190e2e4485f656cfb99 .
+
+:615665e7cb7c53ed502563bb2c71ba05 a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#CHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:616caaaab6cbbec276b302713111cf47 a sbm:ClassRelation ;
+    void:triples 485997 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#THaplotype> .
+
+:61ce2d4aa02f22499c461be33610e35b a sbm:ClassRelation ;
+    void:triples 58731086 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Variant> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#CHaplotype> .
+
+:61f6b704ce87fb4816f9b833ca6230e5 a sbm:ClassRelation ;
+    void:triples 6791612 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#SampleHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#AHaplotype> .
+
+:623aecd48d074471c4fdd1fd6e43cb75 a sbm:ClassRelation ;
+    void:triples 16238674 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#PopulationFrequency> .
+
+:6c194195f5157c3a2de685605c083622 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:6e174af0f03d1a7228aa77113c9ab0ad a sbm:ClassRelation ;
+    void:triples 19194 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:7091a411634d789e863b9bc4b8866ac0 a sbm:ClassRelation ;
+    void:triples 1240655 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Del> .
+
+:7168a00fcbf3f63c043691b6ae88989c a sbm:ClassRelation ;
+    void:triples 19194 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:73f8c9dce13767a2a8fd0ea4eec9c86d a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACHaplotype> .
+
+:743d918f282427cc3947b6076498fddb a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#alleleCount> ;
+    void:triples 32537878 ;
+    sbm:classRelation :623aecd48d074471c4fdd1fd6e43cb75,
+        :bc91d95c473e6d57b13540de92d4bc49 .
+
+:78a473d58262f4e6ab66474a20d9ca9d a sbm:ClassRelation ;
+    void:triples 4554474 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#PopulationFrequency> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GHaplotype> .
+
+:7a4624a40b0bfad4d063e509b9a36d8d a sbm:ClassRelation ;
+    void:triples 3695204 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GHaplotype> .
+
+:7a49de4ba9af746cd05555ac454c3fd4 a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#AHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACHaplotype> .
+
+:7ade62f0e940c5ed661450c57184e38b a sbm:ClassRelation ;
+    void:triples 408 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Sample> .
+
+:7c4bb9db0990d6b0c8f7668a84b7685d a sbm:ClassRelation ;
+    void:triples 1197388 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#PopulationFrequency> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACHaplotype> .
+
+:7e78b3d21bfa2cc2edc3c041a2bd7bd6 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#totalCount> ;
+    void:triples 9573647 ;
+    sbm:classRelation :4ee50913893353272734e3fb19cf234b,
+        :50acf1e1be7293ea44c1a610e7b8c616,
+        :5305dd5655ce132a5d7827bb4ff76d0f,
+        :552ac79859914530508f157442adccb7,
+        :7a4624a40b0bfad4d063e509b9a36d8d,
+        :87a297a5674f47099b161cead117fcd3,
+        :bb15c6db2535852eb06532c8e96dfb8b .
+
+:7f40fcd68e847b86e393f0c4a8a8c964 a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 15498374 ;
+    sbm:classRelation :34ea152f25094c2259fe2fbec16590d4 .
+
+:800e5908fda6e5d6848aac110a3ee20f a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#tHaplotype> ;
+    void:triples 5102847 ;
+    sbm:classRelation :1e06ac9a89f83acb7eaa1c70f176a7dc,
+        :54fb9b4a854d6b68af0e00f1e03a5b85,
+        :c12bab04ef3d1450fbcb93dc9435616c .
+
+:814a7c93255290812e29acc7efed27ea a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 19195 ;
+    sbm:classRelation :0a9145e19e746e7d3b2f2610281220e3,
+        :5879e1bc8eab0727758ed4f8dc4ebfa1 .
+
+:818b5057270d4353184637570e8eef06 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 34 ;
+    sbm:classRelation :56e2d1d1f358b7c29af171ee3a94bc91,
+        :cf578b401a23492dd99b4d48474f5a92 .
+
+:81d19b6efffba174699e02a06d1e14b0 a sbm:ClassRelation ;
+    void:triples 1659377 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Ins> .
+
+:81e78121bb2639833160641cb5252112 a sbm:ClassRelation ;
+    void:triples 9 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:82526450661a27ffa2d16b227f235f20 a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:82f2a62191c6e403299762c8f358f6e1 a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#CHaplotype> .
+
+:830e5a3890823a956ad371537e4a7193 a sbm:ClassRelation ;
+    void:triples 3832273 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:83b5126a5930452e856a0ff117130860 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#hasVariant> ;
+    void:triples 537224468 ;
+    sbm:classRelation :32d9be77ae077e1b68f3e16626395858,
+        :43e1b4d58ad95a7bb3868c3128f3ad74,
+        :61ce2d4aa02f22499c461be33610e35b,
+        :972766659f7332f34505345720b0d644 .
+
+:85a668aea40d2de3a55c66491ecbccd1 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#SuperPopulation> .
+
+:861f0d87ca8d1956ea4cbfcdbc515503 a sbm:ClassRelation ;
+    void:triples 258 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Population> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Sample> .
+
+:86e280e89b249341e1b4939f7eb82c36 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#SampleHaplotype> ;
+    void:entities 6791612 .
+
+:87a297a5674f47099b161cead117fcd3 a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACHaplotype> .
+
+:89116092b2c1fd6ea40900989439469d a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#CHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACHaplotype> .
+
+:8946ab46abf1176c86d2b13a51dd8584 a sbm:ClassRelation ;
+    void:triples 12559048 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#SNV> .
+
+:8966ace668bf9b8df0a8d288d47b4036 a sbm:ClassRelation ;
+    void:triples 3695204 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GHaplotype> .
+
+:89cce6bc5c7d336e252206f5543f5d1c a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#aHaplotype> ;
+    void:triples 5091836 ;
+    sbm:classRelation :1dd45842f84b63810a4b36508236fc1a,
+        :49de53879f9e6fcba7aaa0fe4ac92af9,
+        :7a49de4ba9af746cd05555ac454c3fd4,
+        :9d5a4e84c172b18e20f3dd8c53ff307b .
+
+:8c9b332f3f49ccfe8393742f0351bb32 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/gvo#alt> ;
+    void:triples 15459969 ;
+    sbm:classRelation :30c2ac17f16b3859c42511c3fcc52a6e,
+        :47ef80837e92a2ec7e5d29ab010fed03,
+        :48073e325753d18bf977093f98a954be,
+        :a43439adcbd3402fc360000f481425da .
+
+:8e27bd1cf7f29c21e3508a6cab48d2a4 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#CHaplotype> ;
+    void:entities 300610 .
+
+:8e7c38e875b01f7f6a199e2671178f9e a void:Dataset ;
+    void:property skos:altLabel ;
+    void:triples 9573656 ;
+    sbm:classRelation :0a3f1212d7491c4d28dd05fbf0c85184,
+        :962555dc5020e586ff5d3b352bf178d9,
+        :9f5aabd260269b4c90b9fe6b4f038447,
+        :a5b374e43af1f8230ff00626c6f00854,
+        :d3c565012b3cab8c05d5f1a63913f979,
+        :d477f7529357a7785365a090719b7d73,
+        :dcc6f9ffbd753fc169abda7410406760,
+        :e7a334ac86089a9eb5e73c6d1426c725 .
+
+:8fa833ee9b1c36969ca3b89e77908a75 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#SuperPopulation> ;
+    void:entities 5 .
+
+:8fc15d03b1f8a90915e0b79ec159edb4 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:912bd584329e558f6cb4c8ccd37ce944 a sbm:ClassRelation ;
+    void:triples 258 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Sample> .
+
+:91d9c1d1723998ee8aed9a0a6c5059c7 a sbm:ClassRelation ;
+    void:triples 6791612 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Sample> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#SampleHaplotype> .
+
+:9489bbf4700611a4533819de8876e45d a sbm:ClassRelation ;
+    void:triples 784577 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:956191f03113ad05388c56a0426a3001 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#group> ;
+    void:triples 408 ;
+    sbm:classRelation :7ade62f0e940c5ed661450c57184e38b .
+
+:962555dc5020e586ff5d3b352bf178d9 a sbm:ClassRelation ;
+    void:triples 485997 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#THaplotype> .
+
+:96de8f7a4e0c734913b8d6f90be05606 a sbm:ClassRelation ;
+    void:triples 16299204 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:97029ca1f330f042c02d666339f69427 a sbm:ClassRelation ;
+    void:triples 3832273 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:972766659f7332f34505345720b0d644 a sbm:ClassRelation ;
+    void:triples 79572482 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Variant> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#THaplotype> .
+
+:977cd900290f9648e94d98b8ecd6374d a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#population> ;
+    void:triples 16238932 ;
+    sbm:classRelation :861f0d87ca8d1956ea4cbfcdbc515503,
+        :b43a600b8d4c4d5e7d13b407f3f15fc0 .
+
+:977f455ac646c3e5ee9fb9292882d942 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#hgvsP> ;
+    void:triples 272615 ;
+    sbm:classRelation :df1678930c39b15a7ca9813b1b9ce330 .
+
+:97e3c59b9d99747594263b284b90eb20 a sbm:ClassRelation ;
+    void:triples 19194 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:9806043fe58e2d5840aaad9d4be9db5e a sbm:ClassRelation ;
+    void:triples 17 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:98dfaa963d20a9658458db18c34f11c7 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#sample> ;
+    void:triples 6791612 ;
+    sbm:classRelation :91d9c1d1723998ee8aed9a0a6c5059c7 .
+
+:99458d1bb89790312392bd2ca97cd77b a sbm:ClassRelation ;
+    void:triples 27 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Population> .
+
+:99ec2b19c1f4718ffbb299240054e54b a sbm:ClassRelation ;
+    void:triples 1240655 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Del> .
+
+:9d5a4e84c172b18e20f3dd8c53ff307b a sbm:ClassRelation ;
+    void:triples 784577 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#AHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:9d976bfc86ad0627f2464430ebc26f38 a sbm:ClassRelation ;
+    void:triples 12559048 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#SNV> .
+
+:9f5aabd260269b4c90b9fe6b4f038447 a sbm:ClassRelation ;
+    void:triples 9 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:9f628c28175fb215be128d620b3ee886 a sbm:ClassRelation ;
+    void:triples 19194 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:a07668305e5ea2f3592b0748d0d1bfd4 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:a13ce0698d6a93beac85c908ae9314ef a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#CHaplotype> .
+
+:a1cce06303552f94e4f2571b6feaa748 a sbm:ClassRelation ;
+    void:triples 16299204 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:a2ce29dd110dc6c044c3aa5a944d160c a sbm:ClassRelation ;
+    void:triples 6791612 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#SampleHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACHaplotype> .
+
+:a352c24c8fa27ebe57d3bdab092a0af7 a sbm:ClassRelation ;
+    void:triples 1659377 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Ins> .
+
+:a3dab82b3d4b7e70ed96272ec0758b0a a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#GeneRegion> ;
+    void:entities 19194 .
+
+:a43439adcbd3402fc360000f481425da a sbm:ClassRelation ;
+    void:triples 889 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Indel> .
+
+:a565a8c048274946848a01fd710a7190 a sbm:ClassRelation ;
+    void:triples 14 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:a5b374e43af1f8230ff00626c6f00854 a sbm:ClassRelation ;
+    void:triples 3832273 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:a608073de82df5fe0048fd91eeef5774 a sbm:ClassRelation ;
+    void:triples 19 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:a78c9bf43d6dc65a4d6aa1ce8195924c a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :336f356b5682b4526b1b898e2ebb9878 .
+
+:a7f56afc9598b08177f6cad90db79adc a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#end> ;
+    void:triples 19194 ;
+    sbm:classRelation :db396ade018d0bc55b09e25cc87cbcde .
+
+:a8b203cf3df536bba9125170227f9f39 a sbm:ClassRelation ;
+    void:triples 1197388 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#PopulationFrequency> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#CHaplotype> .
+
+:a91106df967bf77bedd9d785850dbdf7 a sbm:ClassRelation ;
+    void:triples 13243551 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Variant> ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#SNV> .
+
+:ab30f498d5294b35f9ae734ee0e32919 a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACHaplotype> .
+
+:abc0dd9bcdda334e5d34bbcbebffd9f4 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#PopulationFrequency> ;
+    void:entities 16238674 .
+
+:ac67d30aa55f0cc5d66e392411d624b6 a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    void:entities 15608168 .
+
+:acc859c48f516bb5cd4a97649567f1e6 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#actgHaplotype> ;
+    void:triples 3832273 ;
+    sbm:classRelation :cf5e1f52d59e17f8add7a006ae43e3c2 .
+
+:ad91781f75a614bdf5862e7cb957f976 a void:Dataset ;
+    void:property <http://genome-variation.org/resource/gvo#ref> ;
+    void:triples 15459969 ;
+    sbm:classRelation :40f6f843b18aa3227e547cc5677819a6,
+        :8946ab46abf1176c86d2b13a51dd8584,
+        :d1db0ef5ec475f0857d1ce55a3ca66ec,
+        :e98779ddaf48e97744ebf99f265c60c7 .
+
+:b0c5658e5adc5ba61f720e52292f61fe a sbm:ClassRelation ;
+    void:triples 17 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:b38688e1f3c8c584c7696d95bc9f17ca a sbm:ClassRelation ;
+    void:triples 19194 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:b43a600b8d4c4d5e7d13b407f3f15fc0 a sbm:ClassRelation ;
+    void:triples 16238674 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Population> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#PopulationFrequency> .
+
+:b4bd2e483fcb5505a73cb2ad9668f509 a sbm:ClassRelation ;
+    void:triples 3832273 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#CHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:b5c4fd2f0e8208765e3f2b28d09e158b a sbm:ClassRelation ;
+    void:triples 174376 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#AHaplotype> .
+
+:b745c49edd092fb4328f9d74753de4f8 a sbm:ClassRelation ;
+    void:triples 6791612 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#SampleHaplotype> .
+
+:b77a7ca096a86f08e0977b58cef92684 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 17 .
+
+:b837b54513a4c02d4514d1de9ea03ff0 a sbm:ClassRelation ;
+    void:triples 6791612 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#SampleHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GHaplotype> .
+
+:ba31bfcd18ab74c5687b002fbd94d903 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#ACHaplotype> ;
+    void:entities 300610 .
+
+:bb15c6db2535852eb06532c8e96dfb8b a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#CHaplotype> .
+
+:bbe70f6b77ecc0741404ff4e6769ec3a a sbm:ClassRelation ;
+    void:triples 2102653 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#PopulationFrequency> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:bc91d95c473e6d57b13540de92d4bc49 a sbm:ClassRelation ;
+    void:triples 16299204 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:bd691675a230146c07bb7a2d0664e437 a void:Dataset ;
+    void:property owl:inverseOf ;
+    void:triples 1 ;
+    sbm:classRelation :6c194195f5157c3a2de685605c083622 .
+
+:c12bab04ef3d1450fbcb93dc9435616c a sbm:ClassRelation ;
+    void:triples 779734 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#THaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:c154ec9b414c3bf098ab5f2e0e173f32 a sbm:ClassRelation ;
+    void:triples 24 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Population> .
+
+:c3546b323fb1d52f51a678264b6023c7 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#maneStatus> ;
+    void:triples 19194 ;
+    sbm:classRelation :6e174af0f03d1a7228aa77113c9ab0ad .
+
+:c3590cd2f1a84f67d9c00b19ad6dcdd6 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#hasGeneVariant> ;
+    void:triples 16299204 ;
+    sbm:classRelation :02b128d082bbc4a1cc6184507fbb84bc,
+        :52322e5f36d2af1a0cc09f87f208d67a,
+        :a91106df967bf77bedd9d785850dbdf7,
+        :ff186eb4007e2ddcc9d59168a30e0b76 .
+
+:c426a22863c74f41ac5ebcc609b3a164 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#hgvsC> ;
+    void:triples 16299204 ;
+    sbm:classRelation :a1cce06303552f94e4f2571b6feaa748 .
+
+:c5ba2a53cab20e7d3dfb35e6bbc51a81 a sbm:ClassRelation ;
+    void:triples 6791612 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#SampleHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTGHaplotype> .
+
+:c6905d2b5aec85556eb775bf1207231c a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#ACHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:c85d2e6b150afc7bde67d53e63294dba a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#cHaplotype> ;
+    void:triples 5218070 ;
+    sbm:classRelation :3b4818a0d39927eba24a29e6c88623d4,
+        :615665e7cb7c53ed502563bb2c71ba05,
+        :89116092b2c1fd6ea40900989439469d,
+        :b4bd2e483fcb5505a73cb2ad9668f509 .
+
+:c8ce2b3ecd257d1950ec7e00a0d41759 a sbm:ClassRelation ;
+    void:triples 6791612 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#SampleHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#CHaplotype> .
+
+:c8fbb4ca8045ac703ed6dad7f7fdad37 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#frequency> ;
+    void:triples 16238674 ;
+    sbm:classRelation :12aa2a4cefde61d103302e01b851b99e,
+        :19cf9220b13b76c5efc14764d14fa01d,
+        :5982f20b7603e269431d43b1ceeb41af,
+        :78a473d58262f4e6ab66474a20d9ca9d,
+        :7c4bb9db0990d6b0c8f7668a84b7685d,
+        :a8b203cf3df536bba9125170227f9f39,
+        :bbe70f6b77ecc0741404ff4e6769ec3a .
+
+:ca428d83f7175190e2e4485f656cfb99 a sbm:ClassRelation ;
+    void:triples 174376 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#AHaplotype> .
+
+:cc5fb5a3bf201c53e39e0c98d8d5f32b a sbm:ClassRelation ;
+    void:triples 16299204 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:cf578b401a23492dd99b4d48474f5a92 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:cf5e1f52d59e17f8add7a006ae43e3c2 a sbm:ClassRelation ;
+    void:triples 3832273 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#ACTGHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d092fd6164cf5fad8a95f6841887c83b a sbm:ClassRelation ;
+    void:triples 12559048 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#SNV> .
+
+:d1db0ef5ec475f0857d1ce55a3ca66ec a sbm:ClassRelation ;
+    void:triples 1240655 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Del> .
+
+:d3c565012b3cab8c05d5f1a63913f979 a sbm:ClassRelation ;
+    void:triples 784577 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACTHaplotype> .
+
+:d477f7529357a7785365a090719b7d73 a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#CHaplotype> .
+
+:d4e2ebfbbe25cb556bf3b9f1afaa286e a void:Dataset ;
+    void:class <http://genome-variation.org/resource/gvo#Indel> ;
+    void:entities 889 .
+
+:d614122d81b4c9a6df0e0b3a6f71fc19 a sbm:ClassRelation ;
+    void:triples 485997 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#THaplotype> .
+
+:d61b28d1714226828b4afddabc2bbeeb a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#Variant> ;
+    void:entities 16299204 .
+
+:d86060c530bb57aba36481d522190def a sbm:ClassRelation ;
+    void:triples 19194 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:daecfc1718de384d457f82a500e228fe a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#acHaplotype> ;
+    void:triples 300610 ;
+    sbm:classRelation :c6905d2b5aec85556eb775bf1207231c .
+
+:db396ade018d0bc55b09e25cc87cbcde a sbm:ClassRelation ;
+    void:triples 19194 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:dcc6f9ffbd753fc169abda7410406760 a sbm:ClassRelation ;
+    void:triples 174376 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#AHaplotype> .
+
+:dd0aa9266d14dc17f6c45cbe85e3f091 a sbm:ClassRelation ;
+    void:triples 784577 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#ACTHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:dd7ad1882ca07d84351aa6bc522c8062 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 25 .
+
+:df1678930c39b15a7ca9813b1b9ce330 a sbm:ClassRelation ;
+    void:triples 272615 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:e2712a0e0d37b56e8a1c9b719e4b3de0 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#begin> ;
+    void:triples 19194 ;
+    sbm:classRelation :7168a00fcbf3f63c043691b6ae88989c .
+
+:e2945becfb2f101648c71164f20d5ed6 a sbm:ClassRelation ;
+    void:triples 3695204 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GHaplotype> .
+
+:e7a334ac86089a9eb5e73c6d1426c725 a sbm:ClassRelation ;
+    void:triples 300610 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#ACHaplotype> .
+
+:e8bc78eb114cc9050d206d4dc5af2ce9 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#hasSampleHaplotype> ;
+    void:triples 47432500 ;
+    sbm:classRelation :274a4be968fb10dc81c53638a9a9f7f6,
+        :4aff4618b30fcc5084def6c8fafe7036,
+        :61f6b704ce87fb4816f9b833ca6230e5,
+        :a2ce29dd110dc6c044c3aa5a944d160c,
+        :b837b54513a4c02d4514d1de9ea03ff0,
+        :c5ba2a53cab20e7d3dfb35e6bbc51a81,
+        :c8ce2b3ecd257d1950ec7e00a0d41759 .
+
+:e98779ddaf48e97744ebf99f265c60c7 a sbm:ClassRelation ;
+    void:triples 889 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Indel> .
+
+:e99d3ae68031458a638b5fadb9b91164 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#regionName> ;
+    void:triples 19194 ;
+    sbm:classRelation :493a77973a9ddc828386a4a2c8adf4eb .
+
+:ea28b2279e4125ce19732d3fec101ad1 a sbm:ClassRelation ;
+    void:triples 27 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Population> .
+
+:eac08058c707cccc2077013802a02455 a sbm:ClassRelation ;
+    void:triples 13243551 ;
+    sbm:objectClass <http://genome-variation.org/resource/gvo#SNV> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#Variant> .
+
+:ec7f4d24625c3cd07498eafbfe2fda4b a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#Region> ;
+    void:entities 19194 .
+
+:ede3046f5c1ad2122dc6c2778102bf43 a sbm:ClassRelation ;
+    void:triples 38 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:f3db194b1cac131ac6adc4e770a8eb12 a void:Dataset ;
+    void:class <http://jogo.csml.org/ontology#Population> ;
+    void:entities 27 .
+
+:f3f921ed9be276628409a29b45beab28 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#gHaplotype> ;
+    void:triples 7527477 ;
+    sbm:classRelation :0d230494389f76027463d5bc8b1d2d8c,
+        :fde0e77a0aefceb1774450bd013f7b0d .
+
+:f401a8efab5154a1895b94fe633b6578 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#annotationImpact> ;
+    void:triples 16299204 ;
+    sbm:classRelation :3aff7d7fc093bb98030b62acddbd611c .
+
+:f6c9a2d9e42b4a62688dc108df913892 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#location> ;
+    void:triples 15479163 ;
+    sbm:classRelation :0aab6ca1f0f71bc90521839ab0abab02,
+        :7091a411634d789e863b9bc4b8866ac0,
+        :9d976bfc86ad0627f2464430ebc26f38,
+        :a352c24c8fa27ebe57d3bdab092a0af7,
+        :b38688e1f3c8c584c7696d95bc9f17ca .
+
+:f704de51f68ec77131cae2ab8c965ff3 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#genomicVariant> ;
+    void:triples 16299204 ;
+    sbm:classRelation :1a3e1650454c15d8032bc6dff307464e,
+        :3fee9bf51aebe1b024f35bb100c05c34,
+        :53fb0f8101b015c500fe8627c889b9e3,
+        :eac08058c707cccc2077013802a02455 .
+
+:f81e010f528b84a6ecf7225dde38a7f1 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:f88ab8d20fd99c8bb1be9fecbcb589f6 a void:Dataset ;
+    void:property <http://jogo.csml.org/ontology#maneVersion> ;
+    void:triples 19194 ;
+    sbm:classRelation :9f628c28175fb215be128d620b3ee886 .
+
+:fde0e77a0aefceb1774450bd013f7b0d a sbm:ClassRelation ;
+    void:triples 3695204 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#GHaplotype> ;
+    sbm:subjectClass <http://jogo.csml.org/ontology#GeneRegion> .
+
+:ff186eb4007e2ddcc9d59168a30e0b76 a sbm:ClassRelation ;
+    void:triples 1748293 ;
+    sbm:objectClass <http://jogo.csml.org/ontology#Variant> ;
+    sbm:subjectClass <http://genome-variation.org/resource/gvo#Ins> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :f517cdd1d7d2781f007e0745d8deb8d0 .
+
+:sparql-default-graph a sd:Graph .
+
+:f517cdd1d7d2781f007e0745d8deb8d0 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :01e3c7757f3a27d449f7c88c7dc59c23,
+        :05d7428d6a14acaf47f47e5c70234bd5,
+        :0a309d1d8d6cc92839fbca3e539f1beb,
+        :1c82af50c4b512848ca2d945397f3630,
+        :21d56e6dea365106599e864873e8d892,
+        :253ed2c9624355f1f3b71d3a6fa65e47,
+        :2828745ca4dfbeaa04c5360283ba50a7,
+        :288ec98c6fc79b4e4a8c4f1975febf80,
+        :3aeb07a4710a27b77ea6fdd88c1d3076,
+        :5d946fbc26853b7e05535586a4586c68,
+        :86e280e89b249341e1b4939f7eb82c36,
+        :8e27bd1cf7f29c21e3508a6cab48d2a4,
+        :8fa833ee9b1c36969ca3b89e77908a75,
+        :a3dab82b3d4b7e70ed96272ec0758b0a,
+        :abc0dd9bcdda334e5d34bbcbebffd9f4,
+        :ac67d30aa55f0cc5d66e392411d624b6,
+        :b77a7ca096a86f08e0977b58cef92684,
+        :ba31bfcd18ab74c5687b002fbd94d903,
+        :d4e2ebfbbe25cb556bf3b9f1afaa286e,
+        :d61b28d1714226828b4afddabc2bbeeb,
+        :dd7ad1882ca07d84351aa6bc522c8062,
+        :ec7f4d24625c3cd07498eafbfe2fda4b,
+        :f3db194b1cac131ac6adc4e770a8eb12,
+        :f81e010f528b84a6ecf7225dde38a7f1 ;
+    void:classes 24 ;
+    void:distinctObjects 174029249 ;
+    void:distinctSubjects 80010024 ;
+    void:properties 47 ;
+    void:propertyPartition :050131a99f91953c78cb803fba1acec1,
+        :14e7f2a8a9ebe59b6947969a019ae3b1,
+        :1962b5b2a8053f220e38f065e13a1e69,
+        :1e28abd583035f623a03251de2439954,
+        :1f613d68d9bab30b466450706efa12ab,
+        :2b2de5a7cac2719d6cd6b17070b1ba2c,
+        :30d1efe47bcda86d57ad61e353009f11,
+        :3676809a4f8d3f363b23a762bd4f10b8,
+        :39dbead9cda0785858f8547e5f524a91,
+        :3a387af2ebfc79de1d546c8263d1644b,
+        :4e0fc2df9393e921766446c59c056bbe,
+        :55b3829de221ed6a8089dacb07edc121,
+        :5d62d40e6b78b251f2855709da834e11,
+        :5ec363bc699e570731688328c223ab4e,
+        :743d918f282427cc3947b6076498fddb,
+        :7e78b3d21bfa2cc2edc3c041a2bd7bd6,
+        :7f40fcd68e847b86e393f0c4a8a8c964,
+        :800e5908fda6e5d6848aac110a3ee20f,
+        :814a7c93255290812e29acc7efed27ea,
+        :818b5057270d4353184637570e8eef06,
+        :83b5126a5930452e856a0ff117130860,
+        :89cce6bc5c7d336e252206f5543f5d1c,
+        :8c9b332f3f49ccfe8393742f0351bb32,
+        :8e7c38e875b01f7f6a199e2671178f9e,
+        :956191f03113ad05388c56a0426a3001,
+        :977cd900290f9648e94d98b8ecd6374d,
+        :977f455ac646c3e5ee9fb9292882d942,
+        :98dfaa963d20a9658458db18c34f11c7,
+        :a78c9bf43d6dc65a4d6aa1ce8195924c,
+        :a7f56afc9598b08177f6cad90db79adc,
+        :acc859c48f516bb5cd4a97649567f1e6,
+        :ad91781f75a614bdf5862e7cb957f976,
+        :bd691675a230146c07bb7a2d0664e437,
+        :c3546b323fb1d52f51a678264b6023c7,
+        :c3590cd2f1a84f67d9c00b19ad6dcdd6,
+        :c426a22863c74f41ac5ebcc609b3a164,
+        :c85d2e6b150afc7bde67d53e63294dba,
+        :c8fbb4ca8045ac703ed6dad7f7fdad37,
+        :daecfc1718de384d457f82a500e228fe,
+        :e2712a0e0d37b56e8a1c9b719e4b3de0,
+        :e8bc78eb114cc9050d206d4dc5af2ce9,
+        :e99d3ae68031458a638b5fadb9b91164,
+        :f3f921ed9be276628409a29b45beab28,
+        :f401a8efab5154a1895b94fe633b6578,
+        :f6c9a2d9e42b4a62688dc108df913892,
+        :f704de51f68ec77131cae2ab8c965ff3,
+        :f88ab8d20fd99c8bb1be9fecbcb589f6 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 1042087006 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :f517cdd1d7d2781f007e0745d8deb8d0 ;
+    sd:name <http://rdfportal.org/dataset/jogo> .
+

@@ -1,0 +1,173 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:15cb2433917ff39a76768c9970154ba0 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 148 .
+
+:1667f99a9578b45bb7d9c9a87fd9f02e a sbm:ClassRelation ;
+    void:triples 147 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:1dba22e301964e5c4b787a4772bd2b0b a sbm:ClassRelation ;
+    void:triples 147 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:21c769f5e4308a1331801c0d7a339e2c a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 156 .
+
+:388ba651a55e9d38fa8fda4b16ff568e a sbm:ClassRelation ;
+    void:triples 142 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:3c3ea1f1734d2b950fc1a93097d27e16 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:3e64d0de9129c8491ccc2fb0a6eb00e3 a sbm:ClassRelation ;
+    void:triples 156 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:4639c27d1c2f5f3f574b8e4dfe20c1e0 a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 2 ;
+    sbm:classRelation :3c3ea1f1734d2b950fc1a93097d27e16,
+        :4ab656a28735307c266a70201e506163 .
+
+:47b3e3d943f0d68c77846ad0e7760791 a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 282 ;
+    sbm:classRelation :e88d070bdfabeb86aeea3e283e9e422a .
+
+:4ab656a28735307c266a70201e506163 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:50a0ee66d75411ecc2a1663d24e6ff32 a sbm:ClassRelation ;
+    void:triples 147 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:572c021e264c0a511cc7506e519b4111 a void:Dataset ;
+    void:property <http://togoid.dbcls.jp/ontology#display_label> ;
+    void:triples 147 ;
+    sbm:classRelation :c789c07f487573f381c1fe05e9bea18e .
+
+:686aad9e314dac124cbe4a3b7322ec4a a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 303 ;
+    sbm:classRelation :1dba22e301964e5c4b787a4772bd2b0b,
+        :3e64d0de9129c8491ccc2fb0a6eb00e3 .
+
+:6f1abb7fc02bf667b8453f6083167569 a sbm:ClassRelation ;
+    void:triples 119 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:7d8abcca842ae2fe06b8393be77efcfc a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 119 ;
+    sbm:classRelation :6f1abb7fc02bf667b8453f6083167569 .
+
+:a09361b67ab09f3b74c3f383fe251cb8 a sbm:ClassRelation ;
+    void:triples 147 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:ac20951babae3b591a46363c8e1969e5 a void:Dataset ;
+    void:property owl:inverseOf ;
+    void:triples 142 ;
+    sbm:classRelation :388ba651a55e9d38fa8fda4b16ff568e .
+
+:c789c07f487573f381c1fe05e9bea18e a sbm:ClassRelation ;
+    void:triples 147 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d9236e79317bb2cf23457543bb46d3e4 a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 148 ;
+    sbm:classRelation :1667f99a9578b45bb7d9c9a87fd9f02e .
+
+:e2f457e6111fa2da0b50bc3269dc0da9 a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 1 .
+
+:e88d070bdfabeb86aeea3e283e9e422a a sbm:ClassRelation ;
+    void:triples 282 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:e8f84660c4af881a2f45d4a047ae333e a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 148 ;
+    sbm:classRelation :a09361b67ab09f3b74c3f383fe251cb8 .
+
+:f8e4832d1175ff844129571508e8bf07 a void:Dataset ;
+    void:property rdfs:subPropertyOf ;
+    void:triples 147 ;
+    sbm:classRelation :50a0ee66d75411ecc2a1663d24e6ff32 .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :fa0fb1a19136dbf0b465423d09b13055 .
+
+:sparql-default-graph a sd:Graph .
+
+:fa0fb1a19136dbf0b465423d09b13055 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :15cb2433917ff39a76768c9970154ba0,
+        :21c769f5e4308a1331801c0d7a339e2c,
+        :e2f457e6111fa2da0b50bc3269dc0da9 ;
+    void:classes 3 ;
+    void:distinctObjects 718 ;
+    void:distinctSubjects 306 ;
+    void:properties 9 ;
+    void:propertyPartition :4639c27d1c2f5f3f574b8e4dfe20c1e0,
+        :47b3e3d943f0d68c77846ad0e7760791,
+        :572c021e264c0a511cc7506e519b4111,
+        :686aad9e314dac124cbe4a3b7322ec4a,
+        :7d8abcca842ae2fe06b8393be77efcfc,
+        :ac20951babae3b591a46363c8e1969e5,
+        :d9236e79317bb2cf23457543bb46d3e4,
+        :e8f84660c4af881a2f45d4a047ae333e,
+        :f8e4832d1175ff844129571508e8bf07 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 1744 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :fa0fb1a19136dbf0b465423d09b13055 ;
+    sd:name <http://rdfportal.org/dataset/togoid/ontology/togoid-ontology> .
+

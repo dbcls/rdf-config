@@ -1,0 +1,451 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:061f6c3e9f4948fd5b6c0fe8cf0903a5 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#ConstitutionalUnit> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CHEBI_33839> .
+
+:1b7f0699ab996cbe645355ee873f87e0 a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:1b9ddd0d2a929e23f3eca96842197fab a sbm:ClassRelation ;
+    void:triples 61 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MonomerBasedName> .
+
+:207856a7b660050042285a20714eecad a void:Dataset ;
+    void:property dcterms:creator ;
+    void:triples 12 ;
+    sbm:classRelation :a5090f1b81711373a1a69e8dffeca84d .
+
+:26a981ae11a3238c31661b2cac61072f a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/pageRange> ;
+    void:triples 11 ;
+    sbm:classRelation :36f3fbe05d02d44841f7b2b129aaebd5 .
+
+:28e7ac61d629dc69c59047aedae155ec a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#JapaneseName> ;
+    void:entities 93 .
+
+:2e0b07d03f0f25a390d4e339ad1be004 a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:36f3fbe05d02d44841f7b2b129aaebd5 a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:385ffed534555efa66e8b7d7db78c26f a sbm:ClassRelation ;
+    void:triples 328 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:38822b870b5da9ea74b444c533ce1007 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MolecularFormula> .
+
+:3a3c01b68c74a74a96a4d21c08786b68 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CHEBI_33839> .
+
+:3a8c95e5562dae1ee21e54aa01ba4a7a a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 13 ;
+    sbm:classRelation :2e0b07d03f0f25a390d4e339ad1be004 .
+
+:3f5616334498e42305e91afd06c01714 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#ConstitutionalUnit> .
+
+:42807afde078db33c6f3ea0e28ae2c5f a sbm:ClassRelation ;
+    void:triples 24 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Abbreviation> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> .
+
+:43333deb3eb690c7e439487bb14b993f a sbm:ClassRelation ;
+    void:triples 372 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/polymer-bio-ont/Schema#BioDegradation> .
+
+:44f50537be87eb6a9dd9461b9c6abe9c a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/volume> ;
+    void:triples 11 ;
+    sbm:classRelation :1b7f0699ab996cbe645355ee873f87e0 .
+
+:45240065e3f289677a127af825345871 a sbm:ClassRelation ;
+    void:triples 99 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#StructureBasedName> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CHEBI_33839> .
+
+:46da7c13b4d5c1923a975907d8537ac6 a sbm:ClassRelation ;
+    void:triples 372 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/polymer-bio-ont/Schema#BioDegradation> .
+
+:4975ca46fb63c2cae517c02cd7b06838 a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/doi> ;
+    void:triples 328 ;
+    sbm:classRelation :385ffed534555efa66e8b7d7db78c26f .
+
+:4fecf694f5945522a4e9f874084eb36e a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#ConstitutionalUnit> ;
+    void:entities 44 .
+
+:510f6b6e5964785774466c9d71bfc271 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MolecularFormula> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#ConstitutionalUnit> .
+
+:51eae79cb6a41ee31c133924b7591c39 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 795 ;
+    sbm:classRelation :6c33cf6fe48d5e45e5e2c88ec0ff6427,
+        :7be32807a958553aa24ba7e7fed07147,
+        :894159a3eb7fc9146740f1c833830a06,
+        :8fd5e24fd51b58e5354ca384189c3227,
+        :989a03f4dd2e98ad9098e40dae4beda4 .
+
+:5802e43b2d7f4e2ef23bfd97f40f0edc a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000008> ;
+    void:triples 448 ;
+    sbm:classRelation :061f6c3e9f4948fd5b6c0fe8cf0903a5,
+        :42807afde078db33c6f3ea0e28ae2c5f,
+        :45240065e3f289677a127af825345871,
+        :63a1e07b5dce0bfbbfcb720f35eb92c1,
+        :826501a0a62cb692c2a0873273f30990,
+        :8e21b4c7a995458899c6658d11ba2ce8,
+        :b771aeb9ed871078a040365d0ecd4d4c,
+        :bf0e719a9f102a6823cf10a84173fae7,
+        :c06dedcf4b9f39db0f3a9860ce2e9083,
+        :c62340223d4cd4fe23d2e2774af33409,
+        :f0c1d36c37adefc373c83915d0488235,
+        :f6c3015b113b0c62d37e9a05b0985b59 .
+
+:5940e85ec46c1f139498a0edfc578374 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Smiles> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#ConstitutionalUnit> .
+
+:59cf6ec0dde5a351d7b890a3c3bcba56 a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MolecularWeight> ;
+    void:entities 44 .
+
+:5b8320dc943414be4893e0c01e56ff18 a sbm:ClassRelation ;
+    void:triples 512 ;
+    sbm:objectClass <http://purl.org/ontology/bibo/Article> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/polymer-bio-ont/Schema#BioDegradation> .
+
+:5e7a8ad2339e0f0475134568138480f0 a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:5fc5c4f13199f97e61efde9071055146 a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/polymer-bio-ont/Schema#BioDegradation> ;
+    void:entities 372 .
+
+:63a1e07b5dce0bfbbfcb720f35eb92c1 a sbm:ClassRelation ;
+    void:triples 99 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#StructureBasedName> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> .
+
+:65166e719013567ba1ed46a3d7344eb0 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MolecularWeight> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#ConstitutionalUnit> .
+
+:674a2eb8b4c87c45292d8149bb53cfdc a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000300> ;
+    void:triples 533 ;
+    sbm:classRelation :1b9ddd0d2a929e23f3eca96842197fab,
+        :38822b870b5da9ea74b444c533ce1007,
+        :6fe08b35e75fdddae90006962755bf2a,
+        :7b633c3158266eeecd68dfaf1e4e48da,
+        :882baf71be4226c47a84d68ab017dc56,
+        :99dc37dd25efa49c46415c81db63c299,
+        :a7fab9b293414185e455c342b88d4325,
+        :bad6a583e122e34527fcbc0a00e57730,
+        :c4c4eb1eecf228517a480cdc9a2adb23 .
+
+:6c33cf6fe48d5e45e5e2c88ec0ff6427 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> .
+
+:6fe08b35e75fdddae90006962755bf2a a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#RationalFormula> .
+
+:7b633c3158266eeecd68dfaf1e4e48da a sbm:ClassRelation ;
+    void:triples 99 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#StructureBasedName> .
+
+:7ba1dfa896422663ea7468929a6d5261 a void:Dataset ;
+    void:property <http://purl.obolibrary.org/obo/RO_0000057> ;
+    void:triples 744 ;
+    sbm:classRelation :43333deb3eb690c7e439487bb14b993f,
+        :945357797d60768e1bc4ca1659f9a56a .
+
+:7be32807a958553aa24ba7e7fed07147 a sbm:ClassRelation ;
+    void:triples 335 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:826501a0a62cb692c2a0873273f30990 a sbm:ClassRelation ;
+    void:triples 93 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#JapaneseName> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CHEBI_33839> .
+
+:8489a5e7874a709212ae7b4d50023a82 a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#RationalFormula> ;
+    void:entities 44 .
+
+:8739cb33c8d282e015dc160eccc6e81c a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:882baf71be4226c47a84d68ab017dc56 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Smiles> .
+
+:894159a3eb7fc9146740f1c833830a06 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CHEBI_33839> .
+
+:8962a29a6249ed5148db458d2201064c a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#OtherName> ;
+    void:entities 80 .
+
+:8e21b4c7a995458899c6658d11ba2ce8 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#ConstitutionalUnit> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> .
+
+:8fd5e24fd51b58e5354ca384189c3227 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#ConstitutionalUnit> .
+
+:945357797d60768e1bc4ca1659f9a56a a sbm:ClassRelation ;
+    void:triples 372 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CHEBI_33839> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/polymer-bio-ont/Schema#BioDegradation> .
+
+:989a03f4dd2e98ad9098e40dae4beda4 a sbm:ClassRelation ;
+    void:triples 372 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/polymer-bio-ont/Schema#BioDegradation> .
+
+:99ba97996a346bb5d5b42fb5bcdc1d54 a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#StructureBasedName> ;
+    void:entities 99 .
+
+:99dc37dd25efa49c46415c81db63c299 a sbm:ClassRelation ;
+    void:triples 93 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#JapaneseName> .
+
+:9a5f6d58ab7d5967df51d2e1f9618728 a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/publicationDate> ;
+    void:triples 11 ;
+    sbm:classRelation :8739cb33c8d282e015dc160eccc6e81c .
+
+:9b5a40f6e9c20a95e1e9f42be22ad225 a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Abbreviation> ;
+    void:entities 24 .
+
+:a460f87adcb9e131ff2eaa20ca461858 a void:Dataset ;
+    void:property <http://purl.obolibrary.org/obo/BFO_0000051> ;
+    void:triples 176 ;
+    sbm:classRelation :510f6b6e5964785774466c9d71bfc271,
+        :5940e85ec46c1f139498a0edfc578374,
+        :65166e719013567ba1ed46a3d7344eb0,
+        :b3d8fb64feaac2fdce46134ecf833507 .
+
+:a5090f1b81711373a1a69e8dffeca84d a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.org/ontology/bibo/Article> .
+
+:a7fab9b293414185e455c342b88d4325 a sbm:ClassRelation ;
+    void:triples 24 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Abbreviation> .
+
+:a92e75419aec0f0039fd5b10fcbfcca9 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 462 ;
+    sbm:classRelation :3a3c01b68c74a74a96a4d21c08786b68,
+        :3f5616334498e42305e91afd06c01714,
+        :46da7c13b4d5c1923a975907d8537ac6,
+        :c9063c8c94fd49f3de429c5567c0b3b9 .
+
+:a9e84fec125e785975483f338dc5865e a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Smiles> ;
+    void:entities 44 .
+
+:b1cf1cf19a3a4f85369aab7a8f726bc2 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CHEBI_33839> ;
+    void:entities 44 .
+
+:b3d8fb64feaac2fdce46134ecf833507 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#RationalFormula> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#ConstitutionalUnit> .
+
+:b702d6b04dde1803c32bfffbe5012116 a void:Dataset ;
+    void:class <http://purl.org/ontology/bibo/Article> ;
+    void:entities 335 .
+
+:b771aeb9ed871078a040365d0ecd4d4c a sbm:ClassRelation ;
+    void:triples 80 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#OtherName> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> .
+
+:bad6a583e122e34527fcbc0a00e57730 a sbm:ClassRelation ;
+    void:triples 80 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#OtherName> .
+
+:bbe4a8ceddb9358f6589e3fc1cd0d7dd a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MonomerBasedName> ;
+    void:entities 61 .
+
+:bf0e719a9f102a6823cf10a84173fae7 a sbm:ClassRelation ;
+    void:triples 80 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#OtherName> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CHEBI_33839> .
+
+:c06dedcf4b9f39db0f3a9860ce2e9083 a sbm:ClassRelation ;
+    void:triples 61 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MonomerBasedName> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CHEBI_33839> .
+
+:c4c4eb1eecf228517a480cdc9a2adb23 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MolecularWeight> .
+
+:c62340223d4cd4fe23d2e2774af33409 a sbm:ClassRelation ;
+    void:triples 24 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Abbreviation> ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CHEBI_33839> .
+
+:c9063c8c94fd49f3de429c5567c0b3b9 a sbm:ClassRelation ;
+    void:triples 44 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> .
+
+:ccd3ff17f68fae43c02b53548bf4f2cc a void:Dataset ;
+    void:property <http://prismstandard.org/namespaces/basic/2.0/publicationName> ;
+    void:triples 11 ;
+    sbm:classRelation :5e7a8ad2339e0f0475134568138480f0 .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:dc9b6637344aecaffadf74abbb3d5353 a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> ;
+    void:entities 44 .
+
+:e10d1d1f604987e247a11cb6712d8f79 a void:Dataset ;
+    void:property dcterms:referecens ;
+    void:triples 514 ;
+    sbm:classRelation :5b8320dc943414be4893e0c01e56ff18 .
+
+:e826d58ef7f708770ed0dc0b042233b5 a void:Dataset ;
+    void:class <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MolecularFormula> ;
+    void:entities 44 .
+
+:f0c1d36c37adefc373c83915d0488235 a sbm:ClassRelation ;
+    void:triples 61 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#MonomerBasedName> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> .
+
+:f6c3015b113b0c62d37e9a05b0985b59 a sbm:ClassRelation ;
+    void:triples 93 ;
+    sbm:objectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#JapaneseName> ;
+    sbm:subjectClass <http://dice.nims.go.jp/ontology/PoLyInfo-ont/Schema#Homopolymer> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :a6b199c0cf8bc14d8bcf32b2ec1cb846 .
+
+:sparql-default-graph a sd:Graph .
+
+:a6b199c0cf8bc14d8bcf32b2ec1cb846 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :28e7ac61d629dc69c59047aedae155ec,
+        :4fecf694f5945522a4e9f874084eb36e,
+        :59cf6ec0dde5a351d7b890a3c3bcba56,
+        :5fc5c4f13199f97e61efde9071055146,
+        :8489a5e7874a709212ae7b4d50023a82,
+        :8962a29a6249ed5148db458d2201064c,
+        :99ba97996a346bb5d5b42fb5bcdc1d54,
+        :9b5a40f6e9c20a95e1e9f42be22ad225,
+        :a9e84fec125e785975483f338dc5865e,
+        :b1cf1cf19a3a4f85369aab7a8f726bc2,
+        :b702d6b04dde1803c32bfffbe5012116,
+        :bbe4a8ceddb9358f6589e3fc1cd0d7dd,
+        :dc9b6637344aecaffadf74abbb3d5353,
+        :e826d58ef7f708770ed0dc0b042233b5 ;
+    void:classes 14 ;
+    void:distinctObjects 3293 ;
+    void:distinctSubjects 1329 ;
+    void:properties 14 ;
+    void:propertyPartition :207856a7b660050042285a20714eecad,
+        :26a981ae11a3238c31661b2cac61072f,
+        :3a8c95e5562dae1ee21e54aa01ba4a7a,
+        :44f50537be87eb6a9dd9461b9c6abe9c,
+        :4975ca46fb63c2cae517c02cd7b06838,
+        :51eae79cb6a41ee31c133924b7591c39,
+        :5802e43b2d7f4e2ef23bfd97f40f0edc,
+        :674a2eb8b4c87c45292d8149bb53cfdc,
+        :7ba1dfa896422663ea7468929a6d5261,
+        :9a5f6d58ab7d5967df51d2e1f9618728,
+        :a460f87adcb9e131ff2eaa20ca461858,
+        :a92e75419aec0f0039fd5b10fcbfcca9,
+        :ccd3ff17f68fae43c02b53548bf4f2cc,
+        :e10d1d1f604987e247a11cb6712d8f79 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 5446 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :a6b199c0cf8bc14d8bcf32b2ec1cb846 ;
+    sd:name <http://rdfportal.org/dataset/polyinfo> .
+

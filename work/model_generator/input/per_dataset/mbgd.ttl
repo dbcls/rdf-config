@@ -1,0 +1,2056 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0018f1b56eb8bc72a9d51dc7b49fe085 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#dist> ;
+    void:triples 375227 ;
+    sbm:classRelation :2bc346eaaf9e5dcbf282f7b33458d7a9 .
+
+:00588af3ff72aecc20d2ca6c672e34ae a void:Dataset ;
+    void:property rdfs:isDefinedBy ;
+    void:triples 41 ;
+    sbm:classRelation :24ece9bf5170adfb28aa068743606ed3,
+        :545458b5f2ac1f4315a8addee06f8ab9,
+        :bec46331a5025efc54a43b2ddc4529b4 .
+
+:0106a213859d099728617e0313448c3b a sbm:ClassRelation ;
+    void:triples 99306 ;
+    sbm:objectClass <http://purl.jp/bio/11/orth#Dataset> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#HomologGroup> .
+
+:015ac844b8661b8ff37b5fd17ebca845 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 20 ;
+    sbm:classRelation :609e336a686441333d3184410f605954,
+        :cea13d6e621afeb3a5b88f3cb2aa5a3b,
+        :f01aa8f9feed4a0ca0337cf50622a016 .
+
+:02bdb07c5e3c872cbea7fe7010aef51f a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#funcTigr> ;
+    void:triples 375227 ;
+    sbm:classRelation :e3a2b30c1a8ae2ffba0b59271ba0baa2 .
+
+:03df4175f9e64927d7cb696140a8ac20 a sbm:ClassRelation ;
+    void:triples 65209042 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:04cc486ef48a94d93a77eb67ec8eddc4 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:04d820e158608066a2a59ea78e153f47 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:04f75182ffc6dd08cb79f2ac1696fa28 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Dataset> .
+
+:065c24ad74017640d9fc92698172d709 a void:Dataset ;
+    void:class void:Dataset ;
+    void:entities 1 .
+
+:06eb3188a0d879ab92f6924c12954bc7 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:0796a718b63d6dd29852b0db3353f7a6 a sbm:ClassRelation ;
+    void:triples 1713167 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Contig> .
+
+:0850a781d896d105e1420e57cb466e87 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 3779011 ;
+    sbm:classRelation :5bf8d563d057dc468686a9c1fc79bbbb,
+        :7506e9cac903d8e21165bd0be2cd238b,
+        :dd7c071262fa59ea410186c6fbbbe1ce .
+
+:086232187a2c24dcf5e45c1f6da8ab95 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#position> ;
+    void:triples 6807568 ;
+    sbm:classRelation :b9502e0d3989042affea145cab62a4e5 .
+
+:0899d5918a00494cd29de67f3b514265 a sbm:ClassRelation ;
+    void:triples 2096 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#precursor_> .
+
+:09271e2d3a71e9146875866cbb3e86a4 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Restriction .
+
+:0954dfb26ed53d731c78f00e1a7fcfe9 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#funcKegg> ;
+    void:triples 375227 ;
+    sbm:classRelation :76c53315814b6266922b36cfaf3814c3 .
+
+:09a41aa9fceeffac059175e9f52d5b83 a sbm:ClassRelation ;
+    void:triples 1897812 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Linear> .
+
+:09ca7a7d5622ef1f955bcfb600bfa063 a sbm:ClassRelation ;
+    void:triples 3462 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:0a42717f80081ab074b699f2e9104cdf a sbm:ClassRelation ;
+    void:triples 2096 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#precursor_> .
+
+:0b5a5d9595b7cff7f42bb126157c6482 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#CDS> ;
+    void:entities 63791627 .
+
+:0cea9e86c736ebe3bce50db1c0182957 a sbm:ClassRelation ;
+    void:triples 1894494 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Contig> .
+
+:0d9848039ccee4557815a381e06c94cf a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:0deacd08d2f3777b531e8da813266303 a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    void:entities 130418084 .
+
+:0fc67a53dabaa64d67c18fd0ad6d0e9f a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:1181ac1da39619f9c4488a13c0ae1226 a void:Dataset ;
+    void:class void:Dataset ;
+    void:entities 1 .
+
+:11aa6decf7cb52481bd63609583ad629 a sbm:ClassRelation ;
+    void:triples 5616214 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CDS> .
+
+:11f0ea4aa83b7cf5e454015001d142df a sbm:ClassRelation ;
+    void:triples 2096 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#precursor_> .
+
+:12a249cabaa7b31b69d3fa1e84c5cfaa a sbm:ClassRelation ;
+    void:triples 1021 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tmRNA> .
+
+:12b36285625f7dd5e9492dff3cf0e0be a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#tRNA> ;
+    void:entities 1073627 .
+
+:1437d02d40ec148d7a94c698e3d53cb7 a sbm:ClassRelation ;
+    void:triples 3894 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Plasmid> .
+
+:14e284e1e00e92a85f3c66730814c14c a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:162cd582e484e6b62f1cd79cf13dfad3 a void:Dataset ;
+    void:class owl:SymmetricProperty ;
+    void:entities 3 .
+
+:17b5b402c799b7f17337f587323ec0fe a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 20 ;
+    sbm:classRelation :676c087e59dc9d250a6b9c790444c236 .
+
+:188127f41c5c39a323f4bd6add0612fc a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 21 .
+
+:18bbc3c2c47d4581a92a35b74df6beeb a sbm:ClassRelation ;
+    void:triples 2096 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#precursor_> .
+
+:18ea0838c1a2c5f1e819d31d94e7f3e1 a sbm:ClassRelation ;
+    void:triples 63791627 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CDS> .
+
+:1911732379742946e1d42d968c4892dc a sbm:ClassRelation ;
+    void:triples 1073627 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tRNA> .
+
+:194e8ba74c1f6717b0143ffcfe886fb1 a sbm:ClassRelation ;
+    void:triples 5608 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Chromosome> .
+
+:1a3a711fdebc965e6ab27acbb84cce2f a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#misc_RNA> ;
+    void:entities 39563 .
+
+:1a934dd0e173d8e506d1c7d81a72a35a a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 23 ;
+    sbm:classRelation :0fc67a53dabaa64d67c18fd0ad6d0e9f .
+
+:1c01dc991e615a00b989ca370ab5fa13 a void:Dataset ;
+    void:property <http://gtps.ddbj.nig.ac.jp/core/qualifier/grade> ;
+    void:triples 5616214 ;
+    sbm:classRelation :11aa6decf7cb52481bd63609583ad629 .
+
+:1c8ea68b41a8e01903a8e4ecaf4f19b6 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 65209043 ;
+    sbm:classRelation :11f0ea4aa83b7cf5e454015001d142df,
+        :33ffb7c779c8dfc376c3a0cdf260956e,
+        :588d8f3a9c8d9b8c102cb7485a0ade38,
+        :89bef1fc15f84a798c38e58f1a85f4e6,
+        :a29b60939df0c14ea3a7d43ebc10be9f,
+        :ab539e0d6cf751a3eed9b3561d53e47b,
+        :b0710ca927910df44670da3723137e05,
+        :dcfcc73f6015162260febdffe2f12f0e,
+        :eb2dc6ca809bcee6b317b8964260ffcb .
+
+:1e13e4117dd190e57f7d5515da972ddf a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:1ef43562d81cebab5f11aaab59ab5e2d a sbm:ClassRelation ;
+    void:triples 17691 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:205a1bbe74fde1977a0009df52003b1e a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :3831cbf8b6042e298f003192342b9db3 .
+
+:206c3b4ba372651d3da0bc1a8e58cab8 a sbm:ClassRelation ;
+    void:triples 108332 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#ncRNA> .
+
+:210dcf68850db3e16a80c4dd682dea2d a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :a0a681fb378163e98bf64722ebfd1f1c .
+
+:237e43bac36e6b43a43d5c3f29085ad6 a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:24cd7337315c90a13fad8e7c47e773d3 a void:Dataset ;
+    void:property rdfs:subClassOf ;
+    void:triples 21 ;
+    sbm:classRelation :cf0b8d1c384ed09680f6f15414c99ea0,
+        :d81647ccbc86ab372239e00fc9209992 .
+
+:24ece9bf5170adfb28aa068743606ed3 a sbm:ClassRelation ;
+    void:triples 16 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:Class .
+
+:2557e83f6b12bd4687b65677f0655d6f a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:dateTime ;
+    sbm:subjectClass void:Dataset .
+
+:260d219816039016eaa89ffb4fc9f43f a sbm:ClassRelation ;
+    void:triples 63791627 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CDS> .
+
+:2730b413600ed02ad71fbbcb14344dca a void:Dataset ;
+    void:class <http://purl.jp/bio/11/orth#OrthologGroup> ;
+    void:entities 375227 .
+
+:275b74aa16f0a5af47d4445168bdbe61 a void:Dataset ;
+    void:property rdfs:subPropertyOf ;
+    void:triples 33 ;
+    sbm:classRelation :f5f4ee122395f01321db14bf18ba7f9b .
+
+:278b5b335cb4724091ac463074ee87e5 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#funcMbgd> ;
+    void:triples 375227 ;
+    sbm:classRelation :87f783a3e2cb08798589978d51c64ecd .
+
+:27a38aff53c576dce14de343f94289ae a sbm:ClassRelation ;
+    void:triples 3400 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:27bb45595938e320f1148a297e3e9a54 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#Circular> ;
+    void:entities 6205 .
+
+:2834f84c60f7ef5fced00b5918482082 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#species> ;
+    void:triples 17719 ;
+    sbm:classRelation :4272dd1efee00baf4cb7bab6523dfc16,
+        :4d988303a37b099e12df378f4866eb60,
+        :b98340f4aa4d240bc9bc072f1d9636b8 .
+
+:2b0b1e8e5135e799fbfb100d54c271bc a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:2bc346eaaf9e5dcbf282f7b33458d7a9 a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:2d449a7d01949d9e65732fe4cbfc3315 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#snoRNA> .
+
+:2d4eee184158c27c3bc7dbe48dcee732 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:2e85cc90806cea407560d96eb2b63928 a sbm:ClassRelation ;
+    void:triples 50325 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#ncRNA> .
+
+:2f4e80d77e070f02dd1e41b4d6bcb04a a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1 ;
+    sbm:classRelation :d2726d92c9e3b5493d521b1ba523c55e .
+
+:2f71cd7f2032c94633f91d5dbb44df77 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#ncRNA> ;
+    void:entities 108332 .
+
+:3229d2e1d1d773a78ddb56fd85d9e0dc a sbm:ClassRelation ;
+    void:triples 1021 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tmRNA> .
+
+:326a96b7845bb4f0ce9ed116ce1d4c3d a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#Region> ;
+    void:entities 3403784 .
+
+:32fd5df888c3af4c24d7694bfe7efb17 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#snoRNA> ;
+    void:entities 3 .
+
+:33ffb7c779c8dfc376c3a0cdf260956e a sbm:ClassRelation ;
+    void:triples 1021 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tmRNA> .
+
+:34ff2bf1b7a8b205039e1abd199dd77b a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#ForwardStrandPosition> ;
+    void:entities 64806932 .
+
+:35bce161402c995117cc79c619c01e18 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 1904017 ;
+    sbm:classRelation :844681586a69868ed0c3184c8edf6c1c,
+        :8d04ea38a3e2bafcb1eba8b0d40083e9,
+        :bd47b0f6aa380859404e178f10a6bf04,
+        :dda06da6681d694a6caba669f1fadd67,
+        :e1f7d07c5efc07017011bb8a08f1d188,
+        :f040724020d3cd1481880b5137cb0af9 .
+
+:35bcf29e88a4382456626c83a65dbbfe a sbm:ClassRelation ;
+    void:triples 14047 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:36a3b375f9d50c5816e13a0c8c407fb4 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#assemblyTotalGapLength> ;
+    void:triples 17691 ;
+    sbm:classRelation :4d308ae3251793c98cc6a0b522ef096d,
+        :7fa5d1960b0eac8c1958c9d41ea754af,
+        :cd57621c6ccc1bb0d207be8ccf2187de .
+
+:36dd13a43b3586844d2392ee720a75b7 a sbm:ClassRelation ;
+    void:triples 2096 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#precursor_> .
+
+:376857cc4ad9771bb1b79852a45304eb a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:379c7a780d69e6cab32a4fac97c6f572 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :0d9848039ccee4557815a381e06c94cf .
+
+:37f609e65654be21c9702cd8cbf10928 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#snoRNA> .
+
+:3831cbf8b6042e298f003192342b9db3 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:38b34adcd2b12f263bbac121a68c1ddb a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:39197f5fb5dd8ad26ae81424532ea28c a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:3a04fcb06e6b9244d5f0e673488a101c a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1 ;
+    sbm:classRelation :dee7b928ad5e405c67547c74d5b63480 .
+
+:3a33d5e1eae20a277d8a35e0519fd637 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :8d42c9d1de7fa76d18acb578f67b471d .
+
+:3ad0c89b5240deba97da64981af38e37 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#CompleteGenome> ;
+    void:entities 3462 .
+
+:3b6c8cea5a46c63532dd1d861b1190d0 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 4 .
+
+:3c09b7475d6a613652b0d22ab7705e4d a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:3c533883e234b37214802f676ae98fcc a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#ReverseStrandPosition> ;
+    void:entities 65611152 .
+
+:3c83f056711894ee3c9d5628611722e8 a sbm:ClassRelation ;
+    void:triples 21 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Mitochondrion> .
+
+:3d03ff974c47a5dfd1f128839ff5f7f7 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:3e0c0dc522519e00da7e88a011141553 a sbm:ClassRelation ;
+    void:triples 1897812 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Linear> .
+
+:3e6d411e1807c2235a6e852558dd3b96 a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:3e933f8301c9e4cb4708ff834cf88f95 a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :bc0c5b81bbb0155724b3bdf5807f0553 .
+
+:3f607b344875034635c1bc9c00df7f16 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:42173ab3e20fb7cf7caa33cde1213081 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:4272dd1efee00baf4cb7bab6523dfc16 a sbm:ClassRelation ;
+    void:triples 3462 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:460d632212dd6d95aa26606ed2f5d8fb a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 5 .
+
+:460fe894bb08726e26016541d21aa36c a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1 ;
+    sbm:classRelation :4fab5f214759ea0d504f1cb43267fed1 .
+
+:46f72bed645e2c957db9953cba23158e a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:48d9696d57c0a9d1bd3ebe5b3bfaae2b a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectClass <http://purl.jp/bio/11/mbgd#Domain> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:49d5c9596d4874c72489f35d5908c36a a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:4a3c7223fd7ddac2a27973e1af075af6 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#Linear> ;
+    void:entities 1897812 .
+
+:4a63086695d8569fe4f4511e1f407a2d a void:Dataset ;
+    void:property rdfs:subPropertyOf ;
+    void:triples 24 ;
+    sbm:classRelation :6bacae6e485e24c3c41e9050dca6c2e9,
+        :9a1c0cc4575c7991c6656d1cba8fbc2a,
+        :a5c10a153a1e934dc92cc8a231d3c8f9,
+        :bdb33de45ce8ab38dc21a83be0ca4758,
+        :d35ea1f312175a67f45e2c6eb072a28c .
+
+:4ab38d474f43dd01a43929c67ba012b2 a void:Dataset ;
+    void:class void:Dataset ;
+    void:entities 1 .
+
+:4b06e2c639ac38b9ad0d0fc1e54bfa5d a sbm:ClassRelation ;
+    void:triples 1715998 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Linear> .
+
+:4c52f1075d1cd58a8ea8bd0b99d9349b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:dateTime ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Dataset> .
+
+:4c8830ea61327765659f6e0fcb89a84c a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 20 ;
+    sbm:classRelation :735b0d1f5e96608156683ddb32593269,
+        :bc58c98511077ba10ff1dffdd2b3b5a1 .
+
+:4d1196f3989f1d650b4012e4c55fc96c a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1 ;
+    sbm:classRelation :06eb3188a0d879ab92f6924c12954bc7 .
+
+:4d308ae3251793c98cc6a0b522ef096d a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:4d988303a37b099e12df378f4866eb60 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:4fab5f214759ea0d504f1cb43267fed1 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:dateTime ;
+    sbm:subjectClass void:Dataset .
+
+:503d5efcd91983fb5580aca5611f20dc a sbm:ClassRelation ;
+    void:triples 17691 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:50cbaee5b098927f5fd3240e5d3d0ac6 a sbm:ClassRelation ;
+    void:triples 39563 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#misc_RNA> .
+
+:52217f0a3d2d33ae174ea8f8ef1e7f1f a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:52c9dd205360bc99a3d7f51e0895c88e a sbm:ClassRelation ;
+    void:triples 17719 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:52e3e9ccb52ad9ed29b949c5195d450e a void:Dataset ;
+    void:class owl:Restriction ;
+    void:entities 3 .
+
+:5336ba57bcc1fba1a5e99a3e22d6e6ce a void:Dataset ;
+    void:class void:Dataset ;
+    void:entities 1 .
+
+:53884008a23181ecf360933d41d850d0 a sbm:ClassRelation ;
+    void:triples 3462 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:545458b5f2ac1f4315a8addee06f8ab9 a sbm:ClassRelation ;
+    void:triples 21 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:5617dd917875461e93ed107ccfb8248a a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#funcCog> ;
+    void:triples 375227 ;
+    sbm:classRelation :d53dda770333617a7ec04010284822d0 .
+
+:588d8f3a9c8d9b8c102cb7485a0ade38 a sbm:ClassRelation ;
+    void:triples 192773 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#rRNA> .
+
+:58f99c1e08f977ff126d127116b26cc9 a sbm:ClassRelation ;
+    void:triples 3894 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Plasmid> .
+
+:59c90be76cb86cb15308105e9e13e5d2 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#family> ;
+    void:triples 17719 ;
+    sbm:classRelation :a2520082f2780ec6c29bc2f02094b6e3,
+        :e6e33d307281fd1724cb9b13091ee020,
+        :f6fce4f39a808351fb1b2935016e9c0f .
+
+:59ef7c09944db060d4a8c9113727f60f a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#begin> ;
+    void:triples 65209042 ;
+    sbm:classRelation :85bb725f2a7d173b14814184293e97f0,
+        :cb64711391d1a5ed19907427f0746313,
+        :fd04cad6aba1977b2df040220898a02d .
+
+:5ae9374b22c12f05c356a34c9a3d8ef1 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#assemblyContigN50> ;
+    void:triples 17691 ;
+    sbm:classRelation :04d820e158608066a2a59ea78e153f47,
+        :3f607b344875034635c1bc9c00df7f16,
+        :503d5efcd91983fb5580aca5611f20dc .
+
+:5bf8d563d057dc468686a9c1fc79bbbb a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:5d18429eac1ddc9bcf064ebf2c8d2bf8 a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 1 ;
+    sbm:classRelation :46f72bed645e2c957db9953cba23158e .
+
+:60230b172b34e17ad5cfa23950715277 a sbm:ClassRelation ;
+    void:triples 108332 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#ncRNA> .
+
+:609e336a686441333d3184410f605954 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:6130f5509cf16dd608356b7ac8c07e1f a sbm:ClassRelation ;
+    void:triples 17719 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:61882d6b801320f3022dffffbf91aad6 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 1904017 ;
+    sbm:classRelation :3e0c0dc522519e00da7e88a011141553,
+        :58f99c1e08f977ff126d127116b26cc9,
+        :9ca913c2020215f363dbcbf319296c31,
+        :c5968758c6377e990143a77a8dba3047,
+        :d75332f76bf6cb55510952e6d185eb78,
+        :f87f69f233289ff1d5fac4f7c1f06a83 .
+
+:626203abc9f440fe5796f484990dba56 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 3878317 ;
+    sbm:classRelation :237e43bac36e6b43a43d5c3f29085ad6,
+        :76b96ba16dfaf164ade1625b6798a2a6,
+        :ab2d2dfc19796aa84d07811d06207adb,
+        :c908abab10efb105a5c86536604af665 .
+
+:627830ea48ac1db063bd6e6494fcbf0b a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Domain> .
+
+:632d3a00584b743fe75459c7a11d960b a sbm:ClassRelation ;
+    void:triples 6199 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Circular> .
+
+:6451ef31adf73349d18a43a952fc5c3c a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :376857cc4ad9771bb1b79852a45304eb .
+
+:648fd937e9b02eb8a90e0505663af9ee a sbm:ClassRelation ;
+    void:triples 17691 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:65af09bf712374fd4d30a8d4fb7f0eaf a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#assemblyTopLevelCount> ;
+    void:triples 17691 ;
+    sbm:classRelation :04cc486ef48a94d93a77eb67ec8eddc4,
+        :648fd937e9b02eb8a90e0505663af9ee,
+        :b707833cc2bd242ea079b5fbf63fd967 .
+
+:676c087e59dc9d250a6b9c790444c236 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:6794470c95a28f8b5ba2b1bd09625ad7 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#precursor_> ;
+    void:entities 2096 .
+
+:67aedab08b1b366ffc05e620badc02bb a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#snoRNA> .
+
+:69760e1abad6bba76c8930fbc0aba4dd a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:69c0950e35a05d221ab73e3e9a9a0795 a sbm:ClassRelation ;
+    void:triples 39563 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#misc_RNA> .
+
+:6a89b39d7127ee1c125da7f44cdf9937 a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:6acc5d1076dc5e6b5c1f0e831536ecf4 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#location> ;
+    void:triples 65209042 ;
+    sbm:classRelation :18bbc3c2c47d4581a92a35b74df6beeb,
+        :1911732379742946e1d42d968c4892dc,
+        :206c3b4ba372651d3da0bc1a8e58cab8,
+        :260d219816039016eaa89ffb4fc9f43f,
+        :2d449a7d01949d9e65732fe4cbfc3315,
+        :50cbaee5b098927f5fd3240e5d3d0ac6,
+        :bf5cf915f62c8cf8ba19a6f36c47c3f0,
+        :db6f13bde173e5a27152bd32b625ed3b .
+
+:6b6fd1ce5b68fd17b94ab505290c004e a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:6bacae6e485e24c3c41e9050dca6c2e9 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:SymmetricProperty ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:6c7765bb49de09202a49df5817680491 a sbm:ClassRelation ;
+    void:triples 130418084 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:6d01ed31d229f6f7fecde7ee3b5b9d01 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:6d31c918d56644b6eb9ccfee0cef482a a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:6e35d55a55d6320be1646c3178523411 a sbm:ClassRelation ;
+    void:triples 17719 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:6ef345d05c1af0c05571ac910030fec7 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:6f938859fe4c91f670e710059e3e7f04 a void:Dataset ;
+    void:property owl:onProperty ;
+    void:triples 3 ;
+    sbm:classRelation :dccb54abe38201155ad4058cfb187fa8 .
+
+:6fc92d22146057035485dc697224376f a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:70ab07ee03a585cebda090e3c1ba90f0 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 41 ;
+    sbm:classRelation :1e13e4117dd190e57f7d5515da972ddf,
+        :858be6fe46891a8148b4f052bf979aba,
+        :da0fff610cb9b1c9a29cc2a9ceb4b11c .
+
+:71d8e5594fe85b7f9361239c77b2232d a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :f61daa4cb748ed4c36559cae3827a6cd .
+
+:735b0d1f5e96608156683ddb32593269 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:7506e9cac903d8e21165bd0be2cd238b a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Domain> .
+
+:76b96ba16dfaf164ade1625b6798a2a6 a sbm:ClassRelation ;
+    void:triples 99306 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#HomologGroup> .
+
+:76c53315814b6266922b36cfaf3814c3 a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:773c66595b76dad34afc1418486daf80 a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectClass <http://purl.jp/bio/11/orth#OrthologGroup> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#HomologGroup> .
+
+:77eb6f96777f93efd8d95b7d4119b8a1 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:782914cdae6a64a5fcde83c014d51023 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 65209042 ;
+    sbm:classRelation :3229d2e1d1d773a78ddb56fd85d9e0dc,
+        :36dd13a43b3586844d2392ee720a75b7,
+        :69c0950e35a05d221ab73e3e9a9a0795,
+        :a9827baf1aa46235658a5cbe52004722,
+        :c38f7ddb95ea045623dc9ccc4c247eb9,
+        :c59b55c5f8b065596e810dd3a23852c9,
+        :ca8cf081df687c5a56f3faf04112dc73,
+        :e69d0dc2a05dad5821279931d4d1f884 .
+
+:78665b5cacc7e98727ed455410868080 a sbm:ClassRelation ;
+    void:triples 3800 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Plasmid> .
+
+:79c4fdcff327bcb72ef505ad4e9f62c3 a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 15 .
+
+:7b32535f1e279346e56facbe73788a03 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#tmRNA> ;
+    void:entities 1021 .
+
+:7b8f5c7cb04dfdc359a3579c069f0157 a sbm:ClassRelation ;
+    void:triples 17691 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:7fa1933a361cfb630b079ad6ab4af7b3 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:7fa5d1960b0eac8c1958c9d41ea754af a sbm:ClassRelation ;
+    void:triples 17691 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:8040f93e55c159bc4f660df6ed25b984 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#score> ;
+    void:triples 375227 ;
+    sbm:classRelation :3e6d411e1807c2235a6e852558dd3b96 .
+
+:818dbc13a391115161f435f5222e2233 a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1 ;
+    sbm:classRelation :2557e83f6b12bd4687b65677f0655d6f .
+
+:81bb3108e78eb2cc0ab70c966a0d36c2 a sbm:ClassRelation ;
+    void:triples 776 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tmRNA> .
+
+:82457dc687a817356e107d8c8ce3f1d6 a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :ee1ec2b2faf44d13ef0effa26261cf54 .
+
+:82caa4cbf2b2a5886d682e9c69ff7f33 a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1 ;
+    sbm:classRelation :ca370430225e47cbdf68a97bb417f3bb .
+
+:82fba5a79e534ce9611adc258dbc1b72 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:835e0b1febd3e2ab6fc8a96bfbf4469b a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:83ed9390951ed444abf51e4adcf8a02c a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:83f7c54917e77afb18a98b8a194fdb2b a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:84405c0b713c86ee7052fa240753592c a sbm:ClassRelation ;
+    void:triples 5210 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Chromosome> .
+
+:844681586a69868ed0c3184c8edf6c1c a sbm:ClassRelation ;
+    void:triples 1897812 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Linear> .
+
+:858be6fe46891a8148b4f052bf979aba a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:85bb725f2a7d173b14814184293e97f0 a sbm:ClassRelation ;
+    void:triples 32403466 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ForwardStrandPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:8644acae7676f37435c1336e675e485c a sbm:ClassRelation ;
+    void:triples 17719 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:86586cfa2d7352e958efbba6f4b15c74 a sbm:ClassRelation ;
+    void:triples 17691 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:874dca421774961bb2bcfb9f9c930fe8 a sbm:ClassRelation ;
+    void:triples 192773 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#rRNA> .
+
+:87f783a3e2cb08798589978d51c64ecd a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:899a76c7488cff81a3e55b2ce4c6f0e9 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#Contig> ;
+    void:entities 1894494 .
+
+:89bef1fc15f84a798c38e58f1a85f4e6 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#snoRNA> .
+
+:89f5486a3cdc160830c5e5e0f3824562 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/orth#Organism> ;
+    void:entities 17719 .
+
+:8a8cca48d61c37aec15770fcd42e4b77 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1 ;
+    sbm:classRelation :77eb6f96777f93efd8d95b7d4119b8a1 .
+
+:8d04ea38a3e2bafcb1eba8b0d40083e9 a sbm:ClassRelation ;
+    void:triples 1894494 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Contig> .
+
+:8d42c9d1de7fa76d18acb578f67b471d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:8d7bf57ca7c1ea2ef806f858f0efa63e a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Dataset> .
+
+:8ebb9e78573d3f3ef45e6a1853362710 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#domainEnd> ;
+    void:triples 3403784 ;
+    sbm:classRelation :b2baf90a791821622bc453480882fefd,
+        :f6a4832e58db2db55c708dde918e027d .
+
+:8ed21cb7b1ba346f147bf859fca1ce73 a void:Dataset ;
+    void:property owl:allValuesFrom ;
+    void:triples 3 ;
+    sbm:classRelation :09271e2d3a71e9146875866cbb3e86a4 .
+
+:8faf4bf064bee61d9011fc78e549dc5d a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:90f1f285fd58d4dd1342751c48fcc0f2 a sbm:ClassRelation ;
+    void:triples 3462 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:91bed8bdf74ae580a1d8e8adaf23eba6 a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :b07d1317db39e9385d659fbd5456ced3 .
+
+:92d3c37b25eedde8379bad22f2f714ff a sbm:ClassRelation ;
+    void:triples 38149 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#misc_RNA> .
+
+:9446a7ca85ede5fd7b7c52409fb191a9 a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 23 ;
+    sbm:classRelation :f39cdd0685d91af244a11d84092a445e .
+
+:951e257724b95f16450d1911c5bf566a a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#position> ;
+    void:triples 130418084 ;
+    sbm:classRelation :6c7765bb49de09202a49df5817680491,
+        :b3d31e41d33439c9d14e77ff5da2f17c,
+        :c60d576456f3feeb9384b49e02a1dbc9 .
+
+:95bb225c3392b291245503047e190fc7 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#assemblyMoleculeCount> ;
+    void:triples 17691 ;
+    sbm:classRelation :1ef43562d81cebab5f11aaab59ab5e2d,
+        :3d03ff974c47a5dfd1f128839ff5f7f7,
+        :babe46f03373877e43f003b0e4ac4735 .
+
+:97105f8c904e5d6e4d862842b2fee953 a sbm:ClassRelation ;
+    void:triples 63448 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#rRNA> .
+
+:99824fc24351fa20da61710016143779 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 17719 ;
+    sbm:classRelation :a4ab293f00b77ae8964644ba47d40e92,
+        :e2c4db3c33af3210ed40e00aa6f02545,
+        :fe55cc797afe76e120ac8e21c0fba28a .
+
+:99bde1f1ca62e36f2ceec1c17b3946fa a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:9a1c0cc4575c7991c6656d1cba8fbc2a a sbm:ClassRelation ;
+    void:triples 14 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:9ca913c2020215f363dbcbf319296c31 a sbm:ClassRelation ;
+    void:triples 21 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Mitochondrion> .
+
+:9dffbae81cd92b7d0dbed0d0d6f030dc a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#assemblyTotalLength> ;
+    void:triples 17691 ;
+    sbm:classRelation :2b0b1e8e5135e799fbfb100d54c271bc,
+        :82fba5a79e534ce9611adc258dbc1b72,
+        :86586cfa2d7352e958efbba6f4b15c74 .
+
+:a00c2b2fde42e7523ff87502d64b79d2 a sbm:ClassRelation ;
+    void:triples 6205 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Circular> .
+
+:a0a681fb378163e98bf64722ebfd1f1c a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:a0fc13eed854f794a9369b70f0ba8658 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :e4647e895effda0f2fa12fe28157f20c .
+
+:a2520082f2780ec6c29bc2f02094b6e3 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:a29b60939df0c14ea3a7d43ebc10be9f a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:a2e4c0fc1389d96eed88df6d4a33dc9f a sbm:ClassRelation ;
+    void:triples 32805576 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ReverseStrandPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:a390781f8c93887b9edcf376503d644e a sbm:ClassRelation ;
+    void:triples 20 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Mitochondrion> .
+
+:a4ab293f00b77ae8964644ba47d40e92 a sbm:ClassRelation ;
+    void:triples 3462 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:a5c10a153a1e934dc92cc8a231d3c8f9 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:DatatypeProperty ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:a5f27b65b02e612ac386a6cafdd89c3b a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#Region> ;
+    void:entities 65209042 .
+
+:a734039358bad09fd0227ae1c5584d18 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 16 .
+
+:a7f9fc62541f6f84aae5055b9d81bbdf a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#domainBegin> ;
+    void:triples 3403784 ;
+    sbm:classRelation :3c09b7475d6a613652b0d22ab7705e4d,
+        :cd5411e45d6c391db9cd8b747faee4f0 .
+
+:a8eacd82bf4b3580fc534e5ce025857f a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#organismCount> ;
+    void:triples 1 ;
+    sbm:classRelation :8d7bf57ca7c1ea2ef806f858f0efa63e .
+
+:a9827baf1aa46235658a5cbe52004722 a sbm:ClassRelation ;
+    void:triples 192773 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#rRNA> .
+
+:a985703759a68cb6611a3448fd3668cd a void:Dataset ;
+    void:class <http://purl.jp/bio/11/orth#HomologGroup> ;
+    void:entities 99306 .
+
+:ab2d2dfc19796aa84d07811d06207adb a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:ab539e0d6cf751a3eed9b3561d53e47b a sbm:ClassRelation ;
+    void:triples 63791627 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CDS> .
+
+:ac4cd678e7ef47cc10373b2c220b06ff a sbm:ClassRelation ;
+    void:triples 1073627 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tRNA> .
+
+:af4681d3baf6ce29e267f4e8a10c9258 a sbm:ClassRelation ;
+    void:triples 39563 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#misc_RNA> .
+
+:b01299937b328e77d7fa102071c4740f a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#unlocalizedTotalLength> ;
+    void:triples 17691 ;
+    sbm:classRelation :cbf9e55e7de5548e93d392a293cd2ae4,
+        :db6731a47581762fc7258fd7dcd1a64a,
+        :dd5c51112d85a431973ad4f9b00afe06 .
+
+:b0710ca927910df44670da3723137e05 a sbm:ClassRelation ;
+    void:triples 108332 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#ncRNA> .
+
+:b07d1317db39e9385d659fbd5456ced3 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:b07fc4cae338305cac39cad21f5ddc13 a void:Dataset ;
+    void:property owl:versionInfo ;
+    void:triples 1 ;
+    sbm:classRelation :83f7c54917e77afb18a98b8a194fdb2b .
+
+:b2baf90a791821622bc453480882fefd a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:b32ca44f4ebf55c8a107b7eb2e51181b a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#DraftGenome> ;
+    void:entities 14257 .
+
+:b3c25b57b13ee643cfcc330ae9ec033f a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#end> ;
+    void:triples 3403784 ;
+    sbm:classRelation :6a89b39d7127ee1c125da7f44cdf9937,
+        :cc39c2bb6c0e26e5b557cb72758affd5 .
+
+:b3d31e41d33439c9d14e77ff5da2f17c a sbm:ClassRelation ;
+    void:triples 64806932 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ForwardStrandPosition> .
+
+:b565f3dd439ce135ee93eea9656dd9e0 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :83ed9390951ed444abf51e4adcf8a02c .
+
+:b63740485c51aa1c339af7bf1ccc0189 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 32 ;
+    sbm:classRelation :2d4eee184158c27c3bc7dbe48dcee732,
+        :52217f0a3d2d33ae174ea8f8ef1e7f1f,
+        :6b6fd1ce5b68fd17b94ab505290c004e,
+        :f7fb893e7cfeb05c7ba638ce444fec64 .
+
+:b6e31c5a9d571a9e3dd7e670b600389c a void:Dataset ;
+    void:class <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    void:entities 6807568 .
+
+:b707833cc2bd242ea079b5fbf63fd967 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:b75664bedbc77a8c2b7a6491fc412fd6 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#Chromosome> ;
+    void:entities 5608 .
+
+:b78835c6f473e9b42ec33af45feaae1e a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:b9502e0d3989042affea145cab62a4e5 a sbm:ClassRelation ;
+    void:triples 6807568 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ExactPosition> .
+
+:b98340f4aa4d240bc9bc072f1d9636b8 a sbm:ClassRelation ;
+    void:triples 17719 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:ba6d75c0e0881cd656206c6b2468eb98 a void:Dataset ;
+    void:property dcterms:issued ;
+    void:triples 17719 ;
+    sbm:classRelation :09ca7a7d5622ef1f955bcfb600bfa063,
+        :6130f5509cf16dd608356b7ac8c07e1f,
+        :69760e1abad6bba76c8930fbc0aba4dd .
+
+:babe46f03373877e43f003b0e4ac4735 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:babe755e313a5dba05fbd29d0fb3f952 a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 16 .
+
+:bc0c5b81bbb0155724b3bdf5807f0553 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Dataset> .
+
+:bc58c98511077ba10ff1dffdd2b3b5a1 a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:bc8c578c926f2aaf9e162a891d449cc8 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#unlocalizedUngappedLength> ;
+    void:triples 17691 ;
+    sbm:classRelation :7fa1933a361cfb630b079ad6ab4af7b3,
+        :db78111a6fc84ed932c31fcc8fcec4bb,
+        :fe438b196386139668cb28768569dbcf .
+
+:bd47b0f6aa380859404e178f10a6bf04 a sbm:ClassRelation ;
+    void:triples 5608 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Chromosome> .
+
+:bdb33de45ce8ab38dc21a83be0ca4758 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:be10c1b5a1c40ae1e7348fcc419d7d96 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#memberCount> ;
+    void:triples 474533 ;
+    sbm:classRelation :dcbfde48de5644b2bd1f9e10cfc926ee,
+        :e1c9fc5ed3f2e57c88ea397c25ad1f06 .
+
+:be15860f238fb1f80229273bc40076e0 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#nucLength> ;
+    void:triples 1904017 ;
+    sbm:classRelation :09a41aa9fceeffac059175e9f52d5b83,
+        :0cea9e86c736ebe3bce50db1c0182957,
+        :1437d02d40ec148d7a94c698e3d53cb7,
+        :194e8ba74c1f6717b0143ffcfe886fb1,
+        :3c83f056711894ee3c9d5628611722e8,
+        :a00c2b2fde42e7523ff87502d64b79d2 .
+
+:be64633303560ade5de62269a407c6a0 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#Plasmid> ;
+    void:entities 3894 .
+
+:bec46331a5025efc54a43b2ddc4529b4 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:bf5cf915f62c8cf8ba19a6f36c47c3f0 a sbm:ClassRelation ;
+    void:triples 1021 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tmRNA> .
+
+:c1517e24e5c9042d0ba8d37c58598ade a sbm:ClassRelation ;
+    void:triples 303589 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tRNA> .
+
+:c2af266a586a597d753f34f435889a55 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#genus> ;
+    void:triples 17719 ;
+    sbm:classRelation :8644acae7676f37435c1336e675e485c,
+        :90f1f285fd58d4dd1342751c48fcc0f2,
+        :d4f01a185f8904675757a9278e9a8481 .
+
+:c328db69e53f5333fdd520af9fe0e306 a sbm:ClassRelation ;
+    void:triples 17447 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:c38f7ddb95ea045623dc9ccc4c247eb9 a sbm:ClassRelation ;
+    void:triples 63791627 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CDS> .
+
+:c5237e2376ceaea2bf244b41cef0f5e1 a void:Dataset ;
+    void:property rdfs:isDefinedBy ;
+    void:triples 32 ;
+    sbm:classRelation :835e0b1febd3e2ab6fc8a96bfbf4469b,
+        :8faf4bf064bee61d9011fc78e549dc5d,
+        :ce27be555bc5b15412ce7d2810ef3ead,
+        :ce5c82adebf70d66bd2d42d5ee5c257d .
+
+:c5968758c6377e990143a77a8dba3047 a sbm:ClassRelation ;
+    void:triples 1894494 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Contig> .
+
+:c59b55c5f8b065596e810dd3a23852c9 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#snoRNA> .
+
+:c60d576456f3feeb9384b49e02a1dbc9 a sbm:ClassRelation ;
+    void:triples 65611152 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#ReverseStrandPosition> .
+
+:c8c7324b2b62a06f895b0820ad14456e a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#aaLength> ;
+    void:triples 64250013 ;
+    sbm:classRelation :0a42717f80081ab074b699f2e9104cdf,
+        :18ea0838c1a2c5f1e819d31d94e7f3e1,
+        :2e85cc90806cea407560d96eb2b63928,
+        :37f609e65654be21c9702cd8cbf10928,
+        :81bb3108e78eb2cc0ab70c966a0d36c2,
+        :92d3c37b25eedde8379bad22f2f714ff,
+        :97105f8c904e5d6e4d862842b2fee953,
+        :c1517e24e5c9042d0ba8d37c58598ade .
+
+:c908abab10efb105a5c86536604af665 a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Domain> .
+
+:c9868b122e4d1ddb98e578e87f6d97e0 a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:ca370430225e47cbdf68a97bb417f3bb a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:dateTime ;
+    sbm:subjectClass void:Dataset .
+
+:ca8cf081df687c5a56f3faf04112dc73 a sbm:ClassRelation ;
+    void:triples 1073627 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tRNA> .
+
+:cb64711391d1a5ed19907427f0746313 a sbm:ClassRelation ;
+    void:triples 32805576 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ReverseStrandPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:cbf9e55e7de5548e93d392a293cd2ae4 a sbm:ClassRelation ;
+    void:triples 17691 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:cc39c2bb6c0e26e5b557cb72758affd5 a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Domain> .
+
+:cd5411e45d6c391db9cd8b747faee4f0 a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Domain> .
+
+:cd57621c6ccc1bb0d207be8ccf2187de a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:ce27be555bc5b15412ce7d2810ef3ead a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:ce5c82adebf70d66bd2d42d5ee5c257d a sbm:ClassRelation ;
+    void:triples 12 ;
+    sbm:objectClass owl:Ontology ;
+    sbm:subjectClass owl:Class .
+
+:cea13d6e621afeb3a5b88f3cb2aa5a3b a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:cf0b8d1c384ed09680f6f15414c99ea0 a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:Class .
+
+:cf35a043ee9eeabb49edb4fb30f9cdfb a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#assemblyLevel> ;
+    void:triples 17691 ;
+    sbm:classRelation :14e284e1e00e92a85f3c66730814c14c,
+        :6d31c918d56644b6eb9ccfee0cef482a,
+        :7b8f5c7cb04dfdc359a3579c069f0157 .
+
+:cf393413f299a89c84a38b1691b022fc a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectClass <http://purl.jp/bio/11/orth#Dataset> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d17d41cabc79b8a7fad3419ad912c3c6 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#geneCount> ;
+    void:triples 1722197 ;
+    sbm:classRelation :0796a718b63d6dd29852b0db3353f7a6,
+        :4b06e2c639ac38b9ad0d0fc1e54bfa5d,
+        :632d3a00584b743fe75459c7a11d960b,
+        :78665b5cacc7e98727ed455410868080,
+        :84405c0b713c86ee7052fa240753592c,
+        :a390781f8c93887b9edcf376503d644e .
+
+:d17f7f11b78d5e0507145ebba31ec927 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 17720 ;
+    sbm:classRelation :39197f5fb5dd8ad26ae81424532ea28c,
+        :52c9dd205360bc99a3d7f51e0895c88e,
+        :6d01ed31d229f6f7fecde7ee3b5b9d01,
+        :f720ea8ab2b6a0014dfc945042462a63 .
+
+:d2726d92c9e3b5493d521b1ba523c55e a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:dateTime ;
+    sbm:subjectClass void:Dataset .
+
+:d35ea1f312175a67f45e2c6eb072a28c a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:SymmetricProperty ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:d4f01a185f8904675757a9278e9a8481 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:d53dda770333617a7ec04010284822d0 a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:d56117584e595784a0626114b1c32b75 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/orth#Dataset> ;
+    void:entities 1 .
+
+:d75332f76bf6cb55510952e6d185eb78 a sbm:ClassRelation ;
+    void:triples 5608 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Chromosome> .
+
+:d81647ccbc86ab372239e00fc9209992 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Restriction ;
+    sbm:subjectClass owl:Class .
+
+:d9b2cf5248c3deda09b021a3aa550d3d a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:da0fff610cb9b1c9a29cc2a9ceb4b11c a sbm:ClassRelation ;
+    void:triples 21 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:daba2b5764beca28f34d9bdba08567c7 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 65209042 ;
+    sbm:classRelation :0899d5918a00494cd29de67f3b514265,
+        :12a249cabaa7b31b69d3fa1e84c5cfaa,
+        :60230b172b34e17ad5cfa23950715277,
+        :67aedab08b1b366ffc05e620badc02bb,
+        :874dca421774961bb2bcfb9f9c930fe8,
+        :ac4cd678e7ef47cc10373b2c220b06ff,
+        :af4681d3baf6ce29e267f4e8a10c9258,
+        :de4306a49e48c9f3bf1725b532d97a8b .
+
+:db6731a47581762fc7258fd7dcd1a64a a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:db6f13bde173e5a27152bd32b625ed3b a sbm:ClassRelation ;
+    void:triples 192773 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#rRNA> .
+
+:db78111a6fc84ed932c31fcc8fcec4bb a sbm:ClassRelation ;
+    void:triples 17691 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:db8366f6a45a0bb8246c90f1ade57cf7 a sbm:ClassRelation ;
+    void:triples 17691 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:dc8991729ae6ae4e4e0b85d82304fa50 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#end> ;
+    void:triples 65209042 ;
+    sbm:classRelation :03df4175f9e64927d7cb696140a8ac20,
+        :a2e4c0fc1389d96eed88df6d4a33dc9f,
+        :dca87d98735836b09a1bb0598242ffca .
+
+:dca87d98735836b09a1bb0598242ffca a sbm:ClassRelation ;
+    void:triples 32403466 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ForwardStrandPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:dcbfde48de5644b2bd1f9e10cfc926ee a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:dccb54abe38201155ad4058cfb187fa8 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:ObjectProperty ;
+    sbm:subjectClass owl:Restriction .
+
+:dcfcc73f6015162260febdffe2f12f0e a sbm:ClassRelation ;
+    void:triples 39563 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#misc_RNA> .
+
+:dd3d3bd1fa8e0d5c4b8426b880208906 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/orth#inDataset> ;
+    void:triples 474533 ;
+    sbm:classRelation :0106a213859d099728617e0313448c3b,
+        :cf393413f299a89c84a38b1691b022fc .
+
+:dd5c51112d85a431973ad4f9b00afe06 a sbm:ClassRelation ;
+    void:triples 3434 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:dd7c071262fa59ea410186c6fbbbe1ce a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:dda06da6681d694a6caba669f1fadd67 a sbm:ClassRelation ;
+    void:triples 3894 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Plasmid> .
+
+:de4306a49e48c9f3bf1725b532d97a8b a sbm:ClassRelation ;
+    void:triples 63791627 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CDS> .
+
+:dea3f437e756eb5da42d8f624a670c76 a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#Mitochondrion> ;
+    void:entities 21 .
+
+:dee7b928ad5e405c67547c74d5b63480 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:e1c9fc5ed3f2e57c88ea397c25ad1f06 a sbm:ClassRelation ;
+    void:triples 99306 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#HomologGroup> .
+
+:e1f7d07c5efc07017011bb8a08f1d188 a sbm:ClassRelation ;
+    void:triples 6205 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Circular> .
+
+:e2c4db3c33af3210ed40e00aa6f02545 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:e3a2b30c1a8ae2ffba0b59271ba0baa2 a sbm:ClassRelation ;
+    void:triples 375227 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:e4647e895effda0f2fa12fe28157f20c a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Dataset> .
+
+:e5a9a029d1fefef10e93c126d274d950 a void:Dataset ;
+    void:property <http://purl.org/pav/version> ;
+    void:triples 1 ;
+    sbm:classRelation :99bde1f1ca62e36f2ceec1c17b3946fa .
+
+:e69b0f4d7ed2a5a41c42e56da6f0a6ca a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#rRNA> ;
+    void:entities 192773 .
+
+:e69d0dc2a05dad5821279931d4d1f884 a sbm:ClassRelation ;
+    void:triples 108332 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#ncRNA> .
+
+:e6e33d307281fd1724cb9b13091ee020 a sbm:ClassRelation ;
+    void:triples 17719 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:e8d4732ca43ea57c0a27d04cc34c4c05 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#spid> ;
+    void:triples 17719 ;
+    sbm:classRelation :53884008a23181ecf360933d41d850d0,
+        :6e35d55a55d6320be1646c3178523411,
+        :ff3b0473a403259eea5545eb41165c28 .
+
+:eaab4478337dd0c36d3ffdcb46bd475f a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#assemblyContigCount> ;
+    void:triples 17691 ;
+    sbm:classRelation :42173ab3e20fb7cf7caa33cde1213081,
+        :d9b2cf5248c3deda09b021a3aa550d3d,
+        :db8366f6a45a0bb8246c90f1ade57cf7 .
+
+:eb2dc6ca809bcee6b317b8964260ffcb a sbm:ClassRelation ;
+    void:triples 1073627 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#tRNA> .
+
+:eb2f36020278de9623937055238adfae a void:Dataset ;
+    void:class <http://purl.jp/bio/11/mbgd#Domain> ;
+    void:entities 3403784 .
+
+:ec1e24675cfd903218b38dbee2e934f8 a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#Region> ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#OrthologGroup> .
+
+:ecd86fc56b28492e06a8617decdb1b17 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 1 ;
+    sbm:classRelation :49d5c9596d4874c72489f35d5908c36a .
+
+:ee1ec2b2faf44d13ef0effa26261cf54 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:f01aa8f9feed4a0ca0337cf50622a016 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:f040724020d3cd1481880b5137cb0af9 a sbm:ClassRelation ;
+    void:triples 21 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Mitochondrion> .
+
+:f38f0f03380e1c84ae4a1d27f18c7f76 a void:Dataset ;
+    void:property dcterms:title ;
+    void:triples 1 ;
+    sbm:classRelation :b78835c6f473e9b42ec33af45feaae1e .
+
+:f39cdd0685d91af244a11d84092a445e a sbm:ClassRelation ;
+    void:triples 7 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:f4df13fa45a7c9bbe2d979b9c5198ca9 a void:Dataset ;
+    void:property dcterms:description ;
+    void:triples 375228 ;
+    sbm:classRelation :04f75182ffc6dd08cb79f2ac1696fa28,
+        :6fc92d22146057035485dc697224376f .
+
+:f5f4ee122395f01321db14bf18ba7f9b a sbm:ClassRelation ;
+    void:triples 14 ;
+    sbm:objectClass owl:DatatypeProperty ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:f61daa4cb748ed4c36559cae3827a6cd a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass void:Dataset .
+
+:f6a4832e58db2db55c708dde918e027d a sbm:ClassRelation ;
+    void:triples 3403784 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Domain> .
+
+:f6fce4f39a808351fb1b2935016e9c0f a sbm:ClassRelation ;
+    void:triples 3462 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:f720ea8ab2b6a0014dfc945042462a63 a sbm:ClassRelation ;
+    void:triples 3462 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#CompleteGenome> .
+
+:f765f7471fd286cb23922638149643d5 a void:Dataset ;
+    void:property <http://purl.jp/bio/11/mbgd#strain> ;
+    void:triples 17447 ;
+    sbm:classRelation :27a38aff53c576dce14de343f94289ae,
+        :35bcf29e88a4382456626c83a65dbbfe,
+        :c328db69e53f5333fdd520af9fe0e306 .
+
+:f7fb893e7cfeb05c7ba638ce444fec64 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:SymmetricProperty .
+
+:f87f69f233289ff1d5fac4f7c1f06a83 a sbm:ClassRelation ;
+    void:triples 6205 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#Circular> .
+
+:fabda9ac227842568c9daeb548563dd2 a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 1 ;
+    sbm:classRelation :4c52f1075d1cd58a8ea8bd0b99d9349b .
+
+:fcb12e58aa25a26a9eaa0c04ca12887b a void:Dataset ;
+    void:property <http://purl.jp/bio/11/orth#member> ;
+    void:triples 3779012 ;
+    sbm:classRelation :48d9696d57c0a9d1bd3ebe5b3bfaae2b,
+        :773c66595b76dad34afc1418486daf80,
+        :ec1e24675cfd903218b38dbee2e934f8 .
+
+:fd04cad6aba1977b2df040220898a02d a sbm:ClassRelation ;
+    void:triples 65209042 ;
+    sbm:objectClass <http://biohackathon.org/resource/faldo#ExactPosition> ;
+    sbm:subjectClass <http://biohackathon.org/resource/faldo#Region> .
+
+:fe438b196386139668cb28768569dbcf a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:fe55cc797afe76e120ac8e21c0fba28a a sbm:ClassRelation ;
+    void:triples 17719 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/orth#Organism> .
+
+:ff3b0473a403259eea5545eb41165c28 a sbm:ClassRelation ;
+    void:triples 14257 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/11/mbgd#DraftGenome> .
+
+:ff48e4025597df6e35ddd6e769bcf692 a void:Dataset ;
+    void:property <http://biohackathon.org/resource/faldo#begin> ;
+    void:triples 3403784 ;
+    sbm:classRelation :38b34adcd2b12f263bbac121a68c1ddb,
+        :627830ea48ac1db063bd6e6494fcbf0b .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :1505e3fe4594256f0cd96fcdbb58ecb9,
+        :1e07a3202e6d714fc31c8aad8f67f4fd,
+        :a7f79e42e7c3aebd1951ca16afb2edcc,
+        :bcb7224209639142047120ddddedb666,
+        :ce045baae1aee5b0a9b467660be94f70,
+        :e018da0c07881a51466f8cde853d77a7,
+        :f8e52da21a8c3cfc90ab478e1deeda9e .
+
+:sparql-default-graph a sd:Graph .
+
+:1505e3fe4594256f0cd96fcdbb58ecb9 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :2730b413600ed02ad71fbbcb14344dca,
+        :326a96b7845bb4f0ce9ed116ce1d4c3d,
+        :a985703759a68cb6611a3448fd3668cd,
+        :b6e31c5a9d571a9e3dd7e670b600389c,
+        :d56117584e595784a0626114b1c32b75,
+        :eb2f36020278de9623937055238adfae ;
+    void:classes 6 ;
+    void:distinctObjects 17550156 ;
+    void:distinctSubjects 13407451 ;
+    void:properties 21 ;
+    void:propertyPartition :0018f1b56eb8bc72a9d51dc7b49fe085,
+        :02bdb07c5e3c872cbea7fe7010aef51f,
+        :0850a781d896d105e1420e57cb466e87,
+        :086232187a2c24dcf5e45c1f6da8ab95,
+        :0954dfb26ed53d731c78f00e1a7fcfe9,
+        :278b5b335cb4724091ac463074ee87e5,
+        :3e933f8301c9e4cb4708ff834cf88f95,
+        :5617dd917875461e93ed107ccfb8248a,
+        :626203abc9f440fe5796f484990dba56,
+        :8040f93e55c159bc4f660df6ed25b984,
+        :8ebb9e78573d3f3ef45e6a1853362710,
+        :a0fc13eed854f794a9369b70f0ba8658,
+        :a7f9fc62541f6f84aae5055b9d81bbdf,
+        :a8eacd82bf4b3580fc534e5ce025857f,
+        :b3c25b57b13ee643cfcc330ae9ec033f,
+        :be10c1b5a1c40ae1e7348fcc419d7d96,
+        :dd3d3bd1fa8e0d5c4b8426b880208906,
+        :f4df13fa45a7c9bbe2d979b9c5198ca9,
+        :fabda9ac227842568c9daeb548563dd2,
+        :fcb12e58aa25a26a9eaa0c04ca12887b,
+        :ff48e4025597df6e35ddd6e769bcf692 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 66919315 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :1505e3fe4594256f0cd96fcdbb58ecb9 ;
+    sd:name <http://mbgd.genome.ad.jp/rdf/resource/default> .
+
+:1e07a3202e6d714fc31c8aad8f67f4fd a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :0b5a5d9595b7cff7f42bb126157c6482,
+        :0deacd08d2f3777b531e8da813266303,
+        :12b36285625f7dd5e9492dff3cf0e0be,
+        :1a3a711fdebc965e6ab27acbb84cce2f,
+        :2f71cd7f2032c94633f91d5dbb44df77,
+        :32fd5df888c3af4c24d7694bfe7efb17,
+        :34ff2bf1b7a8b205039e1abd199dd77b,
+        :3c533883e234b37214802f676ae98fcc,
+        :4ab38d474f43dd01a43929c67ba012b2,
+        :6794470c95a28f8b5ba2b1bd09625ad7,
+        :7b32535f1e279346e56facbe73788a03,
+        :a5f27b65b02e612ac386a6cafdd89c3b,
+        :e69b0f4d7ed2a5a41c42e56da6f0a6ca ;
+    void:classes 13 ;
+    void:distinctObjects 444020822 ;
+    void:distinctSubjects 295191013 ;
+    void:properties 12 ;
+    void:propertyPartition :1c01dc991e615a00b989ca370ab5fa13,
+        :1c8ea68b41a8e01903a8e4ecaf4f19b6,
+        :3a33d5e1eae20a277d8a35e0519fd637,
+        :59ef7c09944db060d4a8c9113727f60f,
+        :6acc5d1076dc5e6b5c1f0e831536ecf4,
+        :782914cdae6a64a5fcde83c014d51023,
+        :818dbc13a391115161f435f5222e2233,
+        :951e257724b95f16450d1911c5bf566a,
+        :c8c7324b2b62a06f895b0820ad14456e,
+        :daba2b5764beca28f34d9bdba08567c7,
+        :dc8991729ae6ae4e4e0b85d82304fa50,
+        :e5a9a029d1fefef10e93c126d274d950 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 1512035776 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :1e07a3202e6d714fc31c8aad8f67f4fd ;
+    sd:name <http://mbgd.genome.ad.jp/rdf/resource/gene> .
+
+:a7f79e42e7c3aebd1951ca16afb2edcc a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :162cd582e484e6b62f1cd79cf13dfad3,
+        :460d632212dd6d95aa26606ed2f5d8fb,
+        :52e3e9ccb52ad9ed29b949c5195d450e,
+        :6ef345d05c1af0c05571ac910030fec7,
+        :79c4fdcff327bcb72ef505ad4e9f62c3,
+        :a734039358bad09fd0227ae1c5584d18 ;
+    void:classes 6 ;
+    void:distinctObjects 104 ;
+    void:distinctSubjects 48 ;
+    void:properties 12 ;
+    void:propertyPartition :015ac844b8661b8ff37b5fd17ebca845,
+        :24cd7337315c90a13fad8e7c47e773d3,
+        :4a63086695d8569fe4f4511e1f407a2d,
+        :4c8830ea61327765659f6e0fcb89a84c,
+        :4d1196f3989f1d650b4012e4c55fc96c,
+        :5d18429eac1ddc9bcf064ebf2c8d2bf8,
+        :6f938859fe4c91f670e710059e3e7f04,
+        :8ed21cb7b1ba346f147bf859fca1ce73,
+        :b07fc4cae338305cac39cad21f5ddc13,
+        :b565f3dd439ce135ee93eea9656dd9e0,
+        :b63740485c51aa1c339af7bf1ccc0189,
+        :c5237e2376ceaea2bf244b41cef0f5e1 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 231 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :a7f79e42e7c3aebd1951ca16afb2edcc ;
+    sd:name <http://purl.jp/bio/11/orth> .
+
+:bcb7224209639142047120ddddedb666 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :27bb45595938e320f1148a297e3e9a54,
+        :4a3c7223fd7ddac2a27973e1af075af6,
+        :5336ba57bcc1fba1a5e99a3e22d6e6ce,
+        :899a76c7488cff81a3e55b2ce4c6f0e9,
+        :b75664bedbc77a8c2b7a6491fc412fd6,
+        :be64633303560ade5de62269a407c6a0,
+        :dea3f437e756eb5da42d8f624a670c76 ;
+    void:classes 7 ;
+    void:distinctObjects 5961224 ;
+    void:distinctSubjects 3825755 ;
+    void:properties 8 ;
+    void:propertyPartition :205a1bbe74fde1977a0009df52003b1e,
+        :35bce161402c995117cc79c619c01e18,
+        :61882d6b801320f3022dffffbf91aad6,
+        :82457dc687a817356e107d8c8ce3f1d6,
+        :82caa4cbf2b2a5886d682e9c69ff7f33,
+        :be15860f238fb1f80229273bc40076e0,
+        :d17d41cabc79b8a7fad3419ad912c3c6,
+        :ecd86fc56b28492e06a8617decdb1b17 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 20762377 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :bcb7224209639142047120ddddedb666 ;
+    sd:name <http://mbgd.genome.ad.jp/rdf/resource/nucseq> .
+
+:ce045baae1aee5b0a9b467660be94f70 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :188127f41c5c39a323f4bd6add0612fc,
+        :3b6c8cea5a46c63532dd1d861b1190d0,
+        :babe755e313a5dba05fbd29d0fb3f952,
+        :c9868b122e4d1ddb98e578e87f6d97e0 ;
+    void:classes 4 ;
+    void:distinctObjects 93 ;
+    void:distinctSubjects 42 ;
+    void:properties 9 ;
+    void:propertyPartition :00588af3ff72aecc20d2ca6c672e34ae,
+        :17b5b402c799b7f17337f587323ec0fe,
+        :1a934dd0e173d8e506d1c7d81a72a35a,
+        :210dcf68850db3e16a80c4dd682dea2d,
+        :275b74aa16f0a5af47d4445168bdbe61,
+        :3a04fcb06e6b9244d5f0e673488a101c,
+        :70ab07ee03a585cebda090e3c1ba90f0,
+        :9446a7ca85ede5fd7b7c52409fb191a9,
+        :f38f0f03380e1c84ae4a1d27f18c7f76 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 233 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :ce045baae1aee5b0a9b467660be94f70 ;
+    sd:name <http://purl.jp/bio/11/mbgd> .
+
+:e018da0c07881a51466f8cde853d77a7 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :1181ac1da39619f9c4488a13c0ae1226,
+        :3ad0c89b5240deba97da64981af38e37,
+        :89f5486a3cdc160830c5e5e0f3824562,
+        :b32ca44f4ebf55c8a107b7eb2e51181b ;
+    void:classes 4 ;
+    void:distinctObjects 178334 ;
+    void:distinctSubjects 17720 ;
+    void:properties 20 ;
+    void:propertyPartition :2834f84c60f7ef5fced00b5918482082,
+        :36a3b375f9d50c5816e13a0c8c407fb4,
+        :379c7a780d69e6cab32a4fac97c6f572,
+        :460fe894bb08726e26016541d21aa36c,
+        :59c90be76cb86cb15308105e9e13e5d2,
+        :5ae9374b22c12f05c356a34c9a3d8ef1,
+        :65af09bf712374fd4d30a8d4fb7f0eaf,
+        :91bed8bdf74ae580a1d8e8adaf23eba6,
+        :95bb225c3392b291245503047e190fc7,
+        :99824fc24351fa20da61710016143779,
+        :9dffbae81cd92b7d0dbed0d0d6f030dc,
+        :b01299937b328e77d7fa102071c4740f,
+        :ba6d75c0e0881cd656206c6b2468eb98,
+        :bc8c578c926f2aaf9e162a891d449cc8,
+        :c2af266a586a597d753f34f435889a55,
+        :cf35a043ee9eeabb49edb4fb30f9cdfb,
+        :d17f7f11b78d5e0507145ebba31ec927,
+        :e8d4732ca43ea57c0a27d04cc34c4c05,
+        :eaab4478337dd0c36d3ffdcb46bd475f,
+        :f765f7471fd286cb23922638149643d5 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 412575 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :e018da0c07881a51466f8cde853d77a7 ;
+    sd:name <http://mbgd.genome.ad.jp/rdf/resource/organism> .
+
+:f8e52da21a8c3cfc90ab478e1deeda9e a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :065c24ad74017640d9fc92698172d709 ;
+    void:classes 1 ;
+    void:distinctObjects 8633116 ;
+    void:distinctSubjects 8834265 ;
+    void:properties 4 ;
+    void:propertyPartition :2f4e80d77e070f02dd1e41b4d6bcb04a,
+        :6451ef31adf73349d18a43a952fc5c3c,
+        :71d8e5594fe85b7f9361239c77b2232d,
+        :8a8cca48d61c37aec15770fcd42e4b77 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 8887636 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :f8e52da21a8c3cfc90ab478e1deeda9e ;
+    sd:name <http://mbgd.genome.ad.jp/rdf/resource/xref_uniprot> .
+

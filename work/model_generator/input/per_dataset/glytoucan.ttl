@@ -1,0 +1,658 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:00842f0703470a93b58cf0d70862105d a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:AnnotationProperty .
+
+:03b795b0ceb1726fda235e5ffa702180 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:NamedIndividual .
+
+:04ba2ab960f07b135fe303bce4031e75 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#component> ;
+    void:entities 4018 .
+
+:05921366ab812e96edbc87eed3d95e08 a sbm:ClassRelation ;
+    void:triples 40376 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycosequence> .
+
+:07fae5c99d529af5da87e1670a2fcbc6 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:AnnotationProperty .
+
+:08dafdff527f9b9bc8817b1daf81a2d1 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:09cc07ad1faa4cd5b2b3e42b6285e33e a void:Dataset ;
+    void:property foaf:name ;
+    void:triples 11 ;
+    sbm:classRelation :3850de43a1405becb64710c635eecea8 .
+
+:0b037609506a3af2094c35d56c45e23a a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectClass rdfs:Datatype ;
+    sbm:subjectClass owl:AnnotationProperty .
+
+:0e93d55fabffa585399df04e85389190 a void:Dataset ;
+    void:property <http://www.glytoucan.org/glyco/owl/glytoucan#has_mass> ;
+    void:triples 3433 ;
+    sbm:classRelation :f9016d37943e627e1e349bf2d85aa943 .
+
+:0f4779c2b35fb51f8bf1d964e02251d7 a sbm:ClassRelation ;
+    void:triples 242256 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#image> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:10639260db4c88f86d7d44e7f72f9774 a void:Dataset ;
+    void:property <http://www.glytoucan.org/glyco/owl/glytoucan#contributor> ;
+    void:triples 40376 ;
+    sbm:classRelation :8dac0e31b566a5e5a853377878ed2a43 .
+
+:11208aaf7c51ff51888ccd695724c8b6 a sbm:ClassRelation ;
+    void:triples 40376 ;
+    sbm:objectDatatype xsd:dateTimeStamp ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#resource_entry> .
+
+:1450796b52315c495d8a7f073b095ece a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#glycan_database> ;
+    void:entities 1 .
+
+:1733728470c79f67d9bcaf2545939751 a sbm:ClassRelation ;
+    void:triples 366 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#image> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> .
+
+:1ae8c8ae9b90af3ace5aea1705224729 a void:Dataset ;
+    void:class foaf:Person ;
+    void:entities 11 .
+
+:1c231e877eb21666b865dc973fe1f14f a void:Dataset ;
+    void:property rdfs:domain ;
+    void:triples 8 ;
+    sbm:classRelation :00842f0703470a93b58cf0d70862105d,
+        :08dafdff527f9b9bc8817b1daf81a2d1,
+        :0b037609506a3af2094c35d56c45e23a,
+        :41c97820e8363642ed71630409fb6560,
+        :8a55144f575fb8b5d0c80ecf42a30c92,
+        :c877ff04e14864b1026aef16f8cf3ed8,
+        :e7839a556a30b53d7200e236e35cd20a .
+
+:1e93498a1a021584252f2d24ee40a73a a sbm:ClassRelation ;
+    void:triples 40376 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:21f8e72c5d5799f8ade74f6831bb4d03 a void:Dataset ;
+    void:class <http://www.glytoucan.org/glyco/owl/glytoucan#derivatization_type> ;
+    void:entities 3 .
+
+:2253619356163065af8f80db899704a7 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:AnnotationProperty .
+
+:2555cad9f1373df4df8612aa36e30b97 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:AnnotationProperty .
+
+:26013e0f666e3c54e3904bb969486b41 a sbm:ClassRelation ;
+    void:triples 25767 ;
+    sbm:objectClass <http://www.glytoucan.org/glyco/owl/glytoucan#derivatized_mass> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:28f556c26c4606f8210c773b2721254a a sbm:ClassRelation ;
+    void:triples 173 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#component> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> .
+
+:2a9bc1ce04494ba1d272c816f5427a53 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_database> .
+
+:2c89bd68b6886f4c238cc10db169f6fe a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:2e556ad14412360d40090389887bc02f a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:30b476a4086567c50430484f0d887a3c a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://www.glytoucan.org/glyco/owl/glytoucan#derivatization_type> .
+
+:3235371c6cf67c5d2de561b2c9f56d71 a sbm:ClassRelation ;
+    void:triples 40376 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#resource_entry> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:34bb208ba650942299673fd6922dd48e a sbm:ClassRelation ;
+    void:triples 70084 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:37eedba0a95cf1d0b3241c90dc1d5ab9 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#glycan_motif> ;
+    void:entities 61 .
+
+:3850de43a1405becb64710c635eecea8 a sbm:ClassRelation ;
+    void:triples 11 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass foaf:Person .
+
+:39a84525830d565096f8d8b1a1276c68 a sbm:ClassRelation ;
+    void:triples 61 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:41c97820e8363642ed71630409fb6560 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass rdfs:Datatype ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:435f0b11f89aa65bcd43e59feb31af66 a void:Dataset ;
+    void:property <http://www.glytoucan.org/glyco/owl/glytoucan#has_derivatized_mass> ;
+    void:triples 25767 ;
+    sbm:classRelation :26013e0f666e3c54e3904bb969486b41,
+        :8225b3ed3cac058bc1c0620de8b3d63a .
+
+:4a9b35b0eb2479af2a4a79d6133d57bf a void:Dataset ;
+    void:property dc:format ;
+    void:triples 242256 ;
+    sbm:classRelation :db10c1f5e9ab7712789eb0a70eef69f2 .
+
+:4ad39a579190998bb0a71691daf4ccb8 a void:Dataset ;
+    void:class owl:AnnotationProperty ;
+    void:entities 4 .
+
+:4bef34baac7d1580b923263b5369ea13 a void:Dataset ;
+    void:property <http://www.glytoucan.org/glyco/owl/glytoucan#date_registered> ;
+    void:triples 40376 ;
+    sbm:classRelation :11208aaf7c51ff51888ccd695724c8b6 .
+
+:4cbd5e42b674732ae0878bebf94f1bfa a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:51133d6e6112ab4c37cdf341e2fb9528 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_database> .
+
+:52be65c03fcdfa89747c8c4beb4b40fd a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Ontology .
+
+:5aaaae22191eeabcb3da006e2ccf5c79 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_image> ;
+    void:triples 242256 ;
+    sbm:classRelation :0f4779c2b35fb51f8bf1d964e02251d7,
+        :1733728470c79f67d9bcaf2545939751 .
+
+:5bad3585aa36bec2df8b058697077c5b a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_component> ;
+    void:triples 166481 ;
+    sbm:classRelation :28f556c26c4606f8210c773b2721254a,
+        :867944a0714f15210285a16731fd779d .
+
+:64df179a8af2fedc9edea7ce15fa2c1b a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 13 ;
+    sbm:classRelation :03b795b0ceb1726fda235e5ffa702180,
+        :07fae5c99d529af5da87e1670a2fcbc6,
+        :2a9bc1ce04494ba1d272c816f5427a53,
+        :70a620b150a94dd433501502cc98410f,
+        :b838505a3a9f7c0c1f406dd555865097,
+        :c62dfdfc648856419391f0ac0775ba32,
+        :d319fb42d06488900158281aeacae346,
+        :fec3f2f210d82b0e79060b85ac6f4211 .
+
+:6ebaa2a6decab69328397dd0aea1b909 a sbm:ClassRelation ;
+    void:triples 70084 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:70a620b150a94dd433501502cc98410f a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:7576f1932d86705c2e0180e50d7c268f a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    void:entities 40377 .
+
+:78bb7737a3fa0b666a8848ea48251982 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_glycosequence> ;
+    void:triples 40376 ;
+    sbm:classRelation :e09ba8a06ba2988aa8c389eb9733bbf9,
+        :e728285e07f42a62fbd61c34efde39df .
+
+:7a15dd7e1ea954c22e2dc5c8240cc814 a void:Dataset ;
+    void:property rdfs:range ;
+    void:triples 8 ;
+    sbm:classRelation :2253619356163065af8f80db899704a7,
+        :a41b7bbdefa28b8998cf825de9c5311c .
+
+:7c6124524765bfc493d65e408f4bbf99 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#glycosequence> ;
+    void:entities 40376 .
+
+:7c82f4442aecc4e431a71d91532755c2 a void:Dataset ;
+    void:class owl:NamedIndividual ;
+    void:entities 4 .
+
+:7f41e41face0c860d02fe0ad41bcee64 a sbm:ClassRelation ;
+    void:triples 61 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#resource_entry> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> .
+
+:81ba02e4a32eb2cb4c16a1c08df2ad74 a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 28 ;
+    sbm:classRelation :30b476a4086567c50430484f0d887a3c,
+        :51133d6e6112ab4c37cdf341e2fb9528,
+        :b8a18d8af9d6f43df882597cf5432428 .
+
+:8225b3ed3cac058bc1c0620de8b3d63a a sbm:ClassRelation ;
+    void:triples 60 ;
+    sbm:objectClass <http://www.glytoucan.org/glyco/owl/glytoucan#derivatized_mass> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> .
+
+:867944a0714f15210285a16731fd779d a sbm:ClassRelation ;
+    void:triples 166481 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#component> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:86c0025a6d55526a2ade358cca91ec10 a void:Dataset ;
+    void:class <http://www.glytoucan.org/glyco/owl/glytoucan#derivatized_mass> ;
+    void:entities 3433 .
+
+:8a55144f575fb8b5d0c80ecf42a30c92 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass rdfs:Datatype ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:8cd93918066b6fe3300023a79c392dd5 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:8d8b9da207f162134b40c3a6420d05bf a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_resource_entry> ;
+    void:triples 40376 ;
+    sbm:classRelation :3235371c6cf67c5d2de561b2c9f56d71,
+        :7f41e41face0c860d02fe0ad41bcee64 .
+
+:8dac0e31b566a5e5a853377878ed2a43 a sbm:ClassRelation ;
+    void:triples 40376 ;
+    sbm:objectClass foaf:Person ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#resource_entry> .
+
+:90aac006d9d3cd7b277026a5d34c580c a void:Dataset ;
+    void:property rdfs:comment ;
+    void:triples 6 ;
+    sbm:classRelation :2555cad9f1373df4df8612aa36e30b97,
+        :2c89bd68b6886f4c238cc10db169f6fe,
+        :4cbd5e42b674732ae0878bebf94f1bfa,
+        :52be65c03fcdfa89747c8c4beb4b40fd,
+        :a104b7fcde93ed55bd651564b5061daf,
+        :e5fd57b275b9d72c360dcd745b2457d7 .
+
+:92b3d80e357b50dbc8be0b1964fa7ee3 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:anyURI ;
+    sbm:subjectClass owl:NamedIndividual .
+
+:9377c3bbad3aef4f93a4f65a4b527748 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:9543d6706f43d92c4514171414bf63de a void:Dataset ;
+    void:class owl:DatatypeProperty ;
+    void:entities 5 .
+
+:960d8b869a20832913466868d4381fec a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_alias_name> ;
+    void:triples 2188 ;
+    sbm:classRelation :9e53efa493b7ed4345e86f1d068abad0 .
+
+:965e34d06e44e74424a3aa0e467b3641 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_sequence> ;
+    void:triples 40376 ;
+    sbm:classRelation :05921366ab812e96edbc87eed3d95e08 .
+
+:9731bf7016f310202312574dea7450ae a void:Dataset ;
+    void:class owl:ObjectProperty ;
+    void:entities 3 .
+
+:98a5e2c5d91406b02918639482831f64 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_cardinality> ;
+    void:triples 4018 ;
+    sbm:classRelation :b998c3b0dfc41a960c13e61a3a1774bc .
+
+:9e53efa493b7ed4345e86f1d068abad0 a sbm:ClassRelation ;
+    void:triples 2188 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#monosaccharide_alias> .
+
+:a104b7fcde93ed55bd651564b5061daf a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:a2f3789a60696efe496126302875cc87 a void:Dataset ;
+    void:property rdfs:isDefinedBy ;
+    void:triples 2 ;
+    sbm:classRelation :2e556ad14412360d40090389887bc02f,
+        :8cd93918066b6fe3300023a79c392dd5,
+        :9377c3bbad3aef4f93a4f65a4b527748,
+        :b3815d00b7dc45db1b191bd2c85747e0 .
+
+:a41b7bbdefa28b8998cf825de9c5311c a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:ac162a151b797bd851ab701464902be8 a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_motif> ;
+    void:triples 70084 ;
+    sbm:classRelation :34bb208ba650942299673fd6922dd48e,
+        :6ebaa2a6decab69328397dd0aea1b909,
+        :d06b83b977d16f13522343cdfba2f3bc,
+        :ee417b5eafee8e83b2561d3d04aac25a .
+
+:b0e8e5942721d626dbfe3c65bc67beec a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#image> ;
+    void:entities 242256 .
+
+:b3815d00b7dc45db1b191bd2c85747e0 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:AnnotationProperty .
+
+:b838505a3a9f7c0c1f406dd555865097 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:FunctionalProperty .
+
+:b8a18d8af9d6f43df882597cf5432428 a sbm:ClassRelation ;
+    void:triples 4 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:NamedIndividual .
+
+:b998c3b0dfc41a960c13e61a3a1774bc a sbm:ClassRelation ;
+    void:triples 4018 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#component> .
+
+:bc2dbabec0e86ae5d146b7b22c0e0aba a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 1 ;
+    sbm:classRelation :92b3d80e357b50dbc8be0b1964fa7ee3,
+        :d3a73993940618e1997b6a4160de0c61 .
+
+:c0634a4daa78c41212b0c6bc184ea423 a void:Dataset ;
+    void:property foaf:name ;
+    void:triples 1 ;
+    sbm:classRelation :c61c28f0cef6615f61c49889d17e5fbc,
+        :eedfa4a05928d53e71162b3b58724865 .
+
+:c1e9d9407159655565887d1c60462850 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 61 ;
+    sbm:classRelation :39a84525830d565096f8d8b1a1276c68,
+        :e2683f0972fe78dc548d5230a0e89dad .
+
+:c61c28f0cef6615f61c49889d17e5fbc a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_database> .
+
+:c62dfdfc648856419391f0ac0775ba32 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:c72afdb1800cc9a4af55c7834df9719a a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_alias> ;
+    void:triples 2198 ;
+    sbm:classRelation :f28ce89e3d8ccde31df13e7e63afc278 .
+
+:c877ff04e14864b1026aef16f8cf3ed8 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass rdfs:Datatype ;
+    sbm:subjectClass owl:DatatypeProperty .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d06b83b977d16f13522343cdfba2f3bc a sbm:ClassRelation ;
+    void:triples 122 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> .
+
+:d319fb42d06488900158281aeacae346 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://www.glytoucan.org/glyco/owl/glytoucan#derivatization_type> .
+
+:d359f6684ab91ed29ae4402d48a6ddfc a void:Dataset ;
+    void:class owl:Ontology ;
+    void:entities 1 .
+
+:d3a73993940618e1997b6a4160de0c61 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:anyURI ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_database> .
+
+:d9cfb129e3a2fc7aa0bc58401079c6af a void:Dataset ;
+    void:class owl:Class ;
+    void:entities 4 .
+
+:da774d9214f0d526a0679cde86f0c0fc a sbm:ClassRelation ;
+    void:triples 61 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> .
+
+:db10c1f5e9ab7712789eb0a70eef69f2 a sbm:ClassRelation ;
+    void:triples 242256 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#image> .
+
+:e09ba8a06ba2988aa8c389eb9733bbf9 a sbm:ClassRelation ;
+    void:triples 61 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycosequence> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> .
+
+:e2683f0972fe78dc548d5230a0e89dad a sbm:ClassRelation ;
+    void:triples 61 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> .
+
+:e3f570ec37adaf408bfde3f9777f3a2e a void:Dataset ;
+    void:property <http://www.glytoucan.org/glyco/owl/glytoucan#has_primary_id> ;
+    void:triples 40376 ;
+    sbm:classRelation :1e93498a1a021584252f2d24ee40a73a,
+        :da774d9214f0d526a0679cde86f0c0fc .
+
+:e5fd57b275b9d72c360dcd745b2457d7 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:AnnotationProperty .
+
+:e728285e07f42a62fbd61c34efde39df a sbm:ClassRelation ;
+    void:triples 40376 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#glycosequence> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> .
+
+:e7839a556a30b53d7200e236e35cd20a a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectClass owl:Class ;
+    sbm:subjectClass owl:ObjectProperty .
+
+:eb7d96fc7e7d1a70ce51942bcca17c0b a void:Dataset ;
+    void:property <http://purl.jp/bio/12/glyco/glycan#has_monosaccharide> ;
+    void:triples 4018 ;
+    sbm:classRelation :fc7397c822bc0da96aff166469b30e9a .
+
+:ebb2f29faef708b32b0cfda0229b2d9f a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#monosaccharide> ;
+    void:entities 2604 .
+
+:ec58b332ba6c0a7a35205a81e79a6606 a void:Dataset ;
+    void:class owl:FunctionalProperty ;
+    void:entities 2 .
+
+:edc28c2178663aad133b3132311540ca a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#resource_entry> ;
+    void:entities 40376 .
+
+:ee417b5eafee8e83b2561d3d04aac25a a sbm:ClassRelation ;
+    void:triples 122 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#saccharide> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#glycan_motif> .
+
+:eedfa4a05928d53e71162b3b58724865 a sbm:ClassRelation ;
+    void:triples 1 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:NamedIndividual .
+
+:f28ce89e3d8ccde31df13e7e63afc278 a sbm:ClassRelation ;
+    void:triples 2198 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#monosaccharide_alias> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#monosaccharide> .
+
+:f9016d37943e627e1e349bf2d85aa943 a sbm:ClassRelation ;
+    void:triples 3433 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://www.glytoucan.org/glyco/owl/glytoucan#derivatized_mass> .
+
+:fab79d7968e4e43af1b23346dc94c289 a void:Dataset ;
+    void:class <http://purl.jp/bio/12/glyco/glycan#monosaccharide_alias> ;
+    void:entities 2188 .
+
+:fc7397c822bc0da96aff166469b30e9a a sbm:ClassRelation ;
+    void:triples 4018 ;
+    sbm:objectClass <http://purl.jp/bio/12/glyco/glycan#monosaccharide> ;
+    sbm:subjectClass <http://purl.jp/bio/12/glyco/glycan#component> .
+
+:fec3f2f210d82b0e79060b85ac6f4211 a sbm:ClassRelation ;
+    void:triples 3 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass owl:Class .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :52c372e8b9215de8e0f2db7863ad97f2,
+        :fc316750a3bd5c2cc0fca76100e9967c .
+
+:sparql-default-graph a sd:Graph .
+
+:52c372e8b9215de8e0f2db7863ad97f2 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :04ba2ab960f07b135fe303bce4031e75,
+        :1ae8c8ae9b90af3ace5aea1705224729,
+        :37eedba0a95cf1d0b3241c90dc1d5ab9,
+        :7576f1932d86705c2e0180e50d7c268f,
+        :7c6124524765bfc493d65e408f4bbf99,
+        :86c0025a6d55526a2ade358cca91ec10,
+        :b0e8e5942721d626dbfe3c65bc67beec,
+        :ebb2f29faef708b32b0cfda0229b2d9f,
+        :edc28c2178663aad133b3132311540ca,
+        :fab79d7968e4e43af1b23346dc94c289 ;
+    void:classes 10 ;
+    void:distinctObjects 502424 ;
+    void:distinctSubjects 375639 ;
+    void:properties 18 ;
+    void:propertyPartition :09cc07ad1faa4cd5b2b3e42b6285e33e,
+        :0e93d55fabffa585399df04e85389190,
+        :10639260db4c88f86d7d44e7f72f9774,
+        :435f0b11f89aa65bcd43e59feb31af66,
+        :4a9b35b0eb2479af2a4a79d6133d57bf,
+        :4bef34baac7d1580b923263b5369ea13,
+        :5aaaae22191eeabcb3da006e2ccf5c79,
+        :5bad3585aa36bec2df8b058697077c5b,
+        :78bb7737a3fa0b666a8848ea48251982,
+        :8d8b9da207f162134b40c3a6420d05bf,
+        :960d8b869a20832913466868d4381fec,
+        :965e34d06e44e74424a3aa0e467b3641,
+        :98a5e2c5d91406b02918639482831f64,
+        :ac162a151b797bd851ab701464902be8,
+        :c1e9d9407159655565887d1c60462850,
+        :c72afdb1800cc9a4af55c7834df9719a,
+        :e3f570ec37adaf408bfde3f9777f3a2e,
+        :eb7d96fc7e7d1a70ce51942bcca17c0b ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 1749580 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :52c372e8b9215de8e0f2db7863ad97f2 ;
+    sd:name <http://rdf.glycoinfo.org/glytoucan> .
+
+:fc316750a3bd5c2cc0fca76100e9967c a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :1450796b52315c495d8a7f073b095ece,
+        :21f8e72c5d5799f8ade74f6831bb4d03,
+        :4ad39a579190998bb0a71691daf4ccb8,
+        :7c82f4442aecc4e431a71d91532755c2,
+        :9543d6706f43d92c4514171414bf63de,
+        :9731bf7016f310202312574dea7450ae,
+        :d359f6684ab91ed29ae4402d48a6ddfc,
+        :d9cfb129e3a2fc7aa0bc58401079c6af,
+        :ec58b332ba6c0a7a35205a81e79a6606 ;
+    void:classes 9 ;
+    void:distinctObjects 43 ;
+    void:distinctSubjects 18 ;
+    void:properties 8 ;
+    void:propertyPartition :1c231e877eb21666b865dc973fe1f14f,
+        :64df179a8af2fedc9edea7ce15fa2c1b,
+        :7a15dd7e1ea954c22e2dc5c8240cc814,
+        :81ba02e4a32eb2cb4c16a1c08df2ad74,
+        :90aac006d9d3cd7b277026a5d34c580c,
+        :a2f3789a60696efe496126302875cc87,
+        :bc2dbabec0e86ae5d146b7b22c0e0aba,
+        :c0634a4daa78c41212b0c6bc184ea423 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 68 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :fc316750a3bd5c2cc0fca76100e9967c ;
+    sd:name <http://www.glytoucan.org/glyco/owl/glytoucan> .
+

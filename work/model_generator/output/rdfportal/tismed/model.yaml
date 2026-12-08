@@ -1,0 +1,74 @@
+- ProteinExpressionSpecificity:
+  - a: ns1:ProteinExpressionSpecificity
+  - ns1:isPositivelySpecificTo:
+    - protein_expression_specificity_ns1_is_positively_specific_to: Class
+  - a: owl:Class
+  - ns1:supportDatasetCount:
+    - protein_expression_specificity_ns1_support_dataset_count: 12345  # xsd:integer
+  - ns1:tScore:
+    - protein_expression_specificity_ns1_t_score:
+      - 12345  # xsd:integer
+      - 123.45  # xsd:decimal
+  - ns1:meanSpmAdjustValue:
+    - protein_expression_specificity_ns1_mean_spm_adjust_value: 123.45  # xsd:decimal
+- Class:
+  - a: owl:Class
+  - rdfs:subClassOf:
+    - class_rdfs_sub_class_of: Class
+  - rdfs:label:
+    - class_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - class_dcterms_description: string # xsd:string
+- TsEvaluatedProtein:
+  - a: ns1:ts_evaluated_protein
+  - a: owl:Class
+  - ns1:hasProteinExpressionSpecificity:
+    - ts_evaluated_protein_ns1_has_protein_expression_specificity: ProteinExpressionSpecificity
+  - rdfs:label:
+    - ts_evaluated_protein_rdfs_label: string # xsd:string
+- DatatypeProperty:
+  - a: owl:DatatypeProperty
+  - rdfs:domain:
+    - datatype_property_rdfs_domain: Class
+  - rdfs:label:
+    - datatype_property_rdfs_label: string # xsd:string
+  - dcterms:description:
+    - datatype_property_dcterms_description: string # xsd:string
+- GeneExpressionSpecificity:
+  - a: ns1:GeneExpressionSpecificity
+  - a: owl:Class
+  - ns1:isPositivelySpecificTo:
+    - gene_expression_specificity_ns1_is_positively_specific_to: Class
+  - ns1:tScore:
+    - gene_expression_specificity_ns1_t_score:
+      - 12345  # xsd:integer
+      - 123.45  # xsd:decimal
+  - ns1:meanSpmAdjustValue:
+    - gene_expression_specificity_ns1_mean_spm_adjust_value:
+      - 12345  # xsd:integer
+      - 123.45  # xsd:decimal
+  - ns1:hasTissueSpecificProtein:
+    - gene_expression_specificity_ns1_has_tissue_specific_protein: true # xsd:boolean
+  - ns1:supportDatasetCount:
+    - gene_expression_specificity_ns1_support_dataset_count: 12345  # xsd:integer
+- TsEvaluatedGene:
+  - a: ns1:ts_evaluated_gene
+  - ns1:hasGeneExpressionSpecificity:
+    - ts_evaluated_gene_ns1_has_gene_expression_specificity: GeneExpressionSpecificity
+  - a: owl:Class
+  - rdfs:label:
+    - ts_evaluated_gene_rdfs_label: string # xsd:string
+- ObjectProperty:
+  - a: owl:ObjectProperty
+  - rdfs:range:
+    - object_property_rdfs_range: Class
+  - rdfs:domain:
+    - object_property_rdfs_domain: Class
+  - dcterms:description:
+    - object_property_dcterms_description: string # xsd:string
+  - rdfs:label:
+    - object_property_rdfs_label: string # xsd:string
+- Ontology:
+  - a: owl:Ontology
+  - rdfs:label:
+    - ontology_rdfs_label: string # xsd:string

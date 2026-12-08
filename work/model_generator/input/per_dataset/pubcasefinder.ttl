@@ -1,0 +1,226 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:0433bbb5682fbf46ca0ae1d7a11d3bc7 a void:Dataset ;
+    void:class <http://med2rdf.org/ontology/Gene> ;
+    void:entities 40479 .
+
+:1b54be399c0ada5c7a8e6be85c85586c a sbm:ClassRelation ;
+    void:triples 18375 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C7057> .
+
+:231df10b1eb708a3968d2961b3f8f6fd a void:Dataset ;
+    void:class <http://www.w3.org/ns/oa#Annotation> ;
+    void:entities 379263 .
+
+:44e46428a4375ab6fe2b50f30d80b7a3 a sbm:ClassRelation ;
+    void:triples 42427 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C43568> .
+
+:4cffd9c6704fe2b6f4b35b2343bd44b6 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 63468 ;
+    sbm:classRelation :44e46428a4375ab6fe2b50f30d80b7a3,
+        :8422636e60f3a9c9ccc7e4f8585c507d,
+        :d723a9151f2e3b8d9762452ad5e2d38e .
+
+:547630f81c6031daf23e2b45197036e8 a sbm:ClassRelation ;
+    void:triples 375718 ;
+    sbm:objectClass <http://med2rdf.org/ontology/Disease> ;
+    sbm:subjectClass <http://www.w3.org/ns/oa#Annotation> .
+
+:60419b9d67427c7de2704e4c7b21c323 a sbm:ClassRelation ;
+    void:triples 18375 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://med2rdf.org/ontology/Disease> .
+
+:6436cc9518c4f8013fea0135409bb585 a void:Dataset ;
+    void:class <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C43568> ;
+    void:entities 42427 .
+
+:6756a086a2ed3f75e8b3b54ef8d534ac a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 1303653 ;
+    sbm:classRelation :a0f314efb588791e71c876fdae5a2826,
+        :c68549341d3db1aa2203015f4bdca94b,
+        :cd580736034a22f8cf6734ef6f5803b0,
+        :d506cc8dd3c059dbd8178e6f8061fc97 .
+
+:6b89d72c2d12bd9c18a2d166e48c6a1d a void:Dataset ;
+    void:class <http://med2rdf.org/ontology/Disease> ;
+    void:entities 18375 .
+
+:713e7ffa1813d2bd1bfaa3620874f2c1 a sbm:ClassRelation ;
+    void:triples 40338 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C43568> ;
+    sbm:subjectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C16612> .
+
+:71ea852c4e668254209232a6e7e47211 a void:Dataset ;
+    void:class <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C16612> ;
+    void:entities 40479 .
+
+:750f57c6aafadc644aa37f7054786c51 a void:Dataset ;
+    void:class <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C7057> ;
+    void:entities 18375 .
+
+:7568bf064636e90509cd5510d34a5486 a sbm:ClassRelation ;
+    void:triples 40479 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C16612> .
+
+:81356e8b25d56631960c5e0e6b5a74ce a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000628> ;
+    void:triples 30892 ;
+    sbm:classRelation :8bfc634b8b9ef82028687a760e05c027,
+        :bcd45bebdcbfd7b980820aeec7a220ee,
+        :cc3642d6343b1f738b2a0125dd5f2470,
+        :ead12559f620887fd92bf4ac392ef7df .
+
+:8422636e60f3a9c9ccc7e4f8585c507d a sbm:ClassRelation ;
+    void:triples 10680 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C7057> .
+
+:8acb76c12bf46452375ded38ee4421f4 a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000205> ;
+    void:triples 40338 ;
+    sbm:classRelation :713e7ffa1813d2bd1bfaa3620874f2c1,
+        :a02fa04a13213c141c1cf8b103ed25d5 .
+
+:8bfc634b8b9ef82028687a760e05c027 a sbm:ClassRelation ;
+    void:triples 15442 ;
+    sbm:objectClass <http://med2rdf.org/ontology/Gene> ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000983> .
+
+:91495150c1e5c35e89aec9c16cd07065 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 58854 ;
+    sbm:classRelation :1b54be399c0ada5c7a8e6be85c85586c,
+        :60419b9d67427c7de2704e4c7b21c323,
+        :7568bf064636e90509cd5510d34a5486,
+        :ff42e8790c279d908a530dc9f10f1514 .
+
+:a02fa04a13213c141c1cf8b103ed25d5 a sbm:ClassRelation ;
+    void:triples 40338 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C43568> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/Gene> .
+
+:a0f314efb588791e71c876fdae5a2826 a sbm:ClassRelation ;
+    void:triples 28 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C7057> ;
+    sbm:subjectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C16612> .
+
+:ad9dd50cbcff7301ee27e42ab3aa36b3 a sbm:ClassRelation ;
+    void:triples 375718 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C7057> ;
+    sbm:subjectClass <http://www.w3.org/ns/oa#Annotation> .
+
+:b1a28ed8335b416c0c4a0c102ccda4a9 a void:Dataset ;
+    void:class <http://semanticscience.org/resource/SIO_000983> ;
+    void:entities 15446 .
+
+:bcd45bebdcbfd7b980820aeec7a220ee a sbm:ClassRelation ;
+    void:triples 15442 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C16612> ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000983> .
+
+:c68549341d3db1aa2203015f4bdca94b a sbm:ClassRelation ;
+    void:triples 28 ;
+    sbm:objectClass <http://med2rdf.org/ontology/Disease> ;
+    sbm:subjectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C16612> .
+
+:cc3642d6343b1f738b2a0125dd5f2470 a sbm:ClassRelation ;
+    void:triples 15141 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C7057> ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000983> .
+
+:cd580736034a22f8cf6734ef6f5803b0 a sbm:ClassRelation ;
+    void:triples 28 ;
+    sbm:objectClass <http://med2rdf.org/ontology/Disease> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/Gene> .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d506cc8dd3c059dbd8178e6f8061fc97 a sbm:ClassRelation ;
+    void:triples 28 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C7057> ;
+    sbm:subjectClass <http://med2rdf.org/ontology/Gene> .
+
+:d723a9151f2e3b8d9762452ad5e2d38e a sbm:ClassRelation ;
+    void:triples 10680 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://med2rdf.org/ontology/Disease> .
+
+:ead12559f620887fd92bf4ac392ef7df a sbm:ClassRelation ;
+    void:triples 15141 ;
+    sbm:objectClass <http://med2rdf.org/ontology/Disease> ;
+    sbm:subjectClass <http://semanticscience.org/resource/SIO_000983> .
+
+:f56398bb76949cd87cf5f166d1d55d92 a void:Dataset ;
+    void:property <http://www.w3.org/ns/oa#hasTarget> ;
+    void:triples 379263 ;
+    sbm:classRelation :547630f81c6031daf23e2b45197036e8,
+        :ad9dd50cbcff7301ee27e42ab3aa36b3 .
+
+:ff42e8790c279d908a530dc9f10f1514 a sbm:ClassRelation ;
+    void:triples 40479 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://med2rdf.org/ontology/Gene> .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :b021a54abf21d1ae02db231f4b391415 .
+
+:sparql-default-graph a sd:Graph .
+
+:b021a54abf21d1ae02db231f4b391415 a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :0433bbb5682fbf46ca0ae1d7a11d3bc7,
+        :231df10b1eb708a3968d2961b3f8f6fd,
+        :6436cc9518c4f8013fea0135409bb585,
+        :6b89d72c2d12bd9c18a2d166e48c6a1d,
+        :71ea852c4e668254209232a6e7e47211,
+        :750f57c6aafadc644aa37f7054786c51,
+        :b1a28ed8335b416c0c4a0c102ccda4a9 ;
+    void:classes 7 ;
+    void:distinctObjects 2176841 ;
+    void:distinctSubjects 2128002 ;
+    void:properties 6 ;
+    void:propertyPartition :4cffd9c6704fe2b6f4b35b2343bd44b6,
+        :6756a086a2ed3f75e8b3b54ef8d534ac,
+        :81356e8b25d56631960c5e0e6b5a74ce,
+        :8acb76c12bf46452375ded38ee4421f4,
+        :91495150c1e5c35e89aec9c16cd07065,
+        :f56398bb76949cd87cf5f166d1d55d92 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 16367389 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :b021a54abf21d1ae02db231f4b391415 ;
+    sd:name <https://pubcasefinder.dbcls.jp/rdf> .
+

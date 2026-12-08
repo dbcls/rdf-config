@@ -1,0 +1,1516 @@
+@prefix : <http://rdfportal.org/ns/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbm: <http://sparqlbuilder.org/2015/09/rdf-metadata-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:svcroot a sd:Service ;
+    sd:defaultDataset :root .
+
+:018bb1f0c7182c3398b4662fb69c6bb8 a sbm:ClassRelation ;
+    void:triples 7662 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Dosage> .
+
+:01a221a9bf6216784b383238f84c0fbe a sbm:ClassRelation ;
+    void:triples 5620 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/PathologicalGrade> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Pathology> .
+
+:0355457e31df419451daaf3ff553d193 a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000037> .
+
+:06732061d37e49514a7ea02c69484f30 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/grade> ;
+    void:triples 5620 ;
+    sbm:classRelation :01a221a9bf6216784b383238f84c0fbe .
+
+:074387635b68d56b0a78bce7ab9c7f73 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000054> .
+
+:082f57e79fef06b5f967e69e43fa75e5 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000369> ;
+    void:entities 14299 .
+
+:09ba7452190ccc619c15950dda7921fc a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000300> ;
+    void:triples 1497758897 ;
+    sbm:classRelation :018bb1f0c7182c3398b4662fb69c6bb8,
+        :0355457e31df419451daaf3ff553d193,
+        :074387635b68d56b0a78bce7ab9c7f73,
+        :0dc2fa17de0f763e3e15fe9c9da1c895,
+        :1d0d9e4ce0f33552daa37c8ea803bd7b,
+        :1d5dbcc2e1d829fdc3a2a96c1f4ebd22,
+        :1e3db96a0e1c77cf7ff67b4068f282f1,
+        :264754733c68ee95720d4609786e3544,
+        :2a7f3fa05235c974f71ad137c8502e12,
+        :2cdf3e78e396c40e211d21af96e0ca08,
+        :3301630025cdaf7c7ee8d43f6bf1d859,
+        :36944569cf1d23a8b9e99d9052b56e2b,
+        :40da03e39a1aedb37f7de4ee65472a95,
+        :421b5ea2558e613f36a99c6bec6b7c4c,
+        :426d508f60176518834dc33cde2eb4f8,
+        :42e514d691c243fe579f0127b81e9c92,
+        :49dbcc18772b5f9091c06a3c8afe34ba,
+        :4c7fdbc91910bfc89c8c902b91971a70,
+        :4cf9cbe3b8b4292e65641b73f50699b9,
+        :52b5c491819304bf6ff5516cc0202629,
+        :5517124f7efe3f3bd691f6ba855d1800,
+        :55f7906b1be9951b50e92527c5d7e34c,
+        :576b7c0dd140c7172bcd4bd7c150e566,
+        :588d557fe6e1f615d4369d2b07c0ca97,
+        :5bbb7c1053e80cb13a60c05059f52245,
+        :63d3b48c32e9aad25345df19cd521b82,
+        :66828978624eb5fe910266e524000f56,
+        :676ab3c7ed3a59c2fdb48bb0c126a29d,
+        :69ab006f4452911d1911496fb2d5cea9,
+        :747f89c9325f00b782cb43772a5dd993,
+        :79063fd3a93db54fe32504507f6dbf5b,
+        :796dd65adf49582e2a194a25f5f40245,
+        :82564e893d147e343f0a38a4a9413a69,
+        :8bbe3d50e157911daeebd868369622ee,
+        :8c20b1ebade64516a98f33b66a8ec768,
+        :989c60abcefa6172442142580a94e7a7,
+        :99300565648c1428127971e6bc6192d8,
+        :99fcca6bfba592e5cf0df79cbc9f1f3f,
+        :a0fd7da99c90ffa58887e63cfb5a7004,
+        :a31a738634a7e4d4a21eb9eaeb08e965,
+        :a5181236495246899390ce525626aab7,
+        :a775987a8f2048fbb6b7184174bc88cb,
+        :ac7c87cb77b89c82e0d1b8676ce64d13,
+        :ad78875fd00bc1a5e335637632ab740a,
+        :b13f5e074843d6ea7f7d34e9fa088635,
+        :b4143d8c7025668001361eb6930363e1,
+        :c4c9fa24d8b76ef47df728b782167b32,
+        :cab36fad935a5096258d36075398b40c,
+        :d0d9a1f0fbf66d246b51e669bca76825,
+        :dab4d349449b2e20e83eb8f13b01e1ad,
+        :db68f31dd7fedfd18760ecf99ebf8866,
+        :e35feb8293a5ae331b70550facc2c549,
+        :f01daa3b39d05a47cb239cc0f7b5a01b,
+        :f23315b3690f274e18c3d33bc29c6b66,
+        :f3fcebb5f6b34f0efa6a47fd6fee37cd,
+        :ffea67afe3a50ebba44016862962c4e0 .
+
+:0a4f45a62c591adad62d51d05f1aa0aa a sbm:ClassRelation ;
+    void:triples 7760 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/SacrificePeriod> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> .
+
+:0aba0ab1df7ee2711d2c5b91d59699ed a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/Array/Rat230_2> ;
+    void:entities 21418 .
+
+:0dc2fa17de0f763e3e15fe9c9da1c895 a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000030> .
+
+:0e2e86ec40f4edb363ac7213d21412b7 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/hasUnitSetProfile> ;
+    void:triples 6697 ;
+    sbm:classRelation :b3caff4c71877db8785c99758e764f43 .
+
+:10194dc4264a37a110f6b22f546ef73c a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/Log2Ratio> ;
+    void:entities 229997872 .
+
+:10b3a9475b4c376632c484afde1868c0 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/UnitSetProfile> ;
+    void:entities 6697 .
+
+:114479a4093e11f90ebe08b4bb50edaa a sbm:ClassRelation ;
+    void:triples 778 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/PathologicalFindings> .
+
+:115f11878af8e8dd81405c18baec462e a sbm:ClassRelation ;
+    void:triples 170 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ChemicalCompound> .
+
+:159dca2c43dbf9b4f09d7addb39c362a a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000038> ;
+    void:entities 14335 .
+
+:18206c8b47676971ce4713c5dac16c36 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0002334> ;
+    void:entities 14267 .
+
+:1a3330e94c78d160fe11a133b9bad49a a sbm:ClassRelation ;
+    void:triples 20315 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:1ba5aec53f61a58bb2d7fb0e0a1539d2 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/ChlorineMeasurement> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:1d0d9e4ce0f33552daa37c8ea803bd7b a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000025> .
+
+:1d5dbcc2e1d829fdc3a2a96c1f4ebd22 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000056> .
+
+:1dc781542f51f4799dd1e1ee0f922fec a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/ChlorineMeasurement> ;
+    void:entities 14338 .
+
+:1e113c74de3971198b3d917ec657d3f7 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000054> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:1e3db96a0e1c77cf7ff67b4068f282f1 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000060> .
+
+:1eab62aaeaa1fc8b85933f56a374f36e a sbm:ClassRelation ;
+    void:triples 24023 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> .
+
+:21cf0bf6cd79464dc6c8b660d847d8a2 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000061> ;
+    void:entities 14338 .
+
+:2200eebc535a4b4d6d37553f986a0e93 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0001170> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:225c4ffe1a4917a8219242c2672b56a3 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/findings> ;
+    void:triples 5620 ;
+    sbm:classRelation :6e224bed7583ce159fb0de052a365550 .
+
+:228a5d4dd58ac38c48599df8541abe3c a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000060> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:252953ee37d8b8e48b60cf174498a1a2 a sbm:ClassRelation ;
+    void:triples 7760 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Dosage> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> .
+
+:264754733c68ee95720d4609786e3544 a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000368> .
+
+:28727a742139de1490b5270ac91554e2 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/Pathology> ;
+    void:entities 20252 .
+
+:28f5fefdf7139ecedee79ff1ed4e5945 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0002240> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:28f6fd226dc480afaf1c1a197c9df724 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000586> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:292ba15f54709d0fafb317777b9e20c8 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000029> ;
+    void:entities 14334 .
+
+:2a7f3fa05235c974f71ad137c8502e12 a sbm:ClassRelation ;
+    void:triples 13921 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000209> .
+
+:2cdf3e78e396c40e211d21af96e0ca08 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0002240> .
+
+:2d47ae6ba5e94999e20e347ed4d0fc72 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000371> ;
+    void:entities 14299 .
+
+:2e29dff0c71fd35ef94f745a84ecc297 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000065> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:2e353ccfb710956d4e8c403ec858bb23 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000548> ;
+    void:entities 14338 .
+
+:2ecdce1458a18184d7608f4d5808bcfd a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000056> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:2f8ede1803835fcbcddc2f73fa06b326 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/hasTestSample> ;
+    void:triples 17886 ;
+    sbm:classRelation :f404c8ef8d731a63a18564410222bf00 .
+
+:310159fe07563d2261782f8395b75b2c a sbm:ClassRelation ;
+    void:triples 778 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/PathologicalFindings> .
+
+:31075ba53227b49003f36d5fb1ad71b3 a sbm:ClassRelation ;
+    void:triples 21418 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Array> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/Rat230_2> .
+
+:317967b94a739bf758fa66db93389fec a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/testType> ;
+    void:triples 7760 ;
+    sbm:classRelation :f32ccd5052f2a30eb11cdd49304ab983 .
+
+:31b2b0d9973fcf844f0781fdbfa63c5e a sbm:ClassRelation ;
+    void:triples 21418 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/Rat230_2> .
+
+:3301630025cdaf7c7ee8d43f6bf1d859 a sbm:ClassRelation ;
+    void:triples 14339 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000092> .
+
+:343e54d99ceacbced0163138f270cde1 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/CustomizedPACall> ;
+    void:entities 229997872 .
+
+:36895eddbdb0fae67349ce9cdf160f36 a sbm:ClassRelation ;
+    void:triples 807124421 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/NormalizedSignalIntensity> .
+
+:36944569cf1d23a8b9e99d9052b56e2b a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000588> .
+
+:381b908c63a3f25b025f596728074a99 a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000369> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:39743aca3c1ffa08d597ba306126922d a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000025> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:39d43235e17725b6be4810e40d0a0188 a void:Dataset ;
+    void:property rdfs:seeAlso ;
+    void:triples 1123607 ;
+    sbm:classRelation :d5ca3dfe25853f8d7b07d1802344e5f7 .
+
+:3ad02578b08a4bc420155155aba074b2 a sbm:ClassRelation ;
+    void:triples 2 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Array> .
+
+:3b0cf74dfb1f415be485c21842edae61 a void:Dataset ;
+    void:property dcterms:identifier ;
+    void:triples 196821 ;
+    sbm:classRelation :115f11878af8e8dd81405c18baec462e,
+        :1a3330e94c78d160fe11a133b9bad49a,
+        :1eab62aaeaa1fc8b85933f56a374f36e,
+        :31b2b0d9973fcf844f0781fdbfa63c5e,
+        :3ad02578b08a4bc420155155aba074b2,
+        :4371ba1668c4cb153f67970498629c4e,
+        :534a61e034d5db4ecee0212c8f31d3cb,
+        :7f64104a40a5fa883b8b2862e264ccdf,
+        :85574a4cf77c3948b0094632ddc8bcb9,
+        :b043dc1242aa09b364d252646351a0a4,
+        :c8c1638f955df6200ae218e16bdee9d1,
+        :d02cf3dc1a9a959069408d734575467b,
+        :d1dfe949054981011c2a68a7dcb8192e,
+        :ee206ea888cdeb302eb37df6198f603c,
+        :fb0a0b0ab541c6482c1a99c403b0cd6e .
+
+:3bbdb1d91d10e87da4baef4bae2b2e95 a sbm:ClassRelation ;
+    void:triples 21418 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/Array/Rat230_2> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> .
+
+:3bce47474f745ecb31d62f5c240992bf a sbm:ClassRelation ;
+    void:triples 170 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ChemicalCompound> .
+
+:3c33889f234fd1b8b160e9d8dbfeca9f a sbm:ClassRelation ;
+    void:triples 2605 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/HG-U133_Plus_2> .
+
+:3e66aef313fa651758fd4ad2cf9e1e97 a sbm:ClassRelation ;
+    void:triples 664857556 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/NormalizedSignalIntensity> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/Rat230_2> .
+
+:3f5fcc1ff1c1aafd549fa8d1cb3f2687 a sbm:ClassRelation ;
+    void:triples 142266865 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/NormalizedSignalIntensity> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/HG-U133_Plus_2> .
+
+:402d42a11b5d44ae8bb45d078681a842 a sbm:ClassRelation ;
+    void:triples 13921 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000209> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:40da03e39a1aedb37f7de4ee65472a95 a sbm:ClassRelation ;
+    void:triples 14267 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000048> .
+
+:421b5ea2558e613f36a99c6bec6b7c4c a sbm:ClassRelation ;
+    void:triples 14267 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0002334> .
+
+:426c52ef0c83b5b305de8cb072d61a16 a sbm:ClassRelation ;
+    void:triples 170 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ChemicalCompound> .
+
+:426d508f60176518834dc33cde2eb4f8 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000044> .
+
+:42e514d691c243fe579f0127b81e9c92 a sbm:ClassRelation ;
+    void:triples 13391 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.bioontology.org/ontology/MEDDRA/10001562> .
+
+:433ced473b86ab459c70daebc2856d9e a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000045> ;
+    void:entities 14338 .
+
+:4371ba1668c4cb153f67970498629c4e a sbm:ClassRelation ;
+    void:triples 2605 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/HG-U133_Plus_2> .
+
+:456658fdd11d96ebc87ec5c1fa01c2c8 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000061> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:4570658e1d3369e18ead1e92ffa9c98f a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.bioontology.org/ontology/MEDDRA/10001562> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:45c8f1dbc608142e4c2a7fd47c472a49 a sbm:ClassRelation ;
+    void:triples 7760 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> .
+
+:48e3a53bec35de55da87b04a1bb8b597 a sbm:ClassRelation ;
+    void:triples 17893 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSet> .
+
+:49dbcc18772b5f9091c06a3c8afe34ba a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000369> .
+
+:4b3c5018026a1ab455671278853c5886 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000054> ;
+    void:entities 14338 .
+
+:4c7fdbc91910bfc89c8c902b91971a70 a sbm:ClassRelation ;
+    void:triples 807121797 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/NormalizedSignalIntensity> .
+
+:4c8fc21646bd4f7f1a5ffae99d79930b a void:Dataset ;
+    void:property <http://semanticscience.org/resource/SIO_000216> ;
+    void:triples 807765281 ;
+    sbm:classRelation :0a4f45a62c591adad62d51d05f1aa0aa,
+        :1ba5aec53f61a58bb2d7fb0e0a1539d2,
+        :1e113c74de3971198b3d917ec657d3f7,
+        :2200eebc535a4b4d6d37553f986a0e93,
+        :228a5d4dd58ac38c48599df8541abe3c,
+        :252953ee37d8b8e48b60cf174498a1a2,
+        :28f5fefdf7139ecedee79ff1ed4e5945,
+        :28f6fd226dc480afaf1c1a197c9df724,
+        :2e29dff0c71fd35ef94f745a84ecc297,
+        :2ecdce1458a18184d7608f4d5808bcfd,
+        :381b908c63a3f25b025f596728074a99,
+        :39743aca3c1ffa08d597ba306126922d,
+        :3e66aef313fa651758fd4ad2cf9e1e97,
+        :3f5fcc1ff1c1aafd549fa8d1cb3f2687,
+        :402d42a11b5d44ae8bb45d078681a842,
+        :456658fdd11d96ebc87ec5c1fa01c2c8,
+        :4570658e1d3369e18ead1e92ffa9c98f,
+        :556708e9a958e12a0ab9e8833f1142d1,
+        :56de557429c0f2592aa34b889e6a9a8b,
+        :605bcbd10ad47d7952e179951806e77f,
+        :625779ff19e8c8e4b41169301e60bcef,
+        :67ba1eb7ba66604e4debfd65cd2dadec,
+        :6c569fa6bf57ea755709313342bc6691,
+        :6f2a79fa14a5853714171459b94ba400,
+        :7d6128eeca3e156de1d9346200264fec,
+        :86da3ce7b870fa7e4ce3608c59d9231a,
+        :875ee72d35bf256fd6d53b692871681a,
+        :9093c370c6666541c3111897fbe06326,
+        :96027a7518f5a4af5103ee7910257a25,
+        :ac042e415d1e7efc80f4f65a2792e058,
+        :ae9959ea57c6b69d6c046151b5039da3,
+        :b11000a5423cb02c31c941411a3cef9c,
+        :b25e8c0416fd93e57d253bc39eee1e7c,
+        :ce74ee27f39042c85a554f937ca24725,
+        :d43d84db33a2d4fc7edca1adbe32bf6e,
+        :d712be0ea30f5512f5d60ea505a1fbd8,
+        :d7552f02a217aa26e97d474ff64a1d72,
+        :dfc60c9bbc75ca3b30c28a49bca1f333,
+        :e2456ee988a8378bf0c282d244d69b96,
+        :e817ff9da732de2e35a18a934ec115f1,
+        :e9d5fee3b939a17ad48b1b96f8b93bd6,
+        :ecd22f0571f7f2ef7bf688f300f75784,
+        :ee42e21db437fb0b9da9de7e941b54a5,
+        :eee9626dc180628946215d12e4ac4f84,
+        :ef0d110caa7501b4a5b757cf96bb4609,
+        :f5bca2a695e2091a5fe62bb1b97c5f7d,
+        :f6d432b02494b0fa280490cc61987fa5,
+        :f7bfd18f4257b42bcad7687ea8de8cc8 .
+
+:4cf9cbe3b8b4292e65641b73f50699b9 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ChlorineMeasurement> .
+
+:500fa6194c1f0c69fed8a9120be024b0 a void:Dataset ;
+    void:class <http://purl.bioontology.org/ontology/MEDDRA/10038787> ;
+    void:entities 14335 .
+
+:51c67ce7f4d5eebcda9bd1b133a01da9 a sbm:ClassRelation ;
+    void:triples 91734 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> .
+
+:52a69695d63fe673352593482221ef44 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000060> ;
+    void:entities 14338 .
+
+:52b5c491819304bf6ff5516cc0202629 a sbm:ClassRelation ;
+    void:triples 5312 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/ERO_0001187> .
+
+:534a61e034d5db4ecee0212c8f31d3cb a sbm:ClassRelation ;
+    void:triples 152 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Topography> .
+
+:547923d8ac8b084ddeedd568d57caab6 a sbm:ClassRelation ;
+    void:triples 85729 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> .
+
+:5517124f7efe3f3bd691f6ba855d1800 a sbm:ClassRelation ;
+    void:triples 229997872 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/CustomizedPACall> .
+
+:556708e9a958e12a0ab9e8833f1142d1 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000585> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:55f7906b1be9951b50e92527c5d7e34c a sbm:ClassRelation ;
+    void:triples 7760 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/SacrificePeriod> .
+
+:563ffdc63a75928460d7da1d09a1e127 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/hasSample> ;
+    void:triples 44275 ;
+    sbm:classRelation :a7bd9d428e71a6bbad9cb0a03cb3bf18,
+        :e1535461a51f7d18a0127cbad44a7dc7 .
+
+:56de557429c0f2592aa34b889e6a9a8b a sbm:ClassRelation ;
+    void:triples 14148 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000081> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:576b7c0dd140c7172bcd4bd7c150e566 a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000290> .
+
+:5841c931a859b58a30d8150c1c5aff44 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/sinRepType> ;
+    void:triples 4771 ;
+    sbm:classRelation :7f2dd34fb2d799123a3cea8d9191e116 .
+
+:588d557fe6e1f615d4369d2b07c0ca97 a sbm:ClassRelation ;
+    void:triples 947 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.bioontology.org/ontology/MEDDRA/10001562> .
+
+:5976e7392a93defd9575df640285129d a void:Dataset ;
+    void:class <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C90464> ;
+    void:entities 14340 .
+
+:5a6403ee7b97cdbd5dea7c7e6f66e5df a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> ;
+    void:entities 20315 .
+
+:5bbb7c1053e80cb13a60c05059f52245 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000586> .
+
+:5d1760c8b2c3e5931444d52795f0c00d a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0001170> ;
+    void:entities 14338 .
+
+:5d66961094fb80e509c11de0954a833a a sbm:ClassRelation ;
+    void:triples 2605 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Array> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/HG-U133_Plus_2> .
+
+:6055cf8db288a81a294e1da3d9c6f391 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000667> ;
+    void:entities 20306 .
+
+:605bcbd10ad47d7952e179951806e77f a sbm:ClassRelation ;
+    void:triples 14334 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000029> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:625779ff19e8c8e4b41169301e60bcef a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000371> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:63d3b48c32e9aad25345df19cd521b82 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000042> .
+
+:63d79ce29e7fa4206ae6237faac47400 a sbm:ClassRelation ;
+    void:triples 6697 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSet> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSetProfile> .
+
+:650963f4e4373e9b3ae785132b5388cd a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/Topography> ;
+    void:entities 152 .
+
+:66828978624eb5fe910266e524000f56 a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000038> .
+
+:676ab3c7ed3a59c2fdb48bb0c126a29d a sbm:ClassRelation ;
+    void:triples 14004 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000083> .
+
+:67ba1eb7ba66604e4debfd65cd2dadec a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000548> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:683255a4cb21df07b9d5976deed39c82 a sbm:ClassRelation ;
+    void:triples 304 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Topography> .
+
+:686e5de0031f2689773ce902c9b4a422 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000056> ;
+    void:entities 14338 .
+
+:693874643039b10a8c524ef06a7a2a3f a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> ;
+    void:entities 7760 .
+
+:6970fc34fe6d95f9b9c346d3e9cfedfd a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/hasControlSample> ;
+    void:triples 17893 ;
+    sbm:classRelation :48e3a53bec35de55da87b04a1bb8b597 .
+
+:69ab006f4452911d1911496fb2d5cea9 a sbm:ClassRelation ;
+    void:triples 229967736 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/PValue> .
+
+:6a28ce8e521d9008366ac651b78fac02 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000044> ;
+    void:entities 14338 .
+
+:6c569fa6bf57ea755709313342bc6691 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000043> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:6d2638a8d388244a220c16c6c9909826 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000042> ;
+    void:entities 14338 .
+
+:6e224bed7583ce159fb0de052a365550 a sbm:ClassRelation ;
+    void:triples 5620 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/PathologicalFindings> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Pathology> .
+
+:6e2cf580c58d5243acf77589885c2457 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000025> ;
+    void:entities 14335 .
+
+:6e7ded88803967bd5a05d43c787cde25 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/isDerivedFrom> ;
+    void:triples 6697 ;
+    sbm:classRelation :63d79ce29e7fa4206ae6237faac47400 .
+
+:6f2a79fa14a5853714171459b94ba400 a sbm:ClassRelation ;
+    void:triples 14267 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000048> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:7037873b8937301eb5722b6c624876a8 a sbm:ClassRelation ;
+    void:triples 229997872 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Log2Ratio> .
+
+:7198d6fe84e91566421ed238b3b1e931 a sbm:ClassRelation ;
+    void:triples 229997872 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/CustomizedPACall> .
+
+:730adb5b65c0b2d02c5862def46870a3 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000065> ;
+    void:entities 14338 .
+
+:747f89c9325f00b782cb43772a5dd993 a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.bioontology.org/ontology/MEDDRA/10038787> .
+
+:776debbc1816cf84bce7e57a604b5d9b a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/NormalizedSignalIntensity> ;
+    void:entities 807124421 .
+
+:77848fd52b6cfd048056ea2991c16340 a sbm:ClassRelation ;
+    void:triples 24023 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> .
+
+:79063fd3a93db54fe32504507f6dbf5b a sbm:ClassRelation ;
+    void:triples 20306 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000667> .
+
+:791a04d5bc40d99c8a780665aaece17f a void:Dataset ;
+    void:property <http://semanticscience.org/resource/000216> ;
+    void:triples 689993616 ;
+    sbm:classRelation :9c117d6d9ac86bf4e3bd7fadb10f684a,
+        :e24df8f7fbd4de1912060b0c09c71971,
+        :e89910a46c7425e76f3a55cb25767825 .
+
+:792479cdfa1838e4685ab36080a13f59 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000374> ;
+    void:entities 14299 .
+
+:796dd65adf49582e2a194a25f5f40245 a sbm:ClassRelation ;
+    void:triples 57457 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Log2Ratio> .
+
+:79fe4128a76ff22cb9b733b014a499dc a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000588> ;
+    void:entities 14335 .
+
+:7d6128eeca3e156de1d9346200264fec a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000537> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:7f0ea4b30335df649cbf32948983334e a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/probe> ;
+    void:triples 1497203811 ;
+    sbm:classRelation :36895eddbdb0fae67349ce9cdf160f36,
+        :7037873b8937301eb5722b6c624876a8,
+        :7198d6fe84e91566421ed238b3b1e931,
+        :d1ac3ced43f21602e5d73f242be5c191,
+        :f883673adf4fff3a6256cfb00e0cf4d4 .
+
+:7f2dd34fb2d799123a3cea8d9191e116 a sbm:ClassRelation ;
+    void:triples 4771 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> .
+
+:7f5cf85d15203636239d47992594e486 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000368> ;
+    void:entities 14299 .
+
+:7f64104a40a5fa883b8b2862e264ccdf a sbm:ClassRelation ;
+    void:triples 6697 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSetProfile> .
+
+:8039f9f399c288fb9c585d3a800b8b9e a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000209> ;
+    void:entities 13921 .
+
+:82564e893d147e343f0a38a4a9413a69 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0001170> .
+
+:85574a4cf77c3948b0094632ddc8bcb9 a sbm:ClassRelation ;
+    void:triples 6697 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSet> .
+
+:8577830f1cfd4dcc6dd570710a4bde30 a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:date ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/PathologicalGrade> .
+
+:86088e464082dd451606ce4809b91017 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/Dosage> ;
+    void:entities 7760 .
+
+:86da3ce7b870fa7e4ce3608c59d9231a a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectClass <http://purl.bioontology.org/ontology/MEDDRA/10038787> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:875ee72d35bf256fd6d53b692871681a a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000030> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:87754c94550baa4b2b0ce06d8126adfa a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000211> ;
+    void:entities 13921 .
+
+:8ab3f8f9a8f845f847c7756f485bddf9 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/doseLevel> ;
+    void:triples 7760 ;
+    sbm:classRelation :45c8f1dbc608142e4c2a7fd47c472a49 .
+
+:8b1dc14bddd0615b9ad88eb5b9b750a6 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000043> ;
+    void:entities 14338 .
+
+:8b8536d6bcaaad6431d32ae79950a56d a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/experimentalCondition> ;
+    void:triples 44338 ;
+    sbm:classRelation :9c944ed2321400b3ac85608f0f8417b4,
+        :d2bb861e61d39d4b1d6050f851cb8b05 .
+
+:8bbe3d50e157911daeebd868369622ee a sbm:ClassRelation ;
+    void:triples 30136 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/PValue> .
+
+:8c20b1ebade64516a98f33b66a8ec768 a sbm:ClassRelation ;
+    void:triples 2605 ;
+    sbm:objectDatatype xsd:integer ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/NormalizedSignalIntensity> .
+
+:9093c370c6666541c3111897fbe06326 a sbm:ClassRelation ;
+    void:triples 13918 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000210> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:91e7ef1840280d7f2e2471d1475082a2 a sbm:ClassRelation ;
+    void:triples 7760 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> .
+
+:91ef350743fe277f7b9e1239e84426c6 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000585> ;
+    void:entities 14338 .
+
+:93586881d260d9b9371b8d18e548dc1b a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/lesion> ;
+    void:triples 778 ;
+    sbm:classRelation :114479a4093e11f90ebe08b4bb50edaa .
+
+:96027a7518f5a4af5103ee7910257a25 a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000038> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:97041f0732919ed9f7bcb9d32f25be83 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000081> ;
+    void:entities 14148 .
+
+:989c60abcefa6172442142580a94e7a7 a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000374> .
+
+:99300565648c1428127971e6bc6192d8 a sbm:ClassRelation ;
+    void:triples 13918 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000210> .
+
+:99fcca6bfba592e5cf0df79cbc9f1f3f a sbm:ClassRelation ;
+    void:triples 19 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/NormalizedSignalIntensity> .
+
+:9a7dc3d7189afe396490abe350b2eac5 a void:Dataset ;
+    void:class <http://purl.bioontology.org/ontology/MEDDRA/10001562> ;
+    void:entities 14338 .
+
+:9c117d6d9ac86bf4e3bd7fadb10f684a a sbm:ClassRelation ;
+    void:triples 229997872 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Log2Ratio> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSetProfile> .
+
+:9c163f2093a829e2af742a4c1dc682bd a sbm:ClassRelation ;
+    void:triples 21418 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/Rat230_2> .
+
+:9c944ed2321400b3ac85608f0f8417b4 a sbm:ClassRelation ;
+    void:triples 20315 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:9eb61ce0bf45820ed5dc0abedcbc0eb3 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/UnitSet> ;
+    void:entities 6697 .
+
+:a0fd7da99c90ffa58887e63cfb5a7004 a sbm:ClassRelation ;
+    void:triples 14340 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C90464> .
+
+:a31a738634a7e4d4a21eb9eaeb08e965 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000043> .
+
+:a391981cd56a1f1e0b7ea1bf2fb2a5f4 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/admRoute> ;
+    void:triples 7760 ;
+    sbm:classRelation :91e7ef1840280d7f2e2471d1475082a2 .
+
+:a5181236495246899390ce525626aab7 a sbm:ClassRelation ;
+    void:triples 98 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Dosage> .
+
+:a665fd25881e12a76f8cc94b70f40c84 a void:Dataset ;
+    void:property rdf:type ;
+    void:triples 1497955718 ;
+    sbm:classRelation :31075ba53227b49003f36d5fb1ad71b3,
+        :5d66961094fb80e509c11de0954a833a .
+
+:a775987a8f2048fbb6b7184174bc88cb a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000061> .
+
+:a7bd9d428e71a6bbad9cb0a03cb3bf18 a sbm:ClassRelation ;
+    void:triples 24023 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentSet> .
+
+:aa0911e42f4dc67d32e0fbd149dba447 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000058> ;
+    void:entities 14338 .
+
+:ac042e415d1e7efc80f4f65a2792e058 a sbm:ClassRelation ;
+    void:triples 13921 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000211> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:ac4f71df7fd007a705942a9646debf28 a sbm:ClassRelation ;
+    void:triples 2605 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/HG-U133_Plus_2> .
+
+:ac7c87cb77b89c82e0d1b8676ce64d13 a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000371> .
+
+:aca5b6a34851a9f26aa60603a9a10498 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000027> ;
+    void:entities 14335 .
+
+:ad78875fd00bc1a5e335637632ab740a a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000045> .
+
+:ae9959ea57c6b69d6c046151b5039da3 a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000374> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:b043dc1242aa09b364d252646351a0a4 a sbm:ClassRelation ;
+    void:triples 7760 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> .
+
+:b11000a5423cb02c31c941411a3cef9c a sbm:ClassRelation ;
+    void:triples 5312 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/ERO_0001187> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:b13f5e074843d6ea7f7d34e9fa088635 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000585> .
+
+:b1c60e48548af6b486cb2c0265188147 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0002240> ;
+    void:entities 14338 .
+
+:b25e8c0416fd93e57d253bc39eee1e7c a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000290> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:b318510ca8d00cd3cd08daed2e5b49d8 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/Array/HG-U133_Plus_2> ;
+    void:entities 2605 .
+
+:b3caff4c71877db8785c99758e764f43 a sbm:ClassRelation ;
+    void:triples 6697 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSetProfile> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSet> .
+
+:b4143d8c7025668001361eb6930363e1 a sbm:ClassRelation ;
+    void:triples 229940415 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Log2Ratio> .
+
+:bb444688eecf161a8eee37f49f6cfb00 a sbm:ClassRelation ;
+    void:triples 10 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/PathologicalGrade> .
+
+:bf17633a1f5be34d6cc2e819adf7d81c a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000291> ;
+    void:entities 14335 .
+
+:c458bd3091106ecae0644b55ad0db94a a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/PValue> ;
+    void:entities 229997872 .
+
+:c4c9fa24d8b76ef47df728b782167b32 a sbm:ClassRelation ;
+    void:triples 14148 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000081> .
+
+:c63f7a4f57a0913a2781a940acfb00f3 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/topography> ;
+    void:triples 4691 ;
+    sbm:classRelation :cceadd9697942252c562f65f25196fcd .
+
+:c6d180d25673dd3d264b9e9e18d2726b a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000092> ;
+    void:entities 14339 .
+
+:c8c1638f955df6200ae218e16bdee9d1 a sbm:ClassRelation ;
+    void:triples 389 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/PathologicalFindings> .
+
+:c963e4bc22f1e35628930ceb6bef95e2 a sbm:ClassRelation ;
+    void:triples 807124421 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/NormalizedSignalIntensity> .
+
+:cab36fad935a5096258d36075398b40c a sbm:ClassRelation ;
+    void:triples 14334 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000029> .
+
+:cbfb2067006d00c560aaa14bb9a12b62 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000083> ;
+    void:entities 14004 .
+
+:ccc05ca43a8552c8513a6032781212ea a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/chip> ;
+    void:triples 24023 ;
+    sbm:classRelation :3bbdb1d91d10e87da4baef4bae2b2e95,
+        :da31faffce8d284901096a35ae7e8aaa .
+
+:cceadd9697942252c562f65f25196fcd a sbm:ClassRelation ;
+    void:triples 4691 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Topography> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Pathology> .
+
+:cd7e94943af10d0564ba9f17c3871e76 a void:Dataset ;
+    void:property dcterms:created ;
+    void:triples 5 ;
+    sbm:classRelation :8577830f1cfd4dcc6dd570710a4bde30 .
+
+:cdb812400007f11ecdf22131f0d8ece1 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/sample> ;
+    void:triples 24023 ;
+    sbm:classRelation :f433ce372ee79ce6f7adcd9b5a07bd87 .
+
+:ce74ee27f39042c85a554f937ca24725 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000045> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:cfe7d542688770b421d4e29d24361d9d a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000048> ;
+    void:entities 14267 .
+
+:crawlLog a sbm:CrawlLog ;
+    sbm:crawlEndTime "2026-11-05T18:42:33.020621+09:00"^^xsd:dateTime ;
+    sbm:crawlStartTime "2026-11-05T18:42:23.081455+09:00"^^xsd:dateTime ;
+    sbm:endpointAccesses "51440"^^xsd:long .
+
+:d02cf3dc1a9a959069408d734575467b a sbm:ClassRelation ;
+    void:triples 5 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/PathologicalGrade> .
+
+:d0aa0112601c67192d70f5fc6ba457e0 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000030> ;
+    void:entities 14299 .
+
+:d0d9a1f0fbf66d246b51e669bca76825 a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000027> .
+
+:d1ac3ced43f21602e5d73f242be5c191 a sbm:ClassRelation ;
+    void:triples 85759 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Array> .
+
+:d1b9e4823054bd3685b7ac6422f32787 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/digitizedBy> ;
+    void:triples 24023 ;
+    sbm:classRelation :9c163f2093a829e2af742a4c1dc682bd,
+        :ac4f71df7fd007a705942a9646debf28 .
+
+:d1dfe949054981011c2a68a7dcb8192e a sbm:ClassRelation ;
+    void:triples 607 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentSet> .
+
+:d2bb861e61d39d4b1d6050f851cb8b05 a sbm:ClassRelation ;
+    void:triples 24023 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> .
+
+:d43d84db33a2d4fc7edca1adbe32bf6e a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000027> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:d574e30619fca0ac923c5423f95eae3b a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/geneSymbol> ;
+    void:triples 91734 ;
+    sbm:classRelation :51c67ce7f4d5eebcda9bd1b133a01da9 .
+
+:d5beceb9cf43d5bf88526bd10ad3c6fb a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/Probe> ;
+    void:entities 85729 .
+
+:d5ca3dfe25853f8d7b07d1802344e5f7 a sbm:ClassRelation ;
+    void:triples 15 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> .
+
+:d712be0ea30f5512f5d60ea505a1fbd8 a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000037> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:d7552f02a217aa26e97d474ff64a1d72 a sbm:ClassRelation ;
+    void:triples 14004 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000083> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:d7b4d61d3370f3588becb05e937e3d36 a void:Dataset ;
+    void:property skos:altLabel ;
+    void:triples 170 ;
+    sbm:classRelation :3bce47474f745ecb31d62f5c240992bf .
+
+:d8b2555d7b34936f4f2b9066ea0deca9 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/ERO_0001187> ;
+    void:entities 5312 .
+
+:da31faffce8d284901096a35ae7e8aaa a sbm:ClassRelation ;
+    void:triples 2605 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/Array/HG-U133_Plus_2> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> .
+
+:da5c2d65be47464741e61aba947ea7bb a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/ChemicalCompound> ;
+    void:entities 170 .
+
+:dab4d349449b2e20e83eb8f13b01e1ad a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000065> .
+
+:db68f31dd7fedfd18760ecf99ebf8866 a sbm:ClassRelation ;
+    void:triples 13921 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000211> .
+
+:db9d414889b9e3fd507786c11ec2bba3 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/exposedCompound> ;
+    void:triples 7760 ;
+    sbm:classRelation :fd324f40a54f60796868ea60da2b60d9 .
+
+:df33bb245487c20d94598e45f610f694 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/PathologicalGrade> ;
+    void:entities 5 .
+
+:dfc60c9bbc75ca3b30c28a49bca1f333 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000044> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:e1535461a51f7d18a0127cbad44a7dc7 a sbm:ClassRelation ;
+    void:triples 20252 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Pathology> .
+
+:e2456ee988a8378bf0c282d244d69b96 a sbm:ClassRelation ;
+    void:triples 14299 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000368> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:e24df8f7fbd4de1912060b0c09c71971 a sbm:ClassRelation ;
+    void:triples 229997872 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/PValue> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSetProfile> .
+
+:e2ea2694404eba3e3433c3d91cc1b130 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/SacrificePeriod> ;
+    void:entities 7760 .
+
+:e352ee1eed91066f32a6f62a8814b47e a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000586> ;
+    void:entities 14338 .
+
+:e35feb8293a5ae331b70550facc2c549 a sbm:ClassRelation ;
+    void:triples 14004 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000082> .
+
+:e369c757b1233037bf8b1be3e58ca832 a void:Dataset ;
+    void:property dcterms:isPartOf ;
+    void:triples 24023 ;
+    sbm:classRelation :77848fd52b6cfd048056ea2991c16340 .
+
+:e4c1797b5d5e9312a63827becaf2fe92 a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/normalizationMethod> ;
+    void:triples 24023 ;
+    sbm:classRelation :3c33889f234fd1b8b160e9d8dbfeca9f,
+        :e5b1f3cde5a62f3e3941b2bc5dd2c918 .
+
+:e5393a7ee5d112a9cc1cc132bda6de8c a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000290> ;
+    void:entities 14335 .
+
+:e5b1f3cde5a62f3e3941b2bc5dd2c918 a sbm:ClassRelation ;
+    void:triples 21418 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/Array/Rat230_2> .
+
+:e7c3abe5707be0ad5eca928fb4766a39 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/Sample> ;
+    void:entities 24023 .
+
+:e817ff9da732de2e35a18a934ec115f1 a sbm:ClassRelation ;
+    void:triples 14339 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000092> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:e89910a46c7425e76f3a55cb25767825 a sbm:ClassRelation ;
+    void:triples 229997872 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/CustomizedPACall> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSetProfile> .
+
+:e8bed65ee26033bfb70d10bd5875cc67 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/ExperimentSet> ;
+    void:entities 607 .
+
+:e99a845a8097ef162be1ef147cbc0be4 a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/Array> ;
+    void:entities 2 .
+
+:e9d5fee3b939a17ad48b1b96f8b93bd6 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000058> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:ebd49c8e467d4d5f0853baac4568eb19 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000082> ;
+    void:entities 14004 .
+
+:ecd22f0571f7f2ef7bf688f300f75784 a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000291> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:ece5241cbf5b20762d56a85ab74d7d8a a void:Dataset ;
+    void:property <http://purl.jp/bio/101/opentggates/ontology/pacall> ;
+    void:triples 807124421 ;
+    sbm:classRelation :c963e4bc22f1e35628930ceb6bef95e2 .
+
+:ee206ea888cdeb302eb37df6198f603c a sbm:ClassRelation ;
+    void:triples 85729 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> .
+
+:ee42e21db437fb0b9da9de7e941b54a5 a sbm:ClassRelation ;
+    void:triples 14267 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0002334> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:eee9626dc180628946215d12e4ac4f84 a sbm:ClassRelation ;
+    void:triples 14340 ;
+    sbm:objectClass <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C90464> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:ef0d110caa7501b4a5b757cf96bb4609 a sbm:ClassRelation ;
+    void:triples 20306 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000667> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:f01daa3b39d05a47cb239cc0f7b5a01b a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000058> .
+
+:f1b40076f06c671293a962d93e25b945 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000037> ;
+    void:entities 14335 .
+
+:f23315b3690f274e18c3d33bc29c6b66 a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectDatatype xsd:decimal ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000291> .
+
+:f32ccd5052f2a30eb11cdd49304ab983 a sbm:ClassRelation ;
+    void:triples 7760 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> .
+
+:f3fcebb5f6b34f0efa6a47fd6fee37cd a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000537> .
+
+:f404c8ef8d731a63a18564410222bf00 a sbm:ClassRelation ;
+    void:triples 17886 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/UnitSet> .
+
+:f433ce372ee79ce6f7adcd9b5a07bd87 a sbm:ClassRelation ;
+    void:triples 24023 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Sample> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:f5bca2a695e2091a5fe62bb1b97c5f7d a sbm:ClassRelation ;
+    void:triples 14335 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000588> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:f633471abecb9b20404d3c1c60e986fe a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000210> ;
+    void:entities 13918 .
+
+:f6d432b02494b0fa280490cc61987fa5 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000042> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:f7bfd18f4257b42bcad7687ea8de8cc8 a sbm:ClassRelation ;
+    void:triples 14004 ;
+    sbm:objectClass <http://purl.obolibrary.org/obo/CMO_0000082> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/IndividualAnimal> .
+
+:f883673adf4fff3a6256cfb00e0cf4d4 a sbm:ClassRelation ;
+    void:triples 229997872 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/Probe> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/PValue> .
+
+:fb0a0b0ab541c6482c1a99c403b0cd6e a sbm:ClassRelation ;
+    void:triples 20252 ;
+    sbm:objectDatatype xsd:string ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/Pathology> .
+
+:fbd7dbf698d537a29bc59aa3ec87099a a void:Dataset ;
+    void:class <http://purl.jp/bio/101/opentggates/ontology/PathologicalFindings> ;
+    void:entities 389 .
+
+:fd324f40a54f60796868ea60da2b60d9 a sbm:ClassRelation ;
+    void:triples 7760 ;
+    sbm:objectClass <http://purl.jp/bio/101/opentggates/ontology/ChemicalCompound> ;
+    sbm:subjectClass <http://purl.jp/bio/101/opentggates/ontology/ExperimentalCondition> .
+
+:ff0fce8711fe4c155e3ff67b59f967b1 a void:Dataset ;
+    void:class <http://purl.obolibrary.org/obo/CMO_0000537> ;
+    void:entities 14338 .
+
+:ffea67afe3a50ebba44016862962c4e0 a sbm:ClassRelation ;
+    void:triples 14338 ;
+    sbm:objectDatatype xsd:double ;
+    sbm:subjectClass <http://purl.obolibrary.org/obo/CMO_0000548> .
+
+:ffecc4d34d0dde7c52b66bb3147ce9d9 a void:Dataset ;
+    void:property rdfs:label ;
+    void:triples 86991 ;
+    sbm:classRelation :310159fe07563d2261782f8395b75b2c,
+        :426c52ef0c83b5b305de8cb072d61a16,
+        :547923d8ac8b084ddeedd568d57caab6,
+        :683255a4cb21df07b9d5976deed39c82,
+        :bb444688eecf161a8eee37f49f6cfb00 .
+
+:root a sd:Dataset ;
+    sbm:crawlLog :crawlLog ;
+    sd:defaultGraph :sparql-default-graph ;
+    sd:namedGraph :d7a5d81fd53def5582dc2b0b09925e4e .
+
+:sparql-default-graph a sd:Graph .
+
+:d7a5d81fd53def5582dc2b0b09925e4e a void:Dataset,
+        sd:Graph,
+        sd:NamedGraph ;
+    void:classPartition :082f57e79fef06b5f967e69e43fa75e5,
+        :0aba0ab1df7ee2711d2c5b91d59699ed,
+        :10194dc4264a37a110f6b22f546ef73c,
+        :10b3a9475b4c376632c484afde1868c0,
+        :159dca2c43dbf9b4f09d7addb39c362a,
+        :18206c8b47676971ce4713c5dac16c36,
+        :1dc781542f51f4799dd1e1ee0f922fec,
+        :21cf0bf6cd79464dc6c8b660d847d8a2,
+        :28727a742139de1490b5270ac91554e2,
+        :292ba15f54709d0fafb317777b9e20c8,
+        :2d47ae6ba5e94999e20e347ed4d0fc72,
+        :2e353ccfb710956d4e8c403ec858bb23,
+        :343e54d99ceacbced0163138f270cde1,
+        :433ced473b86ab459c70daebc2856d9e,
+        :4b3c5018026a1ab455671278853c5886,
+        :500fa6194c1f0c69fed8a9120be024b0,
+        :52a69695d63fe673352593482221ef44,
+        :5976e7392a93defd9575df640285129d,
+        :5a6403ee7b97cdbd5dea7c7e6f66e5df,
+        :5d1760c8b2c3e5931444d52795f0c00d,
+        :6055cf8db288a81a294e1da3d9c6f391,
+        :650963f4e4373e9b3ae785132b5388cd,
+        :686e5de0031f2689773ce902c9b4a422,
+        :693874643039b10a8c524ef06a7a2a3f,
+        :6a28ce8e521d9008366ac651b78fac02,
+        :6d2638a8d388244a220c16c6c9909826,
+        :6e2cf580c58d5243acf77589885c2457,
+        :730adb5b65c0b2d02c5862def46870a3,
+        :776debbc1816cf84bce7e57a604b5d9b,
+        :792479cdfa1838e4685ab36080a13f59,
+        :79fe4128a76ff22cb9b733b014a499dc,
+        :7f5cf85d15203636239d47992594e486,
+        :8039f9f399c288fb9c585d3a800b8b9e,
+        :86088e464082dd451606ce4809b91017,
+        :87754c94550baa4b2b0ce06d8126adfa,
+        :8b1dc14bddd0615b9ad88eb5b9b750a6,
+        :91ef350743fe277f7b9e1239e84426c6,
+        :97041f0732919ed9f7bcb9d32f25be83,
+        :9a7dc3d7189afe396490abe350b2eac5,
+        :9eb61ce0bf45820ed5dc0abedcbc0eb3,
+        :aa0911e42f4dc67d32e0fbd149dba447,
+        :aca5b6a34851a9f26aa60603a9a10498,
+        :b1c60e48548af6b486cb2c0265188147,
+        :b318510ca8d00cd3cd08daed2e5b49d8,
+        :bf17633a1f5be34d6cc2e819adf7d81c,
+        :c458bd3091106ecae0644b55ad0db94a,
+        :c6d180d25673dd3d264b9e9e18d2726b,
+        :cbfb2067006d00c560aaa14bb9a12b62,
+        :cfe7d542688770b421d4e29d24361d9d,
+        :d0aa0112601c67192d70f5fc6ba457e0,
+        :d5beceb9cf43d5bf88526bd10ad3c6fb,
+        :d8b2555d7b34936f4f2b9066ea0deca9,
+        :da5c2d65be47464741e61aba947ea7bb,
+        :df33bb245487c20d94598e45f610f694,
+        :e2ea2694404eba3e3433c3d91cc1b130,
+        :e352ee1eed91066f32a6f62a8814b47e,
+        :e5393a7ee5d112a9cc1cc132bda6de8c,
+        :e7c3abe5707be0ad5eca928fb4766a39,
+        :e8bed65ee26033bfb70d10bd5875cc67,
+        :e99a845a8097ef162be1ef147cbc0be4,
+        :ebd49c8e467d4d5f0853baac4568eb19,
+        :f1b40076f06c671293a962d93e25b945,
+        :f633471abecb9b20404d3c1c60e986fe,
+        :fbd7dbf698d537a29bc59aa3ec87099a,
+        :ff0fce8711fe4c155e3ff67b59f967b1 ;
+    void:classes 65 ;
+    void:distinctObjects 2765961664 ;
+    void:distinctSubjects 1497955718 ;
+    void:properties 32 ;
+    void:propertyPartition :06732061d37e49514a7ea02c69484f30,
+        :09ba7452190ccc619c15950dda7921fc,
+        :0e2e86ec40f4edb363ac7213d21412b7,
+        :225c4ffe1a4917a8219242c2672b56a3,
+        :2f8ede1803835fcbcddc2f73fa06b326,
+        :317967b94a739bf758fa66db93389fec,
+        :39d43235e17725b6be4810e40d0a0188,
+        :3b0cf74dfb1f415be485c21842edae61,
+        :4c8fc21646bd4f7f1a5ffae99d79930b,
+        :563ffdc63a75928460d7da1d09a1e127,
+        :5841c931a859b58a30d8150c1c5aff44,
+        :6970fc34fe6d95f9b9c346d3e9cfedfd,
+        :6e7ded88803967bd5a05d43c787cde25,
+        :791a04d5bc40d99c8a780665aaece17f,
+        :7f0ea4b30335df649cbf32948983334e,
+        :8ab3f8f9a8f845f847c7756f485bddf9,
+        :8b8536d6bcaaad6431d32ae79950a56d,
+        :93586881d260d9b9371b8d18e548dc1b,
+        :a391981cd56a1f1e0b7ea1bf2fb2a5f4,
+        :a665fd25881e12a76f8cc94b70f40c84,
+        :c63f7a4f57a0913a2781a940acfb00f3,
+        :ccc05ca43a8552c8513a6032781212ea,
+        :cd7e94943af10d0564ba9f17c3871e76,
+        :cdb812400007f11ecdf22131f0d8ece1,
+        :d1b9e4823054bd3685b7ac6422f32787,
+        :d574e30619fca0ac923c5423f95eae3b,
+        :d7b4d61d3370f3588becb05e937e3d36,
+        :db9d414889b9e3fd507786c11ec2bba3,
+        :e369c757b1233037bf8b1be3e58ca832,
+        :e4c1797b5d5e9312a63827becaf2fe92,
+        :ece5241cbf5b20762d56a85ab74d7d8a,
+        :ffecc4d34d0dde7c52b66bb3147ce9d9 ;
+    void:sparqlEndpoint <https://rdfportal.org/primary/sparql> ;
+    void:triples 6800384609 ;
+    sd:endpoint <https://rdfportal.org/primary/sparql> ;
+    sd:graph :d7a5d81fd53def5582dc2b0b09925e4e ;
+    sd:name <http://rdfportal.org/dataset/open-tggates> .
+

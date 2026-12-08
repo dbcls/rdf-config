@@ -1,0 +1,359 @@
+- ChemicalRole <https://purl.dsmz.de/brenda/cofactor/14037>:
+  - a: ns1:ChemicalRole
+  - ns1:isCofactorOf:
+    - chemical_role_ns1_is_cofactor_of:
+      - Protein
+      - GeneProduct
+      - Enzyme
+  - ns1:inhibits:
+    - chemical_role_ns1_inhibits:
+      - Protein
+      - Enzyme
+      - GeneProduct
+  - ns1:affectsClass:
+    - chemical_role_ns1_affects_class:
+      - EnzymeIdentifier
+      - MoleculeIdentifier
+      - Identifier
+      - ECNumber
+  - ns1:partOf:
+    - chemical_role_ns1_part_of: Reaction
+  - ns1:foundIn:
+    - chemical_role_ns1_found_in: BiologicalMaterial
+  - ns1:activates:
+    - chemical_role_ns1_activates:
+      - Protein
+      - Enzyme
+      - GeneProduct
+  - ns1:refersToCompound:
+    - chemical_role_ns1_refers_to_compound:
+      - ChemicalMaterial
+      - ChemicalCompound
+  - ns1:hasReference:
+    - chemical_role_ns1_has_reference: Reference
+- ConceptualEntity <https://purl.dsmz.de/brenda/inhibitor/141765>:
+  - a: ns1:ConceptualEntity
+  - ns1:affectsClass:
+    - conceptual_entity_ns1_affects_class:
+      - ECNumber
+      - Identifier
+      - MoleculeIdentifier
+      - EnzymeIdentifier
+  - ns1:inhibits:
+    - conceptual_entity_ns1_inhibits:
+      - Enzyme
+      - Protein
+      - GeneProduct
+  - ns1:hasReference:
+    - conceptual_entity_ns1_has_reference: Reference
+  - ns1:activates:
+    - conceptual_entity_ns1_activates:
+      - GeneProduct
+      - Protein
+      - Enzyme
+  - ns1:partOf:
+    - conceptual_entity_ns1_part_of: Reaction
+  - ns1:refersToCompound:
+    - conceptual_entity_ns1_refers_to_compound:
+      - ChemicalMaterial
+      - ChemicalCompound
+  - ns1:foundIn:
+    - conceptual_entity_ns1_found_in: BiologicalMaterial
+  - ns1:isCofactorOf:
+    - conceptual_entity_ns1_is_cofactor_of:
+      - Protein
+      - Enzyme
+      - GeneProduct
+- ChemicalMaterial <https://purl.dsmz.de/brenda/compound/135554>:
+  - a: ns1:ChemicalMaterial
+  - ns1:hasStructure:
+    - chemical_material_ns1_has_structure: MolecularStructure
+  - ns1:hasSynonym:
+    - chemical_material_ns1_has_synonym: "3-[6-chloro-2-[(3-methyl-2-oxobutyl)sulfanyl]-1,3-benzothiazol-5-yl]-1-methyl-6-(trifluoromethyl)pyrimidine-2,4(1H,3H)-dione" # xsd:string
+  - ns1:hasIdentifier:
+    - chemical_material_ns1_has_identifier: 135554  # xsd:int
+  - rdfs:label:
+    - chemical_material_rdfs_label: "3-[6-chloro-2-[(3-methyl-2-oxobutyl)sulfanyl]-1,3-benzothiazol-5-yl]-1-methyl-6-(trifluoromethyl)pyrimidine-2,4(1H,3H)-dione" # xsd:string
+- Product <https://purl.dsmz.de/brenda/product/10>:
+  - a: ns1:Product
+  - ns1:refersToCompound:
+    - product_ns1_refers_to_compound:
+      - ChemicalMaterial
+      - ChemicalCompound
+  - ns1:partOf:
+    - product_ns1_part_of: Reaction
+- Activator <https://purl.dsmz.de/brenda/activator/10>:
+  - a: ns1:Activator
+  - ns1:refersToCompound:
+    - activator_ns1_refers_to_compound:
+      - ChemicalCompound
+      - ChemicalMaterial
+  - ns1:affectsClass:
+    - activator_ns1_affects_class:
+      - MoleculeIdentifier
+      - EnzymeIdentifier
+      - Identifier
+      - ECNumber
+  - ns1:hasReference:
+    - activator_ns1_has_reference: Reference
+  - ns1:activates:
+    - activator_ns1_activates:
+      - Enzyme
+      - GeneProduct
+      - Protein
+  - ns1:foundIn:
+    - activator_ns1_found_in: BiologicalMaterial
+- Localization <https://purl.dsmz.de/brenda/localization/0>:
+  - a: ns1:Localization
+  - ns1:partOf:
+    - localization_ns1_part_of: BiologicalMaterial
+  - ns1:expresses:
+    - localization_ns1_expresses:
+      - Enzyme
+      - Protein
+      - GeneProduct
+  - ns1:hasReference:
+    - localization_ns1_has_reference: Reference
+  - rdfs:label:
+    - localization_rdfs_label: centromere # xsd:string
+- GeneProduct <https://purl.dsmz.de/brenda/enzyme/283175>:
+  - a: ns1:GeneProduct
+  - ns1:isClassifiedAs:
+    - gene_product_ns1_is_classified_as:
+      - MoleculeIdentifier
+      - ECNumber
+      - Identifier
+      - EnzymeIdentifier
+  - ns1:foundIn:
+    - gene_product_ns1_found_in: BiologicalMaterial
+  - ns1:hasReference:
+    - gene_product_ns1_has_reference: Reference
+- ChemicalCompound <https://purl.dsmz.de/brenda/compound/135554>:
+  - a: ns1:ChemicalCompound
+  - ns1:hasStructure:
+    - chemical_compound_ns1_has_structure: MolecularStructure
+  - ns1:hasIdentifier:
+    - chemical_compound_ns1_has_identifier: 135554  # xsd:int
+  - rdfs:label:
+    - chemical_compound_rdfs_label: "3-[6-chloro-2-[(3-methyl-2-oxobutyl)sulfanyl]-1,3-benzothiazol-5-yl]-1-methyl-6-(trifluoromethyl)pyrimidine-2,4(1H,3H)-dione" # xsd:string
+  - ns1:hasSynonym:
+    - chemical_compound_ns1_has_synonym: "3-[6-chloro-2-[(3-methyl-2-oxobutyl)sulfanyl]-1,3-benzothiazol-5-yl]-1-methyl-6-(trifluoromethyl)pyrimidine-2,4(1H,3H)-dione" # xsd:string
+- Inhibitor <https://purl.dsmz.de/brenda/inhibitor/141765>:
+  - a: ns1:Inhibitor
+  - ns1:inhibits:
+    - inhibitor_ns1_inhibits:
+      - GeneProduct
+      - Protein
+      - Enzyme
+  - ns1:refersToCompound:
+    - inhibitor_ns1_refers_to_compound:
+      - ChemicalMaterial
+      - ChemicalCompound
+  - ns1:affectsClass:
+    - inhibitor_ns1_affects_class:
+      - ECNumber
+      - EnzymeIdentifier
+      - Identifier
+      - MoleculeIdentifier
+  - ns1:foundIn:
+    - inhibitor_ns1_found_in: BiologicalMaterial
+  - ns1:hasReference:
+    - inhibitor_ns1_has_reference: Reference
+- Cofactor <https://purl.dsmz.de/brenda/cofactor/14037>:
+  - a: ns1:Cofactor
+  - ns1:refersToCompound:
+    - cofactor_ns1_refers_to_compound:
+      - ChemicalCompound
+      - ChemicalMaterial
+  - ns1:isCofactorOf:
+    - cofactor_ns1_is_cofactor_of:
+      - Protein
+      - GeneProduct
+      - Enzyme
+  - ns1:hasReference:
+    - cofactor_ns1_has_reference: Reference
+- Tissue <https://purl.dsmz.de/brenda/tissue/0>:
+  - a: ns1:Tissue
+  - ns1:expresses:
+    - tissue_ns1_expresses:
+      - Enzyme
+      - GeneProduct
+      - Protein
+  - ns1:hasReference:
+    - tissue_ns1_has_reference: Reference
+  - ns1:partOf:
+    - tissue_ns1_part_of: BiologicalMaterial
+  - rdfs:label:
+    - tissue_rdfs_label: "proximal colon" # xsd:string
+- Reaction <https://purl.dsmz.de/brenda/reaction/I_103>:
+  - a: ns1:Reaction
+  - ns1:catalyzedByClass:
+    - reaction_ns1_catalyzed_by_class:
+      - ECNumber
+      - Identifier
+      - EnzymeIdentifier
+      - MoleculeIdentifier
+  - ns1:catalyzedBy:
+    - reaction_ns1_catalyzed_by:
+      - Enzyme
+      - GeneProduct
+      - Protein
+  - ns1:partOf:
+    - reaction_ns1_part_of: Pathway
+  - ns1:hasReference:
+    - reaction_ns1_has_reference: Reference
+  - ns1:isIubmbReaction:
+    - reaction_ns1_is_iubmb_reaction: 1 # xsd:boolean
+  - rdfs:label:
+    - reaction_rdfs_label: "ATP + L-histidine + beta-alanine = ADP + phosphate + carnosine" # xsd:string
+- Effector <https://purl.dsmz.de/brenda/inhibitor/141765>:
+  - a: ns1:Effector
+  - ns1:inhibits:
+    - effector_ns1_inhibits:
+      - GeneProduct
+      - Enzyme
+      - Protein
+  - ns1:affectsClass:
+    - effector_ns1_affects_class:
+      - Identifier
+      - ECNumber
+      - MoleculeIdentifier
+      - EnzymeIdentifier
+  - ns1:activates:
+    - effector_ns1_activates:
+      - Enzyme
+      - GeneProduct
+      - Protein
+  - ns1:hasReference:
+    - effector_ns1_has_reference: Reference
+  - ns1:refersToCompound:
+    - effector_ns1_refers_to_compound:
+      - ChemicalCompound
+      - ChemicalMaterial
+  - ns1:foundIn:
+    - effector_ns1_found_in: BiologicalMaterial
+- Protein <https://purl.dsmz.de/brenda/enzyme/283175>:
+  - a: ns1:Protein
+  - ns1:isClassifiedAs:
+    - protein_ns1_is_classified_as:
+      - Identifier
+      - MoleculeIdentifier
+      - ECNumber
+      - EnzymeIdentifier
+  - ns1:foundIn:
+    - protein_ns1_found_in: BiologicalMaterial
+  - ns1:hasReference:
+    - protein_ns1_has_reference: Reference
+- AnatomicStructure <https://purl.dsmz.de/brenda/tissue/0>:
+  - a: ns1:AnatomicStructure
+  - ns1:expresses:
+    - anatomic_structure_ns1_expresses:
+      - GeneProduct
+      - Protein
+      - Enzyme
+  - ns1:hasReference:
+    - anatomic_structure_ns1_has_reference: Reference
+  - ns1:partOf:
+    - anatomic_structure_ns1_part_of: BiologicalMaterial
+  - rdfs:label:
+    - anatomic_structure_rdfs_label: "proximal colon" # xsd:string
+- Pathway <https://purl.dsmz.de/brenda/pathway/1>:
+  - a: ns1:Pathway
+  - ns1:hasReaction:
+    - pathway_ns1_has_reaction: Reaction
+  - rdfs:label:
+    - pathway_rdfs_label: "(5R)-carbapenem carboxylate biosynthesis" # xsd:string
+- Substrate <https://purl.dsmz.de/brenda/substrate/10>:
+  - a: ns1:Substrate
+  - ns1:partOf:
+    - substrate_ns1_part_of: Reaction
+  - ns1:refersToCompound:
+    - substrate_ns1_refers_to_compound:
+      - ChemicalCompound
+      - ChemicalMaterial
+- Enzyme <https://purl.dsmz.de/brenda/enzyme/283175>:
+  - a: ns1:Enzyme
+  - ns1:isClassifiedAs:
+    - enzyme_ns1_is_classified_as:
+      - Identifier
+      - EnzymeIdentifier
+      - MoleculeIdentifier
+      - ECNumber
+  - ns1:hasReference:
+    - enzyme_ns1_has_reference: Reference
+  - ns1:foundIn:
+    - enzyme_ns1_found_in: BiologicalMaterial
+- MolecularStructure <https://purl.dsmz.de/brenda/structure/100002>:
+  - a: ns1:MolecularStructure
+  - ns1:hasInChIKey:
+    - molecular_structure_ns1_has_in_ch_i_key: "InChIKey=DWQWYZYZXOQTPZ-UWLUUTEJSA-N" # xsd:string
+  - ns1:hasInChI:
+    - molecular_structure_ns1_has_in_ch_i: "InChI=1S/C35H61N5O8S/c1-11-48-35(47)27(17-22(6)7)39-32(44)26(16-21(4)5)38-34(46)29(18-23(8)9)49-30(42)19-36-31(43)25(15-20(2)3)37-33(45)28-13-12-14-40(28)24(10)41/h20-23,25-29H,11-19H2,1-10H3,(H,36,43)(H,37,45)(H,38,46)(H,39,44)/t25-,26-,27-,28-,29?/m0/s1" # xsd:string
+- MoleculeIdentifier <https://purl.dsmz.de/brenda/ec/1.1.1.10>:
+  - a: ns1:MoleculeIdentifier
+  - dcterms:description:
+    - molecule_identifier_dcterms_description: "" # xsd:string
+  - ns1:hasSystematicName:
+    - molecule_identifier_ns1_has_systematic_name: "xylitol:NADP+ 4-oxidoreductase (L-xylulose-forming)" # xsd:string
+  - ns1:hasSynonyms:
+    - molecule_identifier_ns1_has_synonyms: More # xsd:string
+  - rdfs:label:
+    - molecule_identifier_rdfs_label: "L-xylulose reductase" # xsd:string
+- Reference <https://purl.dsmz.de/brenda/reference/1012>:
+  - a: ns1:Reference
+  - ns1:hasJournalAbbreviation:
+    - reference_ns1_has_journal_abbreviation: "Methods Enzymol." # xsd:string
+  - dcterms:creator:
+    - reference_dcterms_creator: "Iwai, K.; Ikeda, M.; Kobashi, M." # xsd:string
+  - ns1:hasPMCID:
+    - reference_ns1_has_pmcid: PMC50789 # xsd:string
+  - dcterms:title:
+    - reference_dcterms_title: "Intracellular distribution, purification, and properties of dihydrofolate synthetase from pea seedlings" # xsd:string
+  - ns1:hasVolume:
+    - reference_ns1_has_volume: "66" # xsd:string
+  - ns1:hasPageRange:
+    - reference_ns1_has_page_range: pages # xsd:string
+  - dcterms:issued:
+    - reference_dcterms_issued: '"example value"^^xsd:gYear'
+  - ns1:hasPubMedID:
+    - reference_ns1_has_pub_med_id: "7374503" # xsd:string
+  - ns1:hasBibliographicInformation:
+    - reference_ns1_has_bibliographic_information: "66" # xsd:string
+- BiologicalMaterial <https://purl.dsmz.de/brenda/organism/10000>:
+  - a: ns1:BiologicalMaterial
+  - ns1:hasTaxID:
+    - biological_material_ns1_has_tax_id: 589924  # xsd:int
+  - ns1:hasSynonym:
+    - biological_material_ns1_has_synonym: biota # xsd:string
+  - rdfs:label:
+    - biological_material_rdfs_label: "Alburnus tarichi 1811" # xsd:string
+- Identifier <https://purl.dsmz.de/brenda/ec/1.1.1.10>:
+  - a: ns1:Identifier
+  - dcterms:description:
+    - identifier_dcterms_description: "" # xsd:string
+  - ns1:hasSynonyms:
+    - identifier_ns1_has_synonyms: More # xsd:string
+  - rdfs:label:
+    - identifier_rdfs_label: "L-xylulose reductase" # xsd:string
+  - ns1:hasSystematicName:
+    - identifier_ns1_has_systematic_name: "xylitol:NADP+ 4-oxidoreductase (L-xylulose-forming)" # xsd:string
+- EnzymeIdentifier <https://purl.dsmz.de/brenda/ec/1.1.1.10>:
+  - a: ns1:EnzymeIdentifier
+  - ns1:hasSystematicName:
+    - enzyme_identifier_ns1_has_systematic_name: "xylitol:NADP+ 4-oxidoreductase (L-xylulose-forming)" # xsd:string
+  - rdfs:label:
+    - enzyme_identifier_rdfs_label: "L-xylulose reductase" # xsd:string
+  - dcterms:description:
+    - enzyme_identifier_dcterms_description: "" # xsd:string
+  - ns1:hasSynonyms:
+    - enzyme_identifier_ns1_has_synonyms: More # xsd:string
+- ECNumber <https://purl.dsmz.de/brenda/ec/1.1.1.10>:
+  - a: ns1:ECNumber
+  - rdfs:label:
+    - ec_number_rdfs_label: "L-xylulose reductase" # xsd:string
+  - ns1:hasSystematicName:
+    - ec_number_ns1_has_systematic_name: "xylitol:NADP+ 4-oxidoreductase (L-xylulose-forming)" # xsd:string
+  - dcterms:description:
+    - ec_number_dcterms_description: "" # xsd:string
+  - ns1:hasSynonyms:
+    - ec_number_ns1_has_synonyms: More # xsd:string
